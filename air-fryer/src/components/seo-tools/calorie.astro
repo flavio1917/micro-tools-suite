@@ -1,4 +1,6 @@
 ---
+import AmazonAffiliate from '../ads/AmazonAffiliate.astro';
+import { TOOL_PRODUCT, type ProductId } from '../../lib/affiliate';
 import RelatedTools from '../RelatedTools.astro';
 import MainLayout from '../../layouts/MainLayout.astro';
 import { homeUrl } from '../../lib/site-urls';
@@ -220,6 +222,7 @@ const calorieRows = t.foods.map((food: any) => {
     </div>
 
 
+    <AmazonAffiliate lang={lang} product={TOOL_PRODUCT.calorie as ProductId} />
     <RelatedTools lang={lang} current="calorie" />
 
     <Disclaimer type="nutrizionale" lang={lang} />

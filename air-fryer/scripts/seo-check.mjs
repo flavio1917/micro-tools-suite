@@ -234,6 +234,30 @@ const walkImages = (dir) => {
 };
 walkImages(path.join(root, 'images'));
 
+// ---- 9. Link Amazon: negozio e ID affiliato della lingua della pagina ----
+// Deve restare allineato a src/lib/affiliate.ts (AMAZON_STORES).
+const AMAZON = {
+  it: { host: 'www.amazon.it', tag: 'crispissimo-21' },
+  es: { host: 'www.amazon.es', tag: 'crispissimo0b-21' },
+  fr: { host: 'www.amazon.fr', tag: 'crispissim0eb-21' },
+  en: { host: 'www.amazon.com', tag: 'crispissimo-20' },
+};
+for (const file of htmlFiles) {
+  const relPath = path.relative(root, file);
+  const pageLang = ['en', 'es', 'fr'].includes(relPath.split(path.sep)[0]) ? relPath.split(path.sep)[0] : 'it';
+  const html = fs.readFileSync(file, 'utf8');
+  for (const m of html.matchAll(/<a\b[^>]*href="(https?:\/\/[^"]*amazon\.[^"]*)"[^>]*>/g)) {
+    const href = m[1].replace(/&amp;/g, '&');
+    let u; try { u = new URL(href); } catch { addError('link Amazon', `URL non valido "${href}" (${relPath})`); continue; }
+    // Solo link commerciali (ricerca, prodotto) o con ID affiliato: i link informativi (es. privacy Amazon) sono esclusi.
+    if (!u.searchParams.has('tag') && !/^\/(s|dp|gp\/product)(\/|$)/.test(u.pathname)) continue;
+    const want = AMAZON[pageLang];
+    if (u.hostname !== want.host) addError('link Amazon', `negozio ${u.hostname} invece di ${want.host} (${relPath})`);
+    if (u.searchParams.get('tag') !== want.tag) addError('link Amazon', `ID "${u.searchParams.get('tag')}" invece di "${want.tag}" (${relPath})`);
+    if (!/rel="[^"]*sponsored/.test(m[0])) addError('link Amazon', `manca rel="sponsored" (${relPath})`);
+  }
+}
+
 // ---- Report -------------------------------------------------------------------------
 console.log(`seo-check: ${htmlFiles.length} pagine HTML, ${sitemapUrls.length} URL in sitemap`);
 for (const [category, messages] of warnings) {

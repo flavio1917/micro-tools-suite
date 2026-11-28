@@ -1,4 +1,5 @@
 ---
+import AmazonAffiliate from './ads/AmazonAffiliate.astro';
 import MainLayout from '../layouts/MainLayout.astro';
 import AirFryer from '../components/tools/AirFryer/AirFryer.astro';
 import RelatedTools from './RelatedTools.astro';
@@ -140,6 +141,7 @@ const jsonLd = [
   </section>
 
   <div class="max-w-4xl mx-auto px-4 pb-12">
+    <AmazonAffiliate lang={lang} product="thermometer" />
     <RelatedTools lang={lang} current="convertitore" />
   </div>
 

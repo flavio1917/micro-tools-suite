@@ -1,6 +1,7 @@
 ---
 import MainLayout from '../../../layouts/MainLayout.astro';
-import AmazonProduct from '../../../components/ads/AmazonProduct.astro';
+import AmazonAffiliate from '../../../components/ads/AmazonAffiliate.astro';
+import { productForRecipe } from '../../../lib/affiliate';
 import StarRating from '../../../components/StarRating.astro';
 import SchemaRecipe from '../../../components/SchemaRecipe.astro';
 import RelatedRecipes from '../../../components/RelatedRecipes.astro';
@@ -262,7 +263,7 @@ const alternateUrls = Object.fromEntries(
       </div>
 
       <div class="hide-on-print">
-        <AmazonProduct recipe={recipe} lang={lang} />
+        <AmazonAffiliate lang={lang} product={productForRecipe(recipesIt.find((r: any) => (r.image || r.slug) === baseImageName))} forRecipe />
       </div>
       
       <div class="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/50 rounded-2xl p-6 md:p-8 shadow-sm dark:shadow-xl print-clean-bg print-section transition-colors relative z-0">

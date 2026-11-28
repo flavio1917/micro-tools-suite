@@ -1,4 +1,6 @@
 ---
+import AmazonAffiliate from '../ads/AmazonAffiliate.astro';
+import { TOOL_PRODUCT, type ProductId } from '../../lib/affiliate';
 import RelatedTools from '../RelatedTools.astro';
 import MainLayout from '../../layouts/MainLayout.astro';
 import { homeUrl } from '../../lib/site-urls';
@@ -237,6 +239,7 @@ const formatNumber = (n: number, digits: number) =>
     </div>
 
 
+    <AmazonAffiliate lang={lang} product={TOOL_PRODUCT.consumi as ProductId} />
     <RelatedTools lang={lang} current="consumi" />
 
     <Disclaimer type="generale" lang={lang} />

@@ -1,4 +1,5 @@
 ---
+import AmazonAffiliate from '../../../../../components/ads/AmazonAffiliate.astro';
 import RelatedTools from '../../../../../components/RelatedTools.astro';
 import MainLayout from '../../../../../layouts/MainLayout.astro';
 import AirFryerModelCard from '../../../../../components/air-fryer-errors/AirFryerModelCard.astro';
@@ -262,6 +263,7 @@ const faqSchema = modelFaqs.length > 0 ? {
       </section>
     )}
 
+    <AmazonAffiliate lang={lang} product="top3" brand={capitalize(model.brand_slug)} />
     <RelatedTools lang={lang} current="codici" />
   </div>
 

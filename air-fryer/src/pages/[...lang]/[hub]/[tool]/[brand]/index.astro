@@ -1,4 +1,5 @@
 ---
+import AmazonAffiliate from '../../../../../components/ads/AmazonAffiliate.astro';
 import RelatedTools from '../../../../../components/RelatedTools.astro';
 import MainLayout from '../../../../../layouts/MainLayout.astro';
 import { pageErrorsSeoTranslations } from '../../../../../data/i18n/page-errors-seo';
@@ -275,6 +276,7 @@ const faqSchema = brandFaqs.length > 0 ? {
       </section>
     )}
 
+    <AmazonAffiliate lang={lang} product="top3" brand={brandName} />
     <RelatedTools lang={lang} current="codici" />
   </section>
 

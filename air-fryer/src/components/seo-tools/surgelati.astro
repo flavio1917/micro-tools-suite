@@ -1,4 +1,6 @@
 ---
+import AmazonAffiliate from '../ads/AmazonAffiliate.astro';
+import { TOOL_PRODUCT, type ProductId } from '../../lib/affiliate';
 import RelatedTools from '../RelatedTools.astro';
 import MainLayout from '../../layouts/MainLayout.astro';
 import { homeUrl } from '../../lib/site-urls';
@@ -266,6 +268,7 @@ const frozenRows = t.cats.map((cat: any) => {
 
     <div class="mt-20 text-center pt-8 border-t border-slate-200 dark:border-slate-800 transition-colors">
 
+    <AmazonAffiliate lang={lang} product={TOOL_PRODUCT.surgelati as ProductId} />
     <RelatedTools lang={lang} current="surgelati" />
 
     <Disclaimer type="generale" lang={lang} />

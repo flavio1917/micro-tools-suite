@@ -3,6 +3,7 @@ import MainLayout from '../../layouts/MainLayout.astro';
 import Disclaimer from '../Disclaimer.astro';
 import { problemGuidesI18n } from '../../data/i18n/problem-guides';
 import { problemGuidesExtra } from '../../data/i18n/problem-guides-extra';
+import AmazonAffiliate from '../ads/AmazonAffiliate.astro';
 import { getAirFryerErrorBrandUrl } from '../../lib/air-fryer-error-routes';
 import { homeUrl, toolsHubUrl } from '../../lib/site-urls';
 
@@ -18,6 +19,8 @@ const base = problemGuidesI18n[lang]?.[id] || problemGuidesI18n['it'][id];
 // Introduzione orientata alla ricerca e cause più comuni (problem-guides-extra.ts).
 const extra = (problemGuidesExtra as Record<string, Record<string, any>>)[lang]?.[id];
 const t = extra ? { ...base, ...extra } : base;
+// Riquadro Amazon: friggitrici in offerta per i guasti, carta forno per fumo e odori, niente sul reset.
+const affProduct = ({ 'not-heating': 'top3', 'wont-turn-on': 'top3', 'fan-not-working': 'top3', 'smoke-smell': 'liners' } as Record<string, any>)[id] || null;
 
 
 
@@ -243,6 +246,8 @@ const alternateUrls = {
 
     <!-- FAQ: mostrate in entrambi i layout, coerenti con i dati strutturati FAQPage -->
     <!-- FAQs (if any) -->
+    {affProduct && <AmazonAffiliate lang={lang} product={affProduct} />}
+
     {t.faqs && t.faqs.length > 0 && (
       <section class="mt-12">
         <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6">{faqsTitle}</h2>
