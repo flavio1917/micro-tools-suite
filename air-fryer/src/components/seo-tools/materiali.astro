@@ -1,4 +1,5 @@
 ---
+import RelatedTools from '../RelatedTools.astro';
 import MainLayout from '../../layouts/MainLayout.astro';
 import { homeUrl } from '../../lib/site-urls';
 import Disclaimer from '../../components/Disclaimer.astro';
@@ -140,14 +141,7 @@ const faqSchema = currentFaqs.length > 0 ? {
 
     <div class="mt-16 pt-8 border-t border-slate-200 dark:border-slate-800 transition-colors">
 
-    <div class="mt-16 pt-8 border-t border-slate-200 dark:border-slate-800">
-      <h3 class="text-xl font-bold mb-4 text-slate-800 dark:text-white">Strumenti Correlati</h3>
-      <ul class="space-y-2 text-slate-600 dark:text-slate-400">
-        <li><a href={lang === 'it' ? '/strumenti/codici-errore-friggitrice-ad-aria/' : lang === 'en' ? '/en/tools/air-fryer-error-codes/' : lang === 'es' ? '/es/herramientas/codigos-error-freidora-aire/' : '/fr/outils/codes-erreur-friteuse-air/'} class="hover:text-orange-500 underline">Codici Errore Friggitrice ad Aria</a></li>
-        <li><a href={lang === 'it' ? '/strumenti/fumo-puzza-friggitrice-ad-aria/' : lang === 'en' ? '/en/tools/air-fryer-smoke-smell/' : lang === 'es' ? '/es/herramientas/humo-olor-freidora-aire/' : '/fr/outils/fumee-odeur-friteuse-air/'} class="hover:text-orange-500 underline">Fumo e Puzza</a></li>
-        <li><a href={lang === 'it' ? '/strumenti/pulire-resistenza-friggitrice-ad-aria/' : lang === 'en' ? '/en/tools/clean-air-fryer-heating-element/' : lang === 'es' ? '/es/herramientas/limpiar-resistencia-freidora-aire/' : '/fr/outils/nettoyer-resistance-friteuse-air/'} class="hover:text-orange-500 underline">Pulizia Resistenza</a></li>
-      </ul>
-    </div>
+    <RelatedTools lang={lang} current="materiali" />
 
 
     {t.faqs && t.faqs.length > 0 && (

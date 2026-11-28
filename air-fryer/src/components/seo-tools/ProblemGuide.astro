@@ -2,6 +2,7 @@
 import MainLayout from '../../layouts/MainLayout.astro';
 import Disclaimer from '../Disclaimer.astro';
 import { problemGuidesI18n } from '../../data/i18n/problem-guides';
+import { problemGuidesExtra } from '../../data/i18n/problem-guides-extra';
 import { getAirFryerErrorBrandUrl } from '../../lib/air-fryer-error-routes';
 import { homeUrl, toolsHubUrl } from '../../lib/site-urls';
 
@@ -13,7 +14,10 @@ export interface Props {
 const { id, lang } = Astro.props;
 
 // Fallback to Italian if translation is missing
-const t = problemGuidesI18n[lang]?.[id] || problemGuidesI18n['it'][id];
+const base = problemGuidesI18n[lang]?.[id] || problemGuidesI18n['it'][id];
+// Introduzione orientata alla ricerca e cause più comuni (problem-guides-extra.ts).
+const extra = (problemGuidesExtra as Record<string, Record<string, any>>)[lang]?.[id];
+const t = extra ? { ...base, ...extra } : base;
 
 
 
@@ -112,6 +116,20 @@ const alternateUrls = {
     </header>
 
     <Disclaimer type="elettrico" lang={lang} />
+
+    {t.causes && (
+      <section class="mt-10">
+        <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">{t.causesTitle}</h2>
+        <ul class="grid sm:grid-cols-2 gap-4">
+          {t.causes.map((c: { name: string; detail: string }) => (
+            <li class="rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4">
+              <strong class="block text-gray-900 dark:text-white mb-1">{c.name}</strong>
+              <span class="text-gray-600 dark:text-gray-300">{c.detail.charAt(0).toUpperCase() + c.detail.slice(1)}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
 
     {t.items ? (
       <div class="mt-12">

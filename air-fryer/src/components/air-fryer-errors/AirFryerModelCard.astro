@@ -132,7 +132,7 @@ const HeaderWrapper = linkUrl ? 'div' : 'summary';
     {/* Content */}
     {!linkUrl && (
       <div class="p-4 sm:p-6 border-t border-slate-100 dark:border-slate-800 bg-slate-50/50 dark:bg-[#151b2b]">
-        <AirFryerSpecs model={model} />
+        <AirFryerSpecs model={model} lang={lang} />
 
       {/* Features */}
       {model.notable_features && model.notable_features.length > 0 && (

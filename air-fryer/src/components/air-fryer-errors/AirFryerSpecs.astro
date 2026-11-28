@@ -3,9 +3,17 @@ import type { AirFryerModel } from '../../types/air-fryer';
 
 export interface Props {
   model: AirFryerModel;
+  lang?: string;
 }
 
-const { model } = Astro.props;
+const { model, lang = 'it' } = Astro.props;
+const T = ({
+  it: { capacity: 'Capacità', fries: (kg: number) => `Patatine: fino a ${kg} kg`, dual: 'Due cestelli', single: 'Cestello singolo' },
+  en: { capacity: 'Capacity', fries: (kg: number) => `Fries: up to ${kg} kg`, dual: 'Dual basket', single: 'Single basket' },
+  es: { capacity: 'Capacidad', fries: (kg: number) => `Patatas: hasta ${kg} kg`, dual: 'Doble cesta', single: 'Cesta única' },
+  fr: { capacity: 'Capacité', fries: (kg: number) => `Frites : jusqu’à ${kg} kg`, dual: 'Double panier', single: 'Panier unique' },
+} as Record<string, { capacity: string; fries: (kg: number) => string; dual: string; single: string }>)[lang] || null;
+const t = T || { capacity: 'Capacità', fries: (kg: number) => `Patatine: fino a ${kg} kg`, dual: 'Due cestelli', single: 'Cestello singolo' };
 
 // Only show fields that have a value
 const hasCapacity = model.capacity_l !== null;
@@ -24,7 +32,7 @@ if (!hasSpecs) {
         <svg class="w-4 h-4 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
         </svg>
-        Capacità: {model.capacity_l} L
+        {t.capacity}: {model.capacity_l} L
       </div>
     )}
 
@@ -33,7 +41,7 @@ if (!hasSpecs) {
         <svg class="w-4 h-4 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
         </svg>
-        Patatine: fino a {model.capacity_kg_fries} kg
+        {t.fries(model.capacity_kg_fries)}
       </div>
     )}
 
@@ -42,14 +50,14 @@ if (!hasSpecs) {
         <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
         </svg>
-        Due cestelli / Dual Basket
+        {t.dual}
       </div>
     ) : (
       <div class="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-3 py-1.5 rounded text-sm font-medium flex items-center gap-1.5">
         <svg class="w-4 h-4 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h12a2 2 0 012 2v8a2 2 0 01-2 2H6a2 2 0 01-2-2V6z" />
         </svg>
-        Cestello singolo
+        {t.single}
       </div>
     )}
   </div>

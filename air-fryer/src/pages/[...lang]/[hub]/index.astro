@@ -38,6 +38,7 @@ const alternateUrls = {
 const currentUrl = alternateUrls[lang as keyof typeof alternateUrls] || alternateUrls.it;
 
 // FIX 3: JSON-LD Arricchito con inLanguage, isPartOf e name in ItemList
+const hubFaqs: { q: string; a: string }[] = (t as any).faqs || [];
 const jsonLd = [
   {
     "@context": "https://schema.org",
@@ -66,7 +67,12 @@ const jsonLd = [
         "url": `${currentUrl}/${item.link}/`
       }))
     }
-  }
+  },
+  ...(hubFaqs.length ? [{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": hubFaqs.map((f) => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
+  }] : [])
 ];
 ---
 
@@ -124,6 +130,20 @@ const jsonLd = [
         ))}
       </div>
     </div>
+
+    {hubFaqs.length > 0 && (
+      <div class="mt-14 pt-8 border-t border-slate-200 dark:border-slate-800">
+        <h2 class="tool-subtitle mb-4">{(t as any).faqTitle}</h2>
+        <div class="space-y-3">
+          {hubFaqs.map((f) => (
+            <details class="group tool-faq-item bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 rounded-xl p-4 shadow-sm">
+              <summary class="font-bold cursor-pointer list-none text-slate-800 dark:text-slate-100">{f.q}</summary>
+              <p class="tool-text mt-3 text-base">{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    )}
 
     {t.aboutTitle && (
       <div class="mt-14 pt-8 border-t border-slate-200 dark:border-slate-800">

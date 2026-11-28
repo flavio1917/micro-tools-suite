@@ -1,4 +1,5 @@
 ---
+import RelatedTools from '../../../../../components/RelatedTools.astro';
 import MainLayout from '../../../../../layouts/MainLayout.astro';
 import AirFryerModelCard from '../../../../../components/air-fryer-errors/AirFryerModelCard.astro';
 import { airFryerModels } from '../../../../../lib/air-fryer-db';
@@ -150,6 +151,12 @@ const validSymptoms = model.symptoms || [];
 
 const brandNameStr = capitalize(model.brand_slug);
 const displayNameStr = displayName;
+const codesH2: string = ({
+  it: `${displayNameStr}: codici errore, cause e soluzioni`,
+  en: `${displayNameStr}: error codes, causes and fixes`,
+  es: `${displayNameStr}: códigos de error, causas y soluciones`,
+  fr: `${displayNameStr} : codes d'erreur, causes et solutions`,
+} as Record<string, string>)[lang];
 const modelFaqs = (seoData.modelFaqsTemplate || []).map(faq => ({
   question: faq.question.replace(/{brand}/g, brandNameStr).replace(/{model}/g, displayNameStr),
   answer: faq.answer.replace(/{brand}/g, brandNameStr).replace(/{model}/g, displayNameStr)
@@ -220,6 +227,7 @@ const faqSchema = modelFaqs.length > 0 ? {
       <h1 class="text-3xl md:text-4xl font-black text-slate-900 dark:text-white mb-4" style="font-family: 'Montserrat', system-ui, sans-serif;">
         {h1}
       </h1>
+      <h2 class="text-xl md:text-2xl font-bold text-slate-900 dark:text-white mt-8 mb-4">{codesH2}</h2>
       {(() => {
         const v1Model = airFryerModels.find(m => m.id === model.canonical_slug);
         return v1Model ? <AirFryerModelCard model={v1Model} lang={lang} forceOpen={true} /> : null;
@@ -254,6 +262,7 @@ const faqSchema = modelFaqs.length > 0 ? {
       </section>
     )}
 
+    <RelatedTools lang={lang} current="codici" />
   </div>
 
   {!isNoindex && faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}

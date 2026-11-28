@@ -1,4 +1,5 @@
 ---
+import RelatedTools from '../../../../../components/RelatedTools.astro';
 import MainLayout from '../../../../../layouts/MainLayout.astro';
 import { pageErrorsSeoTranslations } from '../../../../../data/i18n/page-errors-seo';
 import { getAirFryerErrorHubUrl } from '../../../../../lib/air-fryer-error-routes';
@@ -90,6 +91,18 @@ for (const m of models as any[]) {
     }
     if (!row.models.includes(modelName)) row.models.push(modelName);
     codeMap.set(code, row);
+  }
+}
+// Problemi senza codice sul display (es. Xiaomi: "la ventola non gira"), con causa e soluzione.
+const symptomRows: { problem: string; solution: string }[] = [];
+for (const m of models as any[]) {
+  for (const c of m.error_codes || []) {
+    const code = c.display_code || c.code || '';
+    if (/^[A-Z]{1,2}\d{1,3}$/i.test(code)) continue;
+    const loc = c.localized?.[lang] || c.localized?.en || {};
+    const problem = (loc.user_symptom || '').trim();
+    const solution = firstSentences(loc.diagnosis || '', 220);
+    if (problem && solution && !symptomRows.some((r) => r.problem === problem)) symptomRows.push({ problem, solution });
   }
 }
 const codeRows = [...codeMap.values()].filter((r) => r.meaning).sort((a, b) => byCode(a.code, b.code));
@@ -205,6 +218,27 @@ const faqSchema = brandFaqs.length > 0 ? {
       </section>
     )}
 
+    {symptomRows.length > 0 && (
+      <section class="mt-10">
+        <h2 class="tool-subtitle mb-4">{(seoData.brandSymptomsH2 || '').replace('{brand}', brandName)}</h2>
+        <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-700">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-slate-50 dark:bg-slate-800/60 text-slate-700 dark:text-slate-200">
+              <tr><th class="px-4 py-3 font-bold">{seoData.brandColProblem}</th><th class="px-4 py-3 font-bold">{seoData.brandColSolution}</th></tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
+              {symptomRows.map((row) => (
+                <tr class="bg-white dark:bg-slate-900/40">
+                  <td class="px-4 py-3 font-semibold text-slate-800 dark:text-slate-200">{row.problem}</td>
+                  <td class="px-4 py-3 text-slate-700 dark:text-slate-300">{row.solution}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+
     <div class="space-y-6 mt-12">
       {models.map((model: any) => {
         const modelUrl = `${hubUrl}${brand}/${model.route_slug}/`;
@@ -241,6 +275,7 @@ const faqSchema = brandFaqs.length > 0 ? {
       </section>
     )}
 
+    <RelatedTools lang={lang} current="codici" />
   </section>
 
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />

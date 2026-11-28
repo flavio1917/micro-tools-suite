@@ -235,7 +235,7 @@ export const problemGuidesI18n: Record<string, Record<string, any>> = {
     "fan-not-working": {
       "h1": "Air Fryer Fan Not Working: Causes and Checks",
       "title": "Air Fryer Fan Not Working: Causes and Solutions",
-      "meta": "Discover why the air fryer fan might get stuck, the safe checks you can do, and when to rely on a technician.",
+      "meta": "Air fryer fan not spinning or noisy? Find out why it gets stuck (grease, paper, overheating), the safe checks you can do and when to call a technician.",
       "intro": "The fan is crucial for heat circulation. If it doesn't spin, the appliance overheats rapidly. This page guides you in recognizing the problem safely.",
       "stepsTitle": "Safe Troubleshooting Steps",
       "steps": [
@@ -493,7 +493,7 @@ export const problemGuidesI18n: Record<string, Record<string, any>> = {
     "fan-not-working": {
       "h1": "Ventilateur de friteuse à air ne tourne pas : causes et vérifications",
       "title": "Ventilateur friteuse à air ne tourne pas : que faire",
-      "meta": "Découvrez les causes possibles d'un ventilateur qui ne tourne pas, comment vérifier l'appareil en sécurité et quand contacter l'assistance.",
+      "meta": "Le ventilateur de la friteuse à air ne tourne pas ? Causes possibles, vérifications à faire en toute sécurité et quand contacter l'assistance.",
       "intro": "Le ventilateur est crucial pour la circulation de la chaleur. S'il ne tourne pas, l'appareil surchauffe rapidement. Cette page vous guide pour reconnaître le problème en toute sécurité.",
       "stepsTitle": "Étapes de diagnostic en sécurité",
       "steps": [
