@@ -14,43 +14,20 @@ export const seoDescriptions = {
 
 export const heroContent = {
   it: {
-    h1: "Croccantezza <span class='text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-rose-500'>Perfetta.</span>",
-    sub: "Centinaia di ricette testate per la tua friggitrice ad aria. Ricette più leggere, 100% gusto.",
-    cta: "Esplora le Ricette"
+    h1: "Ricette per friggitrice ad aria, <br class='hidden sm:block'><span class='text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-rose-500'>croccantezza perfetta.</span>",
+    sub: "Piatti facili e più leggeri, con tempi, temperature e valori nutrizionali per ogni ricetta. 100% gusto.",
   },
   en: {
-    h1: "The Perfect <span class='text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-rose-500'>Crunch.</span>",
-    sub: "Hundreds of tested recipes for your air fryer. Lighter recipes, 100% taste.",
-    cta: "Explore Recipes"
+    h1: "Air fryer recipes, <br class='hidden sm:block'><span class='text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-rose-500'>the perfect crunch.</span>",
+    sub: "Easy, lighter dishes with times, temperatures and nutrition facts for every recipe. 100% taste.",
   },
   es: {
-    h1: "El Crujido <span class='text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-rose-500'>Perfecto.</span>",
-    sub: "Cientos de recetas probadas para tu freidora de aire. Recetas más ligeras, 100% sabor.",
-    cta: "Explora las Recetas"
+    h1: "Recetas para freidora de aire, <br class='hidden sm:block'><span class='text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-rose-500'>el crujido perfecto.</span>",
+    sub: "Platos fáciles y más ligeros, con tiempos, temperaturas y valores nutricionales en cada receta. 100% sabor.",
   },
   fr: {
-    h1: "Le Croustillant <span class='text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-rose-500'>Parfait.</span>",
-    sub: "Des centaines de recettes testées pour votre friteuse à air. Recettes plus légères, 100% goût.",
-    cta: "Explorer les Recettes"
-  }
-} as const;
-
-export const toolsContent = {
-  it: { 
-    convTitle: "Convertitore Automatico", convDesc: "Adatta i tempi del forno tradizionale alla friggitrice ad aria in un clic.", convCta: "Apri Convertitore", convLink: "/convertitore",
-    toolsTitle: "Strumenti per Air Fryer", toolsDesc: "Guide materiali, pulizia sicura, calcolo consumi e utilità avanzate.", toolsCta: "Tutti gli Strumenti", toolsLink: "/strumenti"
-  },
-  en: { 
-    convTitle: "Automatic Converter", convDesc: "Adapt traditional oven times to your air fryer in one click.", convCta: "Open Converter", convLink: "/en/converter",
-    toolsTitle: "Air Fryer Tools", toolsDesc: "Materials guides, safe cleaning, energy calculators, and advanced utilities.", toolsCta: "All Tools", toolsLink: "/en/tools" 
-  },
-  es: { 
-    convTitle: "Convertidor Automático", convDesc: "Adapta los tiempos del horno tradicional a la freidora de aire en un clic.", convCta: "Abrir Convertidor", convLink: "/es/convertidor",
-    toolsTitle: "Herramientas de Air Fryer", toolsDesc: "Guías de materiales, limpieza segura, cálculo de consumos y utilidades.", toolsCta: "Todas las Herramientas", toolsLink: "/es/herramientas"
-  },
-  fr: { 
-    convTitle: "Convertisseur Auto", convDesc: "Adaptez les temps du four traditionnel à la friteuse à air en un clic.", convCta: "Ouvrir Convertisseur", convLink: "/fr/convertisseur",
-    toolsTitle: "Outils pour Air Fryer", toolsDesc: "Guides des matériaux, nettoyage sûr, calcul des coûts et utilitaires.", toolsCta: "Tous les Outils", toolsLink: "/fr/outils"
+    h1: "Recettes à la friteuse à air, <br class='hidden sm:block'><span class='text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-rose-500'>le croustillant parfait.</span>",
+    sub: "Des plats faciles et plus légers, avec temps, températures et valeurs nutritionnelles pour chaque recette. 100% goût.",
   }
 } as const;
 
