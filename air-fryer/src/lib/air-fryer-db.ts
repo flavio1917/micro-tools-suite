@@ -32,7 +32,7 @@ export const airFryerModels: LegacyAirFryerModel[] = (rawDbData as any[])
       primary_display_name: item.model_names?.it || item.model_names?.en || '',
       manual_url: item.source?.manual_url,
       capacity_l: item.specs?.capacity_liters ?? null,
-      capacity_kg_fries: null,
+      capacity_kg_fries: item.specs?.fries_capacity_kg ?? null,
       dual_zone: item.specs?.basket_count === 2,
       model_type: item.specs?.basket_count === 2 ? 'dual_basket' : 'single_zone',
       notable_features: [],
@@ -67,6 +67,16 @@ export const airFryerModels: LegacyAirFryerModel[] = (rawDbData as any[])
 export function getBrands(): string[] {
   const brands = airFryerModels.map(model => model.brand).filter(Boolean);
   return [...new Set(brands)].sort();
+}
+
+/** Marche con codici errore documentati, dalla più rappresentata (stesso ordine in tutto il sito). */
+export function getErrorBrands(): string[] {
+  const count = new Map<string, number>();
+  for (const m of rawV2Models) {
+    if (!m.brand_slug || !(m.error_codes || []).length) continue;
+    count.set(m.brand_slug, (count.get(m.brand_slug) || 0) + 1);
+  }
+  return [...count.keys()].sort((a, b) => (count.get(b)! - count.get(a)!) || a.localeCompare(b));
 }
 
 export function getModelById(id: string): LegacyAirFryerModel | undefined {

@@ -5,6 +5,7 @@ import { problemGuidesI18n } from '../../data/i18n/problem-guides';
 import { problemGuidesExtra } from '../../data/i18n/problem-guides-extra';
 import AmazonAffiliate from '../ads/AmazonAffiliate.astro';
 import { getAirFryerErrorBrandUrl } from '../../lib/air-fryer-error-routes';
+import { getErrorBrands } from '../../lib/air-fryer-db';
 import { homeUrl, toolsHubUrl } from '../../lib/site-urls';
 
 export interface Props {
@@ -271,7 +272,7 @@ const alternateUrls = {
         {lang === 'it' ? 'Se il tuo dispositivo mostra un codice di errore, consulta il nostro database specifico per marca:' : lang === 'en' ? 'If your device shows an error code, check our brand-specific database:' : lang === 'es' ? 'Si tu dispositivo muestra un código de error, consulta nuestra base de datos por marca:' : 'Si votre appareil affiche un code d\'erreur, consultez notre base de données par marque :'}
       </p>
       <div class="flex flex-wrap gap-3">
-        {['cosori', 'philips', 'xiaomi'].map(b => (
+        {getErrorBrands().map(b => (
           <a href={getAirFryerErrorBrandUrl(lang as any, b)} class="inline-flex items-center px-4 py-2 border border-gray-200 dark:border-gray-600 rounded-full text-sm font-medium text-gray-700 dark:text-gray-200 bg-gray-50 dark:bg-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 transition-colors capitalize">
             {b}
           </a>

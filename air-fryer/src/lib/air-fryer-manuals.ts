@@ -27,7 +27,11 @@ export function getManualLabel(url: string, lang: 'it'|'en'|'fr'|'es'): string {
       hostname.includes('philips.it') ||
       hostname.includes('cosori.com') ||
       hostname.includes('xiaomi.com') ||
-      hostname.includes('mi.com')
+      hostname.includes('mi.com') ||
+      hostname.includes('cecotec.') ||
+      hostname.includes('instantappliances.') ||
+      hostname.includes('instantbrands.') ||
+      hostname.includes('tefal.')
     ) {
       return officialWord;
     }

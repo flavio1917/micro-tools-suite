@@ -2,7 +2,7 @@
 import AmazonAffiliate from '../ads/AmazonAffiliate.astro';
 import MainLayout from '../../layouts/MainLayout.astro';
 import AirFryerDatabase from '../air-fryer-errors/AirFryerDatabase.astro';
-import { airFryerModels } from '../../lib/air-fryer-db';
+import { airFryerModels, getErrorBrands } from '../../lib/air-fryer-db';
 import ErrorFaq from './ErrorFaq.astro';
 import { faqErrorsTranslations } from '../../data/i18n/faq-errors';
 import { pageErrorsSeoTranslations } from '../../data/i18n/page-errors-seo';
@@ -12,7 +12,7 @@ import { homeUrl, toolsHubUrl } from '../../lib/site-urls';
 import { errorsUiTranslations } from '../../data/i18n/errors-ui';
 
 // Trova marchi disponibili nel db per SEO pages
-const availableBrands = [...new Set(airFryerModels.map(m => m.brand_slug))].filter(b => b === 'philips' || b === 'cosori' || b === 'xiaomi');
+const availableBrands = getErrorBrands();
 const capitalize = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export interface Props {

@@ -3522,5 +3522,1268 @@
         }
       }
     ]
+  },
+  {
+    "canonical_slug": "instant-afb6112ss",
+    "route_slug": "vortex-plus-clearcook-5-7l",
+    "brand_slug": "instant",
+    "brand": "Instant",
+    "model_names": {
+      "it": "Vortex Plus ClearCook 5,7 L",
+      "en": "Vortex Plus ClearCook 5.7L",
+      "es": "Vortex Plus ClearCook 5,7 L",
+      "fr": "Vortex Plus ClearCook 5,7 L"
+    },
+    "model_spec": "AFB6112SS",
+    "specs": {
+      "capacity_liters": 5.7,
+      "wattage": 1700
+    },
+    "source": {
+      "manual_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_5.7L_User_Manual_-_FINAL_8cd7cf76-55ab-4fe6-8c6a-6ca7e88d3891.pdf",
+      "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_5.7L_User_Manual_-_FINAL_8cd7cf76-55ab-4fe6-8c6a-6ca7e88d3891.pdf",
+      "manual_page": 22,
+      "manual_sha256": "f3b502afa7e492eceae29726ec336ef4074f6b53aaa3227eec3dd0e93d792519",
+      "verified_at": "2026-11-28"
+    },
+    "image_path": "/images/air-fryers/instant/instant-afb6112ss.webp",
+    "error_codes": [
+      {
+        "code": "E1",
+        "display_code": "E1",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Circuito aperto. Contatta l’assistenza clienti Instant.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "Open circuit. Contact Instant Consumer Care.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "Circuito abierto. Contacta con el servicio de atención al cliente de Instant.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Circuit ouvert. Contactez le service client Instant.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_5.7L_User_Manual_-_FINAL_8cd7cf76-55ab-4fe6-8c6a-6ca7e88d3891.pdf",
+          "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_5.7L_User_Manual_-_FINAL_8cd7cf76-55ab-4fe6-8c6a-6ca7e88d3891.pdf",
+          "manual_page": 22,
+          "manual_sha256": "f3b502afa7e492eceae29726ec336ef4074f6b53aaa3227eec3dd0e93d792519",
+          "verified_at": "2026-11-28",
+          "quote": "E1 Open circuit."
+        }
+      },
+      {
+        "code": "E2",
+        "display_code": "E2",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Cortocircuito del sensore di temperatura. Contatta l’assistenza clienti Instant.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "Temperature sensor short circuit. Contact Instant Consumer Care.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "Cortocircuito del sensor de temperatura. Contacta con el servicio de atención al cliente de Instant.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Court-circuit du capteur de température. Contactez le service client Instant.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_5.7L_User_Manual_-_FINAL_8cd7cf76-55ab-4fe6-8c6a-6ca7e88d3891.pdf",
+          "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_5.7L_User_Manual_-_FINAL_8cd7cf76-55ab-4fe6-8c6a-6ca7e88d3891.pdf",
+          "manual_page": 22,
+          "manual_sha256": "f3b502afa7e492eceae29726ec336ef4074f6b53aaa3227eec3dd0e93d792519",
+          "verified_at": "2026-11-28",
+          "quote": "E2 Temperature sensor short"
+        }
+      }
+    ],
+    "updated_at": "2026-11-28T22:26:57.815238+00:00"
+  },
+  {
+    "canonical_slug": "instant-daf8132ss",
+    "route_slug": "vortex-plus-clearcook-dual-2x4l",
+    "brand_slug": "instant",
+    "brand": "Instant",
+    "model_names": {
+      "it": "Vortex Plus ClearCook Dual 2x4 L",
+      "en": "Vortex Plus ClearCook Dual 2x4L",
+      "es": "Vortex Plus ClearCook Dual 2x4 L",
+      "fr": "Vortex Plus ClearCook Dual 2x4 L"
+    },
+    "model_spec": "DAF8132SS",
+    "specs": {
+      "capacity_liters": 8,
+      "wattage": 1700,
+      "basket_count": 2
+    },
+    "source": {
+      "manual_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_Dual_User_Manual_-_FINAL_eeb61e3f-2a54-44bb-97f6-3a08d03b04da.pdf",
+      "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_Dual_User_Manual_-_FINAL_eeb61e3f-2a54-44bb-97f6-3a08d03b04da.pdf",
+      "manual_page": 25,
+      "manual_sha256": "c29e870db8cbb23f5f04d67c2e5bf1f57b04b9fd528d6254821fc190480a0204",
+      "verified_at": "2026-11-28"
+    },
+    "image_path": "/images/air-fryers/instant/instant-daf8132ss.webp",
+    "error_codes": [
+      {
+        "code": "E1",
+        "display_code": "E1",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Circuito aperto. Contatta l’assistenza clienti Instant.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "Open circuit. Contact Instant Consumer Care.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "Circuito abierto. Contacta con el servicio de atención al cliente de Instant.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Circuit ouvert. Contactez le service client Instant.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_Dual_User_Manual_-_FINAL_eeb61e3f-2a54-44bb-97f6-3a08d03b04da.pdf",
+          "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_Dual_User_Manual_-_FINAL_eeb61e3f-2a54-44bb-97f6-3a08d03b04da.pdf",
+          "manual_page": 25,
+          "manual_sha256": "c29e870db8cbb23f5f04d67c2e5bf1f57b04b9fd528d6254821fc190480a0204",
+          "verified_at": "2026-11-28",
+          "quote": "E1 Open circuit."
+        }
+      },
+      {
+        "code": "E2",
+        "display_code": "E2",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Cortocircuito del sensore di temperatura. Contatta l’assistenza clienti Instant.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "Temperature sensor short circuit. Contact Instant Consumer Care.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "Cortocircuito del sensor de temperatura. Contacta con el servicio de atención al cliente de Instant.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Court-circuit du capteur de température. Contactez le service client Instant.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_Dual_User_Manual_-_FINAL_eeb61e3f-2a54-44bb-97f6-3a08d03b04da.pdf",
+          "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_Dual_User_Manual_-_FINAL_eeb61e3f-2a54-44bb-97f6-3a08d03b04da.pdf",
+          "manual_page": 25,
+          "manual_sha256": "c29e870db8cbb23f5f04d67c2e5bf1f57b04b9fd528d6254821fc190480a0204",
+          "verified_at": "2026-11-28",
+          "quote": "E2 Temperature sensor short"
+        }
+      }
+    ],
+    "updated_at": "2026-11-28T22:26:57.815238+00:00"
+  },
+  {
+    "canonical_slug": "instant-afb9002bk",
+    "route_slug": "vortex-versazone-8-5l",
+    "brand_slug": "instant",
+    "brand": "Instant",
+    "model_names": {
+      "it": "Vortex VersaZone 8,5 L",
+      "en": "Vortex VersaZone 8.5L",
+      "es": "Vortex VersaZone 8,5 L",
+      "fr": "Vortex VersaZone 8,5 L"
+    },
+    "model_spec": "AFB9002BK",
+    "specs": {
+      "capacity_liters": 8.5,
+      "wattage": 1700,
+      "basket_count": 2
+    },
+    "source": {
+      "manual_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Stg1_Instant_Vortex_VersaZone_8_5L_Air_Fryer_GSG_SMW_Manual_design_only_file.pdf",
+      "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Stg1_Instant_Vortex_VersaZone_8_5L_Air_Fryer_GSG_SMW_Manual_design_only_file.pdf",
+      "manual_page": 25,
+      "manual_sha256": "137095c3cd9af5e140a9f4bcf20e26182505777a3de04d2a2f5b6989387d3e96",
+      "verified_at": "2026-11-28"
+    },
+    "image_path": "/images/air-fryers/instant/instant-afb9002bk.webp",
+    "error_codes": [
+      {
+        "code": "E1",
+        "display_code": "E1",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Circuito aperto. Contatta l’assistenza clienti Instant.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "Open circuit. Contact Instant Consumer Care.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "Circuito abierto. Contacta con el servicio de atención al cliente de Instant.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Circuit ouvert. Contactez le service client Instant.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Stg1_Instant_Vortex_VersaZone_8_5L_Air_Fryer_GSG_SMW_Manual_design_only_file.pdf",
+          "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Stg1_Instant_Vortex_VersaZone_8_5L_Air_Fryer_GSG_SMW_Manual_design_only_file.pdf",
+          "manual_page": 25,
+          "manual_sha256": "137095c3cd9af5e140a9f4bcf20e26182505777a3de04d2a2f5b6989387d3e96",
+          "verified_at": "2026-11-28",
+          "quote": "E1 Open circuit."
+        }
+      },
+      {
+        "code": "E2",
+        "display_code": "E2",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Cortocircuito del sensore di temperatura. Contatta l’assistenza clienti Instant.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "Temperature sensor short circuit. Contact Instant Consumer Care.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "Cortocircuito del sensor de temperatura. Contacta con el servicio de atención al cliente de Instant.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Court-circuit du capteur de température. Contactez le service client Instant.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Stg1_Instant_Vortex_VersaZone_8_5L_Air_Fryer_GSG_SMW_Manual_design_only_file.pdf",
+          "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Stg1_Instant_Vortex_VersaZone_8_5L_Air_Fryer_GSG_SMW_Manual_design_only_file.pdf",
+          "manual_page": 25,
+          "manual_sha256": "137095c3cd9af5e140a9f4bcf20e26182505777a3de04d2a2f5b6989387d3e96",
+          "verified_at": "2026-11-28",
+          "quote": "E2 Temperature sensor short"
+        }
+      }
+    ],
+    "updated_at": "2026-11-28T22:26:57.815238+00:00"
+  },
+  {
+    "canonical_slug": "instant-afb6002bk",
+    "route_slug": "vortex-slim-6qt",
+    "brand_slug": "instant",
+    "brand": "Instant",
+    "model_names": {
+      "it": "Vortex Slim 5,7 L (6 QT)",
+      "en": "Vortex Slim 6QT (5.7L)",
+      "es": "Vortex Slim 5,7 L (6 QT)",
+      "fr": "Vortex Slim 5,7 L (6 QT)"
+    },
+    "model_spec": "AFB6002BK",
+    "specs": {
+      "capacity_liters": 5.7,
+      "wattage": 1700
+    },
+    "source": {
+      "manual_url": "https://www.qvc.com/footers/cd/pdf/K88804_Manual.pdf",
+      "specs_url": "https://www.qvc.com/footers/cd/pdf/K88804_Manual.pdf",
+      "manual_page": 19,
+      "manual_sha256": "02eb4310a9bf38190df411e0835a061ef9842e0a6494bbcb4c7a6743eaf2fc84",
+      "verified_at": "2026-11-28"
+    },
+    "image_path": "/images/air-fryers/instant/instant-afb6002bk.webp",
+    "error_codes": [
+      {
+        "code": "E1",
+        "display_code": "E1",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Circuito aperto. Contatta l’assistenza clienti Instant.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "Open circuit. Contact Instant Consumer Care.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "Circuito abierto. Contacta con el servicio de atención al cliente de Instant.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Circuit ouvert. Contactez le service client Instant.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://www.qvc.com/footers/cd/pdf/K88804_Manual.pdf",
+          "specs_url": "https://www.qvc.com/footers/cd/pdf/K88804_Manual.pdf",
+          "manual_page": 19,
+          "manual_sha256": "02eb4310a9bf38190df411e0835a061ef9842e0a6494bbcb4c7a6743eaf2fc84",
+          "verified_at": "2026-11-28",
+          "quote": "E1 Open circuit."
+        }
+      },
+      {
+        "code": "E2",
+        "display_code": "E2",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Cortocircuito del sensore di temperatura. Contatta l’assistenza clienti Instant.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "Temperature sensor short circuit. Contact Instant Consumer Care.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "Cortocircuito del sensor de temperatura. Contacta con el servicio de atención al cliente de Instant.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Court-circuit du capteur de température. Contactez le service client Instant.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://www.qvc.com/footers/cd/pdf/K88804_Manual.pdf",
+          "specs_url": "https://www.qvc.com/footers/cd/pdf/K88804_Manual.pdf",
+          "manual_page": 19,
+          "manual_sha256": "02eb4310a9bf38190df411e0835a061ef9842e0a6494bbcb4c7a6743eaf2fc84",
+          "verified_at": "2026-11-28",
+          "quote": "E2 Temperature sensor short"
+        }
+      }
+    ],
+    "updated_at": "2026-11-28T22:26:57.815238+00:00"
+  },
+  {
+    "canonical_slug": "instant-afb6132bk",
+    "route_slug": "vortex-plus-clearcook-odourerase-5-7l",
+    "brand_slug": "instant",
+    "brand": "Instant",
+    "model_names": {
+      "it": "Vortex Plus ClearCook OdourErase 5,7 L",
+      "en": "Vortex Plus ClearCook OdourErase 5.7L",
+      "es": "Vortex Plus ClearCook OdourErase 5,7 L",
+      "fr": "Vortex Plus ClearCook OdourErase 5,7 L"
+    },
+    "model_spec": "AFB6132BK",
+    "specs": {
+      "capacity_liters": 5.7,
+      "wattage": 1700
+    },
+    "source": {
+      "manual_url": "https://www.costco.co.uk/mediapermalink/643928_Manual",
+      "specs_url": "https://www.costco.co.uk/mediapermalink/643928_Manual",
+      "manual_page": 22,
+      "manual_sha256": "a0174decc1177487bfd3de935b9b5b29101314c03e6aeb09de24a6eaaae2d6e1",
+      "verified_at": "2026-11-28"
+    },
+    "image_path": "/images/air-fryers/instant/instant-afb6132bk.webp",
+    "error_codes": [
+      {
+        "code": "E1",
+        "display_code": "E1",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Circuito aperto. Contatta l’assistenza clienti Instant.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "Open circuit. Contact Instant Consumer Care.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "Circuito abierto. Contacta con el servicio de atención al cliente de Instant.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Circuit ouvert. Contactez le service client Instant.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://www.costco.co.uk/mediapermalink/643928_Manual",
+          "specs_url": "https://www.costco.co.uk/mediapermalink/643928_Manual",
+          "manual_page": 22,
+          "manual_sha256": "a0174decc1177487bfd3de935b9b5b29101314c03e6aeb09de24a6eaaae2d6e1",
+          "verified_at": "2026-11-28",
+          "quote": "E1 Open circuit."
+        }
+      },
+      {
+        "code": "E2",
+        "display_code": "E2",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Cortocircuito del sensore di temperatura. Contatta l’assistenza clienti Instant.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "Temperature sensor short circuit. Contact Instant Consumer Care.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "Cortocircuito del sensor de temperatura. Contacta con el servicio de atención al cliente de Instant.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Court-circuit du capteur de température. Contactez le service client Instant.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://www.costco.co.uk/mediapermalink/643928_Manual",
+          "specs_url": "https://www.costco.co.uk/mediapermalink/643928_Manual",
+          "manual_page": 22,
+          "manual_sha256": "a0174decc1177487bfd3de935b9b5b29101314c03e6aeb09de24a6eaaae2d6e1",
+          "verified_at": "2026-11-28",
+          "quote": "E2 Temperature sensor short"
+        }
+      }
+    ],
+    "updated_at": "2026-11-28T22:26:57.815238+00:00"
+  },
+  {
+    "canonical_slug": "tefal-ah950",
+    "route_slug": "actifry-express-xl-ah950",
+    "brand_slug": "tefal",
+    "brand": "Tefal",
+    "model_names": {
+      "it": "ActiFry Express XL AH950",
+      "en": "ActiFry Express XL AH950",
+      "es": "ActiFry Express XL AH950",
+      "fr": "ActiFry Express XL AH950"
+    },
+    "model_spec": "AH950",
+    "specs": {
+      "fries_capacity_kg": 1.5
+    },
+    "source": {
+      "manual_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
+      "specs_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
+      "manual_page": 10,
+      "manual_sha256": "e50a9e24beb1e011309572ef4f5176ae8e407e0c9a45096ffe401341df6ed3d3",
+      "verified_at": "2026-11-28"
+    },
+    "image_path": "/images/air-fryers/tefal/tefal-ah950.webp",
+    "error_codes": [
+      {
+        "code": "Er1",
+        "display_code": "Er. 1 / Er. 2",
+        "aliases": [
+          "Er.1",
+          "Er1",
+          "Er.2",
+          "Er2",
+          "Er. 2"
+        ],
+        "localized": {
+          "it": {
+            "diagnosis": "La ventola non funziona. Controlla che tutte le parti rimovibili (vasca, griglia di ventilazione, filtro, paletta, coperchio) siano montate correttamente e senza corpi estranei. Se l’errore resta, chiama l’assistenza Tefal.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "The fan is not working. Check that all removable parts (bowl, ventilation grid, filter, paddle, lid) are fitted correctly and free of foreign bodies. If the fault persists, call the Tefal helpline.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "El ventilador no funciona. Comprueba que todas las piezas extraíbles (cuba, rejilla de ventilación, filtro, pala, tapa) estén bien colocadas y sin cuerpos extraños. Si el error continúa, llama al servicio de atención de Tefal.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Le ventilateur ne fonctionne pas. Vérifiez que toutes les pièces amovibles (cuve, grille de ventilation, filtre, pale, couvercle) sont bien en place et sans corps étranger. Si le défaut persiste, appelez le service consommateurs Tefal.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
+          "specs_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
+          "manual_page": 10,
+          "manual_sha256": "e50a9e24beb1e011309572ef4f5176ae8e407e0c9a45096ffe401341df6ed3d3",
+          "verified_at": "2026-11-28",
+          "quote": "Er. 1 or 2 The fan is not working."
+        }
+      },
+      {
+        "code": "Er3",
+        "display_code": "Er. 3",
+        "aliases": [
+          "Er.3",
+          "Er3"
+        ],
+        "localized": {
+          "it": {
+            "diagnosis": "L’apparecchio è stato conservato a lungo a temperatura troppo bassa. Lascialo per un’ora in un ambiente sopra i 15°C prima di riaccenderlo; se l’errore resta, chiama l’assistenza Tefal.",
+            "user_symptom": "",
+            "classification": "Ripristino Termico Ambientale",
+            "severity_label": "Media"
+          },
+          "en": {
+            "diagnosis": "The appliance has been stored for a long time at too low a temperature. Leave it at an ambient temperature above 15°C for one hour before starting it again; if the fault persists, call the Tefal helpline.",
+            "user_symptom": "",
+            "classification": "Environmental Thermal Restoration",
+            "severity_label": "Medium"
+          },
+          "es": {
+            "diagnosis": "El aparato ha estado guardado mucho tiempo a una temperatura demasiado baja. Déjalo una hora en un ambiente a más de 15°C antes de volver a encenderlo; si el error continúa, llama al servicio de atención de Tefal.",
+            "user_symptom": "",
+            "classification": "Restablecimiento Térmico Ambiental",
+            "severity_label": "Media"
+          },
+          "fr": {
+            "diagnosis": "L’appareil a été stocké longtemps à une température trop basse. Laissez-le une heure à une température ambiante supérieure à 15°C avant de le remettre en marche ; si le défaut persiste, appelez le service consommateurs Tefal.",
+            "user_symptom": "",
+            "classification": "Restauration Thermique Ambiante",
+            "severity_label": "Moyenne"
+          }
+        },
+        "severity_level": "medium",
+        "color": "yellow",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
+          "specs_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
+          "manual_page": 10,
+          "manual_sha256": "e50a9e24beb1e011309572ef4f5176ae8e407e0c9a45096ffe401341df6ed3d3",
+          "verified_at": "2026-11-28",
+          "quote": "Er. 3"
+        }
+      },
+      {
+        "code": "Er4",
+        "display_code": "Er. 4",
+        "aliases": [
+          "Er.4",
+          "Er4"
+        ],
+        "localized": {
+          "it": {
+            "diagnosis": "Guasto al sensore di temperatura. Chiama l’assistenza Tefal.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "Fault in the temperature sensor. Call the Tefal helpline.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "Avería en el sensor de temperatura. Llama al servicio de atención de Tefal.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Défaut du capteur de température. Appelez le service consommateurs Tefal.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
+          "specs_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
+          "manual_page": 10,
+          "manual_sha256": "e50a9e24beb1e011309572ef4f5176ae8e407e0c9a45096ffe401341df6ed3d3",
+          "verified_at": "2026-11-28",
+          "quote": "Er. 4"
+        }
+      },
+      {
+        "code": "Er5",
+        "display_code": "Er. 5",
+        "aliases": [
+          "Er.5",
+          "Er5"
+        ],
+        "localized": {
+          "it": {
+            "diagnosis": "La tensione della rete elettrica di casa è troppo bassa: la cottura può risultare alterata. Contatta il tuo fornitore di energia elettrica.",
+            "user_symptom": "",
+            "classification": "Errore Alimentazione Elettrica",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "The voltage of your home electricity supply is too low: cooking performance may be affected. Contact your electricity supplier.",
+            "user_symptom": "",
+            "classification": "Electrical Power Supply Error",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "La tensión de la red eléctrica de tu casa es demasiado baja: la cocción puede verse alterada. Contacta con tu compañía eléctrica.",
+            "user_symptom": "",
+            "classification": "Error de Alimentación Eléctrica",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "La tension de votre réseau électrique est trop basse : la cuisson peut être altérée. Contactez votre fournisseur d’électricité.",
+            "user_symptom": "",
+            "classification": "Erreur d'Alimentation Électrique",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
+          "specs_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
+          "manual_page": 10,
+          "manual_sha256": "e50a9e24beb1e011309572ef4f5176ae8e407e0c9a45096ffe401341df6ed3d3",
+          "verified_at": "2026-11-28",
+          "quote": "Er. 5"
+        }
+      },
+      {
+        "code": "Er6",
+        "display_code": "Er. 6",
+        "aliases": [
+          "Er.6",
+          "Er6"
+        ],
+        "localized": {
+          "it": {
+            "diagnosis": "La tensione della rete elettrica di casa è troppo alta: per sicurezza l’apparecchio si protegge dal surriscaldamento. Contatta il tuo fornitore di energia elettrica.",
+            "user_symptom": "",
+            "classification": "Errore Alimentazione Elettrica",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "The voltage of your home electricity supply is too high: for safety the appliance protects itself against overheating. Contact your electricity supplier.",
+            "user_symptom": "",
+            "classification": "Electrical Power Supply Error",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "La tensión de la red eléctrica de tu casa es demasiado alta: por seguridad el aparato se protege contra el sobrecalentamiento. Contacta con tu compañía eléctrica.",
+            "user_symptom": "",
+            "classification": "Error de Alimentación Eléctrica",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "La tension de votre réseau électrique est trop élevée : par sécurité, l’appareil se protège contre la surchauffe. Contactez votre fournisseur d’électricité.",
+            "user_symptom": "",
+            "classification": "Erreur d'Alimentation Électrique",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
+          "specs_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
+          "manual_page": 10,
+          "manual_sha256": "e50a9e24beb1e011309572ef4f5176ae8e407e0c9a45096ffe401341df6ed3d3",
+          "verified_at": "2026-11-28",
+          "quote": "Er. 6"
+        }
+      }
+    ],
+    "updated_at": "2026-11-28T22:26:57.815238+00:00"
+  },
+  {
+    "canonical_slug": "cecotec-03300",
+    "route_slug": "cecofry-rain",
+    "brand_slug": "cecotec",
+    "brand": "Cecotec",
+    "model_names": {
+      "it": "Cecofry Rain",
+      "en": "Cecofry Rain",
+      "es": "Cecofry Rain",
+      "fr": "Cecofry Rain"
+    },
+    "model_spec": "03300",
+    "specs": {
+      "wattage": 1550
+    },
+    "source": {
+      "manual_url": "https://www.mediaexpert.pl/products/files/67/6712838/instrukcja-obslugi-CECOTEC-CECOTEC-CECOFRY-RAIN.pdf",
+      "specs_url": "https://www.mediaexpert.pl/products/files/67/6712838/instrukcja-obslugi-CECOTEC-CECOTEC-CECOFRY-RAIN.pdf",
+      "manual_page": 22,
+      "manual_sha256": "b37b6687e2a259d579613d1f69a409958e1be079ad9f3a4a52ae8f1c703608c1",
+      "verified_at": "2026-11-28"
+    },
+    "image_path": "/images/air-fryers/cecotec/cecotec-03300.webp",
+    "error_codes": [
+      {
+        "code": "E1",
+        "display_code": "E1",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Il sensore di temperatura non funziona. Contatta il Servizio di Assistenza Tecnica ufficiale Cecotec.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "The temperature sensor is not working. Contact Cecotec’s official Technical Support Service.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "Sensor de temperatura no funciona. Contacte con el Servicio de Asistencia Técnica oficial de Cecotec.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Le capteur de température ne fonctionne pas. Contactez le Service d’Assistance Technique officiel de Cecotec.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "es",
+        "source": {
+          "manual_url": "https://www.mediaexpert.pl/products/files/67/6712838/instrukcja-obslugi-CECOTEC-CECOTEC-CECOFRY-RAIN.pdf",
+          "specs_url": "https://www.mediaexpert.pl/products/files/67/6712838/instrukcja-obslugi-CECOTEC-CECOTEC-CECOFRY-RAIN.pdf",
+          "manual_page": 22,
+          "manual_sha256": "b37b6687e2a259d579613d1f69a409958e1be079ad9f3a4a52ae8f1c703608c1",
+          "verified_at": "2026-11-28",
+          "quote": "E1"
+        }
+      },
+      {
+        "code": "E2",
+        "display_code": "E2",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Il sensore di temperatura non funziona. Contatta il Servizio di Assistenza Tecnica ufficiale Cecotec.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "The temperature sensor is not working. Contact Cecotec’s official Technical Support Service.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "Sensor de temperatura no funciona. Contacte con el Servicio de Asistencia Técnica oficial de Cecotec.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Le capteur de température ne fonctionne pas. Contactez le Service d’Assistance Technique officiel de Cecotec.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "es",
+        "source": {
+          "manual_url": "https://www.mediaexpert.pl/products/files/67/6712838/instrukcja-obslugi-CECOTEC-CECOTEC-CECOFRY-RAIN.pdf",
+          "specs_url": "https://www.mediaexpert.pl/products/files/67/6712838/instrukcja-obslugi-CECOTEC-CECOTEC-CECOFRY-RAIN.pdf",
+          "manual_page": 22,
+          "manual_sha256": "b37b6687e2a259d579613d1f69a409958e1be079ad9f3a4a52ae8f1c703608c1",
+          "verified_at": "2026-11-28",
+          "quote": "E2"
+        }
+      }
+    ],
+    "updated_at": "2026-11-28T22:26:57.815238+00:00"
+  },
+  {
+    "canonical_slug": "cecotec-109328",
+    "route_slug": "cecofry-duolevel-10000",
+    "brand_slug": "cecotec",
+    "brand": "Cecotec",
+    "model_names": {
+      "it": "Cecofry DuoLevel 10000 DuoSize Window",
+      "en": "Cecofry DuoLevel 10000 DuoSize Window",
+      "es": "Cecofry DuoLevel 10000 DuoSize Window",
+      "fr": "Cecofry DuoLevel 10000 DuoSize Window"
+    },
+    "model_spec": "109328",
+    "specs": {
+      "capacity_liters": 10,
+      "basket_count": 2
+    },
+    "source": {
+      "manual_url": "https://www.mediaexpert.pl/products/files/87/8754647/instrukcja-obslugi-CECOTEC-Cecofry-DuoLevel-10000.pdf",
+      "specs_url": "https://www.mediaexpert.pl/products/files/87/8754647/instrukcja-obslugi-CECOTEC-Cecofry-DuoLevel-10000.pdf",
+      "manual_page": 29,
+      "manual_sha256": "754978865bca364956f38b9b3c0e8ab3d142457bb3e4511f230f63afc74ff5e5",
+      "verified_at": "2026-11-28"
+    },
+    "image_path": "/images/air-fryers/cecotec/cecotec-109328.webp",
+    "error_codes": [
+      {
+        "code": "E1",
+        "display_code": "E1",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Guasto o circuito aperto nel cavo interno. Contatta il Servizio di Assistenza Tecnica ufficiale Cecotec.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "Fault or open circuit in the internal cable. Contact Cecotec’s official Technical Support Service.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "Fallo o circuito abierto en el cable interno. Contacta con el Servicio de Asistencia Técnica oficial de Cecotec.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Défaut ou circuit ouvert dans le câble interne. Contactez le Service d’Assistance Technique officiel de Cecotec.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://www.mediaexpert.pl/products/files/87/8754647/instrukcja-obslugi-CECOTEC-Cecofry-DuoLevel-10000.pdf",
+          "specs_url": "https://www.mediaexpert.pl/products/files/87/8754647/instrukcja-obslugi-CECOTEC-Cecofry-DuoLevel-10000.pdf",
+          "manual_page": 29,
+          "manual_sha256": "754978865bca364956f38b9b3c0e8ab3d142457bb3e4511f230f63afc74ff5e5",
+          "verified_at": "2026-11-28",
+          "quote": "E1 Fault or open circuit in the internal cable."
+        }
+      },
+      {
+        "code": "E2",
+        "display_code": "E2",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Guasto o circuito aperto nel cavo interno. Contatta il Servizio di Assistenza Tecnica ufficiale Cecotec.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "Fault or open circuit in the internal cable. Contact Cecotec’s official Technical Support Service.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "Fallo o circuito abierto en el cable interno. Contacta con el Servicio de Asistencia Técnica oficial de Cecotec.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Défaut ou circuit ouvert dans le câble interne. Contactez le Service d’Assistance Technique officiel de Cecotec.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://www.mediaexpert.pl/products/files/87/8754647/instrukcja-obslugi-CECOTEC-Cecofry-DuoLevel-10000.pdf",
+          "specs_url": "https://www.mediaexpert.pl/products/files/87/8754647/instrukcja-obslugi-CECOTEC-Cecofry-DuoLevel-10000.pdf",
+          "manual_page": 29,
+          "manual_sha256": "754978865bca364956f38b9b3c0e8ab3d142457bb3e4511f230f63afc74ff5e5",
+          "verified_at": "2026-11-28",
+          "quote": "E2 Fault or open circuit in the internal cable."
+        }
+      }
+    ],
+    "updated_at": "2026-11-28T22:26:57.815238+00:00"
+  },
+  {
+    "canonical_slug": "cecotec-03491",
+    "route_slug": "cecofry-panoramic-9000",
+    "brand_slug": "cecotec",
+    "brand": "Cecotec",
+    "model_names": {
+      "it": "Cecofry Panoramic 9000",
+      "en": "Cecofry Panoramic 9000",
+      "es": "Cecofry Panoramic 9000",
+      "fr": "Cecofry Panoramic 9000"
+    },
+    "model_spec": "03491",
+    "specs": {
+      "wattage": 2700
+    },
+    "source": {
+      "manual_url": "https://cecotec.ua/upload/medialibrary/d35/y0mjge6zasg281sgbnelgrbhpgp60t3c.pdf",
+      "specs_url": "https://cecotec.ua/upload/medialibrary/d35/y0mjge6zasg281sgbnelgrbhpgp60t3c.pdf",
+      "manual_page": 49,
+      "manual_sha256": "f9e43385afbce8a34080d394ecd7c1b3a8537fc7c2e001f73481a192da147eea",
+      "verified_at": "2026-11-28"
+    },
+    "image_path": "/images/air-fryers/cecotec/cecotec-03491.webp",
+    "error_codes": [
+      {
+        "code": "E1",
+        "display_code": "E1",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Il termistore NTC (sensore di temperatura) è aperto. Contatta il Servizio di Assistenza Tecnica ufficiale Cecotec.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "The NTC thermistor (temperature sensor) is open. Contact Cecotec’s official Technical Support Service.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "El termistor NTC (sensor de temperatura) está abierto. Contacta con el Servicio de Asistencia Técnica oficial de Cecotec.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "La thermistance NTC (capteur de température) est ouverte. Contactez le Service d’Assistance Technique officiel de Cecotec.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://cecotec.ua/upload/medialibrary/d35/y0mjge6zasg281sgbnelgrbhpgp60t3c.pdf",
+          "specs_url": "https://cecotec.ua/upload/medialibrary/d35/y0mjge6zasg281sgbnelgrbhpgp60t3c.pdf",
+          "manual_page": 49,
+          "manual_sha256": "f9e43385afbce8a34080d394ecd7c1b3a8537fc7c2e001f73481a192da147eea",
+          "verified_at": "2026-11-28",
+          "quote": "“E1” appears on the display: the NTC thermistor is open."
+        }
+      },
+      {
+        "code": "E2",
+        "display_code": "E2",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Il termistore NTC (sensore di temperatura) è in cortocircuito. Contatta il Servizio di Assistenza Tecnica ufficiale Cecotec.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "The NTC thermistor (temperature sensor) is short-circuited. Contact Cecotec’s official Technical Support Service.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "El termistor NTC (sensor de temperatura) está en cortocircuito. Contacta con el Servicio de Asistencia Técnica oficial de Cecotec.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "La thermistance NTC (capteur de température) est en court-circuit. Contactez le Service d’Assistance Technique officiel de Cecotec.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://cecotec.ua/upload/medialibrary/d35/y0mjge6zasg281sgbnelgrbhpgp60t3c.pdf",
+          "specs_url": "https://cecotec.ua/upload/medialibrary/d35/y0mjge6zasg281sgbnelgrbhpgp60t3c.pdf",
+          "manual_page": 49,
+          "manual_sha256": "f9e43385afbce8a34080d394ecd7c1b3a8537fc7c2e001f73481a192da147eea",
+          "verified_at": "2026-11-28",
+          "quote": "“E2” appears on the display: the NTC thermistor is short-circuited."
+        }
+      }
+    ],
+    "updated_at": "2026-11-28T22:26:57.815238+00:00"
+  },
+  {
+    "canonical_slug": "xiaomi-maf10",
+    "route_slug": "smart-air-fryer-6-5l",
+    "brand_slug": "xiaomi",
+    "brand": "Xiaomi",
+    "model_names": {
+      "it": "Xiaomi Smart Air Fryer 6,5 L",
+      "en": "Xiaomi Smart Air Fryer 6.5L",
+      "es": "Xiaomi Smart Air Fryer 6,5 L",
+      "fr": "Xiaomi Smart Air Fryer 6,5 L"
+    },
+    "model_spec": "MAF10",
+    "specs": {
+      "capacity_liters": 6.5,
+      "wattage": 1800
+    },
+    "source": {
+      "manual_url": "https://www.mediaexpert.pl/products/files/60/6080844/47706_User_Manual.pdf",
+      "specs_url": "https://www.mediaexpert.pl/products/files/60/6080844/47706_User_Manual.pdf",
+      "manual_page": 1,
+      "manual_sha256": "5b0d54d28ecd596d3051fcbb42f4324492edc8f6585f1711726f164e3eeb84f9",
+      "verified_at": "2026-11-28"
+    },
+    "image_path": "/images/air-fryers/xiaomi/xiaomi-maf10.webp",
+    "error_codes": [
+      {
+        "code": "E1",
+        "display_code": "E1",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Il sensore ha un circuito interrotto. Contatta il servizio post-vendita Xiaomi.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "The sensor has a broken circuit. Contact Xiaomi after-sales service.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "El sensor tiene un circuito roto. Ponte en contacto con el servicio posventa de Xiaomi.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Le capteur a un circuit interrompu. Contactez le service après-vente Xiaomi.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "it",
+        "source": {
+          "manual_url": "https://www.mediaexpert.pl/products/files/60/6080844/47706_User_Manual.pdf",
+          "specs_url": "https://www.mediaexpert.pl/products/files/60/6080844/47706_User_Manual.pdf",
+          "manual_page": 1,
+          "manual_sha256": "5b0d54d28ecd596d3051fcbb42f4324492edc8f6585f1711726f164e3eeb84f9",
+          "verified_at": "2026-11-28",
+          "quote": "Il display visualizza E1."
+        }
+      },
+      {
+        "code": "E2",
+        "display_code": "E2",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Il sensore è in cortocircuito. Contatta il servizio post-vendita Xiaomi.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "The sensor has a short circuit. Contact Xiaomi after-sales service.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "El sensor tiene un cortocircuito. Ponte en contacto con el servicio posventa de Xiaomi.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Le capteur est en court-circuit. Contactez le service après-vente Xiaomi.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "it",
+        "source": {
+          "manual_url": "https://www.mediaexpert.pl/products/files/60/6080844/47706_User_Manual.pdf",
+          "specs_url": "https://www.mediaexpert.pl/products/files/60/6080844/47706_User_Manual.pdf",
+          "manual_page": 1,
+          "manual_sha256": "5b0d54d28ecd596d3051fcbb42f4324492edc8f6585f1711726f164e3eeb84f9",
+          "verified_at": "2026-11-28",
+          "quote": "Il display visualizza E2."
+        }
+      }
+    ],
+    "updated_at": "2026-11-28T22:26:57.815238+00:00"
   }
 ]
