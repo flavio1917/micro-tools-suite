@@ -89,10 +89,10 @@ export const PRODUCTS: Record<ProductId, Product> = {
     fr: { name: 'Brochettes pour air fryer', benefit: 'Des brochettes cuites uniformément', query: 'brochettes friteuse à air' },
   } },
   rack: { emoji: '🔥', text: {
-    it: { name: 'Griglia a due piani per friggitrice', benefit: 'Più cibo in un solo strato, più croccante', query: 'griglia friggitrice ad aria' },
-    en: { name: 'Air fryer double-layer rack', benefit: 'More food in a single layer, crispier results', query: 'air fryer rack double layer' },
-    es: { name: 'Rejilla de dos niveles para freidora', benefit: 'Más comida en una sola capa, más crujiente', query: 'rejilla freidora de aire' },
-    fr: { name: 'Grille double niveau pour air fryer', benefit: 'Plus d’aliments en une couche, plus croustillants', query: 'grille friteuse à air' },
+    it: { name: 'Griglia multipiano per friggitrice', benefit: 'Più cibo in un solo strato, più croccante', query: 'griglia friggitrice ad aria' },
+    en: { name: 'Air fryer multi-layer rack', benefit: 'More food in a single layer, crispier results', query: 'air fryer multi layer rack' },
+    es: { name: 'Rejilla de varios niveles para freidora', benefit: 'Más comida en una sola capa, más crujiente', query: 'rejilla freidora de aire' },
+    fr: { name: 'Grille multi-niveaux pour air fryer', benefit: 'Plus d’aliments en une couche, plus croustillants', query: 'grille friteuse à air' },
   } },
 };
 
