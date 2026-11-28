@@ -57,8 +57,8 @@ const rel = 'sponsored nofollow noopener';
             <span class="flex flex-col items-start sm:items-center gap-1.5 flex-1 min-w-0 sm:contents">
               <span class={`aff-badge ${i === 0 ? 'aff-badge-green' : i === 1 ? 'aff-badge-blue' : 'aff-badge-orange'} sm:order-1`}>{i === 0 ? '⭐ ' : ''}{p.benefit}</span>
               <span class="font-bold text-sm text-slate-900 dark:text-white sm:order-3">{p.name}</span>
+              <span class="aff-btn aff-btn-sm mt-0.5 sm:mt-0 sm:order-4">{ui.top3Cta}</span>
             </span>
-            <span class="aff-btn aff-btn-sm sm:order-4">{ui.top3Cta}</span>
           </a>
         ))}
       </div>
@@ -97,7 +97,7 @@ const rel = 'sponsored nofollow noopener';
         {main.image ? <img src={main.image} alt="" loading="lazy" width="96" height="96" /> : <span aria-hidden="true" class="text-2xl">{main.emoji}</span>}
       </span>
       <span class="min-w-0 flex-1">
-        <span class="aff-sticky-kicker"><span class="aff-dot"></span>{forRecipe ? ui.forRecipe : ui.recommended}</span>
+        <span class="aff-sticky-kicker"><span class="aff-dot"></span>{forRecipe ? ui.stickyRecipe : ui.recommended}</span>
         <span class="aff-sticky-name">{main.name}</span>
         <span class="aff-sticky-benefit">{main.benefit}</span>
       </span>
@@ -114,8 +114,8 @@ const rel = 'sponsored nofollow noopener';
   .aff-badge-orange { background: #ffedd5; color: #9a3412; } .dark .aff-badge-orange { background: #431407; color: #fdba74; }
   .aff-badge-green { background: #dcfce7; color: #166534; } .dark .aff-badge-green { background: #052e16; color: #86efac; }
   .aff-badge-blue { background: #dbeafe; color: #1e40af; } .dark .aff-badge-blue { background: #172554; color: #93c5fd; }
-  .aff-img { display: grid; place-items: center; background: #fff; border-radius: 14px; border: 1px solid #f1f5f9; overflow: hidden; }
-  .aff-img img { width: 100%; height: 100%; object-fit: contain; }
+  .aff-img { position: relative; display: grid; place-items: center; background: #fff; border-radius: 14px; border: 1px solid #f1f5f9; overflow: hidden; }
+  .aff-img img { position: absolute; inset: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; }
   .dark .aff-img { border-color: #1e293b; }
   .aff-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: #FFD814; border: 1px solid #FCD200; color: #0f1111; font: 800 14px 'Montserrat', system-ui, sans-serif; padding: 11px 18px; border-radius: 999px; box-shadow: 0 2px 6px rgba(213,169,0,.35); white-space: nowrap; transition: background .2s, transform .2s; }
   .aff-btn:hover { background: #F7CA00; transform: translateY(-1px); }

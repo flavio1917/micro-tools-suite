@@ -97,19 +97,19 @@ export const PRODUCTS: Record<ProductId, Product> = {
 };
 
 export const AFFILIATE_UI: Record<Lang, {
-  forRecipe: string; recommended: string; cta: string; ctaShort: string; ad: string; disclosure: string;
+  forRecipe: string; stickyRecipe: string; recommended: string; cta: string; ctaShort: string; ad: string; disclosure: string;
   top3Title: string; top3Sub: string; top3Cta: string; brandChip: (b: string) => string; close: string;
 }> = {
-  it: { forRecipe: 'Consigliato per questa ricetta', recommended: 'Consigliato', cta: 'Vedi prezzo su Amazon', ctaShort: 'Vedi su Amazon', ad: 'Annuncio',
+  it: { forRecipe: 'Consigliato per questa ricetta', stickyRecipe: 'Per questa ricetta', recommended: 'Consigliato', cta: 'Vedi prezzo su Amazon', ctaShort: 'Vedi su Amazon', ad: 'Annuncio',
     disclosure: 'In qualità di Affiliato Amazon, Crispissimo riceve un guadagno dagli acquisti idonei, senza costi per te.',
     top3Title: 'Friggitrice da cambiare? Le più scelte in offerta oggi', top3Sub: 'Se la riparazione costa più di metà del prezzo, conviene valutare un modello nuovo.', top3Cta: 'Vedi offerte', brandChip: (b) => `Friggitrici ${b}`, close: 'Chiudi' },
-  en: { forRecipe: 'Recommended for this recipe', recommended: 'Recommended', cta: 'Check price on Amazon', ctaShort: 'See on Amazon', ad: 'Ad',
+  en: { forRecipe: 'Recommended for this recipe', stickyRecipe: 'For this recipe', recommended: 'Recommended', cta: 'Check price on Amazon', ctaShort: 'See on Amazon', ad: 'Ad',
     disclosure: 'As an Amazon Associate, Crispissimo earns from qualifying purchases, at no extra cost to you.',
     top3Title: 'Time for a new air fryer? Most popular deals today', top3Sub: 'If the repair costs more than half the price, a new model is usually the better deal.', top3Cta: 'See deals', brandChip: (b) => `${b} air fryers`, close: 'Close' },
-  es: { forRecipe: 'Recomendado para esta receta', recommended: 'Recomendado', cta: 'Ver precio en Amazon', ctaShort: 'Ver en Amazon', ad: 'Anuncio',
+  es: { forRecipe: 'Recomendado para esta receta', stickyRecipe: 'Para esta receta', recommended: 'Recomendado', cta: 'Ver precio en Amazon', ctaShort: 'Ver en Amazon', ad: 'Anuncio',
     disclosure: 'Como Afiliado de Amazon, Crispissimo obtiene ingresos por las compras adscritas que cumplen los requisitos aplicables, sin coste para ti.',
     top3Title: '¿Toca cambiar de freidora? Las más elegidas en oferta hoy', top3Sub: 'Si la reparación cuesta más de la mitad del precio, conviene valorar un modelo nuevo.', top3Cta: 'Ver ofertas', brandChip: (b) => `Freidoras ${b}`, close: 'Cerrar' },
-  fr: { forRecipe: 'Recommandé pour cette recette', recommended: 'Recommandé', cta: 'Voir le prix sur Amazon', ctaShort: 'Voir sur Amazon', ad: 'Annonce',
+  fr: { forRecipe: 'Recommandé pour cette recette', stickyRecipe: 'Pour cette recette', recommended: 'Recommandé', cta: 'Voir le prix sur Amazon', ctaShort: 'Voir sur Amazon', ad: 'Annonce',
     disclosure: 'En tant que Partenaire Amazon, Crispissimo réalise un bénéfice sur les achats remplissant les conditions requises, sans frais pour vous.',
     top3Title: 'Friteuse à changer ? Les plus choisies en promo aujourd’hui', top3Sub: 'Si la réparation coûte plus de la moitié du prix, mieux vaut un modèle neuf.', top3Cta: 'Voir les offres', brandChip: (b) => `Friteuses ${b}`, close: 'Fermer' },
 };
