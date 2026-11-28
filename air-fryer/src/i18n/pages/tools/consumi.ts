@@ -1,18 +1,18 @@
 export const seoData = {
   it: {
-    title: "Consumo Friggitrice ad Aria in kWh | Costo Bolletta",
+    title: "Quanto Consuma una Friggitrice ad Aria? Costo in kWh",
     description: "Scopri quanti Watt consuma una friggitrice ad aria e calcola il costo esatto in kWh sulla bolletta elettrica. Confronto consumi con il forno tradizionale."
   },
   en: {
-    title: "Air Fryer Power Consumption in kWh | Electricity Cost",
+    title: "How Much Electricity Does an Air Fryer Use? kWh Cost",
     description: "Discover how many Watts your air fryer uses and calculate the exact kWh cost on your electricity bill. Compare energy consumption with a traditional oven."
   },
   es: {
-    title: "Consumo Freidora de Aire en kWh: Calculadora de Gasto de Luz",
+    title: "¿Cuánto Consume una Freidora de Aire? Coste en kWh",
     description: "Descubre cuántos vatios consume una freidora de aire y calcula el costo exacto en kWh de tu factura de luz. Compara el gasto con un horno tradicional."
   },
   fr: {
-    title: "Consommation Friteuse à Air en kWh | Coût Électrique",
+    title: "Combien Consomme une Friteuse à Air ? Coût en kWh",
     description: "Découvrez combien de Watts consomme une friteuse à air et calculez le coût exact en kWh sur votre facture d'électricité. Comparaison avec le four."
   }
 } as const;

@@ -3,7 +3,7 @@ export const problemGuidesI18n: Record<string, Record<string, any>> = {
     "reset": {
       "h1": "Come resettare la friggitrice ad aria in sicurezza",
       "title": "Reset friggitrice ad aria: procedura sicura e soluzioni",
-      "meta": "Scopri come eseguire un riavvio sicuro della friggitrice ad aria, quando serve e cosa fare se il problema persiste.",
+      "meta": "Come resettare la friggitrice ad aria: stacca la spina per almeno 15 minuti e azzeri blocchi ed errori temporanei. Quando serve e cosa fare se torna.",
       "intro": "Questa guida offre un orientamento generale per il riavvio o il reset della friggitrice ad aria. Non rappresenta una guida alla riparazione: consulta sempre il manuale del tuo modello per indicazioni specifiche.",
       "stepsTitle": "Passaggi di diagnostica sicura",
       "steps": [
@@ -82,7 +82,7 @@ export const problemGuidesI18n: Record<string, Record<string, any>> = {
     "not-heating": {
       "h1": "La friggitrice ad aria non scalda: cause e verifiche di base",
       "title": "Friggitrice ad aria non scalda: controlli e soluzioni",
-      "meta": "Scopri perché la friggitrice ad aria si accende ma non riscalda, i controlli da fare in sicurezza e quando chiedere riparazione.",
+      "meta": "La friggitrice ad aria si accende ma non scalda? Cestello non agganciato, protezione termica o resistenza guasta: controlli sicuri e quando chiamare il tecnico.",
       "intro": "Se l'apparecchio si accende ma l'aria rimane fredda, il problema riguarda quasi sempre la resistenza o il termostato. Questa guida elenca controlli sicuri e spiega quando fermarsi.",
       "stepsTitle": "Passaggi di diagnostica sicura",
       "steps": [
@@ -132,7 +132,7 @@ export const problemGuidesI18n: Record<string, Record<string, any>> = {
     "reset": {
       "h1": "How to Reset Your Air Fryer Safely",
       "title": "Air Fryer Reset: Safe Procedure and Solutions",
-      "meta": "Learn how to safely perform a hard reset on your air fryer, when it is necessary, and what to do if the problem persists.",
+      "meta": "How to reset an air fryer: unplug it for at least 15 minutes to clear locks and temporary error codes. When it helps and what to do if the problem comes back.",
       "intro": "This guide provides general guidance on safely restarting or resetting your air fryer. It is not a repair manual: always consult your model's manual for specific instructions.",
       "stepsTitle": "Safe Troubleshooting Steps",
       "steps": [
@@ -187,7 +187,7 @@ export const problemGuidesI18n: Record<string, Record<string, any>> = {
     "wont-turn-on": {
       "h1": "Air Fryer Won't Turn On: What to Check and When to Contact Support",
       "title": "Air Fryer Won't Turn On: Causes and Safe Steps",
-      "meta": "Check what to do if your air fryer won't turn on, how to safely test the power supply, and when to call a technician.",
+      "meta": "Air fryer won't turn on? Check the outlet, the cord and the drawer latch, then the internal fuse: safe steps to follow and when to call a technician.",
       "intro": "An air fryer that won't start might have a simple power issue or a hardware failure. This guide orients you through safe external checks without suggesting disassembly.",
       "stepsTitle": "Safe Troubleshooting Steps",
       "steps": [
@@ -211,7 +211,7 @@ export const problemGuidesI18n: Record<string, Record<string, any>> = {
     "not-heating": {
       "h1": "Air Fryer Not Heating: Causes and Basic Checks",
       "title": "Air Fryer Not Heating: What to Check and Solutions",
-      "meta": "Find out why your air fryer turns on but doesn't heat up, safe checks to perform, and when to request a repair.",
+      "meta": "Air fryer turns on but won't heat? Basket not locked, overheat protection or a faulty heating element: the safe checks to do and when to call support.",
       "intro": "If the appliance turns on but the air remains cold, the problem almost always involves the heating element or thermostat. This guide lists safe checks and explains when to stop.",
       "stepsTitle": "Safe Troubleshooting Steps",
       "steps": [
@@ -261,7 +261,7 @@ export const problemGuidesI18n: Record<string, Record<string, any>> = {
     "reset": {
       "h1": "Cómo reiniciar la freidora de aire de forma segura",
       "title": "Reinicio freidora de aire: procedimiento seguro y guía",
-      "meta": "Descubre cómo realizar un reinicio seguro de la freidora de aire, cuándo es necesario y qué hacer si el problema persiste.",
+      "meta": "Cómo reiniciar la freidora de aire: desenchúfala al menos 15 minutos para borrar bloqueos y errores temporales. Cuándo sirve y qué hacer si el problema vuelve.",
       "intro": "Esta guía ofrece orientación general sobre cómo reiniciar tu freidora de aire de forma segura. No es un manual de reparación: consulta siempre el manual de tu modelo para instrucciones específicas.",
       "stepsTitle": "Pasos de diagnóstico seguro",
       "steps": [
@@ -390,7 +390,7 @@ export const problemGuidesI18n: Record<string, Record<string, any>> = {
     "reset": {
       "h1": "Comment réinitialiser la friteuse à air en toute sécurité",
       "title": "Réinitialisation friteuse à air : procédure sûre",
-      "meta": "Découvrez comment effectuer un redémarrage sûr de la friteuse à air, quand c'est nécessaire et que faire si le problème persiste.",
+      "meta": "Réinitialiser une friteuse à air : débranchez-la 15 minutes pour effacer blocages et erreurs temporaires. Quand le faire et que faire si le problème revient.",
       "intro": "Ce guide fournit des orientations générales pour redémarrer ou réinitialiser votre friteuse à air en toute sécurité. Ce n'est pas un manuel de réparation : consultez toujours le manuel de votre modèle.",
       "stepsTitle": "Étapes de diagnostic en sécurité",
       "steps": [

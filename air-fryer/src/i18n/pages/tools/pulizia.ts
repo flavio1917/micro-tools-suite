@@ -1,18 +1,18 @@
 export const puliziaSeoData = {
   it: {
-    title: "Come Pulire la Resistenza della Friggitrice ad Aria",
+    title: "Pulire la Resistenza della Friggitrice ad Aria in 5 Step",
     description: "Scopri come pulire e sgrassare la serpentina della tua friggitrice ad aria senza graffiare il rivestimento. Metodo sicuro ed ecologico in 5 step."
   },
   en: {
-    title: "How to Clean Air Fryer Heating Element Safely",
+    title: "How to Clean an Air Fryer Heating Element in 5 Steps",
     description: "Discover how to clean and degrease the heating coil of your air fryer without scratching the non-stick coating. Safe 5-step eco-friendly method."
   },
   es: {
-    title: "Cómo Limpiar la Resistencia de la Freidora de Aire",
+    title: "Limpiar la Resistencia de la Freidora de Aire en 5 Pasos",
     description: "Descubre cómo limpiar y desengrasar la resistencia de tu freidora de aire sin rayar el revestimiento de teflón. Método ecológico y seguro en 5 pasos."
   },
   fr: {
-    title: "Comment Nettoyer la Résistance de la Friteuse à Air",
+    title: "Nettoyer la Résistance de la Friteuse à Air en 5 Étapes",
     description: "Découvrez comment nettoyer et dégraisser la résistance de votre friteuse à air sans rayer le revêtement. Méthode écologique sûre en 5 étapes."
   }
 } as const;

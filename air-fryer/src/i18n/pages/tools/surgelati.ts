@@ -1,6 +1,6 @@
 export const surgelatiContent = {
   it: {
-    title: "Cottura Surgelati in Friggitrice ad Aria | Tempi",
+    title: "Surgelati in Friggitrice ad Aria: Tempi e Gradi Esatti",
     h1: "Cottura Surgelati in Friggitrice ad Aria: Convertitore Tempi",
     desc: "Calcola automaticamente i tempi di cottura per i cibi surgelati in friggitrice ad aria. Converti i minuti del forno per patatine, pollo e pesce.",
     intro: "Cucinare surgelati in friggitrice ad aria può essere complicato: spesso vengono bruciati fuori e ghiacciati dentro. Questo strumento calcola automaticamente i tempi di cottura per ottenere risultati perfetti.",
@@ -41,7 +41,7 @@ export const surgelatiContent = {
     ]
   },
   en: {
-    title: "Air Fryer Frozen Food Converter | Calculate Cooking Times",
+    title: "Frozen Food in the Air Fryer: Exact Times and Temps",
     h1: "Cooking Frozen Food in Air Fryer: Time Converter",
     desc: "Automatically calculate perfect cooking times for frozen foods in your air fryer. Convert oven minutes for french fries, chicken nuggets, and fish easily.",
     intro: "Cooking frozen food in an air fryer can be tricky: it often burns on the outside while staying frozen inside. This tool automatically calculates the perfect cooking times.",
@@ -82,7 +82,7 @@ export const surgelatiContent = {
     ]
   },
   es: {
-    title: "Calculadora de Tiempos para Congelados en Freidora de Aire",
+    title: "Congelados en Freidora de Aire: Tiempos y Grados Exactos",
     h1: "Cocinar Congelados en Freidora de Aire: Calculadora de Tiempos",
     desc: "Calcula automáticamente los tiempos de cocción para alimentos congelados en freidora de aire. Convierte los minutos del horno para patatas y pollo.",
     intro: "Cocinar congelados en freidora de aire puede ser complicado: a menudo se queman por fuera y quedan helados por dentro. Esta herramienta calcula automáticamente los tiempos perfectos.",

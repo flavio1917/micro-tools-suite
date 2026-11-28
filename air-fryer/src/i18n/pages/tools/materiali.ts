@@ -1,6 +1,6 @@
 export const content = {
   it: {
-    title: "Cosa Mettere in Friggitrice ad Aria | Guida Materiali",
+    title: "Cosa Mettere in Friggitrice ad Aria: Carta Forno, Alluminio",
     h1: "Contenitori e Materiali per Friggitrice ad Aria: Cosa Si Può Mettere?",
     desc: "Carta forno, alluminio, silicone o vetro? Scopri quali contenitori usare in friggitrice ad aria e quali materiali evitare per non rovinare l'apparecchio.",
     intro: "Scopri quali materiali e contenitori puoi usare in sicurezza nella tua friggitrice ad aria. Questa guida ti mostra cosa mettere e cosa evitare per non rovinare l'apparecchio e cucinare in totale sicurezza.",
@@ -29,7 +29,7 @@ export const content = {
     ]
   },
   en: {
-    title: "What to Put in an Air Fryer | Materials Guide",
+    title: "What Can You Put in an Air Fryer? Foil, Paper, Glass",
     h1: "Air Fryer Materials Guide: What Can You Put Inside?",
     desc: "Parchment paper, foil, silicone, or glass? Discover which containers are safe to use in your air fryer and which materials to avoid completely.",
     intro: "Discover which materials and containers you can safely use in your air fryer. This guide shows you what to put inside and what to avoid to protect your appliance and cook safely.",
@@ -58,7 +58,7 @@ export const content = {
     ]
   },
   es: {
-    title: "Qué Meter en la Freidora de Aire | Guía de Materiales",
+    title: "Qué Meter en la Freidora de Aire: Papel, Aluminio, Vidrio",
     h1: "Materiales y Recipientes para Freidora de Aire: ¿Qué se puede meter?",
     desc: "¿Papel de horno, papel de aluminio, silicona o cristal? Descubre qué recipientes son seguros para usar en la freidora de aire y cuáles debes evitar siempre.",
     intro: "Descubre qué materiales y recipientes puedes usar de forma segura en tu freidora de aire. Esta guía te muestra qué introducir y qué evitar para no dañar el aparato.",
@@ -87,7 +87,7 @@ export const content = {
     ]
   },
   fr: {
-    title: "Que Mettre dans une Friteuse à Air | Matériaux",
+    title: "Que Mettre dans une Friteuse à Air : Papier, Alu, Verre",
     h1: "Récipients et Matériaux pour Friteuse à Air : Que peut-on mettre ?",
     desc: "Papier cuisson, papier d'aluminium, silicone ou verre ? Découvrez quels récipients utiliser sans aucun danger dans votre friteuse à air et ceux à éviter.",
     intro: "Découvrez quels matériaux et récipients vous pouvez utiliser en toute sécurité dans votre friteuse à air. Ce guide vous montre quoi mettre et quoi éviter pour protéger votre appareil.",
