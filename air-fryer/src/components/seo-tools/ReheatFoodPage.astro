@@ -5,10 +5,15 @@ import AmazonAffiliate from '../ads/AmazonAffiliate.astro';
 import RelatedTools from '../RelatedTools.astro';
 import Disclaimer from '../Disclaimer.astro';
 import MainLayout from '../../layouts/MainLayout.astro';
+import RecipeCard from '../recipes/RecipeCard.astro';
+import recipesIt from '../../data/recipes-it.json';
+import recipesEn from '../../data/recipes-en.json';
+import recipesEs from '../../data/recipes-es.json';
+import recipesFr from '../../data/recipes-fr.json';
 import { SITE_URL, homeUrl, toolsHubUrl } from '../../lib/site-urls';
 import {
   REHEAT_FOODS, REHEAT_FOOD_IDS, REHEAT_FOOD_META, REHEAT_UI,
-  reheatFoodPath, reheatFoodUrl, reheatHubPath,
+  reheatFoodPath, reheatFoodUrl, reheatHubPath, reheatGuideForRecipe, REHEAT_UPDATED,
   type ReheatFoodId, type ReheatLang,
 } from '../../i18n/pages/tools/reheat-foods';
 
@@ -35,6 +40,16 @@ const hubHref = reheatHubPath(lang);
 const toolsHref = toolsHubUrl(lang).replace(SITE_URL, '');
 const others = REHEAT_FOOD_IDS.filter((id) => id !== foodId);
 
+// Ricette dello stesso tipo (collegamento inverso ricetta <-> guida), escluse quelle noindex.
+const datasets: Record<ReheatLang, any[]> = { it: recipesIt, en: recipesEn, es: recipesEs, fr: recipesFr };
+const itBySlug = new Map((recipesIt as any[]).map((r) => [r.slug, r]));
+const recipes = datasets[lang]
+  .filter((r: any) => !r.noindex)
+  .filter((r: any) => reheatGuideForRecipe(itBySlug.get(r.image || r.slug)) === foodId)
+  .slice(0, 4);
+
+const updatedLabel = new Intl.DateTimeFormat(lang === 'en' ? 'en-US' : lang, { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(REHEAT_UPDATED));
+
 const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
@@ -44,6 +59,17 @@ const breadcrumbSchema = {
     { '@type': 'ListItem', position: 3, name: ui.hubCrumb, item: `https://www.crispissimo.com${hubHref}` },
     { '@type': 'ListItem', position: 4, name: f.short, item: alternateUrls[lang] },
   ],
+};
+
+const pageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: f.h1,
+  description: f.description,
+  url: alternateUrls[lang],
+  inLanguage: lang,
+  dateModified: REHEAT_UPDATED,
+  isPartOf: { '@type': 'WebSite', name: 'Crispissimo', url: 'https://www.crispissimo.com/' },
 };
 
 const faqSchema = {
@@ -121,7 +147,7 @@ const faqSchema = {
           </tbody>
         </table>
       </div>
-      <p class="text-xs text-slate-500 dark:text-slate-400 mt-2">{ui.updated}</p>
+      <p class="text-xs text-slate-500 dark:text-slate-400 mt-2">{ui.updated} {ui.updatedOn} {updatedLabel}.</p>
     </section>
 
     <section class="mb-12">
@@ -175,6 +201,15 @@ const faqSchema = {
       </div>
     </section>
 
+    {recipes.length > 0 && (
+      <section class="mb-12">
+        <h2 class="tool-subtitle !text-2xl mb-4">{ui.recipesTitle}</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          {recipes.map((r: any) => <RecipeCard recipe={r} lang={lang} />)}
+        </div>
+      </section>
+    )}
+
     <section class="mb-12">
       <h2 class="tool-subtitle !text-2xl mb-4">{ui.othersTitle}</h2>
       <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
@@ -193,5 +228,6 @@ const faqSchema = {
   </section>
 
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(pageSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 </MainLayout>

@@ -71,7 +71,8 @@ export const riscaldareContent = {
           { emoji: "🍝", name: "Pasta al forno / lasagne", temp: "160°C", time: "6-8 min", tip: "Mettila in un contenitore adatto alla friggitrice per mantenere il condimento e favorire un riscaldamento uniforme." },
           { emoji: "🍝", name: "Pasta già cotta / Pasta condita", temp: "160°C", time: "4-6 min", tip: "Trasferiscila in una teglietta adatta alla friggitrice e aggiungi poco sugo o un cucchiaio d’acqua se tende ad asciugarsi. Mescola a metà tempo." },
           { emoji: "🍳", name: "Frittata / Omelette", temp: "150°C", time: "4-5 min", tip: "Scalda delicatamente a bassa temperatura per non far diventare l’uovo gommoso." },
-          { emoji: "🌯", name: "Kebab / Piadina", temp: "170°C", time: "4-5 min", tip: "Avvolgilo in carta stagnola se lo vuoi morbido, lascialo libero se lo vuoi croccante." }
+          { emoji: "🌯", name: "Kebab / Piadina", temp: "170°C", time: "4-5 min", tip: "Avvolgilo in carta stagnola se lo vuoi morbido, lascialo libero se lo vuoi croccante." },
+          { emoji: "🍚", name: "Riso e risotto", temp: "150°C", time: "4-6 min", tip: "In una teglietta con un cucchiaio d’acqua o brodo, coperto. Metti il riso in frigo entro un’ora dalla cottura e riscaldalo una sola volta." }
         ]
       },
       {
@@ -84,11 +85,12 @@ export const riscaldareContent = {
     ],
     faqTitle: "FAQ",
     faqs: [
-      { q: "Si può riscaldare il pane in friggitrice ad aria?", a: "Sì, ed è uno dei modi migliori: 2-4 minuti a 160-170°C. Se il pane è raffermo, inumidisci la crosta con un po’ d’acqua prima di metterlo nel cestello: torna fragrante fuori e morbido dentro." },
-      { q: "Come riscaldare le patatine fritte in friggitrice ad aria?", a: "Distribuiscile in uno strato sottile, aggiungi una leggera spruzzata d’olio se sono asciutte e riscaldale a 180°C per 4-5 minuti, scuotendo il cestello a metà tempo." },
-      { q: "Quanto tempo ci vuole per riscaldare la pizza in friggitrice ad aria?", a: "Per riscaldare la pizza in friggitrice ad aria bastano 3-4 minuti a 170°C. La crosta torna croccante senza seccare il condimento." },
-      { q: "Come riscaldare il pollo fritto senza farlo diventare secco?", a: "Per riscaldare il pollo fritto, usa 170°C per 5-6 minuti. Spruzza un velo d'olio sulla superficie per mantenere la crosta croccante." },
-      { q: "Si può riscaldare il riso in friggitrice ad aria?", a: "Sì, puoi riscaldare il riso in friggitrice ad aria a 150°C per 4-5 minuti. Aggiungi un cucchiaio d'acqua e copri con carta forno per evitare che si secchi." }
+      { q: "Si può riscaldare il cibo nella friggitrice ad aria?", a: "Sì: quasi tutti gli avanzi si riscaldano bene in friggitrice ad aria, in 2-8 minuti tra 150 e 180°C. È il metodo migliore per tutto ciò che deve tornare croccante, come pizza, fritti, pane, pollo e impanati." },
+      { q: "A che temperatura si riscalda in friggitrice ad aria?", a: "Dipende dal cibo: 150°C per dolci, frittata, riso e carne rosata; 160-170°C per pane, pizza, pasta al forno e pollo; 180°C per patatine, frittura di pesce e arancini. La tabella qui sopra indica temperatura e tempo per 22 cibi." },
+      { q: "Cos’è la funzione Reheat della friggitrice ad aria?", a: "Molti modelli hanno un programma Reheat (Riscalda) che imposta da solo una temperatura moderata e un tempo predefinito. È comodo come punto di partenza, ma i valori cambiano da modello a modello: per risultati migliori imposta manualmente i tempi della tabella e controlla il manuale della tua friggitrice." },
+      { q: "È meglio riscaldare in friggitrice ad aria o nel microonde?", a: "Per pizza, fritti, pane, pollo e impanati la friggitrice ad aria è molto meglio: li rende di nuovo croccanti, mentre il microonde li ammorbidisce. Per zuppe, sughi, purè e piatti molto liquidi è più adatto il microonde." },
+      { q: "Si può riscaldare con la carta forno o l’alluminio in friggitrice ad aria?", a: "Sì, purché ci sia sempre il cibo sopra a tenerli fermi e non coprano tutto il fondo del cestello. Meglio la carta forno forata; l’alluminio va ben fissato e mai lasciato libero durante il preriscaldamento." },
+      { q: "Cosa non riscaldare in friggitrice ad aria?", a: "Zuppe, brodi e piatti molto liquidi senza un contenitore adatto, e gli avanzi già riscaldati una volta. Riso, carne e pesce vanno riscaldati una sola volta e solo se conservati subito in frigorifero." }
     ]
   },
   en: {
@@ -144,7 +146,8 @@ export const riscaldareContent = {
           { emoji: "🍝", name: "Baked Pasta / Lasagna", temp: "320°F", time: "6-8 min", tip: "Place it in an air-fryer-safe dish to contain the sauce and help it heat evenly." },
           { emoji: "🍝", name: "Cooked Pasta / Pasta with Sauce", temp: "320°F", time: "4-6 min", tip: "Place it in an air-fryer-safe dish and add a little sauce or a tablespoon of water if it seems dry. Stir halfway through." },
           { emoji: "🍳", name: "Omelette / Frittata", temp: "300°F", time: "4-5 min", tip: "Reheat gently so the egg doesn't turn rubbery." },
-          { emoji: "🌯", name: "Kebab / Wraps", temp: "340°F", time: "4-5 min", tip: "Wrap in foil for a soft wrap, leave exposed for a crunchy wrap." }
+          { emoji: "🌯", name: "Kebab / Wraps", temp: "340°F", time: "4-5 min", tip: "Wrap in foil for a soft wrap, leave exposed for a crunchy wrap." },
+          { emoji: "🍚", name: "Rice & Fried Rice", temp: "300°F", time: "4-6 min", tip: "In a small dish with a tablespoon of water, covered (fried rice uncovered at 340°F). Refrigerate rice within an hour of cooking and reheat it only once." }
         ]
       },
       {
@@ -157,11 +160,12 @@ export const riscaldareContent = {
     ],
     faqTitle: "FAQ",
     faqs: [
-      { q: "Can you reheat bread in an air fryer?", a: "Yes, and it works very well: 2-4 minutes at 320-340°F (160-170°C). If the bread is stale, moisten the crust with a little water first: it comes out crusty outside and soft inside." },
-      { q: "How do you reheat fries in an air fryer?", a: "Spread them in a thin layer, add a light spray of oil if they look dry and reheat at 360°F (180°C) for 4-5 minutes, shaking the basket halfway." },
-      { q: "How long does it take to reheat pizza in an air fryer?", a: "Reheating pizza in an air fryer takes just 3-4 minutes at 340°F (170°C). The crust becomes crispy again without drying out the toppings." },
-      { q: "How do I reheat fried chicken without making it dry?", a: "To reheat fried chicken, use 340°F (170°C) for 5-6 minutes. Lightly spray oil on the surface to keep the crust crispy." },
-      { q: "Can I reheat rice in an air fryer?", a: "Yes, you can reheat rice in an air fryer at 300°F (150°C) for 4-5 minutes. Add a tablespoon of water and cover with parchment paper to prevent drying." }
+      { q: "Can you reheat food in an air fryer?", a: "Yes: almost any leftover reheats well in an air fryer, in 2-8 minutes between 300 and 360°F (150-180°C). It is the best method for anything that should be crispy again, like pizza, fried food, bread, chicken and breaded dishes." },
+      { q: "What temperature do you reheat food in an air fryer?", a: "It depends on the food: 300°F (150°C) for pastries, frittata, rice and pink steak; 320-340°F (160-170°C) for bread, pizza, baked pasta and chicken; 360°F (180°C) for fries, fried fish and fried snacks. The chart above lists time and temperature for 22 foods." },
+      { q: "What does the Reheat setting on an air fryer do?", a: "Many models have a Reheat preset that sets a moderate temperature and a default time for you. It is a handy starting point, but the values vary between models: for better results set the times from the chart manually and check your air fryer manual." },
+      { q: "Is it better to reheat in an air fryer or a microwave?", a: "For pizza, fried food, bread, chicken and breaded dishes the air fryer is much better: it makes them crispy again, while the microwave makes them soggy. For soups, sauces, mashed potatoes and very liquid dishes the microwave is more suitable." },
+      { q: "Can you use parchment paper or foil to reheat in an air fryer?", a: "Yes, as long as food is always on top to hold it down and it does not cover the whole basket. Perforated parchment works best; foil must be secured and never left loose during preheating." },
+      { q: "What should you not reheat in an air fryer?", a: "Soups, broths and very liquid dishes without a suitable container, and leftovers that have already been reheated once. Rice, meat and fish should be reheated only once and only if they were refrigerated promptly." }
     ]
   },
   es: {
@@ -217,7 +221,8 @@ export const riscaldareContent = {
           { emoji: "🍝", name: "Lasaña / Pasta al horno", temp: "160°C", time: "6-8 min", tip: "Colócala en un recipiente apto para la freidora para contener la salsa y favorecer un calentamiento uniforme." },
           { emoji: "🍝", name: "Pasta ya cocida / Pasta con salsa", temp: "160°C", time: "4-6 min", tip: "Colócala en un recipiente apto para la freidora y añade un poco de salsa o una cucharada de agua si está seca. Remueve a mitad del tiempo." },
           { emoji: "🍳", name: "Tortilla / Omelette", temp: "150°C", time: "4-5 min", tip: "Calienta suavemente para que el huevo no se vuelva gomoso." },
-          { emoji: "🌯", name: "Kebab / Wraps", temp: "170°C", time: "4-5 min", tip: "Envuélvelo en aluminio para que quede suave, o déjalo libre para que cruja." }
+          { emoji: "🌯", name: "Kebab / Wraps", temp: "170°C", time: "4-5 min", tip: "Envuélvelo en aluminio para que quede suave, o déjalo libre para que cruja." },
+          { emoji: "🍚", name: "Arroz y paella", temp: "150-160°C", time: "4-7 min", tip: "En un recipiente con un chorrito de agua o caldo, tapado. Guarda el arroz en la nevera antes de una hora y recaliéntalo solo una vez." }
         ]
       },
       {
@@ -230,11 +235,12 @@ export const riscaldareContent = {
     ],
     faqTitle: "FAQ",
     faqs: [
-      { q: "¿Se puede recalentar pan en la freidora de aire?", a: "Sí, y funciona muy bien: 2-4 minutos a 160-170°C. Si el pan está duro, humedece la corteza con un poco de agua antes: queda crujiente por fuera y tierno por dentro." },
-      { q: "¿Cómo recalentar patatas fritas en la freidora de aire?", a: "Repártelas en una capa fina, añade un ligero pulverizado de aceite si están secas y recaliéntalas a 180°C durante 4-5 minutos, agitando la cesta a mitad de tiempo." },
-      { q: "¿Cuánto tiempo tarda en recalentarse una pizza en la freidora de aire?", a: "Recalentar pizza en la freidora de aire tarda solo 3-4 minutos a 170°C. La corteza vuelve a quedar crujiente sin secar el relleno." },
-      { q: "¿Cómo recalentar pollo frito sin que quede seco?", a: "Para recalentar pollo frito, usa 170°C durante 5-6 minutos. Rocía un poco de aceite en la superficie para mantener la corteza crujiente." },
-      { q: "¿Se puede recalentar arroz en la freidora de aire?", a: "Sí, puedes recalentar arroz en la freidora de aire a 150°C durante 4-5 minutos. Añade una cucharada de agua y cubre con papel de horno para evitar que se seque." }
+      { q: "¿Se puede recalentar comida en la freidora de aire?", a: "Sí: casi todas las sobras se recalientan bien en la freidora de aire, en 2-8 minutos entre 150 y 180°C. Es el mejor método para todo lo que debe volver a crujir, como pizza, fritos, pan, pollo y rebozados." },
+      { q: "¿A qué temperatura se recalienta en la freidora de aire?", a: "Depende del alimento: 150°C para bollería, tortilla, arroz y carne poco hecha; 160-170°C para pan, pizza, lasaña y pollo; 180°C para patatas fritas, pescado frito y croquetas. La tabla de arriba indica tiempo y temperatura para 22 alimentos." },
+      { q: "¿Qué hace la función Reheat (recalentar) de la freidora de aire?", a: "Muchos modelos tienen un programa Reheat que fija por sí solo una temperatura moderada y un tiempo predeterminado. Es útil como punto de partida, pero los valores cambian según el modelo: para mejores resultados ajusta a mano los tiempos de la tabla y consulta el manual de tu freidora." },
+      { q: "¿Es mejor recalentar en la freidora de aire o en el microondas?", a: "Para pizza, fritos, pan, pollo y rebozados la freidora de aire es mucho mejor: los deja crujientes otra vez, mientras que el microondas los ablanda. Para sopas, salsas, purés y platos muy líquidos es más adecuado el microondas." },
+      { q: "¿Se puede usar papel de horno o aluminio para recalentar en la freidora de aire?", a: "Sí, siempre que haya comida encima para sujetarlos y no cubran todo el fondo de la cesta. Mejor el papel perforado; el aluminio debe ir bien sujeto y nunca suelto durante el precalentamiento." },
+      { q: "¿Qué no se debe recalentar en la freidora de aire?", a: "Sopas, caldos y platos muy líquidos sin un recipiente adecuado, y las sobras que ya se recalentaron una vez. El arroz, la carne y el pescado se recalientan una sola vez y solo si se guardaron enseguida en la nevera." }
     ]
   },
   fr: {
@@ -290,7 +296,8 @@ export const riscaldareContent = {
           { emoji: "🍝", name: "Pâtes au four / Lasagnes", temp: "160°C", time: "6-8 min", tip: "Placez-les dans un récipient compatible avec l’air fryer pour retenir la sauce et favoriser un réchauffage uniforme." },
           { emoji: "🍝", name: "Pâtes déjà cuites / Pâtes en sauce", temp: "160°C", time: "4-6 min", tip: "Placez-les dans un récipient compatible avec l’air fryer et ajoutez un peu de sauce ou une cuillère à soupe d’eau si elles semblent sèches. Mélangez à mi-cuisson." },
           { emoji: "🍳", name: "Omelette", temp: "150°C", time: "4-5 min", tip: "Chauffez doucement pour que l'œuf ne devienne pas caoutchouteux." },
-          { emoji: "🌯", name: "Kebab / Wraps", temp: "170°C", time: "4-5 min", tip: "Enveloppez d'aluminium pour le rendre moelleux, laissez libre pour le croustillant." }
+          { emoji: "🌯", name: "Kebab / Wraps", temp: "170°C", time: "4-5 min", tip: "Enveloppez d'aluminium pour le rendre moelleux, laissez libre pour le croustillant." },
+          { emoji: "🍚", name: "Riz", temp: "150°C", time: "4-6 min", tip: "Dans un petit plat avec une cuillère d’eau, couvert. Mettez le riz au frais dans l’heure qui suit la cuisson et réchauffez-le une seule fois." }
         ]
       },
       {
@@ -303,11 +310,12 @@ export const riscaldareContent = {
     ],
     faqTitle: "FAQ",
     faqs: [
-      { q: "Peut-on réchauffer du pain au air fryer ?", a: "Oui, et c’est très efficace : 2 à 4 minutes à 160-170°C. Si le pain est rassis, humidifiez la croûte avec un peu d’eau avant : il ressort croustillant dehors et moelleux dedans." },
-      { q: "Comment réchauffer des frites au air fryer ?", a: "Étalez-les en une couche fine, ajoutez une légère pulvérisation d’huile si elles sont sèches et réchauffez à 180°C pendant 4 à 5 minutes en secouant le panier à mi-temps." },
-      { q: "Combien de temps faut-il pour réchauffer une pizza dans une friteuse à air ?", a: "Réchauffer une pizza dans une friteuse à air prend seulement 3-4 minutes à 170°C. La croûte redevient croustillante sans sécher la garniture." },
-      { q: "Comment réchauffer du poulet frit sans le rendre sec ?", a: "Pour réchauffer du poulet frit, utilisez 170°C pendant 5-6 minutes. Vaporisez un peu d'huile sur la surface pour garder la croûte croustillante." },
-      { q: "Peut-on réchauffer du riz dans une friteuse à air ?", a: "Oui, vous pouvez réchauffer du riz dans une friteuse à air à 150°C pendant 4-5 minutes. Ajoutez une cuillère à soupe d'eau et couvrez avec du papier cuisson pour éviter qu'il ne sèche." }
+      { q: "Peut-on réchauffer des aliments au air fryer ?", a: "Oui : presque tous les restes se réchauffent bien au air fryer, en 2 à 8 minutes entre 150 et 180°C. C’est la meilleure méthode pour tout ce qui doit redevenir croustillant, comme la pizza, les fritures, le pain, le poulet et les panés." },
+      { q: "À quelle température réchauffer au air fryer ?", a: "Cela dépend de l’aliment : 150°C pour les viennoiseries, l’omelette, le riz et la viande rosée ; 160-170°C pour le pain, la pizza, les lasagnes et le poulet ; 180°C pour les frites, le poisson frit et les croquettes. Le tableau ci-dessus donne le temps et la température pour 22 aliments." },
+      { q: "À quoi sert la fonction Reheat (réchauffer) du air fryer ?", a: "Beaucoup de modèles ont un programme Reheat qui règle tout seul une température modérée et un temps par défaut. C’est un bon point de départ, mais les valeurs changent d’un modèle à l’autre : pour de meilleurs résultats, réglez à la main les temps du tableau et consultez le manuel de votre air fryer." },
+      { q: "Vaut-il mieux réchauffer au air fryer ou au micro-ondes ?", a: "Pour la pizza, les fritures, le pain, le poulet et les panés, le air fryer est bien meilleur : il les rend de nouveau croustillants, alors que le micro-ondes les ramollit. Pour les soupes, sauces, purées et plats très liquides, le micro-ondes convient mieux." },
+      { q: "Peut-on utiliser du papier cuisson ou de l’aluminium pour réchauffer au air fryer ?", a: "Oui, à condition qu’il y ait toujours l’aliment dessus pour les maintenir et qu’ils ne couvrent pas tout le fond du panier. Le papier perforé est préférable ; l’aluminium doit être bien fixé et jamais laissé libre pendant le préchauffage." },
+      { q: "Que ne faut-il pas réchauffer au air fryer ?", a: "Les soupes, bouillons et plats très liquides sans récipient adapté, et les restes déjà réchauffés une fois. Le riz, la viande et le poisson se réchauffent une seule fois et seulement s’ils ont été mis au frais rapidement." }
     ]
   }
 } as const;

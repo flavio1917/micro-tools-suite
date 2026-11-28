@@ -1,6 +1,8 @@
 ---
 import MainLayout from '../../../layouts/MainLayout.astro';
 import AmazonAffiliate from '../../../components/ads/AmazonAffiliate.astro';
+import ReheatTip from '../../../components/seo-tools/ReheatTip.astro';
+import { reheatGuideForRecipe } from '../../../i18n/pages/tools/reheat-foods';
 import { productForRecipe } from '../../../lib/affiliate';
 import StarRating from '../../../components/StarRating.astro';
 import SchemaRecipe from '../../../components/SchemaRecipe.astro';
@@ -342,6 +344,8 @@ const alternateUrls = Object.fromEntries(
           </div>
         </div>
       )}
+
+      <ReheatTip lang={lang as string} foodId={reheatGuideForRecipe(recipesIt.find((r: any) => (r.image || r.slug) === baseImageName))} />
 
       <div class="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/50 rounded-2xl p-6 md:p-8 shadow-sm dark:shadow-xl mt-4 mb-8 hide-on-print transition-colors">
           <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-6 flex items-center gap-3 transition-colors"><span class="text-3xl">❓</span> {t.faqTitle}</h2>

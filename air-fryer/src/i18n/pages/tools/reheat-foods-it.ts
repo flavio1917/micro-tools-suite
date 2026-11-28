@@ -35,7 +35,7 @@ export const reheatFoodsIt: Record<ReheatFoodId, ReheatFoodContent> = {
     faqs: [
       { q: 'Si può riscaldare la pizza in friggitrice ad aria?', a: 'Sì, ed è uno dei modi migliori: 3-4 minuti a 170°C bastano per una fetta, con la base croccante e il formaggio di nuovo filante.' },
       { q: 'Quanto tempo ci vuole per riscaldare la pizza in friggitrice ad aria?', a: 'Da 3 a 4 minuti a 170°C per le fette normali, 5-6 minuti a 160°C per la pizza molto farcita o alta.' },
-      { q: 'Si può riscaldare la pizza con la carta forno in friggitrice ad aria?', a: 'Sì, meglio se forata o ritagliata alla misura delle fette, e sempre con il cibo sopra che la tiene ferma: non deve coprire tutto il fondo.' },
+      { q: 'Si può scaldare la pizza con la carta forno in friggitrice ad aria?', a: 'Sì, meglio se forata o ritagliata alla misura delle fette, e sempre con il cibo sopra che la tiene ferma: non deve coprire tutto il fondo.' },
       { q: 'Come riscaldare la pizza surgelata già cotta?', a: 'Senza scongelarla: 180°C per 6-8 minuti, controllando che il centro sia caldo. Per la pizza cruda surgelata segui i tempi della guida ai surgelati.' },
     ],
   },
@@ -71,7 +71,7 @@ export const reheatFoodsIt: Record<ReheatFoodId, ReheatFoodContent> = {
     why: 'Il calore arriva dall’esterno e per pochi minuti: la pelle perde l’umidità del frigorifero e torna croccante, mentre l’interno si scalda senza cuocere di nuovo. Nel microonde succede il contrario: la pelle diventa molle e la carne si asciuga.',
     faqs: [
       { q: 'Come riscaldare il pollo arrosto in friggitrice ad aria?', a: 'A pezzi, pelle verso l’alto, a 170°C per 5-6 minuti girandoli a metà. Le cosce richiedono 6-8 minuti: controlla che siano bollenti vicino all’osso.' },
-      { q: 'Si può riscaldare il pollo allo spiedo in friggitrice ad aria?', a: 'Sì: dividilo in 4-6 pezzi e segui gli stessi tempi del pollo arrosto. Intero si scalderebbe male al centro.' },
+      { q: 'Come scaldare il pollo allo spiedo in friggitrice ad aria?', a: 'Dividilo in 4-6 pezzi e scaldalo a 170°C per 5-6 minuti, le cosce fino a 8 minuti. Intero si scalderebbe male al centro.' },
       { q: 'Come riscaldare il pollo fritto senza seccarlo?', a: '180°C per 4-5 minuti con un velo d’olio spray sulla panatura: torna croccante fuori e resta morbido dentro.' },
       { q: 'Quante volte si può riscaldare il pollo?', a: 'Una sola volta. Riscalda solo la quantità che mangi e conserva il resto in frigo entro due ore dalla cottura.' },
     ],
@@ -109,7 +109,7 @@ export const reheatFoodsIt: Record<ReheatFoodId, ReheatFoodContent> = {
     why: 'La padella va bene per la pasta condita, ma per lasagne e pasta al forno la friggitrice ad aria vince: scalda in modo uniforme e ridà la crosticina che il microonde trasforma in gomma.',
     faqs: [
       { q: 'Si può riscaldare la pasta nella friggitrice ad aria?', a: 'Sì: in una teglietta adatta, con un cucchiaio d’acqua o di sugo, a 160°C per 4-6 minuti, mescolando a metà.' },
-      { q: 'Come riscaldare le lasagne già cotte in friggitrice ad aria?', a: 'La porzione in una pirofila che entra nel cestello, a 160°C per 7-8 minuti. Se la superficie scurisce troppo, coprila con alluminio ben fissato.' },
+      { q: 'Come scaldare le lasagne già cotte in friggitrice ad aria?', a: 'La porzione in una pirofila che entra nel cestello, a 160°C per 7-8 minuti. Se la superficie scurisce troppo, coprila con alluminio ben fissato.' },
       { q: 'Come riscaldare la pasta al forno in friggitrice ad aria?', a: '160°C per 6-8 minuti nel suo contenitore: torna calda al centro e la crosticina diventa di nuovo croccante.' },
       { q: 'Posso usare lo stampo in silicone per riscaldare la pasta?', a: 'Sì, gli stampi in silicone per friggitrice ad aria sono perfetti: contengono il sugo e si lavano facilmente.' },
     ],
@@ -122,7 +122,7 @@ export const reheatFoodsIt: Record<ReheatFoodId, ReheatFoodContent> = {
     short: 'Pane e focaccia',
     temp: '160-170°C', time: '2-4 min',
     answer: 'Riscalda il pane a 160-170°C per 2-4 minuti: torna croccante fuori e morbido dentro. Se è raffermo, bagna leggermente la crosta prima.',
-    intro: 'Pane, panini e focaccia del giorno prima tornano fragranti in pochi minuti in friggitrice ad aria. Funziona anche con piadina, kebab e panini farciti: basta adattare tempo e temperatura allo spessore.',
+    intro: 'Pane, panini e focaccia del giorno prima tornano fragranti in pochi minuti in friggitrice ad aria. Funziona anche per scaldare piadina, kebab e panini farciti: basta adattare tempo e temperatura allo spessore.',
     variants: [
       { name: 'Fette di pane', temp: '170°C', time: '2 min', note: 'Come un toast leggero' },
       { name: 'Panini e pagnotte piccole', temp: '160°C', time: '3-4 min', note: 'Raffermo? Bagna la crosta' },
@@ -146,9 +146,9 @@ export const reheatFoodsIt: Record<ReheatFoodId, ReheatFoodContent> = {
     why: 'Il pane raffermo non è secco: l’amido si è indurito. Il calore e un po’ di vapore (l’acqua sulla crosta) lo riportano allo stato morbido, mentre l’aria calda ridà croccantezza alla crosta.',
     faqs: [
       { q: 'Si può riscaldare il pane in friggitrice ad aria?', a: 'Sì: 2-4 minuti a 160-170°C. Se è raffermo, inumidisci la crosta prima: torna fragrante fuori e morbido dentro.' },
-      { q: 'Come riscaldare la focaccia in friggitrice ad aria?', a: '160°C per 3-4 minuti, con qualche goccia d’olio sulla superficie se è asciutta.' },
+      { q: 'Come scaldare la focaccia in friggitrice ad aria?', a: '160°C per 3-4 minuti, con qualche goccia d’olio sulla superficie se è asciutta.' },
       { q: 'Come scaldare una piadina in friggitrice ad aria?', a: 'Vuota bastano 1-2 minuti a 170°C; farcita e chiusa 3-4 minuti, girandola a metà.' },
-      { q: 'Come riscaldare un panino farcito senza bruciarlo?', a: '170°C per 4-5 minuti; avvolgilo nell’alluminio se vuoi che resti morbido, toglilo nell’ultimo minuto per renderlo croccante.' },
+      { q: 'Come scaldare un panino in friggitrice ad aria senza bruciarlo?', a: '170°C per 4-5 minuti; avvolgilo nell’alluminio se vuoi che resti morbido, toglilo nell’ultimo minuto per renderlo croccante.' },
     ],
   },
 
@@ -294,7 +294,7 @@ export const reheatFoodsIt: Record<ReheatFoodId, ReheatFoodContent> = {
     whyTitle: 'Temperatura bassa per la carne, alta per l’impanato',
     why: 'Le carni intere si riscaldano meglio piano, per non cuocerle di nuovo. Gli impanati invece hanno bisogno di più calore per far tornare croccante la crosta: ecco perché la cotoletta va a 170°C e la bistecca a 150°C.',
     faqs: [
-      { q: 'Come riscaldare la cotoletta in friggitrice ad aria?', a: '170°C per 3-4 minuti, girandola a metà, con un velo d’olio spray se la panatura è secca: torna croccante come appena fritta.' },
+      { q: 'Come scaldare la cotoletta in friggitrice ad aria?', a: '170°C per 3-4 minuti, girandola a metà, con un velo d’olio spray se la panatura è secca: torna croccante come appena fritta.' },
       { q: 'Si può riscaldare la bistecca in friggitrice ad aria?', a: 'Sì, a 150°C per 3-4 minuti. Se era al sangue, fermati a 3 minuti per non stracuocerla.' },
       { q: 'Come riscaldare le polpette in friggitrice ad aria?', a: 'Con il loro sugo in una teglietta, a 160°C per 5-7 minuti; tagliale a metà se sono molto grandi.' },
       { q: 'Come riscaldare gli arrosticini?', a: '180°C per 3-4 minuti: controllali spesso, la carne è sottile e si secca in fretta.' },
