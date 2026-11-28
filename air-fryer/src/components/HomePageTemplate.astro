@@ -1,6 +1,7 @@
 ---
 import MainLayout from '../layouts/MainLayout.astro';
 import RecipeSearch from './recipes/RecipeSearch.astro';
+import AmazonAffiliate from './ads/AmazonAffiliate.astro';
 
 // IL VERO FIX DEFINITIVO: Astro legge la lingua nativamente grazie al tuo astro.config.mjs
 // Ignoriamo le props e gli URL. Se sei su /en/, questa variabile sarà "en" automaticamente.
@@ -51,4 +52,5 @@ const jsonLd = {
 
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
+  <AmazonAffiliate lang={lang} product="airfryer" inline={false} />
 </MainLayout>

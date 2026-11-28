@@ -11,13 +11,15 @@ export interface Props {
   product: ProductId | 'top3';
   /** Testo dell'etichetta in alto: per le ricette "Consigliato per questa ricetta". */
   forRecipe?: boolean;
+  /** false = solo barra adesiva, senza riquadro nella pagina (hub, home) */
+  inline?: boolean;
   /** Marca della pagina (codici errore): aggiunge il pulsante "Friggitrici <marca>". */
   brand?: string;
   /** Mostra la barra adesiva in fondo allo schermo (default sì). */
   sticky?: boolean;
 }
 
-const { lang: rawLang, product, forRecipe = false, brand, sticky = true } = Astro.props;
+const { lang: rawLang, product, forRecipe = false, brand, sticky = true, inline = true } = Astro.props;
 const lang = asLang(rawLang);
 const ui = AFFILIATE_UI[lang];
 
@@ -40,6 +42,7 @@ const brandHref = brand ? productLink(lang, 'airfryer', brand) : null;
 const rel = 'sponsored nofollow noopener';
 ---
 
+{inline && (
 <aside class="aff-box hide-on-print my-10" data-aff-inline aria-label={ui.ad}>
   {isTop3 ? (
     <div class="rounded-3xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-5 md:p-6 shadow-sm">
@@ -88,6 +91,7 @@ const rel = 'sponsored nofollow noopener';
     </div>
   )}
 </aside>
+)}
 
 {sticky && (
   <div class="aff-sticky hide-on-print" data-aff-sticky role="complementary" aria-label={ui.ad}>
@@ -159,7 +163,7 @@ const rel = 'sponsored nofollow noopener';
 </style>
 
 <script is:inline>
-  // Barra adesiva: compare dopo un terzo della pagina, sparisce quando il
+  // Barra adesiva: compare dopo due schermate di scorrimento, sparisce quando il
   // riquadro Amazon della pagina o il footer sono visibili; chiusa con la X
   // non torna per 7 giorni. Stesso testo su tutte le pagine: Astro lo esegue
   // una volta sola e la barra di ogni pagina viene collegata una sola volta.
@@ -176,9 +180,10 @@ const rel = 'sponsored nofollow noopener';
     let inlineVisible = false;
     let footerVisible = false;
     function update() {
-      const doc = document.documentElement;
-      const depth = (window.scrollY + window.innerHeight) / Math.max(doc.scrollHeight, 1);
-      const show = window.scrollY > 300 && depth > 0.33 && !inlineVisible && !footerVisible;
+      // Pagine corte (meno di ~5 schermate): soglia ridotta, altrimenti la barra non comparirebbe mai.
+      const room = document.documentElement.scrollHeight - window.innerHeight;
+      const threshold = Math.min(window.innerHeight * 2, room * 0.4);
+      const show = window.scrollY > threshold && !inlineVisible && !footerVisible;
       bar.classList.toggle('aff-show', show);
     }
     const io = new IntersectionObserver((entries) => {

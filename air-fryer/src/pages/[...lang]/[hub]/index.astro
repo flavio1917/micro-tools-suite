@@ -1,6 +1,7 @@
 ---
 import { homeUrl } from '../../../lib/site-urls';
 import MainLayout from '../../../layouts/MainLayout.astro';
+import AmazonAffiliate from '../../../components/ads/AmazonAffiliate.astro';
 
 export function getStaticPaths() {
   return [
@@ -156,4 +157,5 @@ const jsonLd = [
 
   </section>
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <AmazonAffiliate lang={lang} product="airfryer" inline={false} />
 </MainLayout>
