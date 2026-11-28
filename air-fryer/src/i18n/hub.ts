@@ -6,17 +6,17 @@ export const hubTitles = {
 };
 
 export const hubDescriptions = {
-  it: "L'hub definitivo per la tua friggitrice ad aria. Esplora le guide ai materiali consentiti, la risoluzione degli errori e i calcolatori di consumi e calorie.",
-  en: "The ultimate hub for your air fryer. Explore allowed materials guides, error troubleshooting, and calculators for energy costs and calories.",
-  es: "El hub definitivo para tu freidora de aire. Explora guías de materiales permitidos, solución de errores y calculadoras de consumo y calorías.",
-  fr: "Le hub ultime pour votre friteuse à air. Explorez les guides des matériaux, la résolution des erreurs et les calculateurs de consommation et calories."
+  it: "Guide e calcolatori per la friggitrice ad aria: codici errore, cosa fare se non scalda o non si accende, materiali, surgelati, consumi e calorie.",
+  en: "Air fryer guides and calculators: error codes, what to do if it won't heat or turn on, safe materials, frozen food, energy costs and calories.",
+  es: "Guías y calculadoras para la freidora de aire: códigos de error, qué hacer si no calienta o no enciende, materiales, congelados, consumo y calorías.",
+  fr: "Guides et calculateurs pour la friteuse à air : codes d'erreur, que faire si elle ne chauffe pas ou ne s'allume pas, matériaux, surgelés, consommation."
 };
 
 export const hubContent = {
   it: {
     aboutTitle: "Come scegliere la guida giusta",
     aboutText: ["Se la friggitrice ad aria mostra un codice sul display, parti dai codici errore: trovi il significato di E1, E2, E3, E4 e le pagine dedicate ai modelli Philips, Cosori e Xiaomi. Se invece non si accende, non scalda o la ventola non gira, apri la guida al problema specifico: ognuna elenca le cause più frequenti, i controlli che puoi fare in sicurezza e quando rivolgerti all'assistenza.", "Per cucinare meglio ogni giorno usa le guide pratiche: tempi e temperature per i surgelati, come riscaldare pizza e fritti senza microonde, quali materiali puoi mettere nel cestello e come pulire la resistenza. I calcolatori ti dicono quanto costa in bolletta ogni cottura e quante calorie risparmi rispetto alla frittura in olio."],
-    h1: "Strumenti & Utility",
+    h1: "Strumenti e guide per la friggitrice ad aria",
     sub: "Tutto quello che ti serve per usare la friggitrice ad aria in totale sicurezza, risolvere i problemi comuni e calcolare i tuoi risparmi.",
     homeLabel: "Home",
     catGuides: "📚 Guide Pratiche & Risoluzione Problemi",
@@ -26,7 +26,7 @@ export const hubContent = {
   en: {
     aboutTitle: "How to choose the right guide",
     aboutText: ["If your air fryer shows a code on the display, start with the error codes: you will find what E1, E2, E3 and E4 mean, plus dedicated pages for Philips, Cosori and Xiaomi models. If it won't turn on, won't heat or the fan doesn't spin, open the guide for that specific problem: each one lists the most common causes, the checks you can do safely and when to contact support.", "To cook better every day, use the practical guides: times and temperatures for frozen food, how to reheat pizza and fried food without a microwave, which materials are safe in the basket and how to clean the heating element. The calculators show what each cook costs on your electricity bill and how many calories you save compared with deep frying."],
-    h1: "Tools & Utilities",
+    h1: "Air Fryer Tools and Guides",
     sub: "Everything you need to use your air fryer safely, troubleshoot common issues, and calculate your savings.",
     homeLabel: "Home",
     catGuides: "📚 Practical Guides & Troubleshooting",
@@ -36,7 +36,7 @@ export const hubContent = {
   es: {
     aboutTitle: "Cómo elegir la guía adecuada",
     aboutText: ["Si tu freidora de aire muestra un código en la pantalla, empieza por los códigos de error: encontrarás qué significan E1, E2, E3 y E4 y páginas dedicadas a los modelos Philips, Cosori y Xiaomi. Si no enciende, no calienta o el ventilador no gira, abre la guía de ese problema concreto: cada una explica las causas más frecuentes, las comprobaciones que puedes hacer con seguridad y cuándo acudir al servicio técnico.", "Para cocinar mejor cada día, usa las guías prácticas: tiempos y temperaturas para congelados, cómo recalentar pizza y fritos sin microondas, qué materiales puedes meter en la cesta y cómo limpiar la resistencia. Las calculadoras te dicen cuánto cuesta cada cocción en la factura de la luz y cuántas calorías ahorras frente a la fritura en aceite."],
-    h1: "Herramientas y Utilidades",
+    h1: "Herramientas y guías para la freidora de aire",
     sub: "Todo lo que necesitas para usar tu freidora de aire con seguridad, solucionar problemas comunes y calcular tus ahorros.",
     homeLabel: "Inicio",
     catGuides: "📚 Guías Prácticas y Solución de Problemas",
@@ -46,7 +46,7 @@ export const hubContent = {
   fr: {
     aboutTitle: "Comment choisir le bon guide",
     aboutText: ["Si votre friteuse à air affiche un code, commencez par les codes d'erreur : vous y trouverez la signification de E1, E2, E3 et E4 ainsi que des pages dédiées aux modèles Philips, Cosori et Xiaomi. Si elle ne s'allume pas, ne chauffe pas ou si le ventilateur ne tourne pas, ouvrez le guide de ce problème précis : chacun présente les causes les plus fréquentes, les vérifications à faire en toute sécurité et le moment où contacter le service après-vente.", "Pour mieux cuisiner au quotidien, utilisez les guides pratiques : temps et températures pour les surgelés, comment réchauffer pizza et fritures sans micro-ondes, quels matériaux mettre dans le panier et comment nettoyer la résistance. Les calculateurs indiquent le coût de chaque cuisson sur votre facture d'électricité et les calories économisées par rapport à la friture dans l'huile."],
-    h1: "Outils et Utilitaires",
+    h1: "Outils et guides pour la friteuse à air",
     sub: "Tout ce dont vous avez besoin pour utiliser votre friteuse à air en toute sécurité, résoudre les problèmes et calculer vos économies.",
     homeLabel: "Accueil",
     catGuides: "📚 Guides Pratiques & Dépannage",

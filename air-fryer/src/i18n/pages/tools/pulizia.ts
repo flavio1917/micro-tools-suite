@@ -97,7 +97,7 @@ export const puliziaContent = {
     ]
   },
   fr: {
-    h1: "Guide de Nettoyage de la Résistance",
+    h1: "Comment nettoyer la résistance de la friteuse à air en toute sécurité",
     intro: "La résistance de la friteuse à air se salit et fume ? Découvrez comment nettoyer et dégraisser la résistance en toute sécurité, sans rayer le revêtement antiadhésif.",
     faqTitle: "FAQ",
     faqs: [

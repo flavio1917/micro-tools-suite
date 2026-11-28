@@ -110,8 +110,8 @@ export const content = {
   },
   es: {
     title: "Calculadora de Calorías: Fritura vs Freidora de Aire",
-    h1: "Calculadora de Ahorro Calórico",
-    desc: "Descubre exactamente cuánta grasa y calorías ahorras al cocinar con la freidora de aire en lugar de freír. Matemáticas reales, pruébalo ahora mismo.",
+    h1: "Calculadora de calorías: freidora de aire vs fritura",
+    desc: "Descubre exactamente cuánta grasa y calorías ahorras al cocinar con la freidora de aire en lugar de freír. Simula tu ahorro con la cantidad exacta de comida.",
     intro: "¿Cuántas calorías ahorras usando la freidora de aire en lugar de freír? Esta calculadora te muestra exactamente cuánta grasa y calorías ahorras dependiendo de la comida que prepares.",
     eeatBadge: "✓ Algoritmo basado en tasas de absorción lipídica",
     foodLabel: "Selecciona el alimento:",
@@ -164,8 +164,8 @@ export const content = {
   },
   fr: {
     title: "Calculateur de Calories : Friture vs Friteuse à Air",
-    h1: "Calculateur d'Économie de Calories",
-    desc: "Découvrez exactement combien de graisses et de calories vous économisez en cuisinant avec la friteuse à air. Des vrais chiffres, essayez-le maintenant.",
+    h1: "Calculateur de calories : friteuse à air vs friture",
+    desc: "Combien de graisses et de calories économisez-vous avec la friteuse à air plutôt qu’en friture ? Simulez votre économie selon la quantité d’aliments.",
     intro: "Combien de calories économisez-vous en utilisant la friteuse à air au lieu de la friture ? Ce calculateur vous montre exactement combien de graisse et de calories vous économisez.",
     eeatBadge: "✓ Algorithme basé sur l'absorption lipidique",
     foodLabel: "Sélectionnez l'aliment :",

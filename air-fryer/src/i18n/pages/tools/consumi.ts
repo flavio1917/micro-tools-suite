@@ -100,7 +100,7 @@ export const content = {
     ]
   },
   fr: {
-    h1: "Simulateur de Facture",
+    h1: "Consommation d'une friteuse à air : calculez le coût en kWh",
     intro: "Combien coûte l'utilisation de la friteuse à air sur votre facture d'électricité ? Découvrez la consommation en kWh et comparez-la avec un four traditionnel pour voir si cela en vaut vraiment la peine.",
     desc: seoData.fr.description,
     liveBadge: "🔴 LIVE",

@@ -54,9 +54,67 @@ const seoData = pageErrorsSeoTranslations[lang] || pageErrorsSeoTranslations['it
 const capitalize = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 const brandName = capitalize(brand);
 
-const metaTitle = (seoData.brandMetaTitle || "").replace('{brand}', brandName);
-const metaDescription = (seoData.brandMetaDescription || "").replace('{brand}', brandName);
+// ---- Tabella dei codici del marchio, ricavata dai modelli documentati ----
+// Testi dal database: si tiene solo la prima frase (alcuni manuali Philips
+// contengono pezzi di altre sezioni incollati dopo la spiegazione).
+const firstSentences = (text: string, max = 170) => {
+  const one = (text || '').replace(/\s*\n\s*/g, ' ').replace(/\s+/g, ' ').trim();
+  const parts = one.match(/[^.!?]+[.!?]+/g) || [one];
+  let out = '';
+  for (const part of parts) {
+    const next = `${out} ${part.trim()}`.trim();
+    if (next.length > max) break;
+    out = next;
+  }
+  return out || one.slice(0, max);
+};
+const codeNum = (c: string) => Number((c.match(/\d+/) || ['999'])[0]);
+const byCode = (a: string, b: string) => codeNum(a) - codeNum(b) || a.length - b.length || a.localeCompare(b);
+type CodeRow = { code: string; meaning: string; clean: boolean; severity: string; models: string[] };
+const codeMap = new Map<string, CodeRow>();
+for (const m of models as any[]) {
+  const modelName = `${m.model_names?.[lang] || m.model_names?.en || m.model_spec}${m.model_spec ? ` (${m.model_spec})` : ''}`;
+  for (const c of m.error_codes || []) {
+    const code = c.display_code || c.code;
+    // Solo i codici che compaiono sul display (E1, E02, E21...), non le voci-sintomo.
+    if (!code || !/^[A-Z]{1,2}\d{1,3}$/i.test(code)) continue;
+    const loc = c.localized?.[lang] || c.localized?.en || {};
+    const raw = loc.diagnosis || '';
+    const row = codeMap.get(code) || { code, meaning: '', clean: false, severity: loc.severity_label || '', models: [] };
+    const clean = !raw.includes('\n');
+    // A parità di codice preferiamo la spiegazione senza testo incollato, poi la più corta.
+    if (!row.meaning || (clean && !row.clean) || (clean === row.clean && firstSentences(raw).length < row.meaning.length)) {
+      row.meaning = firstSentences(raw);
+      row.clean = clean;
+      row.severity = loc.severity_label || row.severity;
+    }
+    if (!row.models.includes(modelName)) row.models.push(modelName);
+    codeMap.set(code, row);
+  }
+}
+const codeRows = [...codeMap.values()].filter((r) => r.meaning).sort((a, b) => byCode(a.code, b.code));
+const topCodes = [...codeRows].sort((a, b) => b.models.length - a.models.length || byCode(a.code, b.code)).slice(0, 4).map((r) => r.code).sort(byCode);
+
+// Titolo e description con i codici reali, entro 60 e 160 caratteri.
+const fill = (tpl: string, n: number) => tpl.replace(/{brand}/g, brandName).replace('{codes}', topCodes.slice(0, n).join(', '));
+const fitTo = (tpl: string, max: number) => {
+  for (let n = topCodes.length; n >= 1; n--) {
+    const text = fill(tpl, n);
+    if (text.replace(/ \| Crispissimo$/, '').length <= max) return text;
+  }
+  return fill(tpl, 1);
+};
+const metaTitle = fitTo(seoData.brandMetaTitle || "", 60);
+const metaDescription = fitTo(seoData.brandMetaDescription || "", 160);
 const h1 = (seoData.brandH1 || "").replace('{brand}', brandName);
+const listModels = (names: string[]) => names.length > 3 ? `${names.slice(0, 3).join(', ')} ${seoData.brandAndMore || ''}`.trim() : names.join(', ');
+const codeFaqs = topCodes.map((code) => {
+  const row = codeMap.get(code)!;
+  return {
+    question: (seoData.brandCodeFaqQ || '').replace('{code}', code).replace(/{brand}/g, brandName),
+    answer: (seoData.brandCodeFaqA || '').replace('{meaning}', row.meaning).replace(/{code}/g, code).replace('{models}', listModels(row.models)),
+  };
+}).filter((f) => f.question && f.answer);
 const intro = (seoData.brandIntro || "").replace('{brand}', brandName);
 
 const hubUrl = getAirFryerErrorHubUrl(lang);
@@ -82,10 +140,10 @@ const breadcrumbSchema = {
   ]
 };
 
-const brandFaqs = (seoData.brandFaqsTemplate || []).map(faq => ({
+const brandFaqs = [...codeFaqs, ...(seoData.brandFaqsTemplate || []).map(faq => ({
   question: faq.question.replace(/{brand}/g, brandName),
   answer: faq.answer.replace(/{brand}/g, brandName)
-}));
+}))];
 
 const faqSchema = brandFaqs.length > 0 ? {
   "@context": "https://schema.org",
@@ -120,6 +178,32 @@ const faqSchema = brandFaqs.length > 0 ? {
         {intro}
       </p>
     </header>
+
+    {codeRows.length > 0 && (
+      <section class="mt-10">
+        <h2 class="tool-subtitle mb-4">{(seoData.brandCodesH2 || '').replace('{brand}', brandName)}</h2>
+        <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-700">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-slate-50 dark:bg-slate-800/60 text-slate-700 dark:text-slate-200">
+              <tr>
+                <th class="px-4 py-3 font-bold">{seoData.brandColCode}</th>
+                <th class="px-4 py-3 font-bold">{seoData.brandColMeaning}</th>
+                <th class="px-4 py-3 font-bold hidden md:table-cell">{seoData.brandColModels}</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
+              {codeRows.map((row) => (
+                <tr class="bg-white dark:bg-slate-900/40">
+                  <td class="px-4 py-3 font-mono font-bold text-orange-600 dark:text-orange-400 whitespace-nowrap">{row.code}</td>
+                  <td class="px-4 py-3 text-slate-700 dark:text-slate-300">{row.meaning}</td>
+                  <td class="px-4 py-3 text-slate-500 dark:text-slate-400 hidden md:table-cell">{listModels(row.models)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
 
     <div class="space-y-6 mt-12">
       {models.map((model: any) => {

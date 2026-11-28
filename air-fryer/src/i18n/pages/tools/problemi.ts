@@ -8,8 +8,8 @@ export const problemiBackBtnLabel = {
 export const problemiContent = {
   it: {
     title: "Risoluzione Problemi Friggitrice ad Aria | Fumo e Cattivi Odori",
-    h1: "Pronto Soccorso Air Fryer",
-    desc: "Fumo bianco? Puzza di plastica? Niente panico. Ecco la guida rapida per risolvere i problemi più comuni e salvare la tua cena.",
+    h1: "Fumo e puzza dalla friggitrice ad aria: cause e soluzioni",
+    desc: "Fumo bianco o puzza di plastica dalla friggitrice ad aria? Le cause più comuni (grasso sul fondo, primo utilizzo, residui) e come risolverle in sicurezza.",
     quickNav: "Vai subito a:",
     emergencyTitle: "🚨 Regola di Sicurezza Base",
     emergency: "Se vedi FUMO NERO o senti odore di cavi elettrici bruciati, STACCA SUBITO LA SPINA. Non è grasso che brucia, è un guasto elettrico.",
@@ -49,8 +49,8 @@ export const problemiContent = {
   },
   en: {
     title: "Air Fryer Troubleshooting | Smoke and Bad Smells",
-    h1: "Air Fryer First Aid",
-    desc: "White smoke? Plastic smell? Don't panic. Here is the quick guide to solving the most common problems and saving your dinner.",
+    h1: "Air Fryer Smoke and Bad Smells: Causes and Fixes",
+    desc: "White smoke or a plastic smell from your air fryer? The most common causes (grease in the drawer, first use, food residue) and how to fix them safely.",
     quickNav: "Jump to:",
     emergencyTitle: "🚨 Basic Safety Rule",
     emergency: "If you see BLACK SMOKE or smell burning wires, UNPLUG IT IMMEDIATELY. That's not burning grease; it's an electrical fault.",
@@ -89,8 +89,8 @@ export const problemiContent = {
   },
   es: {
     title: "Solución de Problemas Freidora de Aire | Humo y Olores",
-    h1: "Primeros Auxilios Air Fryer",
-    desc: "¿Humo blanco? ¿Olor a plástico? Que no cunda el pánico. Aquí tienes la guía rápida para solucionar los problemas más comunes.",
+    h1: "Humo y mal olor en la freidora de aire: causas y soluciones",
+    desc: "¿Humo blanco u olor a plástico en la freidora de aire? Causas comunes (grasa en el fondo, primer uso, restos de comida) y cómo solucionarlas con seguridad.",
     quickNav: "Ir a:",
     emergencyTitle: "🚨 Regla Básica de Seguridad",
     emergency: "Si ves HUMO NEGRO o hueles a cables quemados, DESENCHÚFALA INMEDIATAMENTE. No es grasa quemada, es un fallo eléctrico.",
@@ -129,8 +129,8 @@ export const problemiContent = {
   },
   fr: {
     title: "Dépannage Friteuse à Air | Fumée et Mauvaises Odeurs",
-    h1: "Premiers Secours Air Fryer",
-    desc: "Fumée blanche ? Odeur de plastique ? Pas de panique. Voici le guide rapide pour résoudre les problèmes courants.",
+    h1: "Fumée et mauvaise odeur dans la friteuse à air : causes et solutions",
+    desc: "Fumée blanche ou odeur de plastique dans la friteuse à air ? Causes fréquentes (graisse au fond, première utilisation, résidus) et comment y remédier.",
     quickNav: "Aller à :",
     emergencyTitle: "🚨 Règle de Sécurité de Base",
     emergency: "Si vous voyez de la FUMÉE NOIRE ou sentez une odeur de fils brûlés, DÉBRANCHEZ IMMÉDIATEMENT. C'est un défaut électrique.",

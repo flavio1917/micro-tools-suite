@@ -3,6 +3,7 @@ import MainLayout from '../../layouts/MainLayout.astro';
 import { homeUrl } from '../../lib/site-urls';
 import Disclaimer from '../../components/Disclaimer.astro';
 import { riscaldareContent, riscaldareSeoData } from '../../i18n/pages/tools/riscaldare';
+import { riscaldareGuides, riscaldareGuidesTitle, riscaldareAvoidLabel } from '../../i18n/pages/tools/riscaldare-guides';
 
 export function getStaticPaths() {
   return [
@@ -17,6 +18,8 @@ const { lang = 'it' } = Astro.props;
 
 const currentSeo = riscaldareSeoData[lang as keyof typeof riscaldareSeoData] || riscaldareSeoData.it;
 const t = riscaldareContent[lang as keyof typeof riscaldareContent] || riscaldareContent.it;
+const L = (lang in riscaldareGuides ? lang : 'it') as keyof typeof riscaldareGuides;
+const guides = riscaldareGuides[L];
 
 
 // === INJECTED SEO DATA ===
@@ -93,6 +96,12 @@ const faqSchema = currentFaqs.length > 0 ? {
           <span class="text-base">{cat.icon}</span> {cat.title}
         </a>
       ))}
+      <span class="w-full h-px bg-slate-200 dark:bg-slate-800 my-1"></span>
+      {guides.map((g) => (
+        <a href={`#${g.id}`} class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-orange-50 dark:bg-slate-800 border border-orange-200 dark:border-slate-700 rounded-full text-xs font-bold text-orange-700 dark:text-orange-300 hover:bg-orange-100 dark:hover:bg-slate-700 transition-colors">
+          <span>{g.emoji}</span> {g.h2.replace(/^(Come riscaldare|How to reheat|Cómo recalentar|Comment réchauffer)\s+/i, '').replace(/\s+(in friggitrice ad aria|in an air fryer|en freidora de aire|au air fryer)$/i, '')}
+        </a>
+      ))}
     </nav>
 
     <div class="space-y-16 mb-12">
@@ -131,6 +140,22 @@ const faqSchema = currentFaqs.length > 0 ? {
         </div>
       ))}
     </div>
+
+    <section class="max-w-4xl mx-auto mb-16 mt-8">
+      <p class="tool-subtitle !text-2xl md:!text-3xl mb-6 border-b border-slate-200 dark:border-slate-800 pb-3">{riscaldareGuidesTitle[L]}</p>
+      <div class="space-y-6">
+        {guides.map((g) => (
+          <article id={g.id} class="tool-card scroll-mt-24 !p-6">
+            <h2 class="tool-subtitle !text-xl mb-3 flex items-center gap-3"><span class="text-2xl">{g.emoji}</span> {g.h2}</h2>
+            <p class="tool-text text-base mb-4">{g.summary}</p>
+            <ol class="list-decimal pl-5 space-y-2 tool-text text-base mb-4">
+              {g.steps.map((step) => <li>{step}</li>)}
+            </ol>
+            <p class="tool-text text-sm bg-red-50 dark:bg-red-500/10 border border-red-200 dark:border-red-500/20 p-3 rounded-xl"><strong class="text-red-700 dark:text-red-300">{riscaldareAvoidLabel[L]}</strong> {g.avoid}</p>
+          </article>
+        ))}
+      </div>
+    </section>
 
     <div class="max-w-4xl mx-auto mb-16 mt-8 space-y-6">
       <article class="tool-card relative overflow-hidden">

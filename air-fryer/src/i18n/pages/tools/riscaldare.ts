@@ -1,19 +1,19 @@
 export const riscaldareSeoData = {
   it: {
-    title: "Riscaldare il Cibo in Friggitrice ad Aria | Tempi e Gradi",
-    description: "Abbandona il microonde: scopri i tempi e le temperature esatte per riscaldare pizza, carne, patatine e pasta in friggitrice ad aria senza seccarli."
+    title: "Riscaldare Pizza, Pane e Avanzi in Friggitrice ad Aria",
+    description: "Tempi e temperature per riscaldare pizza (3-4 min a 170°C), pane, patatine, pollo e lasagne in friggitrice ad aria: croccanti come appena fatti."
   },
   en: {
-    title: "Reheating Food in Air Fryer: Times and Temperatures Guide",
-    description: "Skip the microwave: discover the exact times and temperatures to reheat pizza, fries, meat, and pasta in your air fryer, keeping them perfectly crispy."
+    title: "How to Reheat Pizza, Bread & Leftovers in an Air Fryer",
+    description: "Times and temperatures to reheat pizza (3-4 min at 340°F), bread, fries, chicken and lasagna in an air fryer, crispy like freshly made."
   },
   es: {
-    title: "Recalentar Comida en Freidora de Aire | Tiempos y Grados",
-    description: "Olvida el microondas: descubre los tiempos y temperaturas exactas para recalentar pizza, patatas, carne y pasta en freidora de aire y recuperar el crujiente."
+    title: "Recalentar Pizza, Pan y Sobras en Freidora de Aire",
+    description: "Tiempos y temperaturas para recalentar pizza (3-4 min a 170°C), pan, patatas fritas, pollo y lasaña en freidora de aire, crujientes como recién hechos."
   },
   fr: {
-    title: "Réchauffer des Aliments à l'Air Fryer | Guide",
-    description: "Oubliez le micro-ondes : découvrez les temps et températures exacts pour réchauffer pizzas, frites, viandes et pâtes à la friteuse à air sans les assécher."
+    title: "Réchauffer Pizza, Pain et Restes au Air Fryer",
+    description: "Temps et températures pour réchauffer pizza (3-4 min à 170°C), pain, frites, poulet et lasagnes au air fryer, croustillants comme à peine cuisinés."
   }
 } as const;
 
@@ -84,8 +84,10 @@ export const riscaldareContent = {
     ],
     faqTitle: "FAQ",
     faqs: [
-      { q: "Quanto tempo ci vuole per riscaldare la pizza in friggitrice ad aria?", a: "Per riscaldare la pizza in friggitrice ad aria bastano 3-4 minuti a 160°C. La crosta torna croccante senza seccare il condimento." },
-      { q: "Come riscaldare il pollo fritto senza farlo diventare secco?", a: "Per riscaldare il pollo fritto, usa 160°C per 5-6 minuti. Spruzza un velo d'olio sulla superficie per mantenere la crosta croccante." },
+      { q: "Si può riscaldare il pane in friggitrice ad aria?", a: "Sì, ed è uno dei modi migliori: 2-4 minuti a 160-170°C. Se il pane è raffermo, inumidisci la crosta con un po’ d’acqua prima di metterlo nel cestello: torna fragrante fuori e morbido dentro." },
+      { q: "Come riscaldare le patatine fritte in friggitrice ad aria?", a: "Distribuiscile in uno strato sottile, aggiungi una leggera spruzzata d’olio se sono asciutte e riscaldale a 180°C per 4-5 minuti, scuotendo il cestello a metà tempo." },
+      { q: "Quanto tempo ci vuole per riscaldare la pizza in friggitrice ad aria?", a: "Per riscaldare la pizza in friggitrice ad aria bastano 3-4 minuti a 170°C. La crosta torna croccante senza seccare il condimento." },
+      { q: "Come riscaldare il pollo fritto senza farlo diventare secco?", a: "Per riscaldare il pollo fritto, usa 170°C per 5-6 minuti. Spruzza un velo d'olio sulla superficie per mantenere la crosta croccante." },
       { q: "Si può riscaldare il riso in friggitrice ad aria?", a: "Sì, puoi riscaldare il riso in friggitrice ad aria a 150°C per 4-5 minuti. Aggiungi un cucchiaio d'acqua e copri con carta forno per evitare che si secchi." }
     ]
   },
@@ -155,8 +157,10 @@ export const riscaldareContent = {
     ],
     faqTitle: "FAQ",
     faqs: [
-      { q: "How long does it take to reheat pizza in an air fryer?", a: "Reheating pizza in an air fryer takes just 3-4 minutes at 320°F (160°C). The crust becomes crispy again without drying out the toppings." },
-      { q: "How do I reheat fried chicken without making it dry?", a: "To reheat fried chicken, use 320°F (160°C) for 5-6 minutes. Lightly spray oil on the surface to keep the crust crispy." },
+      { q: "Can you reheat bread in an air fryer?", a: "Yes, and it works very well: 2-4 minutes at 320-340°F (160-170°C). If the bread is stale, moisten the crust with a little water first: it comes out crusty outside and soft inside." },
+      { q: "How do you reheat fries in an air fryer?", a: "Spread them in a thin layer, add a light spray of oil if they look dry and reheat at 360°F (180°C) for 4-5 minutes, shaking the basket halfway." },
+      { q: "How long does it take to reheat pizza in an air fryer?", a: "Reheating pizza in an air fryer takes just 3-4 minutes at 340°F (170°C). The crust becomes crispy again without drying out the toppings." },
+      { q: "How do I reheat fried chicken without making it dry?", a: "To reheat fried chicken, use 340°F (170°C) for 5-6 minutes. Lightly spray oil on the surface to keep the crust crispy." },
       { q: "Can I reheat rice in an air fryer?", a: "Yes, you can reheat rice in an air fryer at 300°F (150°C) for 4-5 minutes. Add a tablespoon of water and cover with parchment paper to prevent drying." }
     ]
   },
@@ -226,8 +230,10 @@ export const riscaldareContent = {
     ],
     faqTitle: "FAQ",
     faqs: [
-      { q: "¿Cuánto tiempo tarda en recalentarse una pizza en la freidora de aire?", a: "Recalentar pizza en la freidora de aire tarda solo 3-4 minutos a 160°C. La corteza vuelve a quedar crujiente sin secar el relleno." },
-      { q: "¿Cómo recalentar pollo frito sin que quede seco?", a: "Para recalentar pollo frito, usa 160°C durante 5-6 minutos. Rocía un poco de aceite en la superficie para mantener la corteza crujiente." },
+      { q: "¿Se puede recalentar pan en la freidora de aire?", a: "Sí, y funciona muy bien: 2-4 minutos a 160-170°C. Si el pan está duro, humedece la corteza con un poco de agua antes: queda crujiente por fuera y tierno por dentro." },
+      { q: "¿Cómo recalentar patatas fritas en la freidora de aire?", a: "Repártelas en una capa fina, añade un ligero pulverizado de aceite si están secas y recaliéntalas a 180°C durante 4-5 minutos, agitando la cesta a mitad de tiempo." },
+      { q: "¿Cuánto tiempo tarda en recalentarse una pizza en la freidora de aire?", a: "Recalentar pizza en la freidora de aire tarda solo 3-4 minutos a 170°C. La corteza vuelve a quedar crujiente sin secar el relleno." },
+      { q: "¿Cómo recalentar pollo frito sin que quede seco?", a: "Para recalentar pollo frito, usa 170°C durante 5-6 minutos. Rocía un poco de aceite en la superficie para mantener la corteza crujiente." },
       { q: "¿Se puede recalentar arroz en la freidora de aire?", a: "Sí, puedes recalentar arroz en la freidora de aire a 150°C durante 4-5 minutos. Añade una cucharada de agua y cubre con papel de horno para evitar que se seque." }
     ]
   },
@@ -297,8 +303,10 @@ export const riscaldareContent = {
     ],
     faqTitle: "FAQ",
     faqs: [
-      { q: "Combien de temps faut-il pour réchauffer une pizza dans une friteuse à air ?", a: "Réchauffer une pizza dans une friteuse à air prend seulement 3-4 minutes à 160°C. La croûte redevient croustillante sans sécher la garniture." },
-      { q: "Comment réchauffer du poulet frit sans le rendre sec ?", a: "Pour réchauffer du poulet frit, utilisez 160°C pendant 5-6 minutes. Vaporisez un peu d'huile sur la surface pour garder la croûte croustillante." },
+      { q: "Peut-on réchauffer du pain au air fryer ?", a: "Oui, et c’est très efficace : 2 à 4 minutes à 160-170°C. Si le pain est rassis, humidifiez la croûte avec un peu d’eau avant : il ressort croustillant dehors et moelleux dedans." },
+      { q: "Comment réchauffer des frites au air fryer ?", a: "Étalez-les en une couche fine, ajoutez une légère pulvérisation d’huile si elles sont sèches et réchauffez à 180°C pendant 4 à 5 minutes en secouant le panier à mi-temps." },
+      { q: "Combien de temps faut-il pour réchauffer une pizza dans une friteuse à air ?", a: "Réchauffer une pizza dans une friteuse à air prend seulement 3-4 minutes à 170°C. La croûte redevient croustillante sans sécher la garniture." },
+      { q: "Comment réchauffer du poulet frit sans le rendre sec ?", a: "Pour réchauffer du poulet frit, utilisez 170°C pendant 5-6 minutes. Vaporisez un peu d'huile sur la surface pour garder la croûte croustillante." },
       { q: "Peut-on réchauffer du riz dans une friteuse à air ?", a: "Oui, vous pouvez réchauffer du riz dans une friteuse à air à 150°C pendant 4-5 minutes. Ajoutez une cuillère à soupe d'eau et couvrez avec du papier cuisson pour éviter qu'il ne sèche." }
     ]
   }

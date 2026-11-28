@@ -123,9 +123,9 @@ export const surgelatiContent = {
     ]
   },
   fr: {
-    title: "Convertisseur Surgelés Friteuse à Air | Cuisson",
-    h1: "Calculateur pour Surgelés",
-    desc: "Évitez les aliments brûlés dehors et congelés dedans. Entrez les données de la boîte pour obtenir la cuisson thermodynamique parfaite avec votre friteuse.",
+    title: "Surgelés à la Friteuse à Air : Temps de Cuisson",
+    h1: "Cuisson des surgelés à la friteuse à air : convertisseur de temps",
+    desc: "Convertissez le temps de cuisson au four de l’emballage en temps et température pour la friteuse à air : frites, nuggets, poisson pané, pizzas surgelées.",
     intro: "Cuisiner des aliments surgelés dans une friteuse à air peut être compliqué : ils sont souvent brûlés à l'extérieur et gelés à l'intérieur. Cet outil calcule automatiquement les temps de cuisson pour obtenir des résultats parfaits.",
     sourceLabel: "Les instructions sur la boîte sont pour :",
     srcOven: "🌡️ Four",
