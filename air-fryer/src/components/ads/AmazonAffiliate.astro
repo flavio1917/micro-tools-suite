@@ -159,7 +159,7 @@ const rel = 'sponsored nofollow noopener';
     .aff-sticky-benefit { font-size: 13px; }
   }
   /* Scheda laterale (computer con spazio libero a destra del contenuto): stessa barra, impaginata in verticale. */
-  .aff-sticky.aff-rail { left: auto; right: 16px; bottom: auto; top: 50%; width: 172px; max-width: none; margin: 0; transform: translate(130%, -50%); }
+  .aff-sticky.aff-rail { right: auto; bottom: auto; top: 50%; width: 172px; max-width: none; margin: 0; transform: translate(130%, -50%); }
   .aff-sticky.aff-rail.aff-show { transform: translateY(-50%); }
   .aff-rail .aff-sticky-link { flex-direction: column; align-items: stretch; gap: 10px; padding: 18px 12px 12px; text-align: center; }
   .aff-rail .aff-sticky-thumb { width: 100%; height: 112px; border-radius: 14px; }
@@ -213,6 +213,8 @@ const rel = 'sponsored nofollow noopener';
       }
       rail = window.innerWidth >= 1280 && right > 0 && window.innerWidth - right >= RAIL_SPACE;
       bar.classList.toggle('aff-rail', rail);
+      // Centrata nello spazio vuoto tra il contenuto e il bordo destro dello schermo.
+      bar.style.left = rail ? `${Math.round(right + (window.innerWidth - right - bar.offsetWidth) / 2)}px` : '';
     }
     function wideUnderRail() {
       const top = window.innerHeight / 2 - 180, bottom = window.innerHeight / 2 + 180;
