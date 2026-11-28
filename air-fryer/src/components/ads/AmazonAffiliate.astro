@@ -105,7 +105,7 @@ const rel = 'sponsored nofollow noopener';
         <span class="aff-sticky-name">{main.name}</span>
         <span class="aff-sticky-benefit">{main.benefit}</span>
       </span>
-      <span class="aff-btn aff-btn-sm shrink-0"><span class="hidden sm:inline">{ui.cta}</span><span class="sm:hidden">{ui.ctaShort}</span></span>
+      <span class="aff-btn aff-btn-sm shrink-0"><span class="aff-cta-long hidden sm:inline">{ui.cta}</span><span class="aff-cta-short sm:hidden">{ui.ctaShort}</span></span>
     </a>
     <button type="button" class="aff-sticky-close" data-aff-close aria-label={ui.close}>×</button>
   </div>
@@ -158,12 +158,24 @@ const rel = 'sponsored nofollow noopener';
     .aff-sticky-name { font-size: 16px; }
     .aff-sticky-benefit { font-size: 13px; }
   }
+  /* Scheda laterale (computer con spazio libero a destra del contenuto): stessa barra, impaginata in verticale. */
+  .aff-sticky.aff-rail { left: auto; right: 16px; bottom: auto; top: 50%; width: 172px; max-width: none; margin: 0; transform: translate(130%, -50%); }
+  .aff-sticky.aff-rail.aff-show { transform: translateY(-50%); }
+  .aff-rail .aff-sticky-link { flex-direction: column; align-items: stretch; gap: 10px; padding: 18px 12px 12px; text-align: center; }
+  .aff-rail .aff-sticky-thumb { width: 100%; height: 112px; border-radius: 14px; }
+  .aff-rail .aff-sticky-kicker { justify-content: center; white-space: normal; }
+  .aff-rail .aff-sticky-name { white-space: normal; font-size: 14px; line-height: 1.25; }
+  .aff-rail .aff-sticky-benefit { white-space: normal; font-size: 12px; line-height: 1.35; margin-top: 4px; }
+  .aff-rail .aff-btn { width: 100%; padding: 9px 10px; font-size: 13px; }
+  .aff-rail .aff-cta-long { display: none !important; }
+  .aff-rail .aff-cta-short { display: inline !important; }
+  .aff-rail .aff-sticky-ad { left: 12px; }
   @media (prefers-reduced-motion: reduce) { .aff-sticky { transition: none; } }
   @media print { .aff-sticky, .aff-box { display: none !important; } }
 </style>
 
 <script is:inline>
-  // Barra adesiva: compare dopo due schermate di scorrimento, sparisce quando il
+  // Barra adesiva: compare dopo una schermata di scorrimento, sparisce quando il
   // riquadro Amazon della pagina o il footer sono visibili; chiusa con la X
   // non torna per 7 giorni. Stesso testo su tutte le pagine: Astro lo esegue
   // una volta sola e la barra di ogni pagina viene collegata una sola volta.
@@ -179,12 +191,49 @@ const rel = 'sponsored nofollow noopener';
     const footer = document.querySelector('footer');
     let inlineVisible = false;
     let footerVisible = false;
+    // Computer: se a destra del contenuto c'è spazio per la scheda (172px + margini),
+    // la barra diventa una scheda laterale sempre visibile; altrimenti resta in basso.
+    const RAIL_SPACE = 172 + 16 + 20;
+    let rail = false;
+    let wide = []; // blocchi a tutta larghezza (foto grande in cima alla ricetta): la scheda si nasconde quando ci passa sopra
+    function measureRail() {
+      let right = 0;
+      wide = [];
+      if (window.innerWidth >= 1280) {
+        const main = document.querySelector('main');
+        if (main) for (const el of main.querySelectorAll('*')) {
+          const r = el.getBoundingClientRect();
+          if (r.width <= 0 || r.height <= 0) continue;
+          if (r.width >= window.innerWidth * 0.9) {
+            if (!wide.some((w) => w.contains(el))) wide.push(el);
+            continue;
+          }
+          if (!wide.some((w) => w.contains(el))) right = Math.max(right, r.right);
+        }
+      }
+      rail = window.innerWidth >= 1280 && right > 0 && window.innerWidth - right >= RAIL_SPACE;
+      bar.classList.toggle('aff-rail', rail);
+    }
+    function wideUnderRail() {
+      const top = window.innerHeight / 2 - 180, bottom = window.innerHeight / 2 + 180;
+      return wide.some((el) => { const r = el.getBoundingClientRect(); return r.bottom > top && r.top < bottom; });
+    }
     function update() {
-      // Pagine corte (meno di ~5 schermate): soglia ridotta, altrimenti la barra non comparirebbe mai.
-      const room = document.documentElement.scrollHeight - window.innerHeight;
-      const threshold = Math.min(window.innerHeight * 2, room * 0.4);
-      const show = window.scrollY > threshold && !inlineVisible && !footerVisible;
+      let show;
+      if (rail) {
+        show = !footerVisible && !wideUnderRail();
+      } else {
+        // Dopo una schermata di scorrimento (pagine corte: prima, altrimenti non comparirebbe mai).
+        const room = document.documentElement.scrollHeight - window.innerHeight;
+        const threshold = Math.min(window.innerHeight, room * 0.4);
+        show = window.scrollY > threshold && !inlineVisible && !footerVisible;
+      }
       bar.classList.toggle('aff-show', show);
+    }
+    let resizeTimer = 0;
+    function onResize() {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => { measureRail(); update(); }, 200);
     }
     const io = new IntersectionObserver((entries) => {
       entries.forEach((e) => {
@@ -197,13 +246,14 @@ const rel = 'sponsored nofollow noopener';
     if (footer) io.observe(footer);
     const ac = new AbortController();
     window.addEventListener('scroll', update, { passive: true, signal: ac.signal });
-    window.addEventListener('resize', update, { passive: true, signal: ac.signal });
+    window.addEventListener('resize', onResize, { passive: true, signal: ac.signal });
     document.addEventListener('astro:before-swap', () => { ac.abort(); io.disconnect(); }, { once: true });
     bar.querySelector('[data-aff-close]').addEventListener('click', () => {
       bar.classList.remove('aff-show');
       try { localStorage.setItem(KEY, String(Date.now() + 7 * 24 * 60 * 60 * 1000)); } catch (e) {}
       setTimeout(() => bar.remove(), 400);
     });
+    measureRail();
     update();
   });
 </script>
