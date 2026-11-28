@@ -1,12 +1,10 @@
 ---
-import AmazonAffiliate from '../../../../../components/ads/AmazonAffiliate.astro';
-import RelatedTools from '../../../../../components/RelatedTools.astro';
-import MainLayout from '../../../../../layouts/MainLayout.astro';
-import { pageErrorsSeoTranslations } from '../../../../../data/i18n/page-errors-seo';
-import { getAirFryerErrorHubUrl } from '../../../../../lib/air-fryer-error-routes';
-import { homeUrl, toolsHubUrl } from '../../../../../lib/site-urls';
-import AirFryerModelCard from '../../../../../components/air-fryer-errors/AirFryerModelCard.astro';
-import { airFryerModels } from '../../../../../lib/air-fryer-db';
+// Un solo segmento dinamico sotto uno strumento serve due tipi di pagina:
+// - codici errore: pagina del marchio (/strumenti/codici-errore-.../cosori/)
+// - riscaldare: pagina dedicata a un cibo (/strumenti/riscaldare-.../pizza/)
+import BrandIndexPage from '../../../../../components/air-fryer-errors/BrandIndexPage.astro';
+import ReheatFoodPage from '../../../../../components/seo-tools/ReheatFoodPage.astro';
+import { REHEAT_FOOD_IDS, REHEAT_FOOD_META } from '../../../../../i18n/pages/tools/reheat-foods';
 
 export async function getStaticPaths() {
   const { rawV2Models } = await import('../../../../../lib/air-fryer-db');
@@ -44,242 +42,22 @@ export async function getStaticPaths() {
       }
     }
   }
+  // Pagine dedicate "riscaldare <cibo>" sotto lo strumento Riscaldare.
+  const reheatTool = { it: 'riscaldare-cibo-friggitrice-ad-aria', en: 'reheat-food-air-fryer', es: 'recalentar-comida-freidora-aire', fr: 'rechauffer-aliments-friteuse-air' };
+  for (const lang of ['it', 'en', 'es', 'fr'] as const) {
+    for (const foodId of REHEAT_FOOD_IDS) {
+      paths.push({
+        params: { lang: lang === 'it' ? undefined : lang, hub: hubs[lang], tool: reheatTool[lang], brand: REHEAT_FOOD_META[foodId].slug[lang] },
+        props: { toolId: 'riscaldare', actualLang: lang, foodId },
+      });
+    }
+  }
   return paths;
 }
 
-const { actualLang, brand, models } = Astro.props;
-const lang = actualLang as 'it' | 'en' | 'es' | 'fr';
-
-const seoData = pageErrorsSeoTranslations[lang] || pageErrorsSeoTranslations['it'];
-
-// Helper to capitalize brand
-const capitalize = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
-const brandName = capitalize(brand);
-
-// ---- Tabella dei codici del marchio, ricavata dai modelli documentati ----
-// Testi dal database: si tiene solo la prima frase (alcuni manuali Philips
-// contengono pezzi di altre sezioni incollati dopo la spiegazione).
-const firstSentences = (text: string, max = 170) => {
-  const one = (text || '').replace(/\s*\n\s*/g, ' ').replace(/\s+/g, ' ').trim();
-  const parts = one.match(/[^.!?]+[.!?]+/g) || [one];
-  let out = '';
-  for (const part of parts) {
-    const next = `${out} ${part.trim()}`.trim();
-    if (next.length > max) break;
-    out = next;
-  }
-  return out || one.slice(0, max);
-};
-const codeNum = (c: string) => Number((c.match(/\d+/) || ['999'])[0]);
-const byCode = (a: string, b: string) => codeNum(a) - codeNum(b) || a.length - b.length || a.localeCompare(b);
-type CodeRow = { code: string; meaning: string; clean: boolean; severity: string; models: string[] };
-const codeMap = new Map<string, CodeRow>();
-for (const m of models as any[]) {
-  const modelName = `${m.model_names?.[lang] || m.model_names?.en || m.model_spec}${m.model_spec ? ` (${m.model_spec})` : ''}`;
-  for (const c of m.error_codes || []) {
-    const code = c.display_code || c.code;
-    // Solo i codici che compaiono sul display (E1, E02, E21...), non le voci-sintomo.
-    if (!code || !/^[A-Z]{1,2}\d{1,3}$/i.test(code)) continue;
-    const loc = c.localized?.[lang] || c.localized?.en || {};
-    const raw = loc.diagnosis || '';
-    const row = codeMap.get(code) || { code, meaning: '', clean: false, severity: loc.severity_label || '', models: [] };
-    const clean = !raw.includes('\n');
-    // A parità di codice preferiamo la spiegazione senza testo incollato, poi la più corta.
-    if (!row.meaning || (clean && !row.clean) || (clean === row.clean && firstSentences(raw).length < row.meaning.length)) {
-      row.meaning = firstSentences(raw);
-      row.clean = clean;
-      row.severity = loc.severity_label || row.severity;
-    }
-    if (!row.models.includes(modelName)) row.models.push(modelName);
-    codeMap.set(code, row);
-  }
-}
-// Problemi senza codice sul display (es. Xiaomi: "la ventola non gira"), con causa e soluzione.
-const symptomRows: { problem: string; solution: string }[] = [];
-for (const m of models as any[]) {
-  for (const c of m.error_codes || []) {
-    const code = c.display_code || c.code || '';
-    if (/^[A-Z]{1,2}\d{1,3}$/i.test(code)) continue;
-    const loc = c.localized?.[lang] || c.localized?.en || {};
-    const problem = (loc.user_symptom || '').trim();
-    const solution = firstSentences(loc.diagnosis || '', 220);
-    if (problem && solution && !symptomRows.some((r) => r.problem === problem)) symptomRows.push({ problem, solution });
-  }
-}
-const codeRows = [...codeMap.values()].filter((r) => r.meaning).sort((a, b) => byCode(a.code, b.code));
-const topCodes = [...codeRows].sort((a, b) => b.models.length - a.models.length || byCode(a.code, b.code)).slice(0, 4).map((r) => r.code).sort(byCode);
-
-// Titolo e description con i codici reali, entro 60 e 160 caratteri.
-const fill = (tpl: string, n: number) => tpl.replace(/{brand}/g, brandName).replace('{codes}', topCodes.slice(0, n).join(', '));
-const fitTo = (tpl: string, max: number) => {
-  for (let n = topCodes.length; n >= 1; n--) {
-    const text = fill(tpl, n);
-    if (text.replace(/ \| Crispissimo$/, '').length <= max) return text;
-  }
-  return fill(tpl, 1);
-};
-const metaTitle = fitTo(seoData.brandMetaTitle || "", 60);
-const metaDescription = fitTo(seoData.brandMetaDescription || "", 160);
-const h1 = (seoData.brandH1 || "").replace('{brand}', brandName);
-const listModels = (names: string[]) => names.length > 3 ? `${names.slice(0, 3).join(', ')} ${seoData.brandAndMore || ''}`.trim() : names.join(', ');
-const codeFaqs = topCodes.map((code) => {
-  const row = codeMap.get(code)!;
-  return {
-    question: (seoData.brandCodeFaqQ || '').replace('{code}', code).replace(/{brand}/g, brandName),
-    answer: (seoData.brandCodeFaqA || '').replace('{meaning}', row.meaning).replace(/{code}/g, code).replace('{models}', listModels(row.models)),
-  };
-}).filter((f) => f.question && f.answer);
-const intro = (seoData.brandIntro || "").replace('{brand}', brandName);
-
-const hubUrl = getAirFryerErrorHubUrl(lang);
-
-// Generate alternate URLs
-const tools = { id: 'errori', it: 'codici-errore-friggitrice-ad-aria', en: 'air-fryer-error-codes', es: 'codigos-error-freidora-aire', fr: 'codes-erreur-friteuse-air' };
-const alternateUrls = {
-  it: `https://www.crispissimo.com/strumenti/codici-errore-friggitrice-ad-aria/${brand}/`,
-  en: `https://www.crispissimo.com/en/tools/air-fryer-error-codes/${brand}/`,
-  es: `https://www.crispissimo.com/es/herramientas/codigos-error-freidora-aire/${brand}/`,
-  fr: `https://www.crispissimo.com/fr/outils/codes-erreur-friteuse-air/${brand}/`,
-  "x-default": `https://www.crispissimo.com/strumenti/codici-errore-friggitrice-ad-aria/${brand}/`
-};
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": seoData.breadcrumbHome, "item": homeUrl(lang) },
-    { "@type": "ListItem", "position": 2, "name": seoData.breadcrumbTools, "item": toolsHubUrl(lang) },
-    { "@type": "ListItem", "position": 3, "name": seoData.breadcrumbCurrent, "item": `https://www.crispissimo.com${hubUrl}` },
-    { "@type": "ListItem", "position": 4, "name": brandName, "item": alternateUrls[lang] }
-  ]
-};
-
-const brandFaqs = [...codeFaqs, ...(seoData.brandFaqsTemplate || []).map(faq => ({
-  question: faq.question.replace(/{brand}/g, brandName),
-  answer: faq.answer.replace(/{brand}/g, brandName)
-}))];
-
-const faqSchema = brandFaqs.length > 0 ? {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": brandFaqs.map(faq => ({
-    "@type": "Question",
-    "name": faq.question,
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": faq.answer
-    }
-  }))
-} : null;
+const { toolId, actualLang, brand, models, foodId } = Astro.props as any;
 ---
 
-<MainLayout title={metaTitle} description={metaDescription} lang={lang} alternateUrls={alternateUrls}>
-  <section class="max-w-4xl mx-auto py-12 md:py-16 px-4">
-    <div class="mb-8 flex justify-start">
-      <a href={hubUrl} class="inline-flex items-center justify-center px-5 py-2.5 bg-white dark:bg-slate-800/90 backdrop-blur-md text-slate-700 dark:text-white border border-slate-200 dark:border-slate-600/50 shadow-xl rounded-full hover:bg-slate-50 dark:hover:bg-slate-700 transition-all z-10 group">
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-slate-400 group-hover:-translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-        </svg>
-        <span class="font-medium text-sm">{seoData.breadcrumbCurrent}</span>
-      </a>
-    </div>
-
-    <header class="mb-12">
-      <h1 class="text-3xl md:text-5xl font-black mb-6 text-slate-900 dark:text-white tracking-tight">
-        {h1}
-      </h1>
-      <p class="text-lg md:text-xl text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl">
-        {intro}
-      </p>
-    </header>
-
-    {codeRows.length > 0 && (
-      <section class="mt-10">
-        <h2 class="tool-subtitle mb-4">{(seoData.brandCodesH2 || '').replace('{brand}', brandName)}</h2>
-        <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-700">
-          <table class="w-full text-left text-sm">
-            <thead class="bg-slate-50 dark:bg-slate-800/60 text-slate-700 dark:text-slate-200">
-              <tr>
-                <th class="px-4 py-3 font-bold">{seoData.brandColCode}</th>
-                <th class="px-4 py-3 font-bold">{seoData.brandColMeaning}</th>
-                <th class="px-4 py-3 font-bold hidden md:table-cell">{seoData.brandColModels}</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
-              {codeRows.map((row) => (
-                <tr class="bg-white dark:bg-slate-900/40">
-                  <td class="px-4 py-3 font-mono font-bold text-orange-600 dark:text-orange-400 whitespace-nowrap">{row.code}</td>
-                  <td class="px-4 py-3 text-slate-700 dark:text-slate-300">{row.meaning}</td>
-                  <td class="px-4 py-3 text-slate-500 dark:text-slate-400 hidden md:table-cell">{listModels(row.models)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
-    )}
-
-    {symptomRows.length > 0 && (
-      <section class="mt-10">
-        <h2 class="tool-subtitle mb-4">{(seoData.brandSymptomsH2 || '').replace('{brand}', brandName)}</h2>
-        <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-700">
-          <table class="w-full text-left text-sm">
-            <thead class="bg-slate-50 dark:bg-slate-800/60 text-slate-700 dark:text-slate-200">
-              <tr><th class="px-4 py-3 font-bold">{seoData.brandColProblem}</th><th class="px-4 py-3 font-bold">{seoData.brandColSolution}</th></tr>
-            </thead>
-            <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
-              {symptomRows.map((row) => (
-                <tr class="bg-white dark:bg-slate-900/40">
-                  <td class="px-4 py-3 font-semibold text-slate-800 dark:text-slate-200">{row.problem}</td>
-                  <td class="px-4 py-3 text-slate-700 dark:text-slate-300">{row.solution}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
-    )}
-
-    <div class="space-y-6 mt-12">
-      {models.map((model: any) => {
-        const modelUrl = `${hubUrl}${brand}/${model.route_slug}/`;
-        const v1Model = airFryerModels.find(m => m.id === model.canonical_slug);
-        
-        if (!v1Model) return null;
-
-        return (
-          <AirFryerModelCard 
-            model={v1Model} 
-            lang={lang} 
-            linkUrl={modelUrl}
-          />
-        );
-      })}
-    </div>
-
-    {brandFaqs.length > 0 && (
-      <section class="mt-16 bg-slate-50 dark:bg-slate-800/30 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-700/50 relative overflow-hidden">
-        <h2 class="tool-subtitle mb-6 border-b border-slate-200 dark:border-slate-700 pb-4">FAQ {brandName}</h2>
-        <div class="space-y-4 relative z-10">
-          {brandFaqs.map((faq) => (
-            <details class="group tool-faq-item [&_summary::-webkit-details-marker]:hidden bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 rounded-xl p-4 sm:p-5 shadow-sm">
-              <summary class="flex justify-between items-center font-bold cursor-pointer list-none text-slate-800 dark:text-slate-100 pr-4">
-                {faq.question}
-                <span class="transition group-open:rotate-180">
-                  <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
-                </span>
-              </summary>
-              <p class="tool-text mt-4 text-base border-t border-slate-200 dark:border-slate-800 pt-4">{faq.answer}</p>
-            </details>
-          ))}
-        </div>
-      </section>
-    )}
-
-    <AmazonAffiliate lang={lang} product="top3" brand={brandName} />
-    <RelatedTools lang={lang} current="codici" />
-  </section>
-
-  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
-  {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
-</MainLayout>
+{toolId === 'riscaldare'
+  ? <ReheatFoodPage lang={actualLang} foodId={foodId} />
+  : <BrandIndexPage actualLang={actualLang} brand={brand} models={models} />}

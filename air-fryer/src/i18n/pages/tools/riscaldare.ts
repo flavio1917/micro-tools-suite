@@ -1,20 +1,20 @@
 export const riscaldareSeoData = {
   it: {
-    title: "Riscaldare Pizza, Pane e Avanzi in Friggitrice ad Aria",
-    description: "Tempi e temperature per riscaldare pizza (3-4 min a 170°C), pane, patatine, pollo e lasagne in friggitrice ad aria: croccanti come appena fatti."
+    title: "Riscaldare in Friggitrice ad Aria: Tempi e Gradi per 22 Cibi",
+    description: "Tabella con tempi e temperature per riscaldare 22 cibi in friggitrice ad aria: pollo, pasta, pizza, pane, fritti e torte salate, con gli errori da evitare."
   },
   en: {
-    title: "How to Reheat Pizza, Bread & Leftovers in an Air Fryer",
-    description: "Times and temperatures to reheat pizza (3-4 min at 340°F), bread, fries, chicken and lasagna in an air fryer, crispy like freshly made."
+    title: "How to Reheat Food in an Air Fryer: Chart for 22 Foods",
+    description: "Chart with times and temperatures to reheat 22 foods in an air fryer: chicken, pizza, pasta, fries, bread and fried snacks, plus the mistakes to avoid."
   },
   es: {
-    title: "Recalentar Pizza, Pan y Sobras en Freidora de Aire",
-    description: "Tiempos y temperaturas para recalentar pizza (3-4 min a 170°C), pan, patatas fritas, pollo y lasaña en freidora de aire, crujientes como recién hechos."
+    title: "Recalentar en Freidora de Aire: Tiempos para 22 Alimentos",
+    description: "Tabla con tiempos y temperaturas para recalentar 22 alimentos en freidora de aire: pollo, pizza, pasta, patatas, pan y fritos, con los errores a evitar."
   },
   fr: {
-    title: "Réchauffer Pizza, Pain et Restes au Air Fryer",
-    description: "Temps et températures pour réchauffer pizza (3-4 min à 170°C), pain, frites, poulet et lasagnes au air fryer, croustillants comme à peine cuisinés."
-  }
+    title: "Réchauffer au Air Fryer : Temps et Degrés pour 22 Aliments",
+    description: "Tableau des temps et températures pour réchauffer 22 aliments au air fryer : poulet, pizza, pâtes, frites, pain et quiche, avec les erreurs à éviter."
+  },
 } as const;
 
 export const riscaldareContent = {
