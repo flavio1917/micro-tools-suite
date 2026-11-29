@@ -4,8 +4,8 @@
   "subject": "Buttermilk fried chicken made in an air fryer with exactly 4 bone-in, skin-on chicken pieces: 2 drumsticks and 2 thighs. The drumsticks are anatomically realistic chicken drumsticks: a meaty rounded end that tapers to a thin bone with a knobby joint at the tip; never cylindrical or tube-shaped. The thighs are wide, irregular, rounded pieces covered in skin. The coating is dry seasoned wheat flour: matte, powdery and sandy, with a lumpy craggy texture; never smooth, creamy, glossy or liquid-looking.",
   "steps": [
     {
-      "scene": "A clear glass bowl on the table with exactly 4 raw bone-in skin-on chicken pieces submerged in thick white buttermilk: 2 drumsticks whose knobby bone ends stick out above the buttermilk, and 2 wide rounded thighs. No hands, no spoon, no people. Nothing else on the table apart from the two small bowls at the far edge.",
-      "model": "4b", "cover": false, "seed": 4217
+      "scene": "A clear glass bowl on the table with exactly 4 raw bone-in skin-on chicken pieces marinating in thick white buttermilk: 2 drumsticks whose knobby bone ends stick out above the buttermilk, and 2 wide rounded thighs. The chicken is completely raw: pale pink wet glossy skin dripping with buttermilk, with NO flour, NO breading, NO coating and NO spices on it. No hands, no spoon, no people. Nothing else on the table apart from the two small bowls at the far edge; no flour spilled on the table.",
+      "model": "4b", "cover": false, "seed": 4321
     },
     {
       "scene": "A wide white ceramic bowl full of dry, matte, powdery white wheat flour on the table. One natural hand mixes small spoonfuls of red-orange sweet paprika, garlic powder, onion powder, salt and cracked black pepper into the dry flour with a fork, leaving orange streaks in the powder; a little flour dust in the air. The flour is clearly a dry powder, not a cream or batter. Four tiny bowls with the spices next to it. No chicken in this image.",
