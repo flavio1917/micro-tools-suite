@@ -19,6 +19,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import sharp from 'sharp';
+import { generateImage } from './cf.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const args = process.argv.slice(2);
@@ -37,14 +38,18 @@ if (shots.steps.length !== recipe.instructions.length) {
   throw new Error(`Le scene (${shots.steps.length}) devono essere una per istruzione (${recipe.instructions.length})`);
 }
 
-const MODEL = '@cf/black-forest-labs/flux-2-klein-4b';
 const W = 1024, H = 848; // 6:5 come le immagini esistenti; x2 = 2048x1696
 const work = path.join(ROOT, '.recipe-images', slug);
 const outDir = path.join(ROOT, 'public/images/recipes', slug);
 fs.mkdirSync(work, { recursive: true });
 fs.mkdirSync(outDir, { recursive: true });
 
-const ref512 = async (file) => sharp(file).resize(512, 512, { fit: 'inside' }).png().toBuffer();
+// Asset fissi approvati (cestello, spruzzino...): scripts/recipe-images/assets/<nome>.png
+const assetFile = (name) => {
+  const f = path.join(ROOT, 'scripts/recipe-images/assets', `${name}.png`);
+  if (!fs.existsSync(f)) throw new Error(`Asset mancante: ${f}`);
+  return f;
+};
 const hero = path.join(ROOT, 'public/images/recipes', `${recipe.image || slug}.webp`);
 
 // Una scena può essere una stringa oppure { "scene": "...", "refs": [4, 5] }:
@@ -55,15 +60,22 @@ const hero = path.join(ROOT, 'public/images/recipes', `${recipe.image || slug}.w
 const stepOf = (i) => (typeof shots.steps[i] === 'string' ? { scene: shots.steps[i], refs: [] } : { refs: [], ...shots.steps[i] });
 
 const buildPrompt = (i) => {
-  const { scene, refs } = stepOf(i);
-  return [
+  const { scene, refs, cover } = stepOf(i);
+  const lines = [
     shots.style,
     `Recipe context: ${shots.subject}`,
     `Scene for step ${i + 1} of ${shots.steps.length}: ${scene}`,
     'Compose a new photograph of this scene. The reference images are only for consistency, do not copy their composition.',
-    'Reference image 1 (cover): use it only for light, colour palette and the wooden table.',
-    ...refs.map((n, k) => `Reference image ${k + 2} (step ${n}): keep the same food pieces (same number, cut and type) and the same air fryer basket as in it.`),
-  ].join('\n');
+  ];
+  let k = 1;
+  if (cover !== false && fs.existsSync(hero)) lines.push(`Reference image ${k++} (cover): use it only for light, colour palette and the wooden table.`);
+  for (const r of refs) {
+    if (typeof r === 'string' && r.startsWith('asset:')) {
+      const name = r.slice(6);
+      lines.push(`Reference image ${k++} (${name}): this is exactly the ${name === 'basket' ? 'air fryer basket' : name === 'sprayer' ? 'oil sprayer' : name} to show; keep its exact shape, material and colour.`);
+    } else lines.push(`Reference image ${k++} (step ${r}): keep the same food pieces (same number, cut and type) as in it.`);
+  }
+  return lines.join('\n');
 };
 
 async function finalize(i, raw) {
@@ -77,57 +89,37 @@ async function finalize(i, raw) {
 }
 
 async function generate(i) {
+  const step = stepOf(i);
   const prompt = buildPrompt(i);
-  if (dryRun) { console.log(`\n--- step ${i + 1} ---\n${prompt}`); return; }
+  if (dryRun) { console.log(`\n--- step ${i + 1} (${step.model || '4b'}) ---\n${prompt}`); return; }
+  const raw = path.join(work, draft ? `draft_${i + 1}_${seedArg ?? 'base'}.png` : `step_${i + 1}.png`);
   if (useDraft) {
     const d = path.join(work, `draft_${i + 1}_${seedArg}.png`);
     if (!fs.existsSync(d)) throw new Error(`Bozza non trovata: ${d}`);
-    const raw = path.join(work, `step_${i + 1}.png`);
     fs.copyFileSync(d, raw);
     return finalize(i, raw);
   }
-  const form = new FormData();
-  form.append('prompt', prompt);
-  form.append('width', String(W));
-  form.append('height', String(H));
-  form.append('seed', String(seedArg ?? stepOf(i).seed ?? (shots.seed ?? 1234) + i));
-  form.append('input_image_0', new Blob([await ref512(hero)], { type: 'image/png' }), 'cover.png');
-  const refs = stepOf(i).refs.slice(0, 3);
-  for (const [k, n] of refs.entries()) {
-    const ref = path.join(work, `step_${n}.png`);
-    if (!fs.existsSync(ref)) throw new Error(`Il passaggio ${i + 1} usa come riferimento il passaggio ${n}, che non è ancora stato generato`);
-    form.append(`input_image_${k + 1}`, new Blob([await ref512(ref)], { type: 'image/png' }), `step_${n}.png`);
+  // "use_asset": il passaggio è direttamente l'immagine di un asset approvato (nessuna chiamata).
+  if (step.use_asset) {
+    await sharp(assetFile(step.use_asset)).resize(W, H, { fit: 'cover' }).png().toFile(raw);
+    if (draft) { console.log(`bozza step ${i + 1}: ${raw} (asset ${step.use_asset})`); return; }
+    return finalize(i, raw);
   }
-
-  // Fino a 4 tentativi sugli errori temporanei (5xx); la quota gratuita
-  // esaurita (429 o errore di quota) si ferma subito: riprende dopo le 00:00 UTC.
-  let res;
-  for (let attempt = 1; ; attempt++) {
-    res = await fetch(`https://api.cloudflare.com/client/v4/accounts/${process.env.CF_ACCOUNT_ID}/ai/run/${MODEL}`, {
-      method: 'POST',
-      headers: { Authorization: `Bearer ${process.env.CF_API_TOKEN || 'proxy-injected'}` },
-      body: form,
-    });
-    if (res.ok) break;
-    const text = (await res.text()).slice(0, 400);
-    if (res.status === 429 || /quota|neurons|limit/i.test(text)) throw new Error(`Quota Cloudflare esaurita per oggi (riprende alle 00:00 UTC): ${text}`);
-    if (res.status < 500 || attempt === 4) throw new Error(`Cloudflare ${res.status}: ${text}`);
-    console.log(`step ${i + 1}: errore ${res.status}, nuovo tentativo ${attempt + 1}/4`);
-    await new Promise((r) => setTimeout(r, 4000 * attempt));
+  // Riferimenti: copertina (se esiste e non disattivata), passaggi precedenti, asset fissi.
+  const refs = [];
+  if (step.cover !== false && fs.existsSync(hero)) refs.push(hero);
+  for (const r of step.refs) {
+    if (typeof r === 'string' && r.startsWith('asset:')) { refs.push(assetFile(r.slice(6))); continue; }
+    const f = path.join(work, `step_${r}.png`);
+    if (!fs.existsSync(f)) throw new Error(`Il passaggio ${i + 1} usa come riferimento il passaggio ${r}, che non è ancora stato generato`);
+    refs.push(f);
   }
-  const type = res.headers.get('content-type') || '';
-  let png;
-  if (type.startsWith('image/')) png = Buffer.from(await res.arrayBuffer());
-  else {
-    const body = await res.json();
-    const b64 = body?.result?.image;
-    if (!b64) throw new Error(`Risposta senza immagine: ${JSON.stringify(body).slice(0, 400)}`);
-    png = Buffer.from(b64, 'base64');
-  }
-  const raw = path.join(work, draft ? `draft_${i + 1}_${seedArg ?? 'base'}.png` : `step_${i + 1}.png`);
+  const png = await generateImage({
+    prompt, refs: refs.slice(0, 4), model: step.model || '4b',
+    seed: seedArg ?? step.seed ?? (shots.seed ?? 1234) + i, width: W, height: H,
+  });
   await sharp(png).png().toFile(raw);
   if (draft) { console.log(`bozza step ${i + 1}: ${raw}`); return; }
-
   return finalize(i, raw);
 }
 

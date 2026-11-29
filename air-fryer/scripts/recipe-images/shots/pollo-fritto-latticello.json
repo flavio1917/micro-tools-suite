@@ -1,29 +1,35 @@
 {
   "seed": 4217,
-  "style": "Photorealistic home-cooking food photograph, single image (not a grid or collage), 3/4 view from about 45 degrees, warm natural window light from the left, dark rustic weathered wooden table with a small burlap cloth, shallow depth of field. Hands of the same cook, no rings or nail polish. The only air fryer basket ever shown is the same one: a deep black XXL air fryer basket with a perforated metal grid bottom. No text, no numbers, no display or control panel, no logos, no watermark. No frying pans, no stovetop, no gas burners, no oven. No wine glasses and no bottles of alcohol. Only the ingredients listed for this recipe. Whenever the basket is in the frame the table around it is clean and empty: no raw ingredients, flour or mess from earlier steps.",
-  "subject": "Buttermilk fried chicken made in an air fryer with exactly 4 pieces of bone-in, skin-on chicken: 2 drumsticks (each with a clearly visible knobby bone end sticking out) and 2 thighs (wider, rounded, skin-covered pieces). Coating: wheat flour seasoned with garlic powder, onion powder, sweet paprika, salt and black pepper.",
+  "style": "Photorealistic home-cooking food photograph, single image (not a grid or collage), 3/4 view from about 45 degrees, warm soft light coming from the left. A dark rustic weathered wooden worktable standing in the middle of a softly blurred rustic kitchen with wooden cabinets, shelves and terracotta jars in the background. There is NO window anywhere in the image. In every scene two small ceramic bowls, one with dry white flour and one with red paprika, sit softly out of focus at the far edge of the table; the table is tidy, with no spills, crumbs or mess. No cling film, no plastic bags, no packaging. No text, no numbers, no logos, no display or control panel, no watermark. No frying pans, no stovetop, no hob, no oven. No wine glasses and no bottles of alcohol. Hands appear only when the scene describes them: natural hands with exactly five fingers each, no rings, no nail polish.",
+  "subject": "Buttermilk fried chicken made in an air fryer with exactly 4 bone-in, skin-on chicken pieces: 2 drumsticks and 2 thighs. The drumsticks are anatomically realistic chicken drumsticks: a meaty rounded end that tapers to a thin bone with a knobby joint at the tip; never cylindrical or tube-shaped. The thighs are wide, irregular, rounded pieces covered in skin. The coating is dry seasoned wheat flour: matte, powdery and sandy, with a lumpy craggy texture; never smooth, creamy, glossy or liquid-looking.",
   "steps": [
-    "A clear glass bowl on the table with exactly 4 raw bone-in skin-on chicken pieces submerged in thick white buttermilk: 2 drumsticks whose knobby bone ends stick out above the buttermilk, and 2 wider rounded thighs. One hand presses a thigh under the buttermilk with a spoon. Nothing else on the table except one small roll of cling film.",
-    "A wide white ceramic bowl of plain white flour on the table; one hand is mixing in small spoonfuls of red-orange sweet paprika, garlic powder, onion powder, salt and cracked black pepper with a fork, leaving orange streaks in the flour. Four tiny bowls with the spices next to it. No chicken in this image.",
-    "Close-up of two hands pressing one raw, pale pink, buttermilk-wet drumstick into a white ceramic bowl of dry white flour speckled with orange paprika, so the white flour sticks in thick shaggy flakes. Next to it a glass bowl of white buttermilk with the other raw pale pieces inside. Everything is raw: no cooked or golden chicken anywhere in the image.",
     {
-      "scene": "A metal wire cooling rack on the table holding exactly four raw coated chicken pieces arranged in a 2 by 2 grid with space between them: front row two drumsticks with the bone end visible, back row two wider rounded thighs. All covered in a thick pale white shaggy flour coating with orange paprika specks, uncooked and matte. Nothing else on the table.",
-      "seed": 22
-    },
-    "The empty deep black XXL air fryer basket with its perforated metal grid bottom, shown from above at an angle, standing on the clean wooden table next to the closed body of a black air fryer seen from the side so no control panel is visible; a light shimmer of warm air above the basket. Nothing else on the table.",
-    {
-      "scene": "The same 4 raw coated chicken pieces (2 drumsticks with visible bone ends and 2 wider rounded thighs) lying directly on the perforated bottom of the deep black XXL air fryer basket, single layer, with space between them, no wire rack inside the basket. One hand holds a small oil spray bottle and mists a fine spray of oil over the pale floured coating, leaving glossy wet patches. Clean empty table around the basket.",
-      "refs": [
-        5
-      ],
-      "seed": 153
+      "scene": "A clear glass bowl on the table with exactly 4 raw bone-in skin-on chicken pieces submerged in thick white buttermilk: 2 drumsticks whose knobby bone ends stick out above the buttermilk, and 2 wide rounded thighs. No hands, no spoon, no people. Nothing else on the table apart from the two small bowls at the far edge.",
+      "model": "4b", "cover": false, "seed": 4217
     },
     {
-      "scene": "Exactly four fully cooked chicken pieces (2 drumsticks and 2 wider rounded thighs) lying directly on the black perforated bottom of the deep black XXL air fryer basket. The basket has no inner wire rack. Deep golden brown, very crunchy craggy crust with paprika color, light steam rising. One hand uses kitchen tongs to turn one drumstick. Clean empty wooden table around the basket, no bottles.",
-      "refs": [
-        6
-      ],
-      "seed": 114
+      "scene": "A wide white ceramic bowl full of dry, matte, powdery white wheat flour on the table. One natural hand mixes small spoonfuls of red-orange sweet paprika, garlic powder, onion powder, salt and cracked black pepper into the dry flour with a fork, leaving orange streaks in the powder; a little flour dust in the air. The flour is clearly a dry powder, not a cream or batter. Four tiny bowls with the spices next to it. No chicken in this image.",
+      "model": "9b", "cover": false, "seed": 5218
+    },
+    {
+      "scene": "Close-up of two natural hands (five fingers each) pressing one raw, pale pink, buttermilk-wet chicken drumstick, anatomically realistic with its meaty end and thin knobby bone, into a white ceramic bowl of dry seasoned flour speckled with orange paprika. The dry flour sticks to the chicken in sandy, lumpy, craggy clumps; the flour in the bowl is a dry powder. Next to it, a glass bowl of white buttermilk with the other raw pale pieces inside. Everything is raw: no cooked or golden chicken anywhere in the image.",
+      "model": "9b", "cover": false, "seed": 5219
+    },
+    {
+      "scene": "A metal wire cooling rack on the table holding exactly four raw coated chicken pieces arranged in a 2 by 2 grid with space between them: front row two anatomically realistic drumsticks with the thin bone end visible, back row two wide rounded thighs. All pieces are covered in a thick, pale, matte, sandy and lumpy dry flour coating with orange paprika specks, uncooked. No hands.",
+      "model": "9b", "cover": false, "seed": 22
+    },
+    {
+      "scene": "The empty air fryer basket, preheating.",
+      "use_asset": "basket"
+    },
+    {
+      "scene": "The same 4 raw coated chicken pieces (2 anatomically realistic drumsticks and 2 wide rounded thighs, matte sandy flour coating) lying in a single layer, with space between them, on the perforated crisper plate inside the deep black air fryer basket from the reference image. One natural hand holds the stainless steel and glass oil sprayer from the reference image, filled with golden olive oil, and mists a fine golden spray over the pale floured coating, leaving a few glossy patches. The basket stands on the wooden table.",
+      "model": "9b", "cover": false, "refs": [4, "asset:basket", "asset:sprayer"], "seed": 153
+    },
+    {
+      "scene": "Exactly four fully cooked chicken pieces (2 anatomically realistic drumsticks and 2 wide rounded thighs) on the perforated crisper plate inside the same deep black air fryer basket from the reference image. Deep golden brown, very crunchy, craggy crust with paprika colour, light steam rising. One natural hand uses kitchen tongs to turn one drumstick. The basket stands on the wooden table.",
+      "model": "9b", "cover": false, "refs": [6, "asset:basket"], "seed": 114
     }
   ]
 }
