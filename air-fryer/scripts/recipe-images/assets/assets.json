@@ -1,0 +1,13 @@
+{
+  "style": "Photorealistic product-style kitchen photograph, single image, 3/4 view from about 45 degrees, soft warm light from the left, dark rustic weathered wooden worktable. Background: softly blurred warm rustic kitchen with wooden cabinets, shelves and terracotta jars; no window, no stove, no hob, no gas burners, no oven anywhere in the image. No text, no numbers, no logos, no labels, no watermark.",
+  "items": {
+    "basket": {
+      "seed": 511,
+      "prompt": "The empty deep drawer basket of a premium modern air fryer standing alone on the wooden worktable, seen from above at a steep 60 degree angle so the deep interior is clearly visible: a large matte black rounded-rectangle basket with tall straight walls about 12 centimetres high, a long ergonomic black handle on the front, and a removable black non-stick crisper plate with a regular grid of small round holes lying flat at the very bottom of the deep interior, far below the rim. Lots of empty space inside. High-end appliance design. Nothing else on the table."
+    },
+    "sprayer": {
+      "seed": 512,
+      "prompt": "A refillable kitchen oil sprayer standing on the wooden worktable: tall cylindrical clear glass bottle filled two thirds with golden yellow extra virgin olive oil, with a thin clear dip tube inside; on top a tall cylindrical brushed stainless steel cap of the same diameter as the bottle, with a small black square window on its side holding a tiny round spray nozzle, pressed from the top. A fine golden mist of oil drifting sideways from the nozzle. No markings on the glass. Nothing else on the table."
+    }
+  }
+}

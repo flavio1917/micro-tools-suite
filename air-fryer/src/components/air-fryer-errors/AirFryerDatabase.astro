@@ -1,0 +1,477 @@
+---
+import type { AirFryerModel } from '../../types/air-fryer';
+import { getBrands } from '../../lib/air-fryer-db';
+import DiagnosticDisclaimer from './DiagnosticDisclaimer.astro';
+import AirFryerModelCard from './AirFryerModelCard.astro';
+import BrandErrorOverview from './BrandErrorOverview.astro';
+import GenericAirFryerGuidance from './GenericAirFryerGuidance.astro';
+
+import { errorsUiTranslations } from '../../data/i18n/errors-ui';
+import { getSearchIndex } from '../../lib/air-fryer-search-index';
+
+export interface Props {
+  models: AirFryerModel[];
+  lang: 'it' | 'en' | 'es' | 'fr';
+}
+
+const { models, lang } = Astro.props;
+const brands = getBrands();
+const t = errorsUiTranslations[lang] || errorsUiTranslations.it;
+const searchIndex = getSearchIndex(lang);
+
+---
+<div id="af-database-root" class="af-database-container" aria-live="polite" 
+  data-search-index={JSON.stringify(searchIndex)}
+  data-msg-ambiguous={t.statusMessages?.ambiguous}
+  data-msg-model-not-found={t.statusMessages?.modelNotFound}
+  data-msg-brand-selected={t.statusMessages?.brandSelected}
+  data-msg-brand-not-found={t.statusMessages?.brandNotFound}
+  data-msg-generic-guidance={t.statusMessages?.genericGuidance}
+  data-msg-empty-search={t.statusMessages?.emptySearch}
+>
+
+  {/* ── BRAND SELECTOR (visible by default, hidden when URL params are active) ── */}
+  <div id="af-brand-selector" class="mb-8">
+    <p class="text-sm font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-4">
+      {(t as any).brandSelector?.heading}
+    </p>
+    <div class="flex flex-wrap gap-3" role="group" aria-label={(t as any).brandSelector?.heading}>
+      {brands.map(brand => (
+        <button
+          type="button"
+          class="af-brand-chip inline-flex items-center gap-2 px-5 py-2.5 rounded-full border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-semibold text-sm hover:border-orange-400 hover:text-orange-600 dark:hover:border-orange-400 dark:hover:text-orange-400 focus:outline-none focus:ring-4 focus:ring-orange-400/30 transition-all"
+          data-brand={brand}
+          aria-pressed="false"
+        >
+          {brand.charAt(0).toUpperCase() + brand.slice(1)}
+        </button>
+      ))}
+      <button
+        type="button"
+        id="af-chip-other"
+        class="af-brand-chip inline-flex items-center gap-2 px-5 py-2.5 rounded-full border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 font-semibold text-sm hover:border-slate-400 hover:text-slate-700 dark:hover:border-slate-400 dark:hover:text-slate-200 focus:outline-none focus:ring-4 focus:ring-slate-400/30 transition-all"
+        data-brand="other"
+        aria-pressed="true"
+      >
+        <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" /></svg>
+        {(t as any).brandSelector?.other}
+      </button>
+    </div>
+  </div>
+
+  <DiagnosticDisclaimer lang={lang} />
+
+  {/* ── DEFAULT VIEW: Generic Guidance (visible on load) ── */}
+  <div id="af-default-generic" class="mb-6">
+    <p class="text-sm italic text-slate-500 dark:text-slate-400 mb-6 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800/40 rounded-xl px-4 py-3">
+      {(t as any).brandSelector?.genericNote}
+    </p>
+    <GenericAirFryerGuidance lang={lang} />
+  </div>
+
+  {/* Dynamic Status Message (hidden by default, shown by JS when URL params are active) */}
+  <div id="af-status-message" class="mb-8 text-center p-6 sm:p-8 bg-slate-50 dark:bg-slate-800/30 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm transition-all duration-300 hidden">
+    <p class="text-lg font-medium text-slate-700 dark:text-slate-300" id="af-status-text">
+      {t.statusMessages?.initial}
+    </p>
+  </div>
+
+  <div id="af-results-container" class="hidden space-y-6">
+    
+    {/* State A: Specific Models */}
+    <div id="state-a" class="hidden">
+      {models.map(model => (
+        <div class="af-model-view hidden" data-model-id={model.id}>
+          <AirFryerModelCard model={model} lang={lang} />
+        </div>
+      ))}
+    </div>
+
+    {/* State B: Brand Overview (Marca selected, No model) */}
+    <div id="state-b" class="hidden">
+      {brands.map(brand => {
+        const brandModels = models.filter(m => m.brand === brand);
+        return (
+          <div class="af-brand-view hidden" data-brand={brand}>
+            <BrandErrorOverview brand={brand} brandModels={brandModels} isUnlisted={false} lang={lang} />
+          </div>
+        );
+      })}
+    </div>
+
+    {/* State C: Brand Overview Unlisted (Marca selected, Model unlisted) */}
+    <div id="state-c" class="hidden">
+      {brands.map(brand => {
+        const brandModels = models.filter(m => m.brand === brand);
+        return (
+          <div class="af-brand-unlisted-view hidden" data-brand={brand}>
+            <BrandErrorOverview brand={brand} brandModels={brandModels} isUnlisted={true} lang={lang} />
+          </div>
+        );
+      })}
+    </div>
+
+    {/* State D: Generic Guidance — content is in af-default-generic (single DOM instance) */}
+    <div id="state-d" class="hidden"></div>
+
+    {/* State E: Ambiguous Variant View */}
+    <div id="state-e" class="hidden">
+      <div id="af-ambiguous-variant-view" class="bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-800 p-6 sm:p-8 mb-6">
+        <div class="flex flex-col sm:flex-row gap-6 items-start">
+           <div id="af-ambiguous-img-container" class="w-24 h-24 sm:w-32 sm:h-32 shrink-0 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 flex items-center justify-center p-4">
+              <!-- img -->
+           </div>
+           <div class="flex-1 space-y-4">
+              <div class="text-sm font-bold text-blue-600 dark:text-blue-400 tracking-wider uppercase" id="af-ambiguous-brand"></div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white" id="af-ambiguous-title"></h2>
+              <p class="text-slate-500 dark:text-slate-400 font-medium font-mono text-sm" id="af-ambiguous-spec"></p>
+              
+              <div class="bg-orange-50 dark:bg-orange-900/20 text-orange-800 dark:text-orange-200 p-4 rounded-xl text-sm leading-relaxed border border-orange-200 dark:border-orange-800/50 mt-4">
+                 Informazioni disponibili per una o più varianti di questo modello. Verifica il codice completo sull'etichetta del prodotto o nel manuale prima di seguire le istruzioni.
+              </div>
+           </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+  function initAirFryerDatabase() {
+    const container = document.getElementById('af-database-root');
+    if (!container || container.dataset.initialized) return;
+    container.dataset.initialized = 'true';
+
+    const statusMessageContainer = document.getElementById('af-status-message');
+    const statusText = document.getElementById('af-status-text');
+    const resultsContainer = document.getElementById('af-results-container');
+    
+    const stateA = document.getElementById('state-a');
+    const stateB = document.getElementById('state-b');
+    const stateC = document.getElementById('state-c');
+    // stateD is intentionally empty: generic guidance lives in af-default-generic (single DOM instance)
+
+    // Helper: Hide all views
+    function hideAllViews() {
+      const allViews = document.querySelectorAll('.af-model-view, .af-brand-view, .af-brand-unlisted-view');
+      allViews.forEach(v => v.classList.add('hidden'));
+      [stateA, stateB, stateC].forEach(s => s?.classList.add('hidden'));
+    }
+
+    // Apply the active state based on URL
+    async function applyState() {
+      const params = new URLSearchParams(window.location.search);
+      const dataEl = document.querySelector('.af-database-container');
+      const searchIndex = dataEl?.getAttribute('data-search-index') ? JSON.parse(dataEl.getAttribute('data-search-index')!) : [];
+      
+      const { validateDiagnosticParams } = await import('../../lib/air-fryer-query-validation');
+      const { toSafeAnchorId } = await import('../../lib/air-fryer-anchor');
+      const { serializeMissingModelContext, parseMissingModelContext } = await import('../../lib/missing-model-context');
+      const { trackEvent } = await import('../../lib/analytics');
+      
+      const state = validateDiagnosticParams(params, searchIndex);
+      const { brand, model, code, symptom, reviewModel } = state;
+        
+      hideAllViews();
+      resultsContainer?.classList.remove('hidden');
+
+      const msgAmbiguous = dataEl?.getAttribute('data-msg-ambiguous') || '';
+      const msgModelNotFound = dataEl?.getAttribute('data-msg-model-not-found') || '';
+      const msgBrandSelected = dataEl?.getAttribute('data-msg-brand-selected') || '';
+      const msgBrandNotFound = dataEl?.getAttribute('data-msg-brand-not-found') || '';
+      const msgGenericGuidance = dataEl?.getAttribute('data-msg-generic-guidance') || '';
+      const msgEmptySearch = dataEl?.getAttribute('data-msg-empty-search') || '';
+
+        if (reviewModel) {
+          // STATE Ambiguous
+          statusMessageContainer?.classList.remove('hidden');
+          if (statusText) statusText.textContent = msgAmbiguous;
+          if (statusText) statusText.classList.add('text-orange-600', 'dark:text-orange-400');
+          else if (statusText) statusText.classList.remove('text-orange-600', 'dark:text-orange-400');
+
+          const variantSlug = params.get('variant');
+          const stateE = document.getElementById('state-e');
+          if (stateE && searchIndex.length > 0) {
+            const item = searchIndex.find((i: any) => i.canonical_slug === reviewModel && (!variantSlug || i.variant_slug === variantSlug));
+            if (item) {
+              stateE.classList.remove('hidden');
+              const title = stateE.querySelector('#af-ambiguous-title');
+              const spec = stateE.querySelector('#af-ambiguous-spec');
+              const brandEl = stateE.querySelector('#af-ambiguous-brand');
+              const imgContainer = stateE.querySelector('#af-ambiguous-img-container');
+              
+              if (title) title.textContent = item.primary_display_name;
+              if (spec) spec.textContent = `Codice Tecnico: ${item.model_spec}`;
+              if (brandEl) brandEl.textContent = item.brand_display_name;
+              
+              if (imgContainer) {
+                imgContainer.innerHTML = '';
+                if (item.image_path) {
+                  const img = document.createElement('img');
+                  img.src = item.image_path;
+                  img.className = "w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal";
+                  imgContainer.appendChild(img);
+                } else {
+                  imgContainer.innerHTML = `<svg class="w-12 h-12 text-slate-300 dark:text-slate-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>`;
+                }
+              }
+            }
+          }
+
+          if (code || symptom) {
+            defaultGenericEl?.classList.remove('hidden');
+          } else if (brand) {
+            stateB?.classList.remove('hidden');
+            const view = document.querySelector(`.af-brand-view[data-brand="${brand}"]`);
+            if (view) view.classList.remove('hidden');
+          }
+        } else if (model) {
+          if (statusText) statusText.classList.remove('text-orange-600', 'dark:text-orange-400');
+          // STATE A: Specific Model
+          statusMessageContainer?.classList.add('hidden');
+          stateA?.classList.remove('hidden');
+          const view = document.querySelector(`.af-model-view[data-model-id="${model}"]`);
+          if (view) {
+             view.classList.remove('hidden');
+             
+             // Open details and Scroll to fragment
+             const details = view.querySelector('details');
+             if (details) details.open = true;
+             
+             // Fire analytics for visible cards (with dedup guard in listener)
+             setTimeout(() => {
+               window.dispatchEvent(new CustomEvent('diagnostic-analytics-update', { detail: { container: view } }));
+             }, 150);
+             
+             if (code || symptom) {
+               setTimeout(() => {
+                 const targetId = code ? toSafeAnchorId('error', code) : (symptom ? toSafeAnchorId('symptom', symptom) : null);
+                 if (targetId) {
+                   const targetEl = document.getElementById(targetId);
+                   if (targetEl) {
+                     targetEl.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+                     targetEl.classList.add('ring-4', 'ring-blue-500', 'ring-opacity-50');
+                     setTimeout(() => targetEl.classList.remove('ring-4', 'ring-blue-500', 'ring-opacity-50'), 2000);
+                   }
+                 }
+               }, 100);
+             }
+          } else {
+             statusMessageContainer?.classList.remove('hidden');
+             if (statusText) statusText.textContent = msgModelNotFound;
+             stateD?.classList.remove('hidden');
+          }
+
+          
+        } else if (brand) {
+          if (statusText) statusText.classList.remove('text-orange-600', 'dark:text-orange-400');
+          
+          if (brand === 'other') {
+            // Reuse the single af-default-generic instance already in DOM
+            statusMessageContainer?.classList.add('hidden');
+            defaultGenericEl?.classList.remove('hidden');
+          } else {
+            // STATE B: Brand Overview
+            if (statusText) statusText.textContent = msgBrandSelected.replace('{brand}', brand.toUpperCase());
+            statusMessageContainer?.classList.remove('hidden');
+            stateB?.classList.remove('hidden');
+            const view = document.querySelector(`.af-brand-view[data-brand="${brand}"]`);
+            if (view) {
+               view.classList.remove('hidden');
+            } else {
+               if (statusText) statusText.textContent = msgBrandNotFound;
+               defaultGenericEl?.classList.remove('hidden');
+            }
+          }
+          
+        } else if (code || symptom) {
+          if (statusText) statusText.classList.remove('text-orange-600', 'dark:text-orange-400');
+          // Generic Guidance for code/symptom without model — reuse single DOM instance
+          if (statusText) statusText.textContent = msgGenericGuidance;
+          statusMessageContainer?.classList.remove('hidden');
+          defaultGenericEl?.classList.remove('hidden');
+          
+        } else {
+          if (statusText) statusText.classList.remove('text-orange-600', 'dark:text-orange-400');
+          // Default / Empty State
+          if (statusText) statusText.textContent = msgEmptySearch;
+          statusMessageContainer?.classList.remove('hidden');
+          resultsContainer?.classList.add('hidden');
+        }
+    }
+    // ── Brand Chip logic ──────────────────────────────────────────────────────
+    const brandSelectorEl = document.getElementById('af-brand-selector');
+    const defaultGenericEl = document.getElementById('af-default-generic');
+    const chips = document.querySelectorAll<HTMLButtonElement>('.af-brand-chip');
+
+    function syncChipState() {
+      const params = new URLSearchParams(window.location.search);
+      const activeBrand = params.get('brand');
+      chips.forEach(chip => {
+        const isActive = chip.dataset.brand === activeBrand;
+        chip.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        if (isActive) {
+          chip.classList.add('border-orange-400', 'text-orange-600', 'dark:border-orange-400', 'dark:text-orange-400', 'bg-orange-50', 'dark:bg-orange-900/20');
+        } else {
+          chip.classList.remove('border-orange-400', 'text-orange-600', 'dark:border-orange-400', 'dark:text-orange-400', 'bg-orange-50', 'dark:bg-orange-900/20');
+        }
+      });
+    }
+
+    function showDefaultGeneric() {
+      brandSelectorEl?.classList.remove('hidden');
+      defaultGenericEl?.classList.remove('hidden');
+      resultsContainer?.classList.add('hidden');
+      statusMessageContainer?.classList.add('hidden');
+    }
+
+    function hideDefaultGeneric() {
+      defaultGenericEl?.classList.add('hidden');
+    }
+
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        const brand = chip.dataset.brand;
+        const url = new URL(window.location.href);
+        url.search = brand ? `?brand=${brand}` : '';
+        window.history.pushState({}, '', url.toString());
+        window.dispatchEvent(new Event('diagnostic-search-update'));
+      });
+    });
+
+    // ── Wrap applyState to also manage selector/generic visibility ────────────
+    const _originalApplyState = applyState;
+    async function applyStateWithUI() {
+      const params = new URLSearchParams(window.location.search);
+      let hasParams = params.toString().length > 0;
+      
+      if (!hasParams) {
+         const url = new URL(window.location.href);
+         url.search = '?brand=other';
+         window.history.replaceState({}, '', url.toString());
+         hasParams = true;
+      }
+      
+      syncChipState();
+      
+      const currentBrand = new URLSearchParams(window.location.search).get('brand');
+      if (currentBrand === 'other') {
+        showDefaultGeneric();
+      } else {
+        hideDefaultGeneric();
+      }
+      
+      brandSelectorEl?.classList.remove('hidden');
+      
+      await _originalApplyState();
+    }
+
+    // Event Listeners for state changes
+    window.addEventListener('popstate', () => {
+      applyStateWithUI();
+    });
+
+    window.addEventListener('diagnostic-search-update', () => {
+      applyStateWithUI();
+    });
+
+    // Initial load
+    applyStateWithUI();
+    
+    // Checklist Logic
+    import('../../lib/air-fryer-local-storage').then(({ getChecklistKey, saveChecklistState, loadChecklistState }) => {
+      const checklists = document.querySelectorAll('.af-checklist');
+      checklists.forEach(list => {
+        const lang = list.getAttribute('data-lang') || 'it';
+        const scope = list.getAttribute('data-scope') || 'univ';
+        const record = list.getAttribute('data-record') || 'unknown';
+        const key = getChecklistKey(lang, scope, record);
+        
+        const checkboxes = list.querySelectorAll<HTMLInputElement>('input[type="checkbox"]');
+        if (checkboxes.length === 0) return;
+        
+        // Load state
+        const saved = loadChecklistState(key);
+        if (saved && saved.length === checkboxes.length) {
+          checkboxes.forEach((cb, i) => {
+            cb.checked = saved[i];
+          });
+        }
+        
+        // Save state on change
+        list.addEventListener('change', () => {
+          const states = Array.from(checkboxes).map(cb => cb.checked);
+          saveChecklistState(key, states);
+        });
+      });
+    });
+    
+
+
+    // M-1 Analytics: error_code_opened, symptom_opened, manual_opened
+    // Guard: track each code/symptom only once per page session to prevent duplicates
+    import('../../lib/analytics').then(({ trackEvent }) => {
+      const firedCodes = new Set<string>();
+      const firedSymptoms = new Set<string>();
+      const pathLang = window.location.pathname.split('/')[1] || 'it';
+
+      // Called by applyState after a model view is made visible
+      function trackVisibleCards(container: Element) {
+        // Error codes
+        container.querySelectorAll<HTMLElement>('[data-analytics-code]').forEach(el => {
+          const code = el.dataset.analyticsCode;
+          if (!code || firedCodes.has(code)) return;
+          firedCodes.add(code);
+          trackEvent('air_fryer_error_code_opened', {
+            lang: pathLang,
+            error_code: code,
+            severity: (el.dataset.analyticsSeverity as any) || undefined,
+            evidence_level: (el.dataset.analyticsEvidence as any) || undefined,
+            brand: el.dataset.analyticsBrand || undefined
+          });
+        });
+
+        // Symptoms
+        container.querySelectorAll<HTMLElement>('[data-analytics-symptom]').forEach(el => {
+          const sym = el.dataset.analyticsSymptom;
+          if (!sym || firedSymptoms.has(sym)) return;
+          firedSymptoms.add(sym);
+          trackEvent('air_fryer_symptom_opened', {
+            lang: pathLang,
+            symptom_key: sym,
+            severity: (el.dataset.analyticsSeverity as any) || undefined,
+            evidence_level: (el.dataset.analyticsEvidence as any) || undefined,
+            brand: el.dataset.analyticsBrand || undefined
+          });
+        });
+      }
+
+      // Listen for state updates to track visible cards
+      window.addEventListener('diagnostic-analytics-update', (e: Event) => {
+        const container = (e as CustomEvent).detail?.container;
+        if (container) trackVisibleCards(container);
+      });
+
+      // Manual click delegation — fires only on explicit click, no URL sent
+      document.addEventListener('click', (e: MouseEvent) => {
+        const link = (e.target as Element).closest('[data-analytics-manual]') as HTMLElement | null;
+        if (!link) return;
+        trackEvent('air_fryer_manual_opened', {
+          lang: pathLang,
+          source_type: (link.dataset.analyticsSourceType as any) || 'manual'
+        });
+      });
+
+      // Expose hook for applyState to call
+      (window as any).__afTrackVisibleCards = trackVisibleCards;
+    });
+  }
+
+  document.addEventListener('astro:page-load', initAirFryerDatabase);
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initAirFryerDatabase);
+  } else {
+    initAirFryerDatabase();
+  }
+</script>

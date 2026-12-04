@@ -1,0 +1,161 @@
+---
+import { homeUrl } from '../../../lib/site-urls';
+import MainLayout from '../../../layouts/MainLayout.astro';
+import AmazonAffiliate from '../../../components/ads/AmazonAffiliate.astro';
+
+export function getStaticPaths() {
+  return [
+    // FIX 404: Passiamo undefined al parametro lang per la lingua base
+    { params: { lang: undefined, hub: 'strumenti' } },
+    { params: { lang: 'en', hub: 'tools' } },
+    { params: { lang: 'es', hub: 'herramientas' } },
+    { params: { lang: 'fr', hub: 'outils' } }
+  ];
+}
+
+// Fallback: se lang è undefined (URL root), forziamo 'it' per i dizionari interni
+const lang = Astro.params.lang || 'it';
+const hub = Astro.params.hub;
+
+import { useHubTranslations } from '../../../i18n/hub';
+
+const hubTranslations = useHubTranslations(lang);
+const currentTitle = hubTranslations.title;
+const currentDesc = hubTranslations.description;
+const t = hubTranslations.content;
+const activeData = hubTranslations.toolsData;
+
+// FIX 1: Separazione chiara tra hubPath (relativo) e URL assoluti
+const langPrefix = lang === 'it' ? '' : `/${lang}`;
+const hubPath = `${langPrefix}/${hub}`;
+const siteUrl = homeUrl(lang);
+
+const alternateUrls = {
+  it: "https://www.crispissimo.com/strumenti",
+  en: "https://www.crispissimo.com/en/tools",
+  es: "https://www.crispissimo.com/es/herramientas",
+  fr: "https://www.crispissimo.com/fr/outils"
+};
+const currentUrl = alternateUrls[lang as keyof typeof alternateUrls] || alternateUrls.it;
+
+// FIX 3: JSON-LD Arricchito con inLanguage, isPartOf e name in ItemList
+const hubFaqs: { q: string; a: string }[] = (t as any).faqs || [];
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": t.homeLabel, "item": siteUrl },
+      { "@type": "ListItem", "position": 2, "name": t.h1, "item": currentUrl }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": currentTitle,
+    "description": currentDesc,
+    "url": currentUrl,
+    "inLanguage": lang,
+    "isPartOf": {
+      "@id": siteUrl
+    },
+    "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": [...activeData.guides, ...activeData.calculators].map((item, index) => ({
+        "@type": "ListItem",
+        "position": index + 1,
+        "name": item.title,
+        "url": `${currentUrl}/${item.link}/`
+      }))
+    }
+  },
+  ...(hubFaqs.length ? [{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": hubFaqs.map((f) => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
+  }] : [])
+];
+---
+
+<MainLayout title={currentTitle} lang={lang} description={currentDesc} alternateUrls={alternateUrls}>
+  <section class="max-w-5xl mx-auto px-4 py-8 md:py-12 relative z-10">
+    
+    <nav class="flex mb-6 text-sm text-slate-500 dark:text-slate-400 font-medium" aria-label="Breadcrumb">
+      <ol class="inline-flex items-center space-x-1 md:space-x-3">
+        <li class="inline-flex items-center">
+          <a href={`${langPrefix === '' ? '/' : langPrefix + '/'}`} class="hover:text-orange-600 dark:hover:text-orange-400 transition-colors">
+            {t.homeLabel}
+          </a>
+        </li>
+        <li>
+          <div class="flex items-center">
+            <svg class="w-4 h-4 mx-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            <span class="text-slate-800 dark:text-slate-300 font-bold">{t.h1}</span>
+          </div>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="mb-14 pb-8 border-b border-slate-200 dark:border-slate-800 transition-colors">
+      <h1 class="tool-title text-4xl md:text-5xl mb-4">{t.h1}</h1>
+      <p class="tool-text text-lg max-w-3xl leading-relaxed">{t.sub}</p>
+    </div>
+
+    <div class="mb-12">
+      <h2 class="tool-subtitle mb-6 border-l-4 border-orange-500 pl-3">{t.catGuides}</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        {activeData.guides.map((card) => (
+          <a href={`${hubPath}/${card.link}/`} class="group tool-card hover:border-orange-400 dark:hover:border-orange-500/50 hover:-translate-y-1 transition-all flex flex-col items-start gap-4 overflow-hidden relative !p-5">
+            <div class="text-3xl flex-shrink-0 group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300 drop-shadow-sm">{card.emoji}</div>
+            <div class="flex-1 relative z-10 w-full mt-1">
+              <h3 class="text-slate-900 dark:text-white font-bold text-lg mb-2 group-hover:text-orange-600 dark:group-hover:text-orange-400 transition-colors">{card.title}</h3>
+              <p class="tool-text text-sm leading-relaxed">{card.desc}</p>
+            </div>
+            <span class="text-orange-600 dark:text-orange-400 text-xs font-bold uppercase tracking-wider mt-2 group-hover:translate-x-1 transition-transform">{t.readGuide}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+
+    <div>
+      <h2 class="tool-subtitle mb-6 border-l-4 border-blue-500 pl-3">{t.catCalc}</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        {activeData.calculators.map((card) => (
+          <a href={`${hubPath}/${card.link}/`} class="group tool-card hover:border-blue-400 dark:hover:border-blue-500/50 hover:-translate-y-1 transition-all flex flex-row items-center gap-5 overflow-hidden relative !p-6">
+            <div class="text-5xl flex-shrink-0 group-hover:scale-110 transition-transform duration-300 drop-shadow-sm">{card.emoji}</div>
+            <div class="flex-1 relative z-10 w-full">
+              <h3 class="text-slate-900 dark:text-white font-bold text-xl mb-1 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">{card.title}</h3>
+              <p class="tool-text text-sm leading-relaxed">{card.desc}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+
+    {hubFaqs.length > 0 && (
+      <div class="mt-14 pt-8 border-t border-slate-200 dark:border-slate-800">
+        <h2 class="tool-subtitle mb-4">{(t as any).faqTitle}</h2>
+        <div class="space-y-3">
+          {hubFaqs.map((f) => (
+            <details class="group tool-faq-item bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 rounded-xl p-4 shadow-sm">
+              <summary class="font-bold cursor-pointer list-none text-slate-800 dark:text-slate-100">{f.q}</summary>
+              <p class="tool-text mt-3 text-base">{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    )}
+
+    {t.aboutTitle && (
+      <div class="mt-14 pt-8 border-t border-slate-200 dark:border-slate-800">
+        <h2 class="tool-subtitle mb-4">{t.aboutTitle}</h2>
+        {t.aboutText.map((para: string) => (
+          <p class="tool-text leading-relaxed mb-4 max-w-3xl">{para}</p>
+        ))}
+      </div>
+    )}
+
+  </section>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <AmazonAffiliate lang={lang} product="airfryer" inline={false} />
+</MainLayout>

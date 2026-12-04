@@ -1,0 +1,99 @@
+---
+import { infoUrl } from '../lib/site-urls';
+export interface Props {
+  recipe: any;
+  lang?: string;
+}
+
+const { recipe, lang = "it" } = Astro.props;
+
+// Helper: Estrae i minuti in modo intelligente per calcolare il Total Time
+function extractMinutes(timeStr: string | undefined): number {
+  if (!timeStr) return 0;
+  const matches = timeStr.toString().match(/\d+/g);
+  if (matches && matches.length > 0) {
+    return parseInt(matches[matches.length - 1], 10);
+  }
+  return 0;
+}
+
+const prepMin = extractMinutes(recipe.prep_time);
+const cookMin = extractMinutes(recipe.time);
+const totalMin = prepMin + cookMin;
+
+const prepTimeISO = prepMin > 0 ? `PT${prepMin}M` : undefined;
+const cookTimeISO = cookMin > 0 ? `PT${cookMin}M` : undefined;
+const totalTimeISO = totalMin > 0 ? `PT${totalMin}M` : undefined;
+
+const baseImageName = recipe.image || recipe.slug;
+const baseUrl = "https://www.crispissimo.com/images/recipes";
+const imageUrl = `${baseUrl}/${baseImageName}.webp`;
+
+const authorUrl = infoUrl(lang);
+
+// Testi del markup nella lingua della pagina
+const L = ({
+  it: { serving: '1 porzione', yield: (n: number) => `${n} porzioni`, job: 'Ingegnere Informatico & Creatore di Ricette' },
+  en: { serving: '1 serving', yield: (n: number) => `${n} servings`, job: 'Software Engineer & Recipe Creator' },
+  es: { serving: '1 ración', yield: (n: number) => `${n} raciones`, job: 'Ingeniero informático y creador de recetas' },
+  fr: { serving: '1 portion', yield: (n: number) => `${n} portions`, job: 'Ingénieur informaticien et créateur de recettes' },
+} as Record<string, { serving: string; yield: (n: number) => string; job: string }>)[lang] || {
+  serving: '1 porzione', yield: (n: number) => `${n} porzioni`, job: 'Ingegnere Informatico & Creatore di Ricette',
+};
+
+// Dati Nutrizionali Strutturati
+let nutritionSchema = undefined;
+if (recipe.nutrition) {
+  nutritionSchema = {
+    "@type": "NutritionInformation",
+    "servingSize": L.serving,
+    "calories": `${recipe.nutrition.kcal} calories`,
+    "proteinContent": `${recipe.nutrition.proteins_g} grams`,
+    "fatContent": `${recipe.nutrition.fats_g} grams`,
+    "saturatedFatContent": `${recipe.nutrition.saturated_fats_g} grams`,
+    "carbohydrateContent": `${recipe.nutrition.carbs_g} grams`,
+    "sugarContent": `${recipe.nutrition.sugars_g} grams`,
+    "sodiumContent": `${recipe.nutrition.salt_g * 400} milligrams`
+  };
+}
+
+// Cucina Locale
+let cuisine = "International";
+if (recipe.isItalian === true || recipe.isItalian === "true") cuisine = "Italian";
+
+// Nessuna data nel markup: le ricette non hanno una data di pubblicazione o di
+// revisione reale, e date inventate o rigenerate a ogni build sono dati
+// strutturati fuorvianti. datePublished/dateModified sono campi facoltativi.
+const schema = {
+  "@context": "https://schema.org/",
+  "@type": "Recipe",
+  "name": recipe.title,
+  "image": [imageUrl],
+  "author": {
+    "@type": "Person",
+    "name": "Flavio Refrigeri",
+    "jobTitle": L.job,
+    "url": authorUrl 
+  },
+  "description": recipe.description,
+  "prepTime": prepTimeISO,
+  "cookTime": cookTimeISO,
+  "totalTime": totalTimeISO,
+  "recipeYield": L.yield(parseInt(recipe.portions, 10) || 2),
+  "cookMethod": "Air Frying",
+  "recipeCuisine": cuisine,
+  "recipeCategory": recipe.keywords && recipe.keywords.length > 0 ? recipe.keywords[0] : "Main Course",
+  "keywords": recipe.keywords ? recipe.keywords.join(", ") : "friggitrice ad aria, air fryer",
+  "recipeIngredient": recipe.ingredients,
+  "recipeInstructions": recipe.instructions ? recipe.instructions.map((step: string) => ({
+    "@type": "HowToStep",
+    "text": step.replace(/<[^>]*>?/gm, '') // Sanificazione HTML spietata
+  })) : [],
+  "nutrition": nutritionSchema
+};
+
+// Rimuove chiavi undefined in modo sicuro
+Object.keys(schema).forEach(key => schema[key as keyof typeof schema] === undefined && delete schema[key as keyof typeof schema]);
+---
+
+<script type="application/ld+json" id="recipe-schema" set:html={JSON.stringify(schema)} />

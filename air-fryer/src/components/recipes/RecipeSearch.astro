@@ -8,7 +8,6 @@ import RecipeCard from './RecipeCard.astro';
 export interface Props { lang?: string; }
 const { lang = "it" } = Astro.props;
 
-// Selezionatore dinamico del database
 const allRecipes = {
   it: recipesIt,
   en: recipesEn,
@@ -18,101 +17,89 @@ const allRecipes = {
 
 const recipes = allRecipes[lang as keyof typeof allRecipes] || recipesIt;
 
-const translations = {
-  it: {
-    title: "Cosa vuoi cucinare oggi?",
-    subtitlePre: "Cerca tra ",
-    subtitlePost: " ricette ottimizzate per la tua friggitrice ad aria.",
-    placeholder: "🔍 Cerca (es. 'italiana', 'pesce', 'pollo', 'vegetariana', 'dolce')...",
-    noResultsTitle: "Nessuna ricetta trovata",
-    noResultsDesc: "Prova a cercare un titolo diverso o usa parole più semplici.",
-    resetBtn: "Mostra tutte le ricette"
-  },
-  en: {
-    title: "What do you want to cook today?",
-    subtitlePre: "Search through ",
-    subtitlePost: " optimized recipes for your air fryer.",
-    placeholder: "🔍 Search (e.g. 'authentic', 'fish', 'chicken', 'vegetarian', 'dessert')...",
-    noResultsTitle: "No recipes found",
-    noResultsDesc: "Try searching for a different title or use simpler words.",
-    resetBtn: "Show all recipes"
-  },
-  es: {
-    title: "¿Qué quieres cocinar hoy?",
-    subtitlePre: "Busca entre ",
-    subtitlePost: " recetas optimizadas para tu freidora de aire.",
-    placeholder: "🔍 Buscar (ej. 'auténtica', 'pescado', 'pollo', 'vegetariana', 'postre')...",
-    noResultsTitle: "No se encontraron recetas",
-    noResultsDesc: "Prueba a buscar un título diferente o usa palabras más sencillas.",
-    resetBtn: "Mostrar todas las recetas"
-  },
-  fr: {
-    title: "Que voulez-vous cuisiner aujourd'hui ?",
-    subtitlePre: "Recherchez parmi ",
-    subtitlePost: " recettes optimisées pour votre friteuse à air.",
-    placeholder: "🔍 Rechercher (ex. 'authentique', 'poisson', 'poulet', 'végétarien', 'dessert')...",
-    noResultsTitle: "Aucune recette trouvée",
-    noResultsDesc: "Essayez de rechercher un titre différent ou utilisez des mots plus simples.",
-    resetBtn: "Afficher toutes les recettes"
-  }
-};
+import { translations } from '../../i18n/components/recipesearch';
 
 const t = translations[lang as keyof typeof translations] || translations.it;
+
+const getCategory = (recipe: any) => {
+  const kw = Array.isArray(recipe.keywords) ? recipe.keywords.map((k: string) => k.toLowerCase()) : [];
+  if (kw.some((k: string) => k.includes('carne') || k.includes('pollo') || k.includes('meat') || k.includes('viande'))) return 'meat';
+  if (kw.some((k: string) => k.includes('pesce') || k.includes('fish') || k.includes('poisson'))) return 'fish';
+  if (kw.some((k: string) => k.includes('veg') || k.includes('verdure') || k.includes('vegetariano') || k.includes('vegan'))) return 'veg';
+  if (kw.some((k: string) => k.includes('dolc') || k.includes('sweet') || k.includes('dessert'))) return 'sweet';
+  return 'other';
+};
+
+const isFast = (recipe: any) => {
+  const timeStr = recipe.time ? recipe.time.toString() : "0";
+  const numMatch = timeStr.match(/\d+/);
+  return (numMatch && parseInt(numMatch[0]) <= 15) ? 'true' : 'false';
+};
 ---
 
-<section id="ricettario" class="py-12 scroll-mt-20">
-  <div class="max-w-6xl mx-auto px-4">
+<section id="ricettario-container" class="scroll-mt-20 overflow-hidden w-full">
+  <div class="w-full">
     
-    <div class="text-center max-w-2xl mx-auto mb-12 space-y-6">
-      <h2 class="text-3xl md:text-4xl font-bold text-white tracking-tight">
+    <div class="text-center w-full max-w-5xl mx-auto mb-6 md:mb-10 space-y-3 md:space-y-4">
+      <h2 class="text-2xl md:text-4xl font-black text-slate-900 dark:text-white tracking-tight">
         {t.title}
       </h2>
-      <p class="text-slate-400">
-        {t.subtitlePre}<span class="text-blue-400 font-bold">{recipes.length}</span>{t.subtitlePost}
+      <p class="text-slate-600 dark:text-slate-400">
+        {t.subtitlePre}<span class="text-orange-600 dark:text-orange-400 font-black">{recipes.length}</span>{t.subtitlePost}
       </p>
 
-      <div class="relative group">
-        <div class="absolute inset-0 bg-gradient-to-t from-[#0B1120] via-[#0B1120]/20 to-transparent transition-all duration-300"></div>      
-        <div class="relative">
+      <div class="bg-white/80 dark:bg-slate-800/60 backdrop-blur-xl border border-slate-200 dark:border-slate-700/60 rounded-3xl p-4 md:p-8 shadow-xl dark:shadow-2xl relative z-30">
+        
+        <div class="relative mb-6">
+          <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+            <svg class="w-5 h-5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+          </div>
           <input 
             type="text" 
             id="recipe-search-input" 
             placeholder={t.placeholder}
-            class="block w-full p-4 pl-6 text-lg bg-slate-900 border border-slate-700 rounded-xl text-white placeholder-slate-500 focus:ring-2 focus:ring-[#F59E0B] focus:border-transparent outline-none shadow-xl transition-all"
+            class="block w-full p-4 pl-12 text-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 rounded-xl text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-slate-500 focus:ring-2 focus:ring-orange-500 focus:border-orange-500 outline-none shadow-inner transition-all font-medium"
           >
         </div>
+
+        <div class="flex overflow-x-auto snap-x hide-scrollbar items-center justify-start md:justify-center gap-2 md:gap-3 pb-2 -mx-2 px-2 md:mx-0 md:px-0 md:overflow-x-visible md:flex-wrap" id="filter-pills">
+          <button data-filter="all" class="filter-btn active whitespace-nowrap flex-shrink-0 snap-start bg-orange-600 text-white border-orange-500 shadow-[0_0_15px_rgba(234,88,12,0.4)] px-4 py-2 rounded-full text-sm font-bold transition-all hover:scale-105">{t.all}</button>
+          <button data-filter="meat" class="filter-btn whitespace-nowrap flex-shrink-0 snap-start bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-700 px-4 py-2 rounded-full text-sm font-bold transition-all hover:bg-slate-200 dark:hover:bg-slate-700 hover:scale-105">{t.meat}</button>
+          <button data-filter="fish" class="filter-btn whitespace-nowrap flex-shrink-0 snap-start bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-700 px-4 py-2 rounded-full text-sm font-bold transition-all hover:bg-slate-200 dark:hover:bg-slate-700 hover:scale-105">{t.fish}</button>
+          <button data-filter="veg" class="filter-btn whitespace-nowrap flex-shrink-0 snap-start bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-700 px-4 py-2 rounded-full text-sm font-bold transition-all hover:bg-slate-200 dark:hover:bg-slate-700 hover:scale-105">{t.veg}</button>
+          <button data-filter="sweet" class="filter-btn whitespace-nowrap flex-shrink-0 snap-start bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-700 px-4 py-2 rounded-full text-sm font-bold transition-all hover:bg-slate-200 dark:hover:bg-slate-700 hover:scale-105">{t.sweet}</button>
+          <button data-filter="fast" class="filter-btn whitespace-nowrap flex-shrink-0 snap-start bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-700 hover:border-amber-400 dark:hover:border-amber-500 px-4 py-2 rounded-full text-sm font-bold transition-all hover:bg-slate-200 dark:hover:bg-slate-700 hover:scale-105 hover:text-amber-600 dark:hover:text-amber-400">{t.fast}</button>
+          <button data-filter="light" class="filter-btn whitespace-nowrap flex-shrink-0 snap-start bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-700 hover:border-emerald-400 dark:hover:border-emerald-500 px-4 py-2 rounded-full text-sm font-bold transition-all hover:bg-slate-200 dark:hover:bg-slate-700 hover:scale-105 hover:text-emerald-600 dark:hover:text-emerald-400">{t.light}</button>
+        </div>
+
       </div>
     </div>
 
-    <div id="recipes-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+    <div id="recipes-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 relative z-20">
       {recipes.map((recipe) => {
-        // CROSS REFERENCE PER LA RICERCA
-        const baseImageName = recipe.image || recipe.slug;
-        let isAuth = recipe.isItalian === true || recipe.isItalian === "true";
-        
-        if (recipe.isItalian === undefined) {
-          const enRecipe = recipesEn.find((r: any) => (r.image || r.slug) === baseImageName);
-          if (enRecipe) {
-            isAuth = enRecipe.isItalian === true || enRecipe.isItalian === "true";
-          }
-        }
-
-        const authKeyword = isAuth ? "italia italiana autentica authentic italian authentique auténtica" : "";
-        const combinedKeywords = `${recipe.keywords || ''} ${authKeyword}`.trim();
+        const cat = getCategory(recipe);
+        const fast = isFast(recipe);
+        const kcalValue = recipe.nutrition ? recipe.nutrition.kcal : 9999;
 
         return (
-          <div class="recipe-wrapper" data-title={recipe.title} data-slug={recipe.slug} data-keywords={combinedKeywords}>
+          <div class="recipe-wrapper" 
+               data-title={recipe.title} 
+               data-slug={recipe.slug} 
+               data-keywords={Array.isArray(recipe.keywords) ? recipe.keywords.join(' ') : (recipe.keywords || '')}
+               data-category={cat}
+               data-fast={fast}
+               data-kcal={kcalValue}>
             <RecipeCard recipe={recipe} lang={lang} />
           </div>
         );
       })}
     </div>
 
-    <div id="no-results" class="hidden text-center py-12">
-      <span class="text-6xl block mb-4">😕</span>
-      <h3 class="text-xl font-bold text-white">{t.noResultsTitle}</h3>
-      <p class="text-slate-400 mt-2">{t.noResultsDesc}</p>
-      <button id="reset-search" class="mt-6 text-[#F59E0B] hover:text-white underline underline-offset-4 cursor-pointer transition-colors">
+    <div id="no-results" class="hidden text-center py-16 bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700/60 rounded-3xl mt-6 shadow-sm">
+      <span class="text-6xl block mb-4 opacity-50">😕</span>
+      <h3 class="text-2xl font-bold text-slate-900 dark:text-white">{t.noResultsTitle}</h3>
+      <p class="text-slate-600 dark:text-slate-400 mt-2 mb-6">{t.noResultsDesc}</p>
+      <button id="reset-search" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-bold hover:bg-slate-100 dark:hover:bg-slate-700 hover:text-orange-600 dark:hover:text-orange-400 transition-all border border-slate-300 dark:border-slate-600 shadow-sm">
         {t.resetBtn}
       </button>
     </div>
@@ -121,107 +108,99 @@ const t = translations[lang as keyof typeof translations] || translations.it;
 </section>
 
 <script is:inline>
-  document.addEventListener('DOMContentLoaded', () => {
-    const searchInput = document.getElementById('recipe-search-input');
-    const grid = document.getElementById('recipes-grid');
-    const noResults = document.getElementById('no-results');
-    const resetBtn = document.getElementById('reset-search');
-    
-    const wrappers = Array.from(document.querySelectorAll('.recipe-wrapper'));
-    wrappers.forEach((w, index) => w.setAttribute('data-original-index', index));
+  document.addEventListener('astro:page-load', () => {
+    const container = document.getElementById('ricettario-container');
+    if (!container || container.dataset.initialized === 'true') return;
+    container.dataset.initialized = 'true';
 
-    function filterRecipes(query) {
-      const rawQuery = query.toLowerCase().trim();
+    const searchInput = container.querySelector('#recipe-search-input');
+    const filterBtns = container.querySelectorAll('.filter-btn');
+    const grid = container.querySelector('#recipes-grid');
+    const noResults = container.querySelector('#no-results');
+    const resetBtn = container.querySelector('#reset-search');
+    const wrappers = Array.from(container.querySelectorAll('.recipe-wrapper'));
+    
+    let currentSearch = "";
+    let currentFilter = "all";
+
+    const normalizeText = (str) => str ? str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase() : "";
+
+    function updateDisplay() {
+      const rawQuery = normalizeText(currentSearch).trim();
       const searchTerms = rawQuery.split(/\s+/).filter(t => t.length >= 2);
       let visibleCount = 0;
 
-      if (rawQuery === "") {
-        wrappers.sort((a, b) => parseInt(a.getAttribute('data-original-index')) - parseInt(b.getAttribute('data-original-index')));
-        wrappers.forEach(wrapper => {
-          grid.appendChild(wrapper);
+      wrappers.forEach(wrapper => {
+        const title = normalizeText(wrapper.getAttribute('data-title'));
+        const keywords = normalizeText(wrapper.getAttribute('data-keywords'));
+        const category = wrapper.getAttribute('data-category');
+        const isFast = wrapper.getAttribute('data-fast') === 'true';
+        const kcal = parseInt(wrapper.getAttribute('data-kcal') || "9999", 10);
+
+        let isTextMatch = searchTerms.length === 0 || searchTerms.every(term => title.includes(term) || keywords.includes(term));
+
+        let isFilterMatch = false;
+        if (currentFilter === 'all') isFilterMatch = true;
+        else if (currentFilter === 'fast') isFilterMatch = isFast;
+        else if (currentFilter === 'light') isFilterMatch = kcal <= 300;
+        else isFilterMatch = (category === currentFilter);
+
+        if (isTextMatch && isFilterMatch) {
           wrapper.style.display = '';
           visibleCount++;
-        });
-      } else {
-        let results = [];
-
-        wrappers.forEach(wrapper => {
-          const title = (wrapper.getAttribute('data-title') || '').toLowerCase();
-          const slug = (wrapper.getAttribute('data-slug') || '').toLowerCase();
-          const keywords = (wrapper.getAttribute('data-keywords') || '').toLowerCase();
-          
-          const isVisible = searchTerms.every(term => {
-            const root = term.length > 4 ? term.substring(0, term.length - 1) : term;
-            return title.includes(root) || slug.includes(root) || keywords.includes(root);
-          });
-
-          if (isVisible) {
-            let score = 0;
-            
-            // 1. PRIORITÀ MASSIMA: Match esatto nelle KEYWORDS (Categoria) [+200 punti]
-            try {
-              const exactKeywordRegex = new RegExp('\\b' + rawQuery + '\\b', 'i');
-              if (exactKeywordRegex.test(keywords)) score += 200;
-            } catch(e) {}
-            
-            // La keyword contiene l'intera frase cercata [+100 punti]
-            if (keywords.includes(rawQuery)) score += 100;
-
-            // 2. PRIORITÀ SECONDARIA: Match esatto nel TITOLO [+50 punti]
-            try {
-              const exactTitleRegex = new RegExp('\\b' + rawQuery + '\\b', 'i');
-              if (exactTitleRegex.test(title)) score += 50;
-            } catch(e) {}
-
-            // Il titolo contiene l'intera frase [+25 punti]
-            if (title.includes(rawQuery)) score += 25;
-
-            // 3. PRIORITÀ MINIMA: Match parziali sulle radici delle parole
-            searchTerms.forEach(term => {
-              const root = term.length > 4 ? term.substring(0, term.length - 1) : term;
-              if (keywords.includes(root)) score += 10;
-              if (title.includes(root)) score += 5;
-            });
-
-            results.push({ wrapper: wrapper, score: score, originalIndex: parseInt(wrapper.getAttribute('data-original-index')) });
-          } else {
-            wrapper.style.display = 'none';
-          }
-        });
-
-        // Ordinamento in base al punteggio più alto. A parità di punteggio, usa l'ordine originale.
-        results.sort((a, b) => {
-          if (b.score !== a.score) return b.score - a.score;
-          return a.originalIndex - b.originalIndex;
-        });
-
-        results.forEach(item => {
-          grid.appendChild(item.wrapper);
-          item.wrapper.style.display = '';
-          visibleCount++;
-        });
-      }
-
-      if (visibleCount === 0) {
-        if(grid) grid.classList.add('hidden');
-        if(noResults) noResults.classList.remove('hidden');
-      } else {
-        if(grid) grid.classList.remove('hidden');
-        if(noResults) noResults.classList.add('hidden');
-      }
-    }
-
-    if (searchInput) {
-      searchInput.addEventListener('input', (e) => filterRecipes(e.target.value));
-      searchInput.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter') { e.preventDefault(); searchInput.blur(); }
+        } else {
+          wrapper.style.display = 'none';
+        }
       });
+
+      if (grid) grid.style.display = visibleCount === 0 ? 'none' : 'grid'; 
+      if (noResults) noResults.style.display = visibleCount === 0 ? 'block' : 'none';
     }
 
-    if (resetBtn) {
-      resetBtn.addEventListener('click', () => {
-        if (searchInput) { searchInput.value = ''; filterRecipes(''); searchInput.focus(); }
+    const inactiveClasses = ['bg-slate-100', 'text-slate-700', 'border-slate-200', 'dark:bg-slate-800', 'dark:text-slate-300', 'dark:border-slate-700'];
+    const activeClasses = ['bg-orange-600', 'text-white', 'border-orange-500', 'shadow-[0_0_15px_rgba(234,88,12,0.4)]', 'active'];
+    const activeLightClasses = ['bg-emerald-500', 'text-white', 'border-emerald-400', 'shadow-[0_0_15px_rgba(16,185,129,0.4)]', 'active'];
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        
+        // --- LOGICA TOGGLE ---
+        if (btn.classList.contains('active') && filter !== 'all') {
+          const btnAll = container.querySelector('[data-filter="all"]');
+          if (btnAll) btnAll.click();
+          return;
+        }
+
+        // Reset classi
+        filterBtns.forEach(b => {
+          b.classList.remove(...activeClasses, ...activeLightClasses);
+          b.classList.add(...inactiveClasses);
+        });
+        
+        // Attiva con colore corretto
+        btn.classList.remove(...inactiveClasses);
+        if (filter === 'light') {
+          btn.classList.add(...activeLightClasses);
+        } else {
+          btn.classList.add(...activeClasses);
+        }
+
+        currentFilter = filter;
+        updateDisplay();
       });
-    }
+    });
+
+    searchInput?.addEventListener('input', (e) => {
+      currentSearch = e.target.value;
+      updateDisplay();
+    });
+
+    resetBtn?.addEventListener('click', () => {
+      if (searchInput) searchInput.value = '';
+      currentSearch = "";
+      const btnAll = container.querySelector('[data-filter="all"]');
+      if (btnAll) btnAll.click();
+    });
   });
 </script>

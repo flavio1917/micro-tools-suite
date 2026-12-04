@@ -1,0 +1,256 @@
+{
+  "_info": "Registro delle fonti dei codici errore. Ogni modello: manuale ufficiale (URL), pagina del PDF con la tabella, frase originale (quote) di ogni codice come compare nel manuale, testi nelle 4 lingue. verify.py controlla che ogni quote sia presente nella pagina indicata; import.py scrive i modelli verificati in src/data/air-fryer-db.json.",
+  "models": [
+    {
+      "id": "instant-afb6112ss",
+      "brand": "Instant", "brand_slug": "instant",
+      "route_slug": "vortex-plus-clearcook-5-7l",
+      "model_spec": "AFB6112SS",
+      "names": { "it": "Vortex Plus ClearCook 5,7 L", "en": "Vortex Plus ClearCook 5.7L", "es": "Vortex Plus ClearCook 5,7 L", "fr": "Vortex Plus ClearCook 5,7 L" },
+      "specs": { "capacity_liters": 5.7, "wattage": 1700 },
+      "manual": { "url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_5.7L_User_Manual_-_FINAL_8cd7cf76-55ab-4fe6-8c6a-6ca7e88d3891.pdf", "host": "official", "language": "en", "pdf_page": 24, "printed_page": 22, "file": "instant_clearcook.pdf" },
+      "photo": { "url": "https://cdn.shopify.com/s/files/1/0850/1690/3989/files/IB_Quiet-Mark_Silos_ATF_Square_140-3088-01_Vortex-Plus-ClearCook_6QT.png", "host": "official" },
+      "codes": ["instant_e1", "instant_e2"]
+    },
+    {
+      "id": "instant-daf8132ss",
+      "brand": "Instant", "brand_slug": "instant",
+      "route_slug": "vortex-plus-clearcook-dual-2x4l",
+      "model_spec": "DAF8132SS",
+      "names": { "it": "Vortex Plus ClearCook Dual 2x4 L", "en": "Vortex Plus ClearCook Dual 2x4L", "es": "Vortex Plus ClearCook Dual 2x4 L", "fr": "Vortex Plus ClearCook Dual 2x4 L" },
+      "specs": { "capacity_liters": 8, "wattage": 1700, "basket_count": 2 },
+      "manual": { "url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_Dual_User_Manual_-_FINAL_eeb61e3f-2a54-44bb-97f6-3a08d03b04da.pdf", "host": "official", "language": "en", "pdf_page": 27, "printed_page": 25, "file": "instant_clearcook_dual.pdf" },
+      "photo": { "url": "https://cdn.shopify.com/s/files/1/0850/1690/3989/files/IB_140-3090-01_Vortex-Plus-Dual-ClearCook-6QT-Black_ATF_Square_Tile1.png", "host": "official" },
+      "codes": ["instant_e1", "instant_e2"]
+    },
+    {
+      "id": "instant-afb9002bk",
+      "brand": "Instant", "brand_slug": "instant",
+      "route_slug": "vortex-versazone-8-5l",
+      "model_spec": "AFB9002BK",
+      "names": { "it": "Vortex VersaZone 8,5 L", "en": "Vortex VersaZone 8.5L", "es": "Vortex VersaZone 8,5 L", "fr": "Vortex VersaZone 8,5 L" },
+      "specs": { "capacity_liters": 8.5, "wattage": 1700, "basket_count": 2 },
+      "manual": { "url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Stg1_Instant_Vortex_VersaZone_8_5L_Air_Fryer_GSG_SMW_Manual_design_only_file.pdf", "host": "official", "language": "en", "pdf_page": 27, "printed_page": 25, "file": "instant_versazone_85l.pdf" },
+      "photo": { "url": "https://cdn.shopify.com/s/files/1/0850/1690/3989/files/140-3092-01_140-3092-01-0501_Vortex_TriZone_9qt_Silo.png", "host": "official" },
+      "codes": ["instant_e1", "instant_e2"]
+    },
+    {
+      "id": "instant-afb6002bk",
+      "brand": "Instant", "brand_slug": "instant",
+      "route_slug": "vortex-slim-6qt",
+      "model_spec": "AFB6002BK",
+      "names": { "it": "Vortex Slim 5,7 L (6 QT)", "en": "Vortex Slim 6QT (5.7L)", "es": "Vortex Slim 5,7 L (6 QT)", "fr": "Vortex Slim 5,7 L (6 QT)" },
+      "specs": { "capacity_liters": 5.7, "wattage": 1700 },
+      "manual": { "url": "https://www.qvc.com/footers/cd/pdf/K88804_Manual.pdf", "host": "retailer", "language": "en", "pdf_page": 21, "printed_page": 19, "file": "qvc_K88804.pdf" },
+      "photo": { "url": "https://cdn.shopify.com/s/files/1/0850/1690/3989/files/IB_Quiet-Mark_Silos_ATF_Square_140-3100-01_Vortex-Slim_6QT.png", "host": "official" },
+      "codes": ["instant_e1", "instant_e2"]
+    },
+    {
+      "id": "instant-afb6132bk",
+      "brand": "Instant", "brand_slug": "instant",
+      "route_slug": "vortex-plus-clearcook-odourerase-5-7l",
+      "model_spec": "AFB6132BK",
+      "names": { "it": "Vortex Plus ClearCook OdourErase 5,7 L", "en": "Vortex Plus ClearCook OdourErase 5.7L", "es": "Vortex Plus ClearCook OdourErase 5,7 L", "fr": "Vortex Plus ClearCook OdourErase 5,7 L" },
+      "specs": { "capacity_liters": 5.7, "wattage": 1700 },
+      "manual": { "url": "https://www.costco.co.uk/mediapermalink/643928_Manual", "host": "retailer", "language": "en", "pdf_page": 24, "printed_page": 22, "file": "costcouk_643928.pdf" },
+      "photo": { "url": "https://cdn.shopify.com/s/files/1/0850/1690/3989/files/IB_140-3089-01_Vortex-Plus-ClearCook-OdorErase-6QT-SS_ATF_Macys-1768x2160_Tile1.jpg", "host": "official" },
+      "codes": ["instant_e1", "instant_e2"]
+    },
+    {
+      "id": "tefal-ah950",
+      "brand": "Tefal", "brand_slug": "tefal",
+      "route_slug": "actifry-express-xl-ah950",
+      "model_spec": "AH950",
+      "names": { "it": "ActiFry Express XL AH950", "en": "ActiFry Express XL AH950", "es": "ActiFry Express XL AH950", "fr": "ActiFry Express XL AH950" },
+      "specs": { "fries_capacity_kg": 1.5 },
+      "manual": { "url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF", "host": "retailer", "language": "en", "pdf_page": 10, "printed_page": 10, "file": "tefal_ah950840.pdf" },
+      "photo": { "url": "manual-cover", "host": "official" },
+      "codes": ["tefal_er12", "tefal_er3", "tefal_er4", "tefal_er5", "tefal_er6"]
+    },
+    {
+      "id": "cecotec-03300",
+      "brand": "Cecotec", "brand_slug": "cecotec",
+      "route_slug": "cecofry-rain",
+      "model_spec": "03300",
+      "names": { "it": "Cecofry Rain", "en": "Cecofry Rain", "es": "Cecofry Rain", "fr": "Cecofry Rain" },
+      "specs": { "wattage": 1550 },
+      "manual": { "url": "https://www.mediaexpert.pl/products/files/67/6712838/instrukcja-obslugi-CECOTEC-CECOTEC-CECOFRY-RAIN.pdf", "host": "retailer", "language": "es", "pdf_page": 22, "printed_page": 22, "file": "cecotec_rain.pdf" },
+      "photo": { "url": "manual-cover", "host": "official" },
+      "codes": ["cecotec_rain_e1", "cecotec_rain_e2"]
+    },
+    {
+      "id": "cecotec-109328",
+      "brand": "Cecotec", "brand_slug": "cecotec",
+      "route_slug": "cecofry-duolevel-10000",
+      "model_spec": "109328",
+      "names": { "it": "Cecofry DuoLevel 10000 DuoSize Window", "en": "Cecofry DuoLevel 10000 DuoSize Window", "es": "Cecofry DuoLevel 10000 DuoSize Window", "fr": "Cecofry DuoLevel 10000 DuoSize Window" },
+      "specs": { "capacity_liters": 10, "basket_count": 2 },
+      "manual": { "url": "https://www.mediaexpert.pl/products/files/87/8754647/instrukcja-obslugi-CECOTEC-Cecofry-DuoLevel-10000.pdf", "host": "retailer", "language": "en", "pdf_page": 15, "printed_page": 29, "file": "cecotec_duolevel10000.pdf" },
+      "photo": { "url": "manual-cover", "host": "official" },
+      "codes": ["cecotec_duolevel_e1", "cecotec_duolevel_e2"]
+    },
+    {
+      "id": "cecotec-03491",
+      "brand": "Cecotec", "brand_slug": "cecotec",
+      "route_slug": "cecofry-panoramic-9000",
+      "model_spec": "03491",
+      "names": { "it": "Cecofry Panoramic 9000", "en": "Cecofry Panoramic 9000", "es": "Cecofry Panoramic 9000", "fr": "Cecofry Panoramic 9000" },
+      "specs": { "wattage": 2700 },
+      "manual": { "url": "https://cecotec.ua/upload/medialibrary/d35/y0mjge6zasg281sgbnelgrbhpgp60t3c.pdf", "host": "official", "language": "en", "pdf_page": 51, "printed_page": 49, "file": "cecotecua_d35.pdf" },
+      "photo": { "url": "manual-cover", "host": "official" },
+      "codes": ["cecotec_panoramic_e1", "cecotec_panoramic_e2"]
+    },
+    {
+      "id": "xiaomi-maf10",
+      "brand": "Xiaomi", "brand_slug": "xiaomi",
+      "route_slug": "smart-air-fryer-6-5l",
+      "model_spec": "MAF10",
+      "names": { "it": "Xiaomi Smart Air Fryer 6,5 L", "en": "Xiaomi Smart Air Fryer 6.5L", "es": "Xiaomi Smart Air Fryer 6,5 L", "fr": "Xiaomi Smart Air Fryer 6,5 L" },
+      "specs": { "capacity_liters": 6.5, "wattage": 1800 },
+      "manual": { "url": "https://www.mediaexpert.pl/products/files/60/6080844/47706_User_Manual.pdf", "host": "retailer", "language": "it", "pdf_page": 1, "printed_page": null, "file": "xiaomi_47706.pdf" },
+      "photo": { "url": "https://i02.appmifile.com/346_operatorx_operatorx_opx/10/08/2023/64a4bd7b6aaf15f7322f1e94e2571c83.png", "host": "official" },
+      "codes": ["xiaomi_maf10_e1", "xiaomi_maf10_e2"]
+    }
+  ],
+  "codes": {
+    "instant_e1": {
+      "code": "E1", "display_code": "E1", "severity": "hardware", "quote": "E1 Open circuit.",
+      "text": {
+        "it": "Circuito aperto. Contatta l’assistenza clienti Instant.",
+        "en": "Open circuit. Contact Instant Consumer Care.",
+        "es": "Circuito abierto. Contacta con el servicio de atención al cliente de Instant.",
+        "fr": "Circuit ouvert. Contactez le service client Instant."
+      }
+    },
+    "instant_e2": {
+      "code": "E2", "display_code": "E2", "severity": "hardware", "quote": "E2 Temperature sensor short",
+      "text": {
+        "it": "Cortocircuito del sensore di temperatura. Contatta l’assistenza clienti Instant.",
+        "en": "Temperature sensor short circuit. Contact Instant Consumer Care.",
+        "es": "Cortocircuito del sensor de temperatura. Contacta con el servicio de atención al cliente de Instant.",
+        "fr": "Court-circuit du capteur de température. Contactez le service client Instant."
+      }
+    },
+    "tefal_er12": {
+      "code": "Er1", "display_code": "Er. 1 / Er. 2", "aliases": ["Er.1", "Er1", "Er.2", "Er2", "Er. 2"], "severity": "hardware", "quote": "Er. 1 or 2 The fan is not working.",
+      "text": {
+        "it": "La ventola non funziona. Controlla che tutte le parti rimovibili (vasca, griglia di ventilazione, filtro, paletta, coperchio) siano montate correttamente e senza corpi estranei. Se l’errore resta, chiama l’assistenza Tefal.",
+        "en": "The fan is not working. Check that all removable parts (bowl, ventilation grid, filter, paddle, lid) are fitted correctly and free of foreign bodies. If the fault persists, call the Tefal helpline.",
+        "es": "El ventilador no funciona. Comprueba que todas las piezas extraíbles (cuba, rejilla de ventilación, filtro, pala, tapa) estén bien colocadas y sin cuerpos extraños. Si el error continúa, llama al servicio de atención de Tefal.",
+        "fr": "Le ventilateur ne fonctionne pas. Vérifiez que toutes les pièces amovibles (cuve, grille de ventilation, filtre, pale, couvercle) sont bien en place et sans corps étranger. Si le défaut persiste, appelez le service consommateurs Tefal."
+      }
+    },
+    "tefal_er3": {
+      "code": "Er3", "display_code": "Er. 3", "aliases": ["Er.3", "Er3"], "severity": "ambient", "quote": "Er. 3",
+      "quote_extra": "long time at too low a",
+      "text": {
+        "it": "L’apparecchio è stato conservato a lungo a temperatura troppo bassa. Lascialo per un’ora in un ambiente sopra i 15°C prima di riaccenderlo; se l’errore resta, chiama l’assistenza Tefal.",
+        "en": "The appliance has been stored for a long time at too low a temperature. Leave it at an ambient temperature above 15°C for one hour before starting it again; if the fault persists, call the Tefal helpline.",
+        "es": "El aparato ha estado guardado mucho tiempo a una temperatura demasiado baja. Déjalo una hora en un ambiente a más de 15°C antes de volver a encenderlo; si el error continúa, llama al servicio de atención de Tefal.",
+        "fr": "L’appareil a été stocké longtemps à une température trop basse. Laissez-le une heure à une température ambiante supérieure à 15°C avant de le remettre en marche ; si le défaut persiste, appelez le service consommateurs Tefal."
+      }
+    },
+    "tefal_er4": {
+      "code": "Er4", "display_code": "Er. 4", "aliases": ["Er.4", "Er4"], "severity": "hardware", "quote": "Er. 4",
+      "quote_extra": "the temperature sensor.",
+      "text": {
+        "it": "Guasto al sensore di temperatura. Chiama l’assistenza Tefal.",
+        "en": "Fault in the temperature sensor. Call the Tefal helpline.",
+        "es": "Avería en el sensor de temperatura. Llama al servicio de atención de Tefal.",
+        "fr": "Défaut du capteur de température. Appelez le service consommateurs Tefal."
+      }
+    },
+    "tefal_er5": {
+      "code": "Er5", "display_code": "Er. 5", "aliases": ["Er.5", "Er5"], "severity": "power", "quote": "Er. 5",
+      "quote_extra": "network is too low. Cooking",
+      "text": {
+        "it": "La tensione della rete elettrica di casa è troppo bassa: la cottura può risultare alterata. Contatta il tuo fornitore di energia elettrica.",
+        "en": "The voltage of your home electricity supply is too low: cooking performance may be affected. Contact your electricity supplier.",
+        "es": "La tensión de la red eléctrica de tu casa es demasiado baja: la cocción puede verse alterada. Contacta con tu compañía eléctrica.",
+        "fr": "La tension de votre réseau électrique est trop basse : la cuisson peut être altérée. Contactez votre fournisseur d’électricité."
+      }
+    },
+    "tefal_er6": {
+      "code": "Er6", "display_code": "Er. 6", "aliases": ["Er.6", "Er6"], "severity": "power", "quote": "Er. 6",
+      "quote_extra": "network is too high; for safety",
+      "text": {
+        "it": "La tensione della rete elettrica di casa è troppo alta: per sicurezza l’apparecchio si protegge dal surriscaldamento. Contatta il tuo fornitore di energia elettrica.",
+        "en": "The voltage of your home electricity supply is too high: for safety the appliance protects itself against overheating. Contact your electricity supplier.",
+        "es": "La tensión de la red eléctrica de tu casa es demasiado alta: por seguridad el aparato se protege contra el sobrecalentamiento. Contacta con tu compañía eléctrica.",
+        "fr": "La tension de votre réseau électrique est trop élevée : par sécurité, l’appareil se protège contre la surchauffe. Contactez votre fournisseur d’électricité."
+      }
+    },
+    "cecotec_rain_e1": {
+      "code": "E1", "display_code": "E1", "severity": "hardware", "quote": "E1", "quote_extra": "Contacte con el Servicio de Asistencia",
+      "text": {
+        "it": "Il sensore di temperatura non funziona. Contatta il Servizio di Assistenza Tecnica ufficiale Cecotec.",
+        "en": "The temperature sensor is not working. Contact Cecotec’s official Technical Support Service.",
+        "es": "Sensor de temperatura no funciona. Contacte con el Servicio de Asistencia Técnica oficial de Cecotec.",
+        "fr": "Le capteur de température ne fonctionne pas. Contactez le Service d’Assistance Technique officiel de Cecotec."
+      }
+    },
+    "cecotec_rain_e2": {
+      "code": "E2", "display_code": "E2", "severity": "hardware", "quote": "E2", "quote_extra": "Técnica oficial de Cecotec.",
+      "text": {
+        "it": "Il sensore di temperatura non funziona. Contatta il Servizio di Assistenza Tecnica ufficiale Cecotec.",
+        "en": "The temperature sensor is not working. Contact Cecotec’s official Technical Support Service.",
+        "es": "Sensor de temperatura no funciona. Contacte con el Servicio de Asistencia Técnica oficial de Cecotec.",
+        "fr": "Le capteur de température ne fonctionne pas. Contactez le Service d’Assistance Technique officiel de Cecotec."
+      }
+    },
+    "cecotec_duolevel_e1": {
+      "code": "E1", "display_code": "E1", "severity": "hardware", "quote": "E1 Fault or open circuit in the internal cable.",
+      "text": {
+        "it": "Guasto o circuito aperto nel cavo interno. Contatta il Servizio di Assistenza Tecnica ufficiale Cecotec.",
+        "en": "Fault or open circuit in the internal cable. Contact Cecotec’s official Technical Support Service.",
+        "es": "Fallo o circuito abierto en el cable interno. Contacta con el Servicio de Asistencia Técnica oficial de Cecotec.",
+        "fr": "Défaut ou circuit ouvert dans le câble interne. Contactez le Service d’Assistance Technique officiel de Cecotec."
+      }
+    },
+    "cecotec_duolevel_e2": {
+      "code": "E2", "display_code": "E2", "severity": "hardware", "quote": "E2 Fault or open circuit in the internal cable.",
+      "text": {
+        "it": "Guasto o circuito aperto nel cavo interno. Contatta il Servizio di Assistenza Tecnica ufficiale Cecotec.",
+        "en": "Fault or open circuit in the internal cable. Contact Cecotec’s official Technical Support Service.",
+        "es": "Fallo o circuito abierto en el cable interno. Contacta con el Servicio de Asistencia Técnica oficial de Cecotec.",
+        "fr": "Défaut ou circuit ouvert dans le câble interne. Contactez le Service d’Assistance Technique officiel de Cecotec."
+      }
+    },
+    "cecotec_panoramic_e1": {
+      "code": "E1", "display_code": "E1", "severity": "hardware", "quote": "“E1” appears on the display: the NTC thermistor is open.",
+      "text": {
+        "it": "Il termistore NTC (sensore di temperatura) è aperto. Contatta il Servizio di Assistenza Tecnica ufficiale Cecotec.",
+        "en": "The NTC thermistor (temperature sensor) is open. Contact Cecotec’s official Technical Support Service.",
+        "es": "El termistor NTC (sensor de temperatura) está abierto. Contacta con el Servicio de Asistencia Técnica oficial de Cecotec.",
+        "fr": "La thermistance NTC (capteur de température) est ouverte. Contactez le Service d’Assistance Technique officiel de Cecotec."
+      }
+    },
+    "cecotec_panoramic_e2": {
+      "code": "E2", "display_code": "E2", "severity": "hardware", "quote": "“E2” appears on the display: the NTC thermistor is short-circuited.",
+      "text": {
+        "it": "Il termistore NTC (sensore di temperatura) è in cortocircuito. Contatta il Servizio di Assistenza Tecnica ufficiale Cecotec.",
+        "en": "The NTC thermistor (temperature sensor) is short-circuited. Contact Cecotec’s official Technical Support Service.",
+        "es": "El termistor NTC (sensor de temperatura) está en cortocircuito. Contacta con el Servicio de Asistencia Técnica oficial de Cecotec.",
+        "fr": "La thermistance NTC (capteur de température) est en court-circuit. Contactez le Service d’Assistance Technique officiel de Cecotec."
+      }
+    },
+    "xiaomi_maf10_e1": {
+      "code": "E1", "display_code": "E1", "severity": "hardware", "quote": "Il display visualizza E1.", "quote_extra": "Il sensore ha un circuito",
+      "text": {
+        "it": "Il sensore ha un circuito interrotto. Contatta il servizio post-vendita Xiaomi.",
+        "en": "The sensor has a broken circuit. Contact Xiaomi after-sales service.",
+        "es": "El sensor tiene un circuito roto. Ponte en contacto con el servicio posventa de Xiaomi.",
+        "fr": "Le capteur a un circuit interrompu. Contactez le service après-vente Xiaomi."
+      }
+    },
+    "xiaomi_maf10_e2": {
+      "code": "E2", "display_code": "E2", "severity": "hardware", "quote": "Il display visualizza E2.", "quote_extra": "Il sensore è in cortocircuito.",
+      "text": {
+        "it": "Il sensore è in cortocircuito. Contatta il servizio post-vendita Xiaomi.",
+        "en": "The sensor has a short circuit. Contact Xiaomi after-sales service.",
+        "es": "El sensor tiene un cortocircuito. Ponte en contacto con el servicio posventa de Xiaomi.",
+        "fr": "Le capteur est en court-circuit. Contactez le service après-vente Xiaomi."
+      }
+    }
+  }
+}
