@@ -1,5 +1,258 @@
 [
   {
+    "slug": "bunuelos-colombiani",
+    "title": "Buñuelos Colombiani al Formaggio (Il Dolce-Salato di Natale)",
+    "emoji": "🧀",
+    "temp": 180,
+    "time": "15",
+    "prep_time": "15",
+    "portions": "4",
+    "nutrition": {
+      "kcal": 330,
+      "proteins_g": 14,
+      "carbs_g": 27,
+      "sugars_g": 7,
+      "fats_g": 18,
+      "saturated_fats_g": 9.5,
+      "salt_g": 1.4
+    },
+    "ingredients": [
+      "250 g di queso costeño grattugiato finemente (in alternativa 150 g di feta + 100 g di mozzarella asciutta)",
+      "60 g di amido di manioca (almidón de yuca o tapioca)",
+      "30 g di amido di mais (maizena)",
+      "25 g di zucchero",
+      "1 uovo",
+      "4 g di lievito per dolci (1 cucchiaino)",
+      "2-3 cucchiai di latte",
+      "Olio di semi spray q.b."
+    ],
+    "description": "I buñuelos sono il simbolo del Natale colombiano: palline di formaggio croccanti fuori e soffici dentro. In friggitrice ad aria li cuoci in 15 minuti senza litri d'olio, pronti per la Novena.",
+    "instructions": [
+      "Grattugiare finemente il formaggio e lavorarlo con il palmo della mano per 2-3 minuti, fino a renderlo morbido e senza grumi.",
+      "Aggiungere l'amido di manioca, l'amido di mais, lo zucchero e il lievito, e mescolare con le mani.",
+      "Unire l'uovo e poi il latte poco alla volta, impastando fino a ottenere un composto liscio e morbido che non si attacca alle mani.",
+      "Formare 16 palline da circa 30 g, rotolandole a lungo tra i palmi: devono essere lisce e senza crepe, altrimenti in cottura si aprono.",
+      "Nebulizzare l'olio sul fondo del cestello e sulle palline, poi disporle in un solo strato, distanziate di almeno 2 cm.",
+      "Cuocere a 180°C per 15-17 minuti, girandole a metà cottura, finché sono gonfie e dorate in modo uniforme. Servire tiepide."
+    ],
+    "tip": "Rispetto alla frittura, in friggitrice ad aria i buñuelos si gonfiano un po' meno: per una forma più tonda lascia riposare le palline 10 minuti in frigo prima della cottura e non aprire il cestello nei primi 8 minuti.",
+    "keywords": [
+      "Uova/Formaggi",
+      "Snack",
+      "Dolce",
+      "Natale",
+      "Colombia",
+      "buñuelos",
+      "frittelle di formaggio",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Buñuelos Colombiani in Friggitrice ad Aria: 15 Min a 180°C",
+    "seoDescription": "Buñuelos colombiani in friggitrice ad aria: palline di formaggio croccanti e soffici in 15 minuti a 180°C, senza frittura. Il dolce della Novena di Natale.",
+    "image": "bunuelos-colombianos"
+  },
+  {
+    "slug": "struffoli",
+    "title": "Struffoli Napoletani (Senza Frittura, con Miele e Diavolilli)",
+    "emoji": "🍯",
+    "temp": 180,
+    "time": "16",
+    "prep_time": "45",
+    "portions": "8",
+    "isItalian": true,
+    "nutrition": {
+      "kcal": 330,
+      "proteins_g": 6,
+      "carbs_g": 62,
+      "sugars_g": 35,
+      "fats_g": 6.5,
+      "saturated_fats_g": 2.7,
+      "salt_g": 0.2
+    },
+    "ingredients": [
+      "300 g di farina 00",
+      "3 uova medie",
+      "30 g di zucchero",
+      "30 g di burro morbido (o strutto)",
+      "Scorza grattugiata di 1 limone e di 1 arancia non trattati",
+      "1 cucchiaio di succo d'arancia (o di liquore all'anice)",
+      "4 g di lievito per dolci (1 cucchiaino)",
+      "1 pizzico di sale",
+      "Olio di semi spray q.b.",
+      "200 g di miele millefiori",
+      "30 g di zucchero (per la glassa)",
+      "50 g di canditi misti (arancia e cedro)",
+      "20 g di confettini colorati (diavolilli)"
+    ],
+    "description": "Gli struffoli sono il dolce simbolo del Natale napoletano. In friggitrice ad aria le palline diventano dorate e croccanti senza un litro d'olio, poi si avvolgono nel miele come da tradizione.",
+    "instructions": [
+      "Impastare farina, uova, zucchero, burro morbido, scorze di agrumi, succo d'arancia, lievito e sale fino a ottenere un panetto liscio ed elastico. Coprire e lasciar riposare 30 minuti a temperatura ambiente.",
+      "Dividere l'impasto in pezzi, formare dei cilindri spessi 1 cm e tagliarli a tocchetti di 1 cm. Arrotolare ogni tocchetto tra i palmi per ottenere delle palline.",
+      "Rivestire il cestello con carta forno forata, disporre le palline in un solo strato, distanziate, e nebulizzarle con olio.",
+      "Cuocere a 180°C per 7-8 minuti, scuotendo il cestello a metà cottura, finché sono dorate. Procedere in 2 lotti.",
+      "In un pentolino sciogliere il miele con lo zucchero a fuoco dolce per 2-3 minuti, finché diventa fluido e lucido.",
+      "Spegnere il fuoco, versare gli struffoli nel miele con metà dei canditi e mescolare delicatamente per ricoprirli tutti.",
+      "Disporre gli struffoli a ciambella su un piatto da portata, decorare con i canditi rimasti e i diavolilli e lasciar rapprendere almeno 1 ora prima di servire."
+    ],
+    "tip": "Le palline devono essere piccole, non più di 1 cm: in cottura raddoppiano di volume. Per una ciambella perfetta metti un bicchiere unto al centro del piatto e toglilo quando il miele si è rappreso.",
+    "keywords": [
+      "Dolce",
+      "Natale",
+      "Dolci napoletani",
+      "struffoli",
+      "dolci di Natale",
+      "ricette natalizie",
+      "senza frittura"
+    ],
+    "seoTitle": "Struffoli in Friggitrice ad Aria: Ricetta Senza Frittura",
+    "seoDescription": "Struffoli in friggitrice ad aria: palline dorate in 8 minuti per lotto a 180°C, senza frittura, poi miele, canditi e diavolilli come da tradizione napoletana."
+  },
+  {
+    "slug": "baccala-croccante",
+    "title": "Baccalà Croccante (Panato, Pronto in 13 Minuti)",
+    "emoji": "🐟",
+    "temp": 200,
+    "time": "13",
+    "prep_time": "15",
+    "portions": "4",
+    "isItalian": true,
+    "nutrition": {
+      "kcal": 315,
+      "proteins_g": 38,
+      "carbs_g": 25,
+      "sugars_g": 1.2,
+      "fats_g": 6,
+      "saturated_fats_g": 1,
+      "salt_g": 1.8
+    },
+    "ingredients": [
+      "600 g di baccalà già dissalato, parte alta del filetto",
+      "60 g di farina 00",
+      "1 uovo",
+      "80 g di pangrattato",
+      "1 ciuffo di prezzemolo tritato",
+      "Scorza grattugiata di 1/2 limone",
+      "Pepe nero q.b.",
+      "Olio extravergine d'oliva spray q.b.",
+      "1 limone a spicchi, per servire"
+    ],
+    "description": "Il baccalà fritto è il re della Vigilia di Natale. In friggitrice ad aria lo prepari con una panatura al prezzemolo e limone che resta croccante, senza odore di fritto in casa.",
+    "instructions": [
+      "Tagliare il baccalà in pezzi di circa 5 cm, eliminare pelle e spine e asciugarlo molto bene con carta assorbente.",
+      "Preparare tre piatti: uno con la farina, uno con l'uovo sbattuto con un pizzico di pepe, uno con il pangrattato mescolato al prezzemolo e alla scorza di limone.",
+      "Passare ogni pezzo nella farina, poi nell'uovo e infine nel pangrattato, premendo bene perché la panatura aderisca.",
+      "Disporre i pezzi nel cestello in un solo strato, ben distanziati, e nebulizzarli con olio su entrambi i lati.",
+      "Cuocere a 200°C per 12-14 minuti, girandoli a metà cottura, finché la panatura è dorata e il pesce si sfalda all'interno.",
+      "Servire subito con spicchi di limone."
+    ],
+    "tip": "Non aggiungere sale: il baccalà, anche dissalato, è già saporito. Per un risultato ancora più croccante sostituisci metà del pangrattato con panko.",
+    "keywords": [
+      "Pesce",
+      "Secondo",
+      "Proteico",
+      "Natale",
+      "Vigilia di Natale",
+      "baccalà fritto",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Baccalà Fritto in Friggitrice ad Aria: Croccante in 13 Min",
+    "seoDescription": "Baccalà in friggitrice ad aria: panatura croccante al limone in 13 minuti a 200°C, 38 g di proteine e niente odore di fritto. Perfetto per la Vigilia di Natale."
+  },
+  {
+    "slug": "gamberoni-aglio-prezzemolo",
+    "title": "Gamberoni Aglio e Prezzemolo (Pronti in 6 Minuti)",
+    "emoji": "🦐",
+    "temp": 200,
+    "time": "6",
+    "prep_time": "10",
+    "portions": "4",
+    "nutrition": {
+      "kcal": 135,
+      "proteins_g": 16.5,
+      "carbs_g": 1,
+      "sugars_g": 0.2,
+      "fats_g": 7.3,
+      "saturated_fats_g": 1.1,
+      "salt_g": 1.3
+    },
+    "ingredients": [
+      "16 gamberoni crudi con il guscio (circa 600 g), freschi o surgelati",
+      "3 cucchiai di olio extravergine d'oliva",
+      "3 spicchi d'aglio tritati finemente",
+      "1 ciuffo di prezzemolo tritato",
+      "1 pizzico di peperoncino in scaglie (facoltativo)",
+      "Sale q.b.",
+      "1 limone a spicchi, per servire"
+    ],
+    "description": "I gamberoni sono il secondo di pesce più veloce delle feste. In friggitrice ad aria cuociono in 6 minuti con il guscio, restano succosi e si insaporiscono di aglio e prezzemolo.",
+    "instructions": [
+      "Se surgelati, scongelare i gamberoni in frigorifero per una notte. Sciacquarli e asciugarli molto bene con carta assorbente.",
+      "Con le forbici incidere il guscio lungo il dorso ed eliminare il filo nero dell'intestino, lasciando guscio e testa.",
+      "In una ciotola mescolare olio, aglio, prezzemolo, peperoncino e un pizzico di sale, poi condire i gamberoni facendo entrare il condimento nell'incisione.",
+      "Disporre i gamberoni nel cestello in un solo strato, senza sovrapporli.",
+      "Cuocere a 200°C per 5-6 minuti, girandoli a metà cottura, finché il guscio è rosso-arancio e la polpa è bianca e opaca.",
+      "Servire subito con spicchi di limone e il condimento rimasto nella ciotola."
+    ],
+    "tip": "Se usi gamberoni già cotti (quelli rosa in confezione), bastano 2-3 minuti a 180°C solo per scaldarli: di più diventano gommosi.",
+    "keywords": [
+      "Pesce",
+      "Secondo",
+      "Proteico",
+      "Natale",
+      "Capodanno",
+      "gamberoni",
+      "crostacei",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Gamberoni in Friggitrice ad Aria Aglio e Prezzemolo: 6 Min",
+    "seoDescription": "Gamberoni in friggitrice ad aria con aglio e prezzemolo: pronti in 6 minuti a 200°C, succosi e con il guscio. Il secondo di pesce più veloce per le feste."
+  },
+  {
+    "slug": "boudin-blanc-mele",
+    "title": "Boudin Blanc con Mele (La Salsiccia Bianca del Natale Francese)",
+    "emoji": "🌭",
+    "temp": 180,
+    "time": "16",
+    "prep_time": "10",
+    "portions": "4",
+    "nutrition": {
+      "kcal": 355,
+      "proteins_g": 15,
+      "carbs_g": 17,
+      "sugars_g": 8,
+      "fats_g": 25.5,
+      "saturated_fats_g": 10.6,
+      "salt_g": 2
+    },
+    "ingredients": [
+      "4 boudin blanc (circa 500 g)",
+      "2 mele Golden o Renette",
+      "15 g di burro fuso",
+      "1 pizzico di cannella (facoltativo)",
+      "1 pizzico di sale"
+    ],
+    "description": "Il boudin blanc è la salsiccia bianca delicata che in Francia non manca mai a Natale. In friggitrice ad aria si dora senza scoppiare e cuoce insieme alle mele, il suo contorno classico.",
+    "instructions": [
+      "Togliere i boudin dal frigorifero 15 minuti prima. Non bucarli: in cottura scoppierebbero.",
+      "Tagliare ogni mela in 8 spicchi spessi, eliminare il torsolo e condirla con metà del burro fuso, la cannella e il sale.",
+      "Disporre le mele nel cestello e cuocere a 180°C per 6 minuti.",
+      "Spennellare i boudin con il burro rimasto e adagiarli nel cestello accanto alle mele.",
+      "Cuocere a 180°C per altri 10 minuti, girando i boudin a metà cottura, finché sono dorati e le mele sono morbide.",
+      "Servire i boudin caldi con le mele."
+    ],
+    "tip": "Il boudin blanc è già cotto: deve solo scaldarsi e dorarsi. Non superare i 180°C, altrimenti il budello si spacca. Se preferisci, puoi togliere il budello prima della cottura.",
+    "keywords": [
+      "Carne",
+      "Secondo",
+      "Natale",
+      "Cucina francese",
+      "boudin blanc",
+      "salsiccia bianca",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Boudin Blanc in Friggitrice ad Aria con Mele: 16 Min",
+    "seoDescription": "Boudin blanc in friggitrice ad aria con mele: dorato senza scoppiare in 16 minuti a 180°C. La salsiccia bianca del Natale francese con il suo contorno classico."
+  },
+  {
     "slug": "anelli-calamari-fritti",
     "title": "Anelli di Calamari Fritti (Croccanti Senza Olio Profondo)",
     "emoji": "🦑",
