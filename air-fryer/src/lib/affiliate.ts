@@ -143,11 +143,12 @@ export function productForRecipe(recipeIt: { title?: string; ingredients?: strin
 }
 
 export type ToolContext =
-  | 'materiali' | 'pulizia' | 'fumo' | 'surgelati' | 'riscaldare' | 'calorie' | 'consumi' | 'convertitore'
+  | 'primo' | 'materiali' | 'pulizia' | 'fumo' | 'surgelati' | 'riscaldare' | 'calorie' | 'consumi' | 'convertitore'
   | 'nonscalda' | 'nonsiaccende' | 'ventola' | 'reset' | 'codici';
 
 // Strumenti: un prodotto per sezione; i guasti mostrano le friggitrici (top 3).
 export const TOOL_PRODUCT: Record<ToolContext, ProductId | 'top3' | null> = {
+  primo: 'oilspray',
   materiali: 'molds',
   pulizia: 'liners',
   fumo: 'liners',

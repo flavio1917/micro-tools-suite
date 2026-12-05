@@ -66,6 +66,7 @@ export const hubContent = {
 export const hubToolsData = {
   it: {
     guides: [
+      { link: "primo-utilizzo-friggitrice-ad-aria", emoji: "🎁", title: "Primo Utilizzo", desc: "Friggitrice ad aria nuova? Come prepararla, gli errori da evitare e le prime 5 ricette." },
       { link: "materiali-friggitrice-ad-aria", emoji: "🛑", title: "Semaforo Materiali", desc: "Scopri cosa puoi (e non puoi) inserire nel cestello in totale sicurezza." },
       { link: "codici-errore-friggitrice-ad-aria", emoji: "⚠️", title: "Codici Errore (E1, E2)", desc: "Il display lampeggia? Ecco il significato degli errori e come fare il reset." },
       { link: "pulire-resistenza-friggitrice-ad-aria", emoji: "🧽", title: "Pulizia Resistenza", desc: "La guida passo-passo per sgrassare la serpentina superiore senza fare danni." },
@@ -84,6 +85,7 @@ export const hubToolsData = {
   },
   en: {
     guides: [
+      { link: "new-air-fryer-first-use", emoji: "🎁", title: "First Use Guide", desc: "New air fryer? How to set it up, mistakes to avoid and the first 5 recipes to try." },
       { link: "air-fryer-materials-guide", emoji: "🛑", title: "Materials Guide", desc: "What is safe (and unsafe) to put inside your basket." },
       { link: "air-fryer-error-codes", emoji: "⚠️", title: "Error Codes", desc: "Display flashing? Meaning of common errors and how to fix them." },
       { link: "clean-air-fryer-heating-element", emoji: "🧽", title: "Cleaning the Element", desc: "Step-by-step guide to safely degrease the top heating coil." },
@@ -102,6 +104,7 @@ export const hubToolsData = {
   },
   es: {
     guides: [
+      { link: "primer-uso-freidora-aire", emoji: "🎁", title: "Primer Uso", desc: "¿Freidora de aire nueva? Cómo prepararla, los errores que evitar y las 5 primeras recetas." },
       { link: "materiales-freidora-aire", emoji: "🛑", title: "Guía de Materiales", desc: "Qué envases son seguros (y cuáles no) para meter en la cesta." },
       { link: "codigos-error-freidora-aire", emoji: "⚠️", title: "Códigos de Error", desc: "¿Pantalla parpadeando? Significado de errores y cómo solucionarlos." },
       { link: "limpiar-resistencia-freidora-aire", emoji: "🧽", title: "Limpiar Resistencia", desc: "Guía paso a paso para desengrasar la bobina superior sin daños." },
@@ -120,6 +123,7 @@ export const hubToolsData = {
   },
   fr: {
     guides: [
+      { link: "premiere-utilisation-friteuse-air", emoji: "🎁", title: "Première Utilisation", desc: "Friteuse à air neuve ? Comment la préparer, les erreurs à éviter et les 5 premières recettes." },
       { link: "materiaux-friteuse-air", emoji: "🛑", title: "Guide des Matériaux", desc: "Ce qui est sûr (et dangereux) à mettre dans votre panier." },
       { link: "codes-erreur-friteuse-air", emoji: "⚠️", title: "Codes d'Erreur", desc: "Écran clignotant ? Signification et résolution des erreurs." },
       { link: "nettoyer-resistance-friteuse-air", emoji: "🧽", title: "Nettoyer la Résistance", desc: "Guide étape par étape pour dégraisser le serpentin supérieur." },

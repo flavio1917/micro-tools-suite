@@ -7,6 +7,7 @@ import Surgelati from '../../../components/seo-tools/surgelati.astro';
 import Pulizia from '../../../components/seo-tools/pulizia.astro';
 import Consumi from '../../../components/seo-tools/consumi.astro';
 import Errori from '../../../components/seo-tools/errori.astro';
+import PrimoUtilizzo from '../../../components/seo-tools/primo-utilizzo.astro';
 
 export function getStaticPaths() {
   const tools = [
@@ -16,6 +17,7 @@ export function getStaticPaths() {
     { id: 'surgelati', it: 'cottura-surgelati-friggitrice-ad-aria', en: 'cook-frozen-food-air-fryer', es: 'cocinar-congelados-freidora-aire', fr: 'cuisson-surgeles-friteuse-air' },
     { id: 'pulizia', it: 'pulire-resistenza-friggitrice-ad-aria', en: 'clean-air-fryer-heating-element', es: 'limpiar-resistencia-freidora-aire', fr: 'nettoyer-resistance-friteuse-air' },
     { id: 'consumi', it: 'consumi-friggitrice-ad-aria', en: 'air-fryer-energy-costs', es: 'consumo-freidora-aire', fr: 'consommation-friteuse-air' },
+    { id: 'primo', it: 'primo-utilizzo-friggitrice-ad-aria', en: 'new-air-fryer-first-use', es: 'primer-uso-freidora-aire', fr: 'premiere-utilisation-friteuse-air' },
     { id: 'errori', it: 'codici-errore-friggitrice-ad-aria', en: 'air-fryer-error-codes', es: 'codigos-error-freidora-aire', fr: 'codes-erreur-friteuse-air' }
   ];
 
@@ -45,3 +47,4 @@ const { toolId, actualLang } = Astro.props;
 {toolId === 'pulizia' && <Pulizia lang={actualLang} />}
 {toolId === 'consumi' && <Consumi lang={actualLang} />}
 {toolId === 'errori' && <Errori lang={actualLang} />}
+{toolId === 'primo' && <PrimoUtilizzo lang={actualLang} />}

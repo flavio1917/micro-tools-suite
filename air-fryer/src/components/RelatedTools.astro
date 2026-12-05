@@ -8,18 +8,19 @@ export interface Props {
   lang: string;
   current: ToolId;
 }
-type ToolId = 'materiali' | 'codici' | 'pulizia' | 'fumo' | 'surgelati' | 'riscaldare' | 'nonscalda' | 'nonsiaccende' | 'ventola' | 'reset' | 'calorie' | 'consumi' | 'convertitore';
+type ToolId = 'primo' | 'materiali' | 'codici' | 'pulizia' | 'fumo' | 'surgelati' | 'riscaldare' | 'nonscalda' | 'nonsiaccende' | 'ventola' | 'reset' | 'calorie' | 'consumi' | 'convertitore';
 
 const { lang, current } = Astro.props;
 const L = (['it', 'en', 'es', 'fr'].includes(lang) ? lang : 'it') as 'it' | 'en' | 'es' | 'fr';
 
 // Stesso ordine delle voci in hubToolsData (guide poi calcolatori).
-const ORDER: ToolId[] = ['materiali', 'codici', 'pulizia', 'fumo', 'surgelati', 'riscaldare', 'nonscalda', 'nonsiaccende', 'ventola', 'reset', 'calorie', 'consumi'];
+const ORDER: ToolId[] = ['primo', 'materiali', 'codici', 'pulizia', 'fumo', 'surgelati', 'riscaldare', 'nonscalda', 'nonsiaccende', 'ventola', 'reset', 'calorie', 'consumi'];
 const RELATED: Record<ToolId, ToolId[]> = {
-  materiali: ['pulizia', 'fumo', 'riscaldare', 'surgelati'],
+  primo: ['materiali', 'fumo', 'surgelati', 'convertitore'],
+  materiali: ['primo', 'pulizia', 'fumo', 'riscaldare'],
   codici: ['reset', 'nonscalda', 'nonsiaccende', 'ventola'],
   pulizia: ['fumo', 'materiali', 'nonscalda', 'ventola'],
-  fumo: ['pulizia', 'materiali', 'codici', 'reset'],
+  fumo: ['primo', 'pulizia', 'materiali', 'codici'],
   surgelati: ['convertitore', 'riscaldare', 'materiali', 'calorie'],
   riscaldare: ['surgelati', 'materiali', 'convertitore', 'fumo'],
   nonscalda: ['codici', 'reset', 'ventola', 'nonsiaccende'],
