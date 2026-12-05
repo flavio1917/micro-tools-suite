@@ -24,9 +24,9 @@ const t = translations[lang as keyof typeof translations] || translations.it;
 const getCategory = (recipe: any) => {
   const kw = Array.isArray(recipe.keywords) ? recipe.keywords.map((k: string) => k.toLowerCase()) : [];
   if (kw.some((k: string) => k.includes('carne') || k.includes('pollo') || k.includes('meat') || k.includes('viande'))) return 'meat';
-  if (kw.some((k: string) => k.includes('pesce') || k.includes('fish') || k.includes('poisson'))) return 'fish';
-  if (kw.some((k: string) => k.includes('veg') || k.includes('verdure') || k.includes('vegetariano') || k.includes('vegan'))) return 'veg';
-  if (kw.some((k: string) => k.includes('dolc') || k.includes('sweet') || k.includes('dessert'))) return 'sweet';
+  if (kw.some((k: string) => k.includes('pesce') || k.includes('fish') || k.includes('poisson') || k.includes('pescado') || k.includes('marisco') || k.includes('seafood') || k.includes('fruits de mer'))) return 'fish';
+  if (kw.some((k: string) => k.includes('veg') || k.includes('verdur') || k.includes('légume') || k.includes('vegetariano') || k.includes('vegan'))) return 'veg';
+  if (kw.some((k: string) => k.includes('dolc') || k.includes('sweet') || k.includes('dessert') || k.includes('dulce') || k.includes('postre'))) return 'sweet';
   return 'other';
 };
 
