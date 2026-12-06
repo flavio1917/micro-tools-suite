@@ -1,5 +1,556 @@
 [
   {
+    "slug": "biscotti-natale-glassati",
+    "title": "Biscotti di Natale Glassati (Sugar Cookies di Pasta Frolla)",
+    "emoji": "🍪",
+    "temp": 160,
+    "time": "8",
+    "prep_time": "30",
+    "portions": "10",
+    "nutrition": {
+      "kcal": 280,
+      "proteins_g": 3.1,
+      "carbs_g": 44,
+      "sugars_g": 25,
+      "fats_g": 10,
+      "saturated_fats_g": 6.1,
+      "salt_g": 0.15
+    },
+    "ingredients": [
+      "250 g di farina 00, più quella per il piano",
+      "115 g di burro morbido",
+      "100 g di zucchero semolato",
+      "1 uovo a temperatura ambiente",
+      "1 cucchiaino di estratto di vaniglia",
+      "1/2 cucchiaino di lievito per dolci",
+      "1 pizzico di sale",
+      "150 g di zucchero a velo e 1-2 cucchiai di latte (per la glassa)",
+      "Coloranti alimentari e codette colorate (facoltativi)"
+    ],
+    "description": "I biscotti di Natale glassati sono il dolce da fare con i bambini: pasta frolla burrosa, formine a stella e ad alberello e glassa colorata. In friggitrice ad aria cuociono in 8 minuti per infornata, morbidi dentro e appena dorati ai bordi.",
+    "instructions": [
+      "Lavorare il burro morbido con lo zucchero per 2 minuti, fino a ottenere una crema. Aggiungere l'uovo e la vaniglia e mescolare bene.",
+      "Unire la farina setacciata con il lievito e il sale e impastare velocemente, solo finché l'impasto è compatto. Avvolgerlo nella pellicola e farlo riposare in frigo 30 minuti.",
+      "Stendere l'impasto su un piano infarinato a uno spessore di 5 mm e ritagliare i biscotti con le formine (circa 6 cm). Reimpastare i ritagli e ripetere: vengono circa 30 biscotti.",
+      "Ritagliare la carta forno della misura del cestello e disporre i biscotti distanziati di 2 cm, senza sovrapporli.",
+      "Cuocere a 160°C per 7-8 minuti, finché i bordi sono appena dorati: al centro devono restare chiari. Lasciarli 5 minuti nel cestello, poi trasferirli su una gratella a raffreddare completamente. Proseguire con le altre infornate.",
+      "Mescolare lo zucchero a velo con il latte, poco alla volta, fino a ottenere una glassa densa, e colorarla a piacere. Decorare i biscotti freddi e cospargere subito con le codette. Lasciar asciugare la glassa 1 ora."
+    ],
+    "tip": "Appena sfornati i biscotti sono morbidi e sembrano crudi: si induriscono raffreddando. Non superare i 160°C, altrimenti la ventola li colora troppo prima che cuociano dentro. In una scatola di latta si conservano fino a 10 giorni.",
+    "keywords": [
+      "Dolce",
+      "Snack",
+      "Natale",
+      "biscotti di Natale",
+      "pasta frolla",
+      "dolci di Natale",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Biscotti di Natale in Friggitrice ad Aria: 8 Min a 160°C",
+    "seoDescription": "Biscotti di Natale glassati in friggitrice ad aria: pasta frolla burrosa, formine e glassa colorata, cotti in 8 minuti a 160°C. Il dolce da fare con i bambini."
+  },
+  {
+    "slug": "arrosto-vitello-rosmarino",
+    "title": "Arrosto di Vitello al Rosmarino con il Suo Sugo (Tenero e Rosato)",
+    "emoji": "🍖",
+    "temp": 170,
+    "time": "50",
+    "prep_time": "15",
+    "portions": "6",
+    "nutrition": {
+      "kcal": 230,
+      "proteins_g": 35,
+      "carbs_g": 1,
+      "sugars_g": 0.2,
+      "fats_g": 9,
+      "saturated_fats_g": 2.2,
+      "salt_g": 1.5
+    },
+    "ingredients": [
+      "1 kg di arrosto di vitello (noce, girello o fesa), legato",
+      "2 rametti di rosmarino",
+      "4 foglie di salvia",
+      "2 spicchi d'aglio in camicia, schiacciati",
+      "2 cucchiai di olio extravergine d'oliva",
+      "8 g di sale fino (circa 1 cucchiaino e mezzo)",
+      "Pepe nero macinato q.b.",
+      "150 ml di brodo vegetale caldo",
+      "1 cucchiaino di amido di mais"
+    ],
+    "description": "L'arrosto di vitello è il secondo classico del pranzo di Natale. In friggitrice ad aria si fa senza pentola e senza girarlo di continuo: crosticina dorata fuori, cuore tenero e rosato, e un sugo veloce fatto con il fondo di cottura.",
+    "instructions": [
+      "Tirare fuori l'arrosto dal frigo 30 minuti prima. Infilare rosmarino e salvia sotto lo spago e massaggiare la carne con l'olio, il sale e il pepe.",
+      "Preriscaldare la friggitrice ad aria a 200°C per 3 minuti. Mettere l'arrosto nel cestello con gli spicchi d'aglio accanto.",
+      "Cuocere a 200°C per 10 minuti per rosolarlo, girandolo a metà.",
+      "Abbassare a 170°C e cuocere per altri 35-40 minuti, girandolo una volta, finché il termometro al cuore segna 62°C per un arrosto rosato (68°C se lo vuoi ben cotto).",
+      "Avvolgere l'arrosto nella stagnola e lasciarlo riposare 10 minuti. Intanto versare il fondo di cottura raccolto nel cassetto in un pentolino con il brodo caldo e l'amido sciolto in un cucchiaio d'acqua fredda, e far addensare 2 minuti mescolando.",
+      "Togliere lo spago, affettare sottile e servire con il sugo caldo."
+    ],
+    "tip": "Per fette perfette, lascia raffreddare l'arrosto e affettalo il giorno prima con un coltello affilato, poi scalda le fette nel loro sugo in padella. Con 1 kg serve un cestello da almeno 4,5 litri.",
+    "keywords": [
+      "Carne",
+      "Secondo",
+      "Proteico",
+      "Natale",
+      "vitello",
+      "arrosto",
+      "arrosto di Natale",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Arrosto di Vitello in Friggitrice ad Aria: Tenero in 50 Min",
+    "seoDescription": "Arrosto di vitello in friggitrice ad aria con rosmarino e sugo veloce: dorato fuori e rosato dentro in 50 minuti. Tempi, temperatura al cuore e consigli."
+  },
+  {
+    "slug": "filetto-maiale-ripieno-prugne",
+    "title": "Filetto di Maiale Ripieno di Prugne e Albicocche Avvolto nella Pancetta",
+    "emoji": "🥓",
+    "temp": 190,
+    "time": "25",
+    "prep_time": "20",
+    "portions": "6",
+    "nutrition": {
+      "kcal": 320,
+      "proteins_g": 35,
+      "carbs_g": 12,
+      "sugars_g": 9,
+      "fats_g": 14.5,
+      "saturated_fats_g": 4,
+      "salt_g": 1.4
+    },
+    "ingredients": [
+      "2 filetti di maiale da circa 450 g l'uno",
+      "8 prugne secche denocciolate",
+      "6 albicocche secche",
+      "30 g di pinoli",
+      "8 fette sottili di pancetta affumicata (o bacon)",
+      "1 cucchiaino di timo",
+      "1 cucchiaio di olio extravergine d'oliva",
+      "Sale e pepe nero q.b."
+    ],
+    "description": "Il filetto di maiale ripieno è il secondo delle feste spagnolo (solomillo relleno): frutta secca e pinoli dentro, pancetta croccante fuori. In friggitrice ad aria è pronto in 25 minuti e resta succoso fino al centro.",
+    "instructions": [
+      "Tritare grossolanamente le prugne e le albicocche e mescolarle con i pinoli.",
+      "Eliminare dai filetti la pellicina bianca. Tagliarli per il lungo senza arrivare in fondo e aprirli a libro; batterli leggermente per avere uno spessore uniforme.",
+      "Salare poco (la pancetta è già sapida), pepare e cospargere di timo. Distribuire il ripieno al centro di ogni filetto, richiudere e arrotolare.",
+      "Avvolgere ogni filetto con 4 fette di pancetta leggermente sovrapposte e legare con lo spago ogni 3 cm. Spennellare con l'olio.",
+      "Cuocere a 190°C per 22-25 minuti, girandoli a metà cottura, finché la pancetta è croccante e il termometro al cuore segna 63°C.",
+      "Lasciar riposare 5 minuti, togliere lo spago e tagliare a fette di 2 cm."
+    ],
+    "tip": "Il riposo è importante: il ripieno si assesta e le fette non si sfaldano. Se la pancetta si colora troppo prima dei 63°C, abbassa a 170°C negli ultimi minuti. Ottimo con purè o mele cotte.",
+    "keywords": [
+      "Carne",
+      "Secondo",
+      "Proteico",
+      "Natale",
+      "filetto di maiale",
+      "maiale ripieno",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Filetto di Maiale Ripieno in Friggitrice ad Aria: 25 Min",
+    "seoDescription": "Filetto di maiale ripieno di prugne, albicocche e pinoli, avvolto nella pancetta, in friggitrice ad aria: succoso in 25 minuti a 190°C. Un secondo di Natale."
+  },
+  {
+    "slug": "galletti-arrosto-limone-aglio",
+    "title": "Galletti Arrosto al Burro, Aglio e Limone (Cornish Hens)",
+    "emoji": "🍗",
+    "temp": 180,
+    "time": "45",
+    "prep_time": "15",
+    "portions": "4",
+    "nutrition": {
+      "kcal": 475,
+      "proteins_g": 39,
+      "carbs_g": 1,
+      "sugars_g": 0.3,
+      "fats_g": 35,
+      "saturated_fats_g": 11.5,
+      "salt_g": 1.7
+    },
+    "ingredients": [
+      "2 galletti (cornish hens) da 600-700 g l'uno",
+      "30 g di burro morbido",
+      "1 cucchiaio di olio extravergine d'oliva",
+      "2 spicchi d'aglio tritati",
+      "1 cucchiaino di paprika dolce",
+      "1 cucchiaino di timo",
+      "1 limone non trattato",
+      "2 rametti di rosmarino",
+      "6 g di sale fino (1 cucchiaino) e pepe nero"
+    ],
+    "description": "I galletti arrosto sono l'alternativa elegante al tacchino: uno ogni due persone, pelle dorata e croccante, carne succosa profumata di aglio e limone. In friggitrice ad aria sono pronti in 45 minuti.",
+    "instructions": [
+      "Asciugare bene i galletti dentro e fuori con carta da cucina. Grattugiare la scorza del limone e tagliare il limone in quarti.",
+      "Mescolare il burro morbido con olio, aglio, paprika, timo, scorza di limone, sale e pepe.",
+      "Staccare delicatamente con le dita la pelle del petto e spalmare sotto metà del burro aromatico; spalmare il resto sulla pelle all'esterno. Mettere nella cavità di ogni galletto due quarti di limone e un rametto di rosmarino, e legare le cosce con lo spago.",
+      "Sistemare i galletti nel cestello con il petto verso il basso, senza che si tocchino, e cuocere a 180°C per 20 minuti.",
+      "Girarli con il petto verso l'alto e cuocere altri 20-25 minuti, finché la pelle è dorata e il termometro nella parte più spessa della coscia segna 74°C.",
+      "Lasciarli riposare 10 minuti, poi tagliarli a metà lungo lo sterno con le forbici da pollame e servire."
+    ],
+    "tip": "Due galletti da 700 g entrano in un cestello da 5,5 litri; con un cestello più piccolo cuocine uno alla volta. Se la pelle si scurisce troppo, coprila con un foglio di stagnola. Con il fondo di cottura e un po' di brodo ottieni un sugo veloce.",
+    "keywords": [
+      "Carne",
+      "Secondo",
+      "Proteico",
+      "Natale",
+      "pollo",
+      "galletto",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Galletti Arrosto in Friggitrice ad Aria: Pronti in 45 Min",
+    "seoDescription": "Galletti arrosto in friggitrice ad aria con burro, aglio e limone: pelle dorata e croccante e carne succosa in 45 minuti a 180°C. Il secondo di Natale."
+  },
+  {
+    "slug": "crocchette-prosciutto-crudo",
+    "title": "Crocchette di Prosciutto Crudo alla Spagnola (Croquetas de Jamón)",
+    "emoji": "🧆",
+    "temp": 200,
+    "time": "11",
+    "prep_time": "40",
+    "portions": "6",
+    "nutrition": {
+      "kcal": 295,
+      "proteins_g": 12.3,
+      "carbs_g": 22.7,
+      "sugars_g": 5.7,
+      "fats_g": 17,
+      "saturated_fats_g": 8.8,
+      "salt_g": 1.2
+    },
+    "ingredients": [
+      "60 g di burro",
+      "1/2 cipolla piccola tritata finissima",
+      "100 g di prosciutto crudo (meglio jamón serrano) tritato fine",
+      "70 g di farina 00",
+      "600 ml di latte intero caldo",
+      "1 pizzico di noce moscata e sale q.b.",
+      "2 uova sbattute",
+      "100 g di pangrattato",
+      "Olio di semi spray q.b."
+    ],
+    "description": "Le croquetas de jamón sono la tapa spagnola più amata: dentro una besciamella cremosa con prosciutto crudo, fuori una panatura croccante. In friggitrice ad aria si dorano in 11 minuti con un velo d'olio, perfette per l'aperitivo delle feste.",
+    "instructions": [
+      "In una padella sciogliere il burro e far appassire la cipolla a fuoco basso per 5 minuti. Aggiungere il prosciutto e farlo insaporire per 1 minuto.",
+      "Unire la farina e tostarla 2 minuti mescolando. Versare il latte caldo poco alla volta, mescolando con la frusta, e cuocere a fuoco basso per 10-12 minuti, finché l'impasto è denso e si stacca dalle pareti. Aggiungere la noce moscata e, solo se serve, il sale.",
+      "Stendere l'impasto in una pirofila, coprirlo con pellicola a contatto e lasciarlo in frigo almeno 4 ore (meglio una notte).",
+      "Con le mani leggermente unte formare circa 24 crocchette allungate da 35 g. Passarle nell'uovo, poi nel pangrattato, e ripetere una seconda volta per una panatura più resistente.",
+      "Metterle in freezer per 20 minuti, così mantengono la forma. Nebulizzare abbondante olio su tutti i lati e disporle nel cestello in un solo strato, distanziate.",
+      "Cuocere a 200°C per 10-12 minuti, girandole a metà cottura, finché sono dorate. Lasciarle riposare 2 minuti prima di servirle: dentro sono bollenti."
+    ],
+    "tip": "Se si aprono in cottura, l'impasto era troppo morbido o la panatura troppo sottile: la doppia panatura e i 20 minuti in freezer risolvono. Le croquetas surgelate già pronte vanno messe direttamente nel cestello, senza scongelarle, a 200°C per 10-12 minuti con un velo d'olio.",
+    "keywords": [
+      "Carne",
+      "Antipasto",
+      "Snack",
+      "Natale",
+      "crocchette",
+      "tapas",
+      "aperitivo",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Crocchette di Prosciutto in Friggitrice ad Aria: 11 Min",
+    "seoDescription": "Croquetas de jamón in friggitrice ad aria: besciamella cremosa al prosciutto crudo e panatura croccante in 11 minuti a 200°C. La tapa spagnola per le feste."
+  },
+  {
+    "slug": "mini-panettone",
+    "title": "Mini Panettone Fatti in Casa (Con Lievito di Birra, Pronti in Giornata)",
+    "emoji": "🍞",
+    "temp": 150,
+    "time": "22",
+    "prep_time": "40",
+    "portions": "8",
+    "nutrition": {
+      "kcal": 330,
+      "proteins_g": 7.2,
+      "carbs_g": 50,
+      "sugars_g": 22,
+      "fats_g": 11,
+      "saturated_fats_g": 6.3,
+      "salt_g": 0.45
+    },
+    "ingredients": [
+      "300 g di farina Manitoba",
+      "60 g di zucchero",
+      "5 g di lievito di birra secco (oppure 15 g fresco)",
+      "2 uova a temperatura ambiente",
+      "80 ml di latte tiepido, più 1 cucchiaio per spennellare",
+      "80 g di burro morbido, più 8 g per la superficie",
+      "1 cucchiaio di miele e 1 cucchiaino di estratto di vaniglia",
+      "La scorza grattugiata di 1 arancia e di 1 limone non trattati",
+      "3 g di sale (mezzo cucchiaino)",
+      "80 g di uvetta e 60 g di cubetti di arancia candita",
+      "8 pirottini di carta per mini panettone (7 x 5 cm)"
+    ],
+    "description": "I mini panettoni fatti in casa sono un regalo di Natale buonissimo e si preparano in giornata, senza lievito madre. In friggitrice ad aria cuociono 4 alla volta in 22 minuti: cupola dorata, interno soffice e profumato di agrumi.",
+    "instructions": [
+      "Mettere a bagno l'uvetta in acqua tiepida per 15 minuti, poi strizzarla e asciugarla. In una ciotola capiente (o nella planetaria) mescolare farina, zucchero e lievito; aggiungere uova, latte, miele, vaniglia e scorze e impastare per 8-10 minuti.",
+      "Aggiungere il sale e poi il burro morbido un pezzetto alla volta, aspettando che sia assorbito prima di aggiungere il successivo. Impastare finché l'impasto è liscio, elastico e si stacca dalla ciotola (10 minuti in planetaria, 15 a mano).",
+      "Incorporare uvetta e canditi. Coprire la ciotola e lasciar lievitare in un luogo tiepido finché l'impasto raddoppia, 2-3 ore.",
+      "Dividere l'impasto in 8 pezzi da circa 95 g, formare delle palline tese e metterle nei pirottini. Lasciar lievitare ancora 1-1,5 ore, finché l'impasto arriva a 1 cm dal bordo.",
+      "Spennellare la superficie con il latte, incidere una croce con le forbici e mettere al centro una nocciolina di burro. Sistemare 4 pirottini nel cestello, distanziati.",
+      "Cuocere a 150°C per 20-22 minuti; se dopo 10 minuti la cupola è già scura, coprirla con un foglio di stagnola. Sono cotti quando uno stecchino infilato al centro esce asciutto. Ripetere con gli altri 4 e lasciarli raffreddare completamente su una gratella."
+    ],
+    "tip": "La temperatura bassa è fondamentale: oltre i 160°C la cupola brucia prima che l'interno cuocia. I pirottini devono stare ad almeno 3 cm dalla resistenza, perché in cottura crescono ancora. Chiusi in un sacchetto per alimenti restano morbidi per 4-5 giorni.",
+    "keywords": [
+      "Lievitati",
+      "Dolce",
+      "Colazione",
+      "Natale",
+      "panettone",
+      "dolci di Natale",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Mini Panettone in Friggitrice ad Aria: Pronti in Giornata",
+    "seoDescription": "Mini panettone fatti in casa in friggitrice ad aria, con lievito di birra e senza lievito madre: soffici e profumati, cotti in 22 minuti a 150°C."
+  },
+  {
+    "slug": "cotechino-in-crosta",
+    "title": "Cotechino in Crosta di Sfoglia con Spinaci (Secondo di Capodanno)",
+    "emoji": "🥐",
+    "temp": 180,
+    "time": "20",
+    "prep_time": "20",
+    "portions": "6",
+    "nutrition": {
+      "kcal": 430,
+      "proteins_g": 19,
+      "carbs_g": 15,
+      "sugars_g": 0.8,
+      "fats_g": 33,
+      "saturated_fats_g": 13.5,
+      "salt_g": 2.3
+    },
+    "ingredients": [
+      "1 cotechino precotto da 500 g",
+      "1 rotolo di pasta sfoglia rettangolare (230 g)",
+      "150 g di spinaci surgelati, scongelati e ben strizzati",
+      "20 g di Parmigiano Reggiano grattugiato",
+      "1 cucchiaio di senape delicata (facoltativo)",
+      "1 tuorlo d'uovo e 1 cucchiaio di latte",
+      "1 cucchiaino di semi di sesamo o di papavero (facoltativo)"
+    ],
+    "description": "Il cotechino in crosta è il modo più elegante di servire il cotechino a Capodanno: avvolto nella sfoglia con uno strato di spinaci e parmigiano, si affetta come un piccolo arrosto. Il cotechino è già cotto: in friggitrice ad aria serve solo a dorare la sfoglia, in 20 minuti.",
+    "instructions": [
+      "Cuocere il cotechino nella sua busta in acqua bollente per il tempo indicato sulla confezione (di solito 20 minuti). Lasciarlo intiepidire 10 minuti, aprire la busta, scolare il grasso ed eliminare la pelle.",
+      "Mescolare gli spinaci strizzati con il parmigiano. Srotolare la sfoglia, spalmare la senape al centro e distribuire sopra gli spinaci, lasciando liberi 3 cm sui bordi.",
+      "Adagiare il cotechino ben asciugato sul lato lungo e arrotolarlo nella sfoglia. Sigillare bene la chiusura e le estremità premendo con le dita ed eliminare la pasta in eccesso. Con i ritagli formare qualche stellina e appoggiarla sopra.",
+      "Sbattere il tuorlo con il latte, spennellare tutta la superficie, cospargere con i semi e fare 3-4 forellini con uno stecchino per far uscire il vapore.",
+      "Ritagliare la carta forno della misura del cestello, adagiarvi il cotechino con la chiusura verso il basso e cuocere a 180°C per 18-20 minuti, finché la sfoglia è gonfia e ben dorata.",
+      "Lasciar riposare 5 minuti, poi tagliare a fette di 1,5 cm con un coltello seghettato. Servire con lenticchie o purè."
+    ],
+    "tip": "Il cotechino deve essere tiepido e asciutto quando lo avvolgi: se è bollente scioglie il burro della sfoglia e la crosta non si sfoglia. Un cotechino da 500 g è lungo circa 20 cm: controlla che entri in diagonale nel cestello, oppure taglialo a metà e fai due rotoli.",
+    "keywords": [
+      "Carne",
+      "Secondo",
+      "Natale",
+      "Capodanno",
+      "cotechino",
+      "cotechino in crosta",
+      "ricette di Capodanno"
+    ],
+    "seoTitle": "Cotechino in Crosta in Friggitrice ad Aria: 20 Minuti",
+    "seoDescription": "Cotechino in crosta di sfoglia con spinaci in friggitrice ad aria: dorato e fragrante in 20 minuti a 180°C. Il secondo di Capodanno elegante e facile."
+  },
+  {
+    "slug": "tortellini-croccanti",
+    "title": "Tortellini Croccanti al Parmigiano (Riciclo delle Feste)",
+    "emoji": "🥟",
+    "temp": 190,
+    "time": "10",
+    "prep_time": "10",
+    "portions": "4",
+    "nutrition": {
+      "kcal": 260,
+      "proteins_g": 10.7,
+      "carbs_g": 30,
+      "sugars_g": 2.5,
+      "fats_g": 10.5,
+      "saturated_fats_g": 4,
+      "salt_g": 1.3
+    },
+    "ingredients": [
+      "250 g di tortellini freschi (oppure avanzi di tortellini già lessati)",
+      "1 cucchiaio di olio extravergine d'oliva",
+      "30 g di Parmigiano Reggiano grattugiato",
+      "1 cucchiaino di rosmarino tritato finemente",
+      "Pepe nero macinato q.b.",
+      "150 ml di sugo di pomodoro caldo, per intingere"
+    ],
+    "description": "I tortellini croccanti sono il riciclo più goloso di Santo Stefano: fuori dorati come una chips, dentro morbidi e saporiti. In friggitrice ad aria bastano 10 minuti e un cucchiaio d'olio, da servire come aperitivo con il sugo per intingerli.",
+    "instructions": [
+      "Se i tortellini sono freschi, lessarli in acqua bollente salata per 1 minuto e scolarli. Se sono avanzi già lessati (anche in brodo), sgocciolarli bene e passare al punto successivo.",
+      "Stenderli su un canovaccio pulito e asciugarli bene, lasciandoli intiepidire 5 minuti: più sono asciutti, più diventano croccanti.",
+      "In una ciotola condirli con l'olio, il rosmarino e il pepe, mescolando delicatamente, poi aggiungere metà del parmigiano.",
+      "Disporli nel cestello in un solo strato, senza sovrapporli; se il cestello è piccolo, cuocerli in due volte.",
+      "Cuocere a 190°C per 8-10 minuti, scuotendo il cestello a metà cottura, finché sono dorati e croccanti.",
+      "Cospargere subito con il parmigiano rimasto e servire caldi, con il sugo di pomodoro caldo per intingerli."
+    ],
+    "tip": "Gli avanzi di tortellini in brodo vanno benissimo: sgocciolali, asciugali molto bene e aggiungi 1-2 minuti di cottura. Mangiali subito, perché raffreddandosi perdono croccantezza. Sono ottimi anche con maionese al limone o salsa rosa.",
+    "keywords": [
+      "Carne",
+      "Antipasto",
+      "Snack",
+      "Natale",
+      "tortellini",
+      "avanzi di Natale",
+      "riciclo",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Tortellini Croccanti in Friggitrice ad Aria: 10 Minuti",
+    "seoDescription": "Tortellini croccanti in friggitrice ad aria con parmigiano e rosmarino: dorati in 10 minuti a 190°C. Il riciclo degli avanzi delle feste per l'aperitivo."
+  },
+  {
+    "slug": "galette-des-rois",
+    "title": "Galette des Rois (Torta Francese dell'Epifania con Crema di Mandorle)",
+    "emoji": "👑",
+    "temp": 160,
+    "time": "25",
+    "prep_time": "25",
+    "portions": "6",
+    "nutrition": {
+      "kcal": 310,
+      "proteins_g": 5.3,
+      "carbs_g": 23.7,
+      "sugars_g": 11,
+      "fats_g": 21.2,
+      "saturated_fats_g": 9.4,
+      "salt_g": 0.4
+    },
+    "ingredients": [
+      "2 rotoli di pasta sfoglia rotonda (230 g l'uno)",
+      "50 g di burro morbido",
+      "50 g di zucchero",
+      "50 g di farina di mandorle",
+      "1 uovo",
+      "1/2 cucchiaino di estratto di mandorla (o di vaniglia)",
+      "1 tuorlo e 1 cucchiaio di latte (per spennellare)",
+      "1 cucchiaio di zucchero e 1 cucchiaio d'acqua (per lo sciroppo)",
+      "1 fava secca o una statuina di ceramica (la fève)"
+    ],
+    "description": "La galette des rois è la torta francese dell'Epifania: due dischi di sfoglia con un cuore di crema di mandorle e una fava nascosta. Chi la trova diventa re per un giorno. In friggitrice ad aria si fa in formato da 20 cm, dorata e sfogliata in 25 minuti.",
+    "instructions": [
+      "Lavorare il burro morbido con lo zucchero fino a ottenere una crema. Aggiungere l'uovo, la farina di mandorle e l'estratto, mescolare bene e mettere in frigo per 15 minuti.",
+      "Ritagliare dalla sfoglia due dischi di 20 cm di diametro (o 2 cm in meno del fondo del cestello), aiutandosi con un piatto.",
+      "Mettere un disco sulla carta forno ritagliata della misura del cestello. Spalmare la crema di mandorle lasciando 2 cm liberi sul bordo, nascondere la fava vicino al bordo e inumidire il bordo con un dito bagnato.",
+      "Coprire con il secondo disco e premere bene i bordi per sigillarli. Spennellare con il tuorlo sbattuto con il latte, mettere in frigo 15 minuti, spennellare di nuovo e disegnare dei motivi con la punta di un coltello, senza bucare la pasta. Fare 3-4 forellini al centro.",
+      "Cuocere a 160°C per 22-25 minuti, finché è gonfia e ben dorata anche sotto; se la superficie scurisce troppo, coprirla con la stagnola dopo 15 minuti.",
+      "Scaldare lo zucchero con l'acqua per 1 minuto e spennellare la galette appena uscita, per renderla lucida. Lasciarla intiepidire 15 minuti prima di servirla."
+    ],
+    "tip": "Nascondi la fava vicino al bordo e non al centro, così il coltello non la incontra al primo taglio. Usa solo una fava secca o una statuina di ceramica adatta alla cottura, e avvisa i bambini prima di mangiarla. Il disegno in superficie va fatto dopo il frigo, quando la pasta è fredda e non si strappa.",
+    "keywords": [
+      "Dolce",
+      "Natale",
+      "Epifania",
+      "Cucina francese",
+      "galette des rois",
+      "frangipane",
+      "dolci di Natale"
+    ],
+    "seoTitle": "Galette des Rois in Friggitrice ad Aria: Pronta in 25 Min",
+    "seoDescription": "Galette des rois in friggitrice ad aria: sfoglia dorata e cuore di crema di mandorle in 25 minuti a 160°C. La torta francese dell'Epifania con la fava."
+  },
+  {
+    "slug": "roscon-de-reyes",
+    "title": "Roscón de Reyes (Ciambella Spagnola dell'Epifania)",
+    "emoji": "🍩",
+    "temp": 160,
+    "time": "20",
+    "prep_time": "30",
+    "portions": "8",
+    "nutrition": {
+      "kcal": 240,
+      "proteins_g": 5.6,
+      "carbs_g": 38,
+      "sugars_g": 15.8,
+      "fats_g": 6.8,
+      "saturated_fats_g": 3.1,
+      "salt_g": 0.3
+    },
+    "ingredients": [
+      "250 g di farina Manitoba",
+      "50 g di zucchero",
+      "5 g di lievito di birra secco (oppure 15 g fresco)",
+      "1 uovo, più 1 uovo sbattuto per spennellare",
+      "60 ml di latte tiepido",
+      "40 g di burro morbido",
+      "1 cucchiaio di acqua di fiori d'arancio",
+      "La scorza grattugiata di 1 arancia e di 1 limone non trattati",
+      "2 g di sale (un pizzico abbondante)",
+      "60 g di frutta candita a fette, 20 g di mandorle a lamelle e 2 cucchiai di zucchero inumidito con qualche goccia d'acqua"
+    ],
+    "description": "Il roscón de Reyes è il dolce spagnolo dell'Epifania: una ciambella di pan brioche profumata ai fiori d'arancio, decorata con frutta candita e mandorle, con una sorpresa nascosta. In friggitrice ad aria se ne cuoce uno da 20 cm in 20 minuti.",
+    "instructions": [
+      "In una ciotola mescolare farina, zucchero, lievito e scorze. Aggiungere l'uovo, il latte e l'acqua di fiori d'arancio e impastare per 8 minuti.",
+      "Aggiungere il sale e poi il burro morbido poco alla volta, impastando finché l'impasto è liscio ed elastico (circa 10 minuti). Coprire e lasciar lievitare finché raddoppia, 2-3 ore.",
+      "Sgonfiare l'impasto, formare una palla, fare un buco al centro con le dita e allargarlo fino a ottenere una ciambella di 20 cm di diametro esterno: il buco deve essere largo, perché lievitando si restringe. Adagiarla sulla carta forno ritagliata della misura del cestello.",
+      "Lasciar lievitare ancora circa 1 ora, finché è quasi raddoppiata. Spennellare con l'uovo sbattuto e decorare con la frutta candita, le mandorle e lo zucchero inumidito.",
+      "Mettere la ciambella nel cestello con la sua carta e cuocere a 160°C per 18-20 minuti; se si colora troppo in fretta, coprirla con la stagnola dopo 10 minuti. È cotta quando, battendo sotto, suona vuota.",
+      "Lasciarla raffreddare su una gratella. Infilare la sorpresa dal fondo con un piccolo taglio, poi servirla così o tagliata a metà orizzontalmente e farcita con panna montata."
+    ],
+    "tip": "La sorpresa (statuina o fava) va inserita dopo la cottura, da sotto: così non rischi di rovinarla e sai esattamente dove si trova. Per la versione messicana (rosca de Reyes), decora con strisce di cotognata e zucchero. Si conserva morbida 2 giorni in un sacchetto.",
+    "keywords": [
+      "Lievitati",
+      "Dolce",
+      "Colazione",
+      "Natale",
+      "Epifania",
+      "roscón de Reyes",
+      "dolci di Natale"
+    ],
+    "seoTitle": "Roscón de Reyes in Friggitrice ad Aria: Pronto in 20 Min",
+    "seoDescription": "Roscón de Reyes in friggitrice ad aria: la ciambella spagnola dell'Epifania ai fiori d'arancio con canditi e mandorle, cotta in 20 minuti a 160°C."
+  },
+  {
+    "slug": "pollo-ripieno-natale",
+    "title": "Pollo Ripieno di Natale con Carne, Mela, Uvetta e Noci",
+    "emoji": "🐔",
+    "temp": 180,
+    "time": "65",
+    "prep_time": "25",
+    "portions": "5",
+    "nutrition": {
+      "kcal": 630,
+      "proteins_g": 45,
+      "carbs_g": 12.5,
+      "sugars_g": 8.4,
+      "fats_g": 44,
+      "saturated_fats_g": 13.6,
+      "salt_g": 1.7
+    },
+    "ingredients": [
+      "1 pollo intero da 1,5 kg",
+      "200 g di carne macinata di maiale",
+      "1/2 cipolla tritata",
+      "1 mela verde a cubetti",
+      "40 g di uvetta e 30 g di gherigli di noce tritati",
+      "1 pizzico di cannella",
+      "30 g di burro morbido",
+      "2 spicchi d'aglio tritati",
+      "1 cucchiaino di paprika dolce e 1 di origano",
+      "Sale, pepe e 1 cucchiaio di olio extravergine d'oliva"
+    ],
+    "description": "Il pollo ripieno è il secondo di Natale di molte famiglie latinoamericane: un ripieno di carne, mela, uvetta e noci che profuma di feste. In friggitrice ad aria un pollo da 1,5 kg diventa dorato e succoso in circa un'ora, senza accendere il forno.",
+    "instructions": [
+      "Scaldare l'olio in padella e far appassire la cipolla per 4 minuti. Aggiungere la carne e cuocerla 6-8 minuti, finché non è più rosa. Unire mela, uvetta, noci, cannella, sale e pepe, cuocere 2 minuti e lasciar intiepidire.",
+      "Asciugare bene il pollo dentro e fuori. Mescolare il burro con aglio, paprika, origano, sale e pepe e spalmarlo sul pollo, anche sotto la pelle del petto.",
+      "Riempire la cavità con il ripieno tiepido senza pressarlo (quello che avanza si scalda a parte). Chiudere l'apertura con stecchini o spago e legare le cosce.",
+      "Mettere il pollo nel cestello con il petto verso il basso e cuocere a 180°C per 35 minuti.",
+      "Girarlo con il petto verso l'alto e cuocere altri 25-35 minuti, finché il termometro segna 74°C sia nella parte più spessa della coscia sia al centro del ripieno.",
+      "Lasciarlo riposare 10 minuti, togliere lo spago, estrarre il ripieno con un cucchiaio e trinciare il pollo."
+    ],
+    "tip": "Riempi il pollo solo all'ultimo momento, mai la sera prima, e controlla sempre con il termometro che anche il ripieno arrivi a 74°C. Un pollo ripieno da 1,5 kg richiede un cestello da almeno 5,5 litri, con 2 cm di spazio dalla resistenza: se non entra, usa un pollo da 1,2-1,3 kg.",
+    "keywords": [
+      "Carne",
+      "Secondo",
+      "Proteico",
+      "Natale",
+      "pollo ripieno",
+      "pollo intero",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Pollo Ripieno in Friggitrice ad Aria: il Secondo di Natale",
+    "seoDescription": "Pollo ripieno di Natale in friggitrice ad aria con carne, mela, uvetta e noci: dorato e succoso in circa un'ora a 180°C. Tempi e temperature al cuore."
+  },
+  {
     "slug": "cosciotto-maiale-arancia",
     "title": "Cosciotto di Maiale all'Arancia (Arrosto di Natale Latino)",
     "emoji": "🍖",
