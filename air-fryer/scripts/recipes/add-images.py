@@ -11,6 +11,8 @@ Uso:
 
 Nei passaggi "-" lascia quel numero senza foto: "--steps a.jpg - c.jpg" crea step_1 e step_3.
 Nella copertina le bande uniformi bianche o trasparenti sui bordi vengono tolte prima del ritaglio.
+Con --cx si sposta il ritaglio quadrato in orizzontale: 0.5 è il centro (predefinito), 0.45 un po'
+a sinistra, 0.55 un po' a destra. Serve quando il piatto non è al centro della foto.
 """
 import argparse, os
 from PIL import Image, ImageOps
@@ -53,11 +55,15 @@ def main():
     ap.add_argument('image')
     ap.add_argument('--cover')
     ap.add_argument('--steps', nargs='*', default=[])
+    ap.add_argument('--cx', type=float, default=0.5, help='centro orizzontale del ritaglio della copertina (0-1)')
     a = ap.parse_args()
     if a.cover:
         im = trim_bands(open_rgb(a.cover))
         side = min(im.size)
-        im = im.crop(((im.width - side) // 2, (im.height - side) // 2, (im.width + side) // 2, (im.height + side) // 2))
+        x0 = round(im.width * a.cx - side / 2)
+        x0 = max(0, min(im.width - side, x0))
+        y0 = (im.height - side) // 2
+        im = im.crop((x0, y0, x0 + side, y0 + side))
         im = im.resize((1024, 1024), Image.LANCZOS)
         dest = os.path.join(OUT, f'{a.image}.webp')
         im.save(dest, 'WEBP', quality=82, method=6)

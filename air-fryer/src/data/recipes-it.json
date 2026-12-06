@@ -1,5 +1,353 @@
 [
   {
+    "slug": "cosciotto-maiale-arancia",
+    "title": "Cosciotto di Maiale all'Arancia (Arrosto di Natale Latino)",
+    "emoji": "🍖",
+    "temp": 180,
+    "time": "60",
+    "prep_time": "20",
+    "portions": "6",
+    "nutrition": {
+      "kcal": 395,
+      "proteins_g": 41,
+      "carbs_g": 8,
+      "sugars_g": 7,
+      "fats_g": 22,
+      "saturated_fats_g": 6.5,
+      "salt_g": 1.6
+    },
+    "ingredients": [
+      "1,2 kg di cosciotto di maiale disossato e legato",
+      "200 ml di succo d'arancia (circa 2 arance)",
+      "4 spicchi d'aglio schiacciati",
+      "2 cucchiai di olio extravergine d'oliva",
+      "1 cucchiaio di aceto di mele",
+      "1 cucchiaino di cumino in polvere",
+      "1 cucchiaino di origano secco",
+      "1 cucchiaino di paprika dolce",
+      "8 g di sale",
+      "Pepe nero q.b.",
+      "2 cucchiai di miele (circa 30 g)"
+    ],
+    "description": "La pierna de cerdo è l'arrosto di Natale di Messico, Colombia e Perù. Marinata all'arancia e aglio dalla sera prima, in friggitrice ad aria diventa dorata fuori e succosa dentro in un'ora.",
+    "instructions": [
+      "Mescolare succo d'arancia, aglio, olio, aceto, cumino, origano, paprika, sale e pepe. Mettere da parte 4 cucchiai di marinata in un contenitore pulito per la glassa.",
+      "Bucherellare la carne con la punta di un coltello, massaggiarla con il resto della marinata, coprire e lasciar riposare in frigorifero per almeno 8 ore.",
+      "Togliere la carne dal frigorifero 30 minuti prima, scolarla dalla marinata (da eliminare) e asciugarne la superficie con carta assorbente.",
+      "Mettere il cosciotto nel cestello e cuocere a 180°C per 55-60 minuti, girandolo ogni 20 minuti.",
+      "Mescolare i 4 cucchiai di marinata tenuti da parte con il miele e spennellare la carne negli ultimi 5 minuti di cottura.",
+      "Controllare con un termometro che il cuore abbia raggiunto 68°C, poi lasciar riposare 15 minuti coperto con un foglio di alluminio e affettare sottile."
+    ],
+    "tip": "Serve una friggitrice da almeno 5,5 litri: la carne deve stare nel cestello senza toccare la resistenza. Se il pezzo pesa di più, calcola circa 25 minuti ogni 500 g e affidati sempre al termometro.",
+    "keywords": [
+      "Carne",
+      "Secondo",
+      "Proteico",
+      "Natale",
+      "Cucina latinoamericana",
+      "arrosto di maiale",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Arrosto di Maiale in Friggitrice ad Aria all'Arancia: 60 Min",
+    "seoDescription": "Arrosto di maiale in friggitrice ad aria: cosciotto marinato all'arancia, dorato fuori e succoso dentro in 60 minuti a 180°C. L'arrosto di Natale latino."
+  },
+  {
+    "slug": "arrosto-fesa-tacchino",
+    "title": "Arrosto di Fesa di Tacchino al Burro alle Erbe (Succoso, Non Asciutto)",
+    "emoji": "🦃",
+    "temp": 180,
+    "time": "50",
+    "prep_time": "15",
+    "portions": "6",
+    "nutrition": {
+      "kcal": 290,
+      "proteins_g": 48,
+      "carbs_g": 1,
+      "sugars_g": 0.5,
+      "fats_g": 10,
+      "saturated_fats_g": 4.5,
+      "salt_g": 1.5
+    },
+    "ingredients": [
+      "1 fesa di tacchino intera da 1,2 kg, legata (chiedi al macellaio un arrosto di petto)",
+      "40 g di burro morbido",
+      "2 spicchi d'aglio tritati finemente",
+      "1 cucchiaio di rosmarino tritato",
+      "6 foglie di salvia tritate",
+      "1 cucchiaino di timo",
+      "1 cucchiaio di olio extravergine d'oliva",
+      "8 g di sale fino (circa 1 cucchiaino e mezzo)",
+      "Pepe nero macinato q.b."
+    ],
+    "description": "La fesa di tacchino è l'arrosto di Natale che entra nel cestello: con il burro alle erbe e il termometro resta succosa e dorata in 50 minuti. Molto più semplice di un tacchino intero, e con meno avanzi.",
+    "instructions": [
+      "Tirare fuori la fesa dal frigo 30 minuti prima e asciugarla bene con carta da cucina. Se non è già legata, legarla con lo spago ogni 3 cm per darle una forma regolare.",
+      "In una ciotola lavorare il burro morbido con aglio, rosmarino, salvia, timo, sale e pepe fino a ottenere una crema.",
+      "Spalmare il burro alle erbe su tutta la superficie della carne, massaggiandolo bene, e completare con un filo d'olio.",
+      "Preriscaldare la friggitrice ad aria a 180°C per 3 minuti, poi adagiare la fesa nel cestello.",
+      "Cuocere a 180°C per 25 minuti, girarla con due pinze e proseguire per altri 20-25 minuti, finché il termometro al cuore segna 72°C.",
+      "Avvolgere la fesa nella carta stagnola e lasciarla riposare 10 minuti: la temperatura sale fino a circa 74°C e i succhi si distribuiscono. Togliere lo spago, affettare sottile e servire con il fondo di cottura."
+    ],
+    "tip": "Il termometro fa la differenza: il petto di tacchino passa da succoso ad asciutto in pochi minuti. Se la superficie si scurisce troppo prima di arrivare a 72°C, coprila con un foglio di stagnola per l'ultimo quarto d'ora. Con 1,2 kg serve un cestello da almeno 5 litri.",
+    "keywords": [
+      "Carne",
+      "Secondo",
+      "Proteico",
+      "Natale",
+      "tacchino",
+      "fesa di tacchino",
+      "arrosto di Natale",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Fesa di Tacchino in Friggitrice ad Aria: Arrosto in 50 Min",
+    "seoDescription": "Arrosto di fesa di tacchino in friggitrice ad aria con burro alle erbe: succoso e dorato in 50 minuti a 180°C. Tempi, temperatura al cuore e consigli."
+  },
+  {
+    "slug": "petto-anatra-miele-spezie",
+    "title": "Petto d'Anatra al Miele e Spezie di Natale (Magret Rosato)",
+    "emoji": "🦆",
+    "temp": 200,
+    "time": "14",
+    "prep_time": "10",
+    "portions": "4",
+    "nutrition": {
+      "kcal": 335,
+      "proteins_g": 34,
+      "carbs_g": 9,
+      "sugars_g": 8.5,
+      "fats_g": 18,
+      "saturated_fats_g": 5.5,
+      "salt_g": 1.0
+    },
+    "ingredients": [
+      "2 petti d'anatra (magret) da circa 350 g l'uno",
+      "2 cucchiai di miele (40 g)",
+      "1 cucchiaio di succo d'arancia",
+      "1/2 cucchiaino di cannella in polvere",
+      "1/2 cucchiaino di zenzero in polvere",
+      "1 pizzico di chiodi di garofano macinati",
+      "Sale grosso e pepe nero q.b."
+    ],
+    "description": "Il petto d'anatra è il secondo delle feste più facile da azzeccare in friggitrice ad aria: pelle croccante, carne rosata e una glassa al miele e spezie che sa di Natale. In tavola in 15 minuti.",
+    "instructions": [
+      "Tirare fuori i petti dal frigo 20 minuti prima e asciugarli. Incidere la pelle a griglia con un coltello affilato, a rombi di 1 cm, senza arrivare alla carne.",
+      "Salare bene la pelle, facendo entrare il sale nei tagli, e pepare il lato della carne.",
+      "In una ciotolina mescolare il miele con il succo d'arancia, la cannella, lo zenzero e i chiodi di garofano.",
+      "Mettere i petti nel cestello con la pelle verso il basso e cuocere a 200°C per 5 minuti, così il grasso inizia a sciogliersi.",
+      "Girarli con la pelle verso l'alto e cuocere ancora 6 minuti. Spennellare la pelle con la glassa al miele e cuocere altri 2-3 minuti, finché è lucida e caramellata e il termometro al cuore segna 55-57°C (rosato).",
+      "Lasciar riposare 5 minuti su un tagliere, poi tagliare a fette spesse in diagonale e servire con il resto della glassa."
+    ],
+    "tip": "Dopo la cottura nel cassetto trovi parecchio grasso d'anatra: lascialo intiepidire, filtralo e conservalo in frigo. È perfetto per arrostire le patate. Se preferisci la carne più cotta, prosegui fino a 63°C al cuore.",
+    "keywords": [
+      "Carne",
+      "Secondo",
+      "Proteico",
+      "Natale",
+      "anatra",
+      "petto d'anatra",
+      "magret",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Petto d'Anatra in Friggitrice ad Aria: Rosato in 14 Min",
+    "seoDescription": "Petto d'anatra in friggitrice ad aria con glassa al miele e spezie: pelle croccante e carne rosata in 14 minuti a 200°C. Un secondo di Natale facile."
+  },
+  {
+    "slug": "prosciutto-cotto-glassato-miele",
+    "title": "Prosciutto Cotto Glassato al Miele (Christmas Ham all'Americana)",
+    "emoji": "🍖",
+    "temp": 160,
+    "time": "45",
+    "prep_time": "10",
+    "portions": "8",
+    "nutrition": {
+      "kcal": 270,
+      "proteins_g": 28,
+      "carbs_g": 15,
+      "sugars_g": 13.5,
+      "fats_g": 10.5,
+      "saturated_fats_g": 4,
+      "salt_g": 3.4
+    },
+    "ingredients": [
+      "1 trancio di prosciutto cotto senza osso da 1,2 kg (già cotto: chiedilo intero in salumeria)",
+      "4 cucchiai di miele (85 g)",
+      "2 cucchiai di zucchero di canna (25 g)",
+      "1 cucchiaio di senape di Digione",
+      "2 cucchiai di succo d'arancia",
+      "15 g di burro fuso",
+      "1/4 di cucchiaino di chiodi di garofano macinati"
+    ],
+    "description": "Il prosciutto glassato al miele è il re della tavola di Natale americana. Il prosciutto è già cotto: la friggitrice ad aria lo scalda fino al cuore e poi caramella la glassa in superficie, lucida e croccante sui bordi.",
+    "instructions": [
+      "Tirare fuori il prosciutto dal frigo 30 minuti prima. Incidere la superficie a rombi con tagli profondi mezzo centimetro.",
+      "In un pentolino o al microonde scaldare miele, zucchero di canna, senape, succo d'arancia, burro e chiodi di garofano, mescolando finché lo zucchero si scioglie.",
+      "Avvolgere bene il prosciutto nella carta stagnola e metterlo nel cestello.",
+      "Cuocere a 160°C per 35 minuti, finché il termometro al cuore segna circa 50°C.",
+      "Aprire la stagnola, spennellare metà della glassa su tutta la superficie e cuocere a 190°C per 4 minuti. Spennellare il resto della glassa e cuocere altri 4-5 minuti, finché è lucida e caramellata e il cuore arriva a 60°C.",
+      "Lasciar riposare 10 minuti, poi affettare e servire con il fondo di glassa rimasto nella stagnola."
+    ],
+    "tip": "Il prosciutto deve stare ad almeno 2 cm dalla resistenza: con 1,2 kg serve un cestello da 5,5 litri. Se lo zucchero si scurisce troppo in fretta, abbassa a 180°C. Gli avanzi sono ottimi nei panini o a dadini nella pasta al forno.",
+    "keywords": [
+      "Carne",
+      "Secondo",
+      "Proteico",
+      "Natale",
+      "prosciutto cotto",
+      "prosciutto glassato",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Prosciutto Cotto Glassato in Friggitrice ad Aria: 45 Min",
+    "seoDescription": "Prosciutto cotto glassato al miele in friggitrice ad aria: scaldato fino al cuore e caramellato in 45 minuti. Il Christmas ham americano, facile e d'effetto."
+  },
+  {
+    "slug": "prime-rib-costata-arrosto",
+    "title": "Prime Rib: Arrosto di Costata di Manzo con Burro all'Aglio ed Erbe",
+    "emoji": "🥩",
+    "temp": 200,
+    "time": "45",
+    "prep_time": "15",
+    "portions": "6",
+    "nutrition": {
+      "kcal": 560,
+      "proteins_g": 44,
+      "carbs_g": 1,
+      "sugars_g": 0,
+      "fats_g": 42,
+      "saturated_fats_g": 18,
+      "salt_g": 1.9
+    },
+    "ingredients": [
+      "1 arrosto di costata di manzo disossato (prime rib o roast beef di costata) da 1,4 kg, legato",
+      "40 g di burro morbido",
+      "3 spicchi d'aglio tritati",
+      "1 cucchiaio di rosmarino tritato",
+      "1 cucchiaio di timo fresco",
+      "1 cucchiaio di olio extravergine d'oliva",
+      "10 g di sale grosso (2 cucchiaini)",
+      "1 cucchiaino di pepe nero macinato grosso"
+    ],
+    "description": "Il prime rib è l'arrosto di manzo delle feste americane: crosta saporita fuori, interno rosa e succoso. Con un pezzo disossato da 1,4 kg la friggitrice ad aria fa tutto in 45 minuti, con il termometro come unica regola.",
+    "instructions": [
+      "Salare la carne su tutti i lati con il sale grosso. Se hai tempo, lasciarla in frigo scoperta per 12-24 ore: la crosta viene molto più saporita. Tirarla fuori dal frigo 1 ora prima della cottura.",
+      "Lavorare il burro morbido con aglio, rosmarino, timo, pepe e olio, e spalmarlo su tutta la superficie dell'arrosto.",
+      "Preriscaldare la friggitrice ad aria a 200°C per 5 minuti e adagiare la carne nel cestello con il lato grasso verso l'alto.",
+      "Cuocere a 200°C per 15 minuti per formare la crosta.",
+      "Abbassare a 160°C e proseguire per 25-35 minuti, finché il termometro al cuore segna 52°C per una cottura al sangue-media (55°C per media).",
+      "Coprire con la stagnola e lasciar riposare 15-20 minuti: la temperatura sale di 4-5 gradi. Togliere lo spago e tagliare a fette spesse 1,5 cm contro le fibre."
+    ],
+    "tip": "Non tagliare subito l'arrosto: senza riposo i succhi finiscono sul tagliere. Se il tuo pezzo ha l'osso, conta 5-10 minuti in più e verifica che entri nel cestello a 2 cm dalla resistenza. Servilo con salsa al rafano o con il suo fondo di cottura.",
+    "keywords": [
+      "Carne",
+      "Secondo",
+      "Proteico",
+      "Natale",
+      "manzo",
+      "costata",
+      "roast beef",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Prime Rib in Friggitrice ad Aria: Costata Arrosto in 45 Min",
+    "seoDescription": "Prime rib in friggitrice ad aria: arrosto di costata di manzo con crosta all'aglio ed erbe e cuore rosa in 45 minuti. Temperature al cuore e tempi di riposo."
+  },
+  {
+    "slug": "alberello-pasta-sfoglia-pesto",
+    "title": "Alberello di Pasta Sfoglia al Pesto e Parmigiano (Antipasto di Natale)",
+    "emoji": "🎄",
+    "temp": 180,
+    "time": "13",
+    "prep_time": "20",
+    "portions": "8",
+    "nutrition": {
+      "kcal": 290,
+      "proteins_g": 6,
+      "carbs_g": 21,
+      "sugars_g": 1,
+      "fats_g": 20,
+      "saturated_fats_g": 8,
+      "salt_g": 0.9
+    },
+    "ingredients": [
+      "2 rotoli di pasta sfoglia rettangolare (230 g l'uno)",
+      "4 cucchiai di pesto alla genovese (60 g)",
+      "40 g di Parmigiano Reggiano grattugiato",
+      "1 tuorlo d'uovo",
+      "1 cucchiaio di latte",
+      "1 cucchiaio di pinoli (facoltativo)"
+    ],
+    "description": "L'alberello di pasta sfoglia è l'antipasto di Natale che fa scena e si prepara in 20 minuti. In friggitrice ad aria se ne cuoce uno alla volta: 13 minuti e i rami sono dorati, sfogliati e profumati di pesto.",
+    "instructions": [
+      "Srotolare un rotolo di sfoglia e tagliarlo a metà sul lato corto. Spalmare metà del pesto su una metà, lasciando 1 cm libero sui bordi, e cospargere con metà del parmigiano.",
+      "Coprire con l'altra metà di sfoglia e premere leggermente. Ritagliare un triangolo alto circa 20 cm con la base di 15 cm, più un piccolo rettangolo alla base come tronco: deve entrare nel cestello.",
+      "Con un coltello fare dei tagli orizzontali ogni 1,5 cm su entrambi i lati, lasciando intatta una striscia centrale larga 2 cm. Attorcigliare ogni ramo su sé stesso due volte.",
+      "Sbattere il tuorlo con il latte e spennellare l'alberello. Cospargere con i pinoli. Ripetere con il secondo rotolo e, con i ritagli, formare delle stelline.",
+      "Ritagliare la carta forno della misura del cestello, adagiarvi l'alberello e metterlo nella friggitrice ad aria (mai la carta da sola, senza peso sopra).",
+      "Cuocere a 180°C per 12-14 minuti, finché è gonfio e dorato anche sotto. Ripetere con il secondo alberello e cuocere le stelline per 6-7 minuti. Servire tiepido, staccando i rami con le mani."
+    ],
+    "tip": "Tieni la sfoglia ben fredda di frigo fino al momento di tagliarla: i rami si attorcigliano senza strapparsi. Al posto del pesto puoi usare crema di olive, pomodori secchi tritati o, in versione dolce, crema spalmabile alle nocciole e zucchero alla cannella.",
+    "keywords": [
+      "Lievitati",
+      "Antipasto",
+      "Snack",
+      "Vegetariano",
+      "Natale",
+      "pasta sfoglia",
+      "antipasti di Natale",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Alberello di Pasta Sfoglia in Friggitrice ad Aria: 13 Min",
+    "seoDescription": "Alberello di pasta sfoglia al pesto in friggitrice ad aria: l'antipasto di Natale dorato e sfogliato in 13 minuti a 180°C. Facile, veloce e d'effetto."
+  },
+  {
+    "slug": "capesante-gratinate",
+    "title": "Capesante Gratinate nel Guscio (Antipasto della Vigilia)",
+    "emoji": "🐚",
+    "temp": 200,
+    "time": "7",
+    "prep_time": "15",
+    "portions": "4",
+    "nutrition": {
+      "kcal": 180,
+      "proteins_g": 10.5,
+      "carbs_g": 8,
+      "sugars_g": 0.5,
+      "fats_g": 11,
+      "saturated_fats_g": 3.8,
+      "salt_g": 0.8
+    },
+    "ingredients": [
+      "8 capesante con il guscio (oppure 8 noci di capesante e 8 mezzi gusci puliti)",
+      "30 g di pangrattato",
+      "1 spicchio d'aglio tritato finemente",
+      "2 cucchiai di prezzemolo tritato",
+      "La scorza grattugiata di 1/2 limone non trattato",
+      "20 g di burro fuso",
+      "2 cucchiai di olio extravergine d'oliva",
+      "Sale e pepe q.b."
+    ],
+    "description": "Le capesante gratinate sono l'antipasto elegante della Vigilia e del cenone. In friggitrice ad aria bastano 7 minuti: la panatura all'aglio e prezzemolo diventa croccante e la capasanta resta tenera, senza diventare gommosa.",
+    "instructions": [
+      "Se le capesante sono nel guscio, aprirle con un coltellino, staccare il mollusco ed eliminare la frangia scura e il sacchetto nero, tenendo la noce bianca e il corallo arancione. Sciacquare i gusci concavi.",
+      "Asciugare benissimo le capesante con carta da cucina e rimetterne una in ogni mezzo guscio. Salare e pepare leggermente.",
+      "In una ciotola mescolare pangrattato, aglio, prezzemolo, scorza di limone, burro fuso e un cucchiaio d'olio, fino a ottenere un composto umido e sabbioso.",
+      "Coprire ogni capasanta con un cucchiaino abbondante di panatura, premendo appena, e completare con un filo d'olio.",
+      "Sistemare i gusci nel cestello appoggiandoli su palline di carta stagnola, perché restino dritti.",
+      "Cuocere a 200°C per 6-7 minuti, finché la panatura è dorata e la capasanta è appena opaca al centro. Servire subito con spicchi di limone."
+    ],
+    "tip": "Il segreto è non cuocerle troppo: oltre gli 8 minuti diventano gommose. Se le noci sono piccole (meno di 2 cm di spessore) bastano 5 minuti. Con le capesante surgelate, scongelale in frigo la notte prima e asciugale molto bene.",
+    "keywords": [
+      "Pesce",
+      "Antipasto",
+      "Proteico",
+      "Natale",
+      "capesante",
+      "frutti di mare",
+      "Vigilia di Natale",
+      "ricette di Natale"
+    ],
+    "seoTitle": "Capesante Gratinate in Friggitrice ad Aria: Pronte in 7 Min",
+    "seoDescription": "Capesante gratinate in friggitrice ad aria con aglio, prezzemolo e limone: croccanti fuori e tenere dentro in 7 minuti a 200°C. L'antipasto della Vigilia."
+  },
+  {
     "slug": "bunuelos-colombiani",
     "title": "Buñuelos Colombiani al Formaggio (Il Dolce-Salato di Natale)",
     "emoji": "🧀",
