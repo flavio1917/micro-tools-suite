@@ -1,6 +1,6 @@
 # Natale, gruppo 4: prompt per le copertine
 
-Funziona come il gruppo 1: una chat nuova per ogni copertina. Incolla il blocco **STILE** di `natale-gruppo-1-copertine.md` e subito sotto il SOGGETTO qui sotto. Il nome della cartella serve per mandarmi il file.
+Funziona come il gruppo 1: una chat nuova per ogni copertina, con allegata la copertina dei gamberoni come riferimento di stile. Incolla il blocco **STILE** di `natale-gruppo-1-copertine.md` e subito sotto il SOGGETTO qui sotto. Il nome della cartella serve per mandarmi il file.
 
 **1. Cotechino in crosta** (cartella `cotechino-in-crosta`)
 ```

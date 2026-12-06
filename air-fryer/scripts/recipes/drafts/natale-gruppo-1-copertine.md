@@ -2,14 +2,25 @@
 
 Una copertina per ricetta. Con la copertina la pagina si può pubblicare subito; le foto dei passaggi si aggiungono dopo con `scripts/recipe-images/manual/prompt-generale.md`.
 
-**Come fare:** una chat nuova per ogni copertina. Incolla il blocco "STILE" e subito sotto il blocco "SOGGETTO" della ricetta. Se lo strumento accetta immagini, allega come esempio di stile una copertina che c'è già sul sito, per esempio https://www.crispissimo.com/images/recipes/funghi-panati.webp, scrivendo: "usala solo come riferimento di stile e luce".
+**Come fare:** una chat nuova per ogni copertina. Allega come riferimento di stile la copertina dei gamberoni (https://www.crispissimo.com/images/recipes/gamberoni-aglio-prezzemolo.webp), poi incolla nello stesso messaggio il blocco "STILE" e subito sotto il blocco "SOGGETTO" della ricetta.
+
+Le prime copertine fatte con Gemini sono venute più chiare delle altre del sito, che sono quasi tutte scure (luminosità mediana 81 su 255). Per questo lo STILE insiste su sfondo quasi nero, una sola luce laterale e niente finestre.
 
 ## STILE (uguale per tutte)
 ```
-Crea UNA foto di copertina quadrata 1:1 per un sito di ricette per friggitrice ad aria.
-Stile: food photography realistica, scura e d'atmosfera: sfondo scuro quasi nero, tavolo di legno rustico scuro, luce calda laterale da sinistra che fa brillare il cibo, profondità di campo ridotta, inquadratura a 3/4 ravvicinata. Il piatto è già servito: niente cestello e niente friggitrice. Cibo su ceramica scura, su un piatto da portata o su un tagliere di legno con un pezzo di tela di juta; qualche ingrediente della ricetta come oggetto di contorno, sfocato sul fondo.
-Il cibo deve sembrare vero, invitante e appena cotto, con forme e quantità realistiche.
-Vietati: testo, scritte, loghi, filigrane, mani, persone, finestre, bicchieri di vino, bottiglie di alcolici, griglie o collage.
+Crea UNA foto di copertina per un sito di ricette per friggitrice ad aria. Formato quadrato 1:1; se non puoi, tieni il piatto al centro con spazio libero ai lati, perché verrà ritagliata al quadrato.
+L'immagine allegata serve solo come riferimento per luce, colori, tavolo e atmosfera: non copiarne il cibo, i piatti né gli oggetti.
+
+STILE
+- Food photography realistica, scura e d'atmosfera (low-key, chiaroscuro), da cena della Vigilia.
+- Sfondo buio, quasi nero, che sfuma nell'ombra: nessuna parete visibile, NESSUNA finestra, tenda o luce del giorno.
+- Una sola luce calda e radente da sinistra, fuori campo: fa brillare il cibo e lascia in ombra il resto.
+- Tavolo di legno rustico scuro e vissuto; profondità di campo ridotta; inquadratura a 3/4 ravvicinata.
+- Piatto già servito: niente cestello, friggitrice o carta stagnola.
+- Cibo vero, invitante e appena cotto, con forme e quantità realistiche.
+- Sul fondo, sfocati, solo gli oggetti del soggetto, più al massimo un rametto di pino o di agrifoglio. Niente lucine, palline o decorazioni vistose.
+- Vietati: testo, scritte, loghi, filigrane, mani, persone, finestre, bicchieri di vino, bottiglie di alcolici, griglie o collage.
+- Prima di consegnare controlla: foto scura con sfondo quasi nero, nessuna finestra, un solo piatto protagonista, nessuna scritta.
 ```
 
 ## SOGGETTO per ricetta
@@ -41,5 +52,5 @@ SOGGETTO: 4 boudin blanc (salsicce bianche francesi lisce e chiare, budello legg
 
 **6. Cosciotto di maiale all'arancia** (cartella `cosciotto-maiale-arancia`)
 ```
-SOGGETTO: arrosto di cosciotto di maiale legato con lo spago da cucina, crosta ambrata e lucida di glassa all'arancia e miele, già affettato per metà: le fette sono rosate al centro e succose. Su un tagliere di legno. Sul fondo, sfocati: arance tagliate a metà, spicchi d'aglio e rametti di origano.
+SOGGETTO: arrosto di cosciotto di maiale legato con lo spago da cucina, crosta ambrata e lucida di glassa all'arancia e miele, già affettato per metà: fette sottili, chiare e succose. Su un tagliere di legno. Sul fondo, sfocati: arance tagliate a metà, spicchi d'aglio e rametti di origano.
 ```
