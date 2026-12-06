@@ -1,0 +1,178 @@
+---
+// Guida "friggitrice ad aria nuova": primo utilizzo, errori da evitare e prime 5 ricette.
+import AmazonAffiliate from '../ads/AmazonAffiliate.astro';
+import { TOOL_PRODUCT, type ProductId } from '../../lib/affiliate';
+import RelatedTools from '../RelatedTools.astro';
+import MainLayout from '../../layouts/MainLayout.astro';
+import { homeUrl } from '../../lib/site-urls';
+import Disclaimer from '../../components/Disclaimer.astro';
+import { content, FIRST_RECIPES } from '../../i18n/pages/tools/primo-utilizzo';
+import recipesIt from '../../data/recipes-it.json';
+import recipesEn from '../../data/recipes-en.json';
+import recipesEs from '../../data/recipes-es.json';
+import recipesFr from '../../data/recipes-fr.json';
+
+const { lang = 'it' } = Astro.props;
+const L = (['it', 'en', 'es', 'fr'].includes(lang) ? lang : 'it') as 'it' | 'en' | 'es' | 'fr';
+const t = content[L];
+
+const alternateUrls = {
+  it: `https://www.crispissimo.com/strumenti/primo-utilizzo-friggitrice-ad-aria/`,
+  en: `https://www.crispissimo.com/en/tools/new-air-fryer-first-use/`,
+  es: `https://www.crispissimo.com/es/herramientas/primer-uso-freidora-aire/`,
+  fr: `https://www.crispissimo.com/fr/outils/premiere-utilisation-friteuse-air/`,
+  "x-default": `https://www.crispissimo.com/strumenti/primo-utilizzo-friggitrice-ad-aria/`
+};
+const hubName = { it: 'Strumenti', en: 'Tools', es: 'Herramientas', fr: 'Outils' }[L];
+const hubPath = { it: '/strumenti', en: '/en/tools', es: '/es/herramientas', fr: '/fr/outils' }[L];
+
+// Ricette: titolo, immagine e indirizzo nella lingua della pagina, partendo dallo slug italiano.
+const datasets: Record<string, any[]> = { it: recipesIt, en: recipesEn, es: recipesEs, fr: recipesFr };
+const recipes = FIRST_RECIPES.map((slugIt) => {
+  const it = (recipesIt as any[]).find((r) => r.slug === slugIt);
+  if (!it) return null;
+  const base = it.image || it.slug;
+  const r = L === 'it' ? it : datasets[L].find((x) => (x.image || x.slug) === base);
+  if (!r) return null;
+  return {
+    href: L === 'it' ? `/recipes/${r.slug}` : `/${L}/recipes/${r.slug}`,
+    img: `/images/recipes/${base}.webp`,
+    title: r.title,
+    emoji: r.emoji,
+    temp: `${r.temp}${L === 'en' ? '°F' : '°C'}`,
+    time: `${r.time} min`,
+    note: (t.recipeNotes as Record<string, string>)[slugIt],
+  };
+}).filter(Boolean) as { href: string; img: string; title: string; emoji: string; temp: string; time: string; note: string }[];
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": homeUrl(L) },
+    { "@type": "ListItem", "position": 2, "name": hubName, "item": `https://www.crispissimo.com${hubPath}` },
+    { "@type": "ListItem", "position": 3, "name": t.breadcrumb, "item": alternateUrls[L] }
+  ]
+};
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": t.faqs.map((faq) => ({
+    "@type": "Question",
+    "name": faq.q,
+    "acceptedAnswer": { "@type": "Answer", "text": faq.a }
+  }))
+};
+---
+
+<MainLayout alternateUrls={alternateUrls} title={t.title} lang={L} description={t.desc}>
+  <section class="max-w-4xl mx-auto py-8 md:py-16 px-4">
+
+    <nav aria-label="Breadcrumb" class="mb-8 flex justify-start w-full overflow-x-auto pb-2">
+      <ol class="flex items-center space-x-2 text-xs md:text-sm text-slate-500 dark:text-slate-400 whitespace-nowrap">
+        <li><a href={L === 'it' ? '/' : `/${L}/`} class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Home</a></li>
+        <li><span class="mx-1.5 md:mx-2 text-slate-300 dark:text-slate-600">/</span></li>
+        <li><a href={hubPath} class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">{hubName}</a></li>
+        <li><span class="mx-1.5 md:mx-2 text-slate-300 dark:text-slate-600">/</span></li>
+        <li aria-current="page" class="text-slate-800 dark:text-slate-200 font-medium truncate">{t.breadcrumb}</li>
+      </ol>
+    </nav>
+
+    <header class="text-center mb-12">
+      <div class="inline-flex items-center justify-center mb-6">
+        <span class="px-4 py-1.5 bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-500/30 rounded-full text-xs text-emerald-700 dark:text-emerald-400 font-bold shadow-sm transition-colors">
+          {t.eeatBadge}
+        </span>
+      </div>
+      <h1 class="tool-title text-3xl md:text-5xl mb-4 text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-teal-600 dark:from-emerald-400 dark:to-teal-400 pb-1">{t.h1}</h1>
+      <p class="tool-text text-base md:text-xl max-w-2xl mx-auto font-medium text-slate-600 dark:text-slate-300">{t.intro}</p>
+    </header>
+
+    <div class="space-y-10 max-w-3xl mx-auto relative z-10">
+
+      <div class="tool-card relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-1.5 h-full bg-blue-500"></div>
+        <h2 class="tool-subtitle mb-3">{t.fsTitle}</h2>
+        <p class="tool-text text-sm md:text-base" set:html={t.fsText}></p>
+      </div>
+
+      <div>
+        <h2 class="tool-subtitle mb-6">{t.stepsTitle}</h2>
+        <ol class="space-y-4">
+          {t.steps.map((step, i) => (
+            <li class="tool-card flex gap-4 items-start !p-5">
+              <span class="flex-shrink-0 w-9 h-9 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center">{i + 1}</span>
+              <div>
+                <h3 class="text-lg font-bold mb-1 text-slate-800 dark:text-white">{step.title}</h3>
+                <p class="tool-text text-base">{step.text}</p>
+                {step.link && <a href={step.link.href} class="inline-block mt-2 text-sm font-bold text-emerald-700 dark:text-emerald-400 hover:underline">{step.link.label} →</a>}
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+
+      <div>
+        <h2 class="tool-subtitle mb-3">{t.recipesTitle}</h2>
+        <p class="tool-text text-base mb-6">{t.recipesIntro}</p>
+        <ol class="space-y-4">
+          {recipes.map((r, i) => (
+            <li>
+              <a href={r.href} class="group tool-card flex flex-col sm:flex-row gap-4 items-start !p-4 hover:border-orange-400 transition-colors">
+                <img src={r.img} alt={r.title} width="160" height="160" loading="lazy" decoding="async" class="w-full sm:w-36 h-40 sm:h-36 object-cover rounded-xl flex-shrink-0" />
+                <div class="flex-1">
+                  <span class="block text-xs font-bold text-orange-600 dark:text-orange-400 mb-1">{i + 1} · {r.emoji} {r.temp} · {r.time}</span>
+                  <h3 class="text-lg font-bold text-slate-800 dark:text-white group-hover:text-orange-600 dark:group-hover:text-orange-400 transition-colors">{r.title}</h3>
+                  <p class="tool-text text-sm mt-1">{r.note}</p>
+                  <span class="inline-block mt-2 text-sm font-bold text-orange-600 dark:text-orange-400">{t.openRecipe}</span>
+                </div>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </div>
+
+      <div>
+        <h2 class="tool-subtitle mb-6">{t.mistakesTitle}</h2>
+        <ul class="space-y-3">
+          {t.mistakes.map((m) => (
+            <li class="flex gap-3 items-start bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 p-4 rounded-xl">
+              <span aria-hidden="true">❌</span>
+              <p class="tool-text text-base">
+                {m.text}
+                {m.link && <> <a href={m.link.href} class="font-bold text-emerald-700 dark:text-emerald-400 hover:underline">{m.link.label} →</a></>}
+              </p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-16 pt-8 border-t border-slate-200 dark:border-slate-800 transition-colors">
+      <AmazonAffiliate lang={L} product={TOOL_PRODUCT.primo as ProductId} />
+      <RelatedTools lang={L} current="primo" />
+
+      <div class="mt-12 max-w-3xl mx-auto">
+        <h2 class="tool-subtitle mb-6 border-b border-slate-200 dark:border-slate-700 pb-4">{t.faqTitle}</h2>
+        <div class="space-y-4">
+          {t.faqs.map((faq) => (
+            <details class="group tool-faq-item [&_summary::-webkit-details-marker]:hidden bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 rounded-xl p-4 sm:p-5 shadow-sm">
+              <summary class="flex justify-between items-center font-bold cursor-pointer list-none text-slate-800 dark:text-slate-100 hover:text-orange-600 dark:hover:text-orange-400 transition-colors">
+                {faq.q}
+                <span class="transition group-open:rotate-180">
+                  <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                </span>
+              </summary>
+              <p class="tool-text mt-4 text-base border-t border-slate-200 dark:border-slate-800 pt-4">{faq.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+
+      <Disclaimer type="generale" lang={L} />
+    </div>
+  </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+</MainLayout>

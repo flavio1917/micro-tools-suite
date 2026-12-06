@@ -1,0 +1,735 @@
+---
+import MainLayout from '../../../layouts/MainLayout.astro';
+import AmazonAffiliate from '../../../components/ads/AmazonAffiliate.astro';
+import ReheatTip from '../../../components/seo-tools/ReheatTip.astro';
+import { reheatGuideForRecipe } from '../../../i18n/pages/tools/reheat-foods';
+import { productForRecipe } from '../../../lib/affiliate';
+import StarRating from '../../../components/StarRating.astro';
+import SchemaRecipe from '../../../components/SchemaRecipe.astro';
+import RelatedRecipes from '../../../components/RelatedRecipes.astro';
+import recipesIt from '../../../data/recipes-it.json';
+import recipesEn from '../../../data/recipes-en.json';
+import recipesEs from '../../../data/recipes-es.json';
+import recipesFr from '../../../data/recipes-fr.json';
+import fs from 'node:fs';
+import { homeUrl } from '../../../lib/site-urls';
+import { buildRecipeH1 } from '../../../lib/recipe-seo';
+import path from 'node:path';
+
+export async function getStaticPaths() {
+  const datasets = { it: recipesIt, en: recipesEn, es: recipesEs, fr: recipesFr };
+  const paths = [];
+  for (const [lang, recipes] of Object.entries(datasets)) {
+    recipes.forEach((recipe) => {
+      if (recipe && recipe.slug) {
+        paths.push({ 
+          params: { lang: lang === 'it' ? undefined : lang, slug: recipe.slug }, 
+          props: { recipe, lang } 
+        });
+      }
+    });
+  }
+  return paths;
+}
+
+const { recipe, lang } = Astro.props;
+
+import { useRecipeTranslations } from '../../../i18n/recipe';
+
+const t = useRecipeTranslations(lang, recipe);
+
+const baseImageName = recipe.image || recipe.slug;
+const imagePath = `/images/recipes/${baseImageName}.webp`;
+const defaultPortions = parseInt(recipe.portions) || 2;
+
+// Immagini dei passaggi: le includiamo solo se il file esiste davvero in public/,
+// altrimenti ogni passaggio senza foto genera un <img> verso un file inesistente
+// (404 per utenti e Googlebot). Il controllo avviene in fase di build.
+// Se la cartella public/images/recipes non è raggiungibile (cwd inattesa),
+// manteniamo il comportamento precedente invece di nascondere tutte le foto.
+const recipesImagesRoot = path.join(process.cwd(), 'public', 'images', 'recipes');
+const canVerifyStepImages = fs.existsSync(recipesImagesRoot);
+const sharedStepImages = (recipe.instructions || []).map((_: string, index: number) => {
+  const relPath = `${baseImageName}/step_${index + 1}.jpg`;
+  if (canVerifyStepImages && !fs.existsSync(path.join(recipesImagesRoot, relPath))) return "";
+  return `/images/recipes/${relPath}`;
+});
+const cleanTime = recipe.time ? recipe.time.toString().replace(/\s*(minutes|mins|min)\s*/gi, '') : "--";
+
+const rawPrep = recipe.prep_time ? recipe.prep_time.toString().toLowerCase() : "";
+const isPrepMissing = !rawPrep || rawPrep.includes("non") || rawPrep === "0" || rawPrep === "--";
+const displayPrepTime = isPrepMissing ? "--" : recipe.prep_time;
+
+const isAuth = recipe.isItalian === true;
+const defaultPageTitle = `${recipe.title}${isAuth ? t.seoAuth : ''} - Air Fryer`;
+const pageTitle = recipe.seoTitle || defaultPageTitle;
+
+const seoRecipeData = { ...recipe, image: imagePath, isItalian: isAuth };
+
+const findTranslation = (targetLang: string) => {
+  const datasets: Record<string, any[]> = { it: recipesIt, en: recipesEn, es: recipesEs, fr: recipesFr };
+  return datasets[targetLang]?.find(r => (r.image || r.slug) === baseImageName);
+};
+
+const getLocalizedUrl = (targetLang: string) => {
+  const targetRecipe = findTranslation(targetLang);
+
+  if (targetRecipe) {
+    return targetLang === "it" 
+      ? `/recipes/${targetRecipe.slug}` 
+      : `/${targetLang}/recipes/${targetRecipe.slug}`;
+  }
+  return targetLang === "it" ? "/" : `/${targetLang}/`;
+};
+
+function enrichText(text: string) { return text; }
+
+let baseNutrition = recipe.nutrition || null;
+
+if (!baseNutrition && lang !== 'it') {
+  const fallbackRecipe = recipesIt.find((r: any) => (r.image || r.slug) === baseImageName);
+  if (fallbackRecipe && fallbackRecipe.nutrition) {
+    baseNutrition = fallbackRecipe.nutrition;
+  }
+}
+
+const hasNutrition = !!baseNutrition;
+
+// hreflang solo per le lingue in cui la ricetta esiste davvero: se manca una
+// traduzione, getLocalizedUrl() porterebbe alla homepage, che non è un'alternativa.
+const canonicalRecipeUrl = `https://www.crispissimo.com${getLocalizedUrl(lang)}`;
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": homeUrl(lang) },
+    { "@type": "ListItem", "position": 2, "name": recipe.title, "item": canonicalRecipeUrl }
+  ]
+};
+
+const alternateUrls = Object.fromEntries(
+  ['it', 'en', 'es', 'fr']
+    .filter((l) => findTranslation(l))
+    .map((l) => [l, `https://www.crispissimo.com${getLocalizedUrl(l)}`])
+);
+---
+
+<MainLayout title={pageTitle} lang={lang} recipeData={{ ...seoRecipeData, nutrition: baseNutrition }} alternateUrls={alternateUrls} noindex={recipe.noindex === true} ogImage={`https://www.crispissimo.com${encodeURI(imagePath)}`}>
+  
+  <style is:global>
+    body > header { display: none !important; }
+  </style>
+
+  <SchemaRecipe recipe={{ ...recipe, nutrition: baseNutrition }} lang={lang} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+
+  <!-- Testata: in modalità scura foto scurita con testo sovrapposto (invariata);
+       in modalità chiara foto luminosa che sfuma nella pagina, con titolo,
+       descrizione e voto sotto la foto su fondo chiaro. -->
+  <div class="relative w-full overflow-hidden hero-bg-print-hide bg-orange-50 dark:bg-slate-900 dark:h-[38vh] dark:min-h-[300px] md:dark:h-[45vh]">
+    <div class="relative h-[30vh] min-h-[220px] md:h-[40vh] dark:absolute dark:inset-0 dark:h-auto dark:min-h-0 md:dark:h-auto">
+      <img src={imagePath} alt={recipe.alt || recipe.title} fetchpriority="high" decoding="async" class="absolute inset-0 h-full w-full object-cover dark:opacity-80" />
+      <div class="absolute inset-0 hidden dark:block bg-gradient-to-t from-slate-950 via-slate-900/60 to-slate-950/40 pointer-events-none"></div>
+      <div class="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-black/35 to-transparent pointer-events-none dark:hidden"></div>
+      <div class="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-orange-50 via-orange-50/60 to-transparent pointer-events-none dark:hidden"></div>
+    </div>
+    
+    <div class="absolute top-4 md:top-6 left-0 right-0 z-[60] px-3 md:px-4 w-full">
+      <div class="max-w-5xl mx-auto flex justify-between items-center relative h-10 md:h-11">
+        
+        <a href={t.backLink} aria-label={t.back} class="flex items-center justify-center h-full w-10 md:w-auto md:px-4 bg-slate-800/90 backdrop-blur-md text-white border border-slate-600/50 shadow-xl rounded-full hover:bg-slate-700 transition-all cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500">
+          <svg class="w-4 h-4 md:mr-1.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+          <span class="hidden md:inline font-bold text-xs">{t.back}</span>
+        </a>
+
+        <div class="flex items-center justify-center h-full px-2.5 md:px-3 bg-slate-800/90 backdrop-blur-md rounded-full border border-slate-600/50 shadow-xl gap-1.5 md:gap-2">
+            {['it', 'en', 'es', 'fr'].map((l) => (
+              <a href={getLocalizedUrl(l)} aria-label={l.toUpperCase()} class={`transition-all flex items-center justify-center cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500 rounded-[2px] ${lang === l ? 'scale-110 opacity-100 ring-1 ring-blue-500' : 'opacity-40 hover:opacity-100'}`}>
+                <img src={`https://flagcdn.com/${l === 'en' ? 'gb' : l}.svg`} alt={l.toUpperCase()} width="24" height="18" class="w-4 h-[11px] md:w-[18px] md:h-[13px] rounded-[1px] object-cover" />
+              </a>
+            ))}
+        </div>
+      </div>
+    </div>
+    
+    <div class="relative max-w-5xl mx-auto px-4 -mt-6 pb-2 dark:mt-0 dark:h-full flex flex-col justify-end dark:pb-10 md:dark:pb-14 z-20 text-center pointer-events-none">
+
+      <h1 class="text-2xl md:text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-white mb-2 leading-tight dark:drop-shadow-[0_4px_4px_rgba(0,0,0,0.8)] px-2">
+        {buildRecipeH1(recipe, lang)}
+      </h1>
+      
+      <p class="text-sm md:text-lg text-slate-600 dark:text-slate-300 max-w-4xl mx-auto font-medium dark:drop-shadow-md border-t border-orange-200 dark:border-white/20 pt-2 md:pt-3 mt-1 px-3 leading-relaxed mb-4">
+        {recipe.description}
+      </p>
+      
+      <div class="flex justify-center items-center relative z-[9999] pointer-events-auto cursor-pointer hover:scale-105 transition-transform mb-3">
+         <StarRating slug={baseImageName} title={recipe.title} lang={lang} />
+      </div>
+    </div>
+  </div>
+
+  <div id="recipe-content-wrapper" class="max-w-5xl mx-auto px-4 dark:-mt-8 print:mt-0 print:pt-4 relative z-30 pb-28 rounded-t-3xl pt-2">
+
+    <nav aria-label="Breadcrumb" class="hide-on-print mt-4 dark:mt-12 mb-4 text-xs md:text-sm text-slate-500 dark:text-slate-400">
+      <ol class="flex flex-wrap items-center gap-1.5">
+        <li><a href={homeUrl(lang).replace('https://www.crispissimo.com', '')} class="hover:text-orange-600 dark:hover:text-orange-400 transition-colors">Home</a></li>
+        <li aria-hidden="true">/</li>
+        <li aria-current="page" class="text-slate-700 dark:text-slate-300 font-medium">{recipe.title}</li>
+      </ol>
+    </nav>
+    
+    <div class="hidden print:block print:mb-8 text-center print-section">
+       <div class="text-3xl font-black text-black mb-3">{recipe.title}</div>
+       <p class="text-sm text-gray-800 max-w-3xl mx-auto">{recipe.description}</p>
+    </div>
+
+    <div class="flex flex-wrap justify-center items-center gap-2.5 md:gap-4 mb-8 relative z-30 hide-on-print">
+      <button id="btn-jump" aria-label={t.jump} class="flex items-center gap-1.5 px-3.5 py-2 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-600 rounded-full text-[10px] md:text-xs font-bold text-slate-700 dark:text-white transition-all shadow-sm active:scale-95 cursor-pointer focus:outline-none focus:ring-2 focus:ring-orange-500">
+        ⬇️ <span class="hidden sm:inline">{t.jump}</span>
+      </button>
+      <button id="btn-print" aria-label={t.print} class="flex items-center gap-1.5 px-3.5 py-2 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-600 rounded-full text-[10px] md:text-xs font-bold text-slate-700 dark:text-white transition-all shadow-sm active:scale-95 cursor-pointer focus:outline-none focus:ring-2 focus:ring-orange-500">
+        🖨️ <span class="hidden sm:inline">{t.print}</span>
+      </button>
+      
+      <button id="btn-read-mode" class="flex items-center gap-1.5 px-3.5 py-2 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-600 rounded-full text-[10px] md:text-xs font-bold text-slate-700 dark:text-white transition-all shadow-sm active:scale-95 cursor-pointer focus:outline-none focus:ring-2 focus:ring-orange-500">
+        <span id="icon-read-mode">☀️</span> <span id="text-read-mode" class="hidden sm:inline">{t.readMode}</span>
+      </button>
+      
+      <button id="btn-share" aria-label={t.share} class="flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-500 border border-blue-500 rounded-full text-[10px] md:text-xs font-bold text-white transition-all shadow-lg shadow-blue-500/20 active:scale-95 cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-400">
+        🔗 {t.share}
+      </button>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8 hide-on-print">
+      
+      <div class="bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 rounded-xl p-4 md:p-6 text-center shadow-sm dark:shadow-2xl flex flex-col justify-center transition-colors">
+        <span class="block text-slate-500 dark:text-slate-400 text-[10px] md:text-xs uppercase tracking-wider font-bold mb-1">{t.temp}</span>
+        <div class="text-3xl md:text-4xl font-mono font-bold text-orange-600 dark:text-orange-400 mt-1 flex justify-center items-end gap-1">
+            <span id="display-temp-val">{recipe.temp}</span><span id="display-temp-unit" class="text-xl md:text-2xl pb-1">{t.unitTemp}</span>
+        </div>
+      </div>
+      
+      <div class="bg-blue-50 dark:bg-slate-900/95 border border-blue-200 dark:border-blue-500/30 rounded-xl p-4 md:p-6 text-center shadow-sm dark:shadow-[0_0_15px_rgba(59,130,246,0.15)] flex flex-col justify-center relative overflow-hidden transition-colors">
+        <div id="timer-progress" class="absolute bottom-0 left-0 h-1.5 bg-blue-500 w-0 transition-all duration-1000 ease-linear dark:shadow-[0_0_15px_rgba(59,130,246,1)]"></div>
+        <span class="block text-blue-600 dark:text-slate-400 text-[10px] md:text-xs uppercase tracking-wider font-bold mb-1">{t.time}</span>
+        <div class="flex items-center justify-center gap-1.5 mt-1 mb-3">
+            <span id="timer-display" class="text-2xl sm:text-3xl md:text-4xl font-mono font-black text-blue-600 dark:text-blue-400 whitespace-nowrap leading-none">{cleanTime}</span>
+            <span id="timer-unit" class="text-base md:text-xl font-sans font-bold text-blue-600 dark:text-blue-500 lowercase">{t.unitTime}</span>
+        </div>
+        <button id="btn-timer" aria-label={t.startTimer} class="mx-auto w-full max-w-[140px] px-3 py-2 bg-blue-100 dark:bg-blue-600/20 border border-blue-300 dark:border-blue-500/50 hover:bg-blue-200 dark:hover:bg-blue-600/40 text-blue-700 dark:text-blue-300 rounded-full text-[10px] md:text-xs uppercase font-bold tracking-wider transition-all active:scale-95 flex justify-center items-center gap-1.5 focus:outline-none focus:ring-2 focus:ring-blue-400">
+          {t.startTimer}
+        </button>
+      </div>
+
+      <div class="bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 rounded-xl p-4 md:p-6 text-center shadow-sm dark:shadow-2xl flex flex-col justify-center transition-colors">
+        <span class="block text-slate-500 dark:text-slate-400 text-[10px] md:text-xs uppercase tracking-wider font-bold mb-1">{t.prep}</span>
+        <div class="text-3xl md:text-4xl font-mono font-bold text-emerald-600 dark:text-emerald-400 mt-1">
+            {displayPrepTime} {!isPrepMissing && <span class="text-lg md:text-xl">{t.unitTime}</span>}
+        </div>
+      </div>
+
+      <div class="bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 rounded-xl p-4 md:p-6 text-center shadow-sm dark:shadow-2xl flex flex-col justify-center items-center relative group transition-colors">
+        <span class="block text-slate-500 dark:text-slate-400 text-[10px] md:text-xs uppercase tracking-wider font-bold mb-2">{t.portions}</span>
+        <div class="flex items-center justify-center gap-3 mt-1">
+          <button id="btn-minus" aria-label="Decrease portions" class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-700 hover:bg-purple-100 dark:hover:bg-purple-600 text-slate-700 dark:text-white flex items-center justify-center font-bold text-lg transition-colors cursor-pointer active:scale-95 z-10 shadow-sm dark:shadow-lg select-none focus:outline-none focus:ring-2 focus:ring-purple-400">-</button>
+          <div class="text-2xl md:text-3xl font-bold text-purple-600 dark:text-purple-400 w-8 text-center select-none" id="portions-display">{defaultPortions}</div>
+          <button id="btn-plus" aria-label="Increase portions" class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-700 hover:bg-purple-100 dark:hover:bg-purple-600 text-slate-700 dark:text-white flex items-center justify-center font-bold text-lg transition-colors cursor-pointer active:scale-95 z-10 shadow-sm dark:shadow-lg select-none focus:outline-none focus:ring-2 focus:ring-purple-400">+</button>
+        </div>
+        <span class="text-[10px] text-slate-500 mt-1">{t.pers}</span>
+      </div>
+    </div>
+
+    <div id="recipe-core" class="scroll-mt-24"></div>
+
+    <div class="space-y-8 md:space-y-10">
+      
+      <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 md:p-8 shadow-sm dark:shadow-lg print-clean-bg print-section transition-colors">
+        <div class="text-xl font-bold text-slate-900 dark:text-white print:text-black mb-6 print:mb-4 flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 dark:border-slate-800 print:border-gray-300 pb-4 print:pb-2 transition-colors">
+          <h2 class="flex items-center gap-3 print:uppercase"><span class="text-2xl hide-on-print" aria-hidden="true">🛒</span> {t.ingTitle}</h2>
+          {lang === 'en' && (
+            <div class="bg-slate-50 dark:bg-slate-800/80 p-1 rounded-full border border-slate-200 dark:border-slate-600 flex items-center shrink-0 shadow-inner hide-on-print transition-colors">
+              <button id="btn-imperial" class="px-2.5 py-1 text-[10px] md:text-xs font-bold rounded-full transition-colors bg-blue-600 text-white shadow-sm focus:outline-none">Imperial</button>
+              <button id="btn-metric" class="px-2.5 py-1 text-[10px] md:text-xs font-bold rounded-full transition-colors text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white focus:outline-none">Metric</button>
+            </div>
+          )}
+        </div>
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 print:block print:space-y-2 print:pl-5 print:list-disc">
+          {recipe.ingredients && recipe.ingredients.length > 0 ? (
+            recipe.ingredients.map((ing: string) => (
+              <li class="flex items-start gap-3 text-slate-700 dark:text-slate-300 print:text-black print:text-sm group transition-colors print:block print:list-item">
+                <input type="checkbox" aria-label="Ingredient checked" class="mt-1.5 w-5 h-5 flex-shrink-0 rounded border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-blue-500 focus:ring-blue-500 focus:ring-offset-white dark:focus:ring-offset-slate-900 cursor-pointer accent-blue-500 hide-on-print transition-colors" />
+                <span class="leading-relaxed text-base md:text-lg text-slate-800 dark:text-slate-200 group-hover:text-orange-600 dark:group-hover:text-white print:text-black transition-colors ingredient-text" data-original={ing} set:html={enrichText(ing)}></span>              </li>
+            ))
+          ) : (<li class="text-slate-500 italic text-sm">{t.noIng}</li>)}
+        </ul>
+      </div>
+
+      <div class="hide-on-print">
+        <AmazonAffiliate lang={lang} product={productForRecipe(recipesIt.find((r: any) => (r.image || r.slug) === baseImageName))} forRecipe />
+      </div>
+      
+      <div class="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/50 rounded-2xl p-6 md:p-8 shadow-sm dark:shadow-xl print-clean-bg print-section transition-colors relative z-0">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white print:text-black print:border-b print:border-gray-300 print:pb-2 mb-8 print:mb-6 flex items-center gap-3 transition-colors"><span class="text-3xl hide-on-print">👨‍🍳</span> {t.stepTitle}</h2>
+        
+        <div class="step-list space-y-8 print:space-y-8 relative before:absolute before:left-[19px] before:top-2 before:bottom-2 before:w-[2px] before:bg-slate-200 dark:before:bg-slate-700 print:before:bg-slate-300 print:before:block transition-colors">
+          {recipe.instructions && Array.isArray(recipe.instructions) ? (
+            recipe.instructions.map((step: string, index: number) => (
+              <div class="flex gap-4 md:gap-6 relative step-container">
+                <div class="flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-full bg-slate-600 text-white font-bold shadow-sm ring-4 ring-white dark:bg-slate-700 dark:ring-slate-800/50 print:bg-slate-600 print:text-white print:ring-white print:shadow-none z-10 transition-colors" style="-webkit-print-color-adjust: exact; print-color-adjust: exact;">
+                  {index + 1}
+                </div>
+                <div class="pt-1 pb-2 w-full">
+                  <p class="text-slate-700 dark:text-slate-300 print:text-black leading-relaxed text-lg print:text-[15px] instruction-text mb-4 print:mb-1 transition-colors" set:html={enrichText(step)}></p>
+                  {sharedStepImages && sharedStepImages[index] && sharedStepImages[index] !== "" && (
+                    <div class="mb-4 hide-on-print">
+                      <img src={sharedStepImages[index]} alt={`${recipe.title} – ${t.stepLabel} ${index + 1}`} class="w-full md:max-w-md rounded-xl shadow-md border border-slate-200 dark:border-slate-700 object-cover transition-colors" loading="lazy" onerror="this.parentElement.style.display='none';" />
+                    </div>
+                  )}
+                </div>
+              </div>
+            ))
+          ) : (
+            <div class="text-slate-400 italic">No instructions available.</div>
+          )}
+        </div>
+      </div>
+
+      {hasNutrition && (
+        <div class="mb-8 print-clean-bg print-section">
+          <div class="hide-on-print">
+            <div class="flex items-baseline justify-between mb-4">
+              <h2 class="text-2xl font-bold text-slate-900 dark:text-white transition-colors">{t.nutriTitle}</h2>
+              <span class="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-wider font-semibold transition-colors">{t.nutriSub}</span>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+              <div class="bg-white dark:bg-slate-800/50 bg-gradient-to-b from-orange-50 to-transparent dark:from-orange-500/20 dark:to-transparent border border-orange-200 dark:border-orange-500/30 rounded-xl p-4 flex flex-col items-center justify-center text-center shadow-sm transition-colors">
+                <span class="text-2xl mb-2">🔥</span><span class="text-slate-900 dark:text-white font-bold text-xl transition-colors">{baseNutrition.kcal}</span><span class="text-orange-600 dark:text-orange-400 text-[10px] font-bold uppercase tracking-wider transition-colors">{t.lblKcal}</span>
+              </div>
+              <div class="bg-white dark:bg-slate-800/50 bg-gradient-to-b from-red-50 to-transparent dark:from-red-500/20 dark:to-transparent border border-red-200 dark:border-red-500/30 rounded-xl p-4 flex flex-col items-center justify-center text-center shadow-sm transition-colors">
+                <span class="text-2xl mb-2">🥩</span><span class="text-slate-900 dark:text-white font-bold text-xl transition-colors">{baseNutrition.proteins_g}g</span><span class="text-red-600 dark:text-red-400 text-[10px] font-bold uppercase tracking-wider transition-colors">{t.lblPro}</span>
+              </div>
+              <div class="bg-white dark:bg-slate-800/50 bg-gradient-to-b from-blue-50 to-transparent dark:from-blue-500/20 dark:to-transparent border border-blue-200 dark:border-blue-500/30 rounded-xl p-4 flex flex-col items-center justify-center text-center shadow-sm transition-colors">
+                <span class="text-2xl mb-2">🍞</span><span class="text-slate-900 dark:text-white font-bold text-xl transition-colors">{baseNutrition.carbs_g}g</span><span class="text-blue-600 dark:text-blue-400 text-[10px] font-bold uppercase tracking-wider transition-colors">{t.lblCarbs}</span>
+              </div>
+              <div class="bg-white dark:bg-slate-800/50 bg-gradient-to-b from-yellow-50 to-transparent dark:from-yellow-500/20 dark:to-transparent border border-yellow-200 dark:border-yellow-500/30 rounded-xl p-4 flex flex-col items-center justify-center text-center shadow-sm transition-colors">
+                <span class="text-2xl mb-2">🥑</span><span class="text-slate-900 dark:text-white font-bold text-xl transition-colors">{baseNutrition.fats_g}g</span><span class="text-yellow-600 dark:text-yellow-400 text-[10px] font-bold uppercase tracking-wider transition-colors">{t.lblFat}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hidden print:block">
+            <div class="border-b border-gray-300 pb-2 mb-4 flex justify-between items-end">
+              <p class="text-xl font-bold text-black uppercase">{t.nutriTitle}</p>
+              <span class="text-[10px] text-gray-500 uppercase">{t.nutriSub}</span>
+            </div>
+            <div class="flex justify-around items-center py-2 bg-gray-50 rounded border border-gray-200">
+               <div class="text-center"><span class="block text-xl font-bold text-black">{baseNutrition.kcal}</span><span class="text-[10px] font-bold uppercase text-gray-500">{t.lblKcal}</span></div>
+               <div class="text-center"><span class="block text-xl font-bold text-black">{baseNutrition.proteins_g}g</span><span class="text-[10px] font-bold uppercase text-gray-500">{t.lblPro}</span></div>
+               <div class="text-center"><span class="block text-xl font-bold text-black">{baseNutrition.carbs_g}g</span><span class="text-[10px] font-bold uppercase text-gray-500">{t.lblCarbs}</span></div>
+               <div class="text-center"><span class="block text-xl font-bold text-black">{baseNutrition.fats_g}g</span><span class="text-[10px] font-bold uppercase text-gray-500">{t.lblFat}</span></div>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {recipe.tip && (
+        <div class="print-section">
+          <div class="bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/20 rounded-2xl p-6 md:p-8 transition-colors hide-on-print">
+            <h4 class="text-2xl font-bold text-amber-700 dark:text-amber-400 mb-4 transition-colors flex items-center gap-2">💡 {t.tipTitle}</h4>
+            <p class="text-amber-900 dark:text-amber-100 text-lg italic transition-colors">"{recipe.tip}"</p>
+          </div>
+          <div class="hidden print:block p-4 border border-gray-300 bg-gray-50 rounded-lg">
+             <h4 class="text-lg font-bold text-black mb-2 uppercase">{t.tipTitle}</h4>
+             <p class="text-black italic text-sm">"{recipe.tip}"</p>
+          </div>
+        </div>
+      )}
+
+      <ReheatTip lang={lang as string} foodId={reheatGuideForRecipe(recipesIt.find((r: any) => (r.image || r.slug) === baseImageName))} />
+
+      <div class="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/50 rounded-2xl p-6 md:p-8 shadow-sm dark:shadow-xl mt-4 mb-8 hide-on-print transition-colors">
+          <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-6 flex items-center gap-3 transition-colors"><span class="text-3xl">❓</span> {t.faqTitle}</h2>
+          <div class="space-y-4">
+              <details class="group bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl overflow-hidden transition-colors">
+                  <summary class="flex justify-between items-center font-bold cursor-pointer list-none p-4 text-slate-800 dark:text-slate-200 hover:text-orange-600 dark:hover:text-white transition-colors focus:outline-none focus:bg-slate-100 dark:focus:bg-slate-800">
+                      <span>{t.faq1Q}</span>
+                      <span class="transition group-open:rotate-180"><svg fill="none" height="24" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg></span>
+                  </summary>
+                  <div class="p-4 pt-0 text-slate-600 dark:text-slate-400 text-sm leading-relaxed border-t border-slate-200 dark:border-slate-800 mt-2 transition-colors">{t.faq1A}</div>
+              </details>
+              <details class="group bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl overflow-hidden transition-colors">
+                  <summary class="flex justify-between items-center font-bold cursor-pointer list-none p-4 text-slate-800 dark:text-slate-200 hover:text-orange-600 dark:hover:text-white transition-colors focus:outline-none focus:bg-slate-100 dark:focus:bg-slate-800">
+                      <span>{t.faq2Q}</span>
+                      <span class="transition group-open:rotate-180"><svg fill="none" height="24" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg></span>
+                  </summary>
+                  <div class="p-4 pt-0 text-slate-600 dark:text-slate-400 text-sm leading-relaxed border-t border-slate-200 dark:border-slate-800 mt-2 transition-colors">{t.faq2A}</div>
+              </details>
+              <details class="group bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl overflow-hidden transition-colors">
+                  <summary class="flex justify-between items-center font-bold cursor-pointer list-none p-4 text-slate-800 dark:text-slate-200 hover:text-orange-600 dark:hover:text-white transition-colors focus:outline-none focus:bg-slate-100 dark:focus:bg-slate-800">
+                      <span>{t.faq3Q}</span>
+                      <span class="transition group-open:rotate-180"><svg fill="none" height="24" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg></span>
+                  </summary>
+                  <div class="p-4 pt-0 text-slate-600 dark:text-slate-400 text-sm leading-relaxed border-t border-slate-200 dark:border-slate-800 mt-2 transition-colors">{t.faq3A}</div>
+              </details>
+          </div>
+      </div>
+
+      <div class="bg-gradient-to-br from-emerald-50 to-white dark:from-emerald-900/40 dark:to-slate-900 border border-emerald-200 dark:border-emerald-500/30 rounded-2xl p-5 md:p-6 shadow-sm dark:shadow-xl relative overflow-hidden group hide-on-print eco-widget-container transition-colors">
+          <div class="hidden dark:block absolute -top-24 -right-24 w-48 h-48 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+          <h4 class="text-emerald-800 dark:text-emerald-400 font-black text-lg flex items-center gap-2 mb-3 relative z-10 transition-colors"><span class="text-2xl">⚡</span> {t.ecoTitle}</h4>
+          <p class="text-sm text-emerald-700/80 dark:text-slate-300 mb-6 relative z-10 transition-colors">{t.ecoDesc}</p>
+          <div class="grid grid-cols-2 gap-4 mb-6 relative z-10">
+              <div class="bg-white dark:bg-slate-900/80 border border-emerald-100 dark:border-slate-700 p-3 rounded-xl text-center shadow-sm dark:shadow-inner transition-colors">
+                  <span class="block text-[9px] md:text-[10px] uppercase text-slate-500 dark:text-slate-400 font-bold tracking-wider mb-1 transition-colors">{t.ecoOven}</span>
+                  <span class="text-lg md:text-xl font-mono text-red-600 dark:text-red-400 font-bold transition-colors" id="eco-cost-oven">--</span>
+              </div>
+              <div class="bg-emerald-100/50 dark:bg-slate-900/80 border border-emerald-200 dark:border-emerald-500/30 p-3 rounded-xl text-center shadow-sm dark:shadow-inner relative overflow-hidden transition-colors">
+                  <div class="absolute inset-0 bg-emerald-500/5 animate-pulse"></div>
+                  <span class="block text-[9px] md:text-[10px] uppercase text-emerald-700 dark:text-emerald-400 font-bold tracking-wider mb-1 relative z-10 transition-colors">{t.ecoAF}</span>
+                  <span class="text-xl md:text-2xl font-mono text-emerald-700 dark:text-emerald-400 font-black relative z-10 transition-colors" id="eco-cost-af">--</span>
+              </div>
+          </div>
+          <div class="bg-emerald-600 dark:bg-emerald-500/10 rounded-xl p-4 border border-emerald-700 dark:border-emerald-500/20 flex justify-between items-center mb-4 relative z-10 transition-colors shadow-sm">
+              <span class="text-sm font-bold text-emerald-50 dark:text-emerald-100 uppercase tracking-wider transition-colors">{t.ecoSave}</span>
+              <span class="text-2xl font-black text-white transition-colors" id="eco-saved-total">--</span>
+          </div>
+          <details class="group cursor-pointer [&_summary::-webkit-details-marker]:hidden text-xs relative z-10 transition-colors">
+              <summary class="flex items-center justify-center gap-2 text-emerald-700 dark:text-slate-400 hover:text-emerald-900 dark:hover:text-slate-200 transition-colors font-bold uppercase tracking-wider border-t border-emerald-200 dark:border-slate-700/50 pt-3 mt-2 focus:outline-none">
+                  {t.ecoCustomize} <span class="transition-transform group-open:rotate-180">▼</span>
+              </summary>
+              <div class="pt-4 grid grid-cols-1 md:grid-cols-3 gap-3">
+                  <div><label class="block text-[10px] text-emerald-800 font-semibold dark:text-slate-500 mb-1 transition-colors">{t.ecoKwh}</label><input type="number" id="input-kwh" value="0.28" step="0.01" class="w-full bg-white dark:bg-slate-950 border border-emerald-300 dark:border-slate-700 rounded p-2 text-slate-800 dark:text-white font-mono text-sm outline-none focus:border-emerald-500 transition-colors shadow-sm" /></div>
+                  <div><label class="block text-[10px] text-emerald-800 font-semibold dark:text-slate-500 mb-1 transition-colors">{t.ecoWattOven}</label><input type="number" id="input-watt-oven" value="2200" step="100" class="w-full bg-white dark:bg-slate-950 border border-emerald-300 dark:border-slate-700 rounded p-2 text-slate-800 dark:text-white font-mono text-sm outline-none focus:border-emerald-500 transition-colors shadow-sm" /></div>
+                  <div><label class="block text-[10px] text-emerald-800 font-semibold dark:text-slate-500 mb-1 transition-colors">{t.ecoWattAF}</label><input type="number" id="input-watt-af" value="1500" step="50" class="w-full bg-white dark:bg-slate-950 border border-emerald-300 dark:border-slate-700 rounded p-2 text-slate-800 dark:text-white font-mono text-sm outline-none focus:border-emerald-500 transition-colors shadow-sm" /></div>
+              </div>
+          </details>
+      </div>
+
+      <div class="text-center pt-8 border-t border-slate-200 dark:border-slate-800 hide-on-print transition-colors">
+        <a href={t.backLink} class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300 dark:border-slate-600 hover:text-orange-600 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-700 transition-all font-medium focus:outline-none focus:ring-2 focus:ring-orange-500 shadow-sm">{t.searchOther}</a>
+      </div>
+    </div>
+  </div>
+
+  <RelatedRecipes currentRecipe={recipe} lang={lang as string} />
+
+  <!-- Dati della ricetta per lo script qui sotto. Lo script ha lo stesso testo su
+       tutte le ricette: Astro (ClientRouter) lo esegue una sola volta e lui legge
+       i dati della pagina corrente. Con define:vars ogni ricetta aggiungeva un
+       gestore in più e, passando da una ricetta all'altra, i pulsanti scattavano
+       due volte (tema che non cambia) o usavano i dati della ricetta precedente. -->
+  <script type="application/json" id="recipe-runtime" set:html={JSON.stringify({ basePortions: defaultPortions, baseTemp: recipe.temp, lang, recipeTime: cleanTime, txtStart: t.startTimer, txtStop: t.stopTimer, txtReadMode: t.readMode, txtDarkMode: t.darkMode }).replace(/</g, '\\u003c')} />
+  <script is:inline>
+    document.addEventListener('astro:before-swap', () => { if (window.recipeTimerInterval) clearInterval(window.recipeTimerInterval); window.recipeTimerInterval = null; });
+    document.addEventListener('astro:page-load', () => {
+      const runtimeEl = document.getElementById('recipe-runtime');
+      const core = document.getElementById('recipe-core');
+      if (!runtimeEl || !core || core.dataset.bound === 'true') return;
+      core.dataset.bound = 'true';
+      const { basePortions, baseTemp, lang, recipeTime, txtStart, txtStop, txtReadMode, txtDarkMode } = JSON.parse(runtimeEl.textContent);
+      
+      const triggerHaptic = () => { if (navigator.vibrate) navigator.vibrate(40); };
+
+      const btnPrint = document.getElementById('btn-print');
+      if (btnPrint) btnPrint.addEventListener('click', () => { triggerHaptic(); window.print(); });
+
+      const btnJump = document.getElementById('btn-jump');
+      if (btnJump) {
+        btnJump.addEventListener('click', () => {
+          triggerHaptic();
+          const core = document.getElementById('recipe-core');
+          if (core) core.scrollIntoView({ behavior: 'smooth' });
+        });
+      }
+
+      const btnShare = document.getElementById('btn-share');
+      if (btnShare) {
+        btnShare.addEventListener('click', async () => {
+          triggerHaptic();
+          try {
+            if (navigator.share) {
+              await navigator.share({ title: document.title, url: window.location.href });
+            } else {
+              await navigator.clipboard.writeText(window.location.href);
+              const originalHTML = btnShare.innerHTML;
+              btnShare.innerHTML = '✅ Copiato!';
+              setTimeout(() => { btnShare.innerHTML = originalHTML; }, 2000);
+            }
+          } catch (err) { console.log('Share error or canceled', err); }
+        });
+      }
+
+      const btnReadMode = document.getElementById('btn-read-mode');
+      const iconReadMode = document.getElementById('icon-read-mode');
+      const textReadMode = document.getElementById('text-read-mode');
+
+      const syncRecipeThemeBtn = () => {
+        const isDark = document.documentElement.classList.contains('dark');
+        if (iconReadMode) iconReadMode.innerText = isDark ? '☀️' : '🌙';
+        if (textReadMode) textReadMode.innerText = isDark ? txtReadMode : txtDarkMode;
+      };
+
+      if (btnReadMode) {
+        btnReadMode.addEventListener('click', () => {
+          triggerHaptic();
+          
+          const globalToggle = document.querySelector('[data-theme-toggle]');
+          if (globalToggle) {
+            globalToggle.click();
+          } else {
+            const root = document.documentElement;
+            const isDark = root.classList.contains('dark');
+            const nextTheme = isDark ? 'light' : 'dark';
+            root.classList.toggle('dark', !isDark);
+            root.setAttribute('data-theme', nextTheme);
+            try { localStorage.setItem("crispissimo-theme", nextTheme); } catch {}
+          }
+          
+          setTimeout(syncRecipeThemeBtn, 50);
+        });
+      }
+
+      syncRecipeThemeBtn();
+
+      document.querySelectorAll('[data-theme-toggle]').forEach(btn => {
+        btn.addEventListener('click', () => setTimeout(syncRecipeThemeBtn, 50));
+      });
+
+      const btnTimer = document.getElementById('btn-timer');
+      const timerDisplay = document.getElementById('timer-display');
+      const timerUnit = document.getElementById('timer-unit');
+      const progressBar = document.getElementById('timer-progress');
+      
+      let totalSeconds = 0;
+      
+      let parsedTime = 0;
+      let timeStr = recipeTime.toString().trim();
+      if (timeStr.includes('-')) {
+          let parts = timeStr.split('-');
+          parsedTime = Math.round((parseFloat(parts[0]) + parseFloat(parts[1])) / 2);
+      } else {
+          parsedTime = parseFloat(timeStr) || 0;
+      }
+      
+      let isTimerRunning = false;
+
+      if (btnTimer && timerDisplay && parsedTime > 0) {
+        btnTimer.addEventListener('click', () => {
+          triggerHaptic();
+          if (isTimerRunning) {
+            clearInterval(window.recipeTimerInterval);
+            isTimerRunning = false;
+            btnTimer.innerHTML = txtStart;
+            btnTimer.className = "mx-auto w-full max-w-[140px] px-3 py-2 bg-blue-100 dark:bg-blue-600/20 border border-blue-300 dark:border-blue-500/50 hover:bg-blue-200 dark:hover:bg-blue-600/40 text-blue-700 dark:text-blue-300 rounded-full text-[10px] md:text-xs uppercase font-bold tracking-wider transition-all active:scale-95 flex justify-center items-center gap-1.5 focus:outline-none focus:ring-2 focus:ring-blue-400";
+            timerDisplay.innerText = recipeTime; 
+            timerUnit.innerText = lang === 'en' ? 'min' : 'min';
+            progressBar.style.width = '0%';
+          } else {
+            totalSeconds = parsedTime * 60;
+            const fullTime = totalSeconds;
+            isTimerRunning = true;
+            btnTimer.innerHTML = txtStop;
+            btnTimer.className = "mx-auto w-full max-w-[140px] px-3 py-2 bg-red-100 dark:bg-red-600/20 border border-red-300 dark:border-red-500/50 hover:bg-red-200 dark:hover:bg-red-600/40 text-red-700 dark:text-red-300 rounded-full text-[10px] md:text-xs uppercase font-bold tracking-wider transition-all active:scale-95 flex justify-center items-center gap-1.5 focus:outline-none focus:ring-2 focus:ring-red-400";
+            
+            window.recipeTimerInterval = setInterval(() => {
+              totalSeconds--;
+              if (totalSeconds < 0) {
+                clearInterval(window.recipeTimerInterval);
+                timerDisplay.innerText = "00:00";
+                btnTimer.innerHTML = txtStart;
+                isTimerRunning = false;
+                progressBar.style.width = '100%';
+                try { new Audio("data:audio/wav;base64,UklGRl9vT19XQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YU").play(); } catch(e) {}
+                return;
+              }
+              const m = Math.floor(totalSeconds / 60).toString().padStart(2, '0');
+              const s = (totalSeconds % 60).toString().padStart(2, '0');
+              timerDisplay.innerText = `${m}:${s}`;
+              timerUnit.innerText = '';
+              progressBar.style.width = `${((fullTime - totalSeconds) / fullTime) * 100}%`;
+            }, 1000);
+            
+            const m = Math.floor(totalSeconds / 60).toString().padStart(2, '0');
+            const s = (totalSeconds % 60).toString().padStart(2, '0');
+            timerDisplay.innerText = `${m}:${s}`;
+            timerUnit.innerText = '';
+          }
+        });
+      }
+
+      let currentPortions = basePortions;
+      const display = document.getElementById('portions-display');
+      const btnMinus = document.getElementById('btn-minus');
+      const btnPlus = document.getElementById('btn-plus');
+      const ingredients = document.querySelectorAll('.ingredient-text');
+
+      let isMetric = lang !== 'en'; 
+
+      const btnImperial = document.getElementById('btn-imperial');
+      const btnMetric = document.getElementById('btn-metric');
+      const tempValDisplay = document.getElementById('display-temp-val');
+      const tempUnitDisplay = document.getElementById('display-temp-unit');
+
+      if (!display || !btnMinus || !btnPlus) return;
+
+      function fToC(f) { return Math.round(((f - 32) * 5/9) / 5) * 5; }
+
+      function scaleAndConvertIngredient(originalStr, ratio, forceMetric, forceImperial) {
+        let str = originalStr;
+
+        if (forceMetric) {
+            str = str.replace(/([\d.,]+)\s*fl oz\b/gi, (m, p1) => {
+                let ml = parseFloat(p1.replace(',', '.')) * 29.5735;
+                if (ml > 100) return `${Math.round(ml / 10) * 10} ml`;
+                return `${Math.round(ml / 5) * 5} ml`;
+            });
+            str = str.replace(/([\d.,]+)\s*oz\b/gi, (m, p1) => {
+                let g = parseFloat(p1.replace(',', '.')) * 28.3495;
+                if (g >= 200) return `${Math.round(g / 10) * 10} g`;
+                if (g >= 50) return `${Math.round(g / 5) * 5} g`;
+                return `${Math.round(g)} g`;
+            });
+            str = str.replace(/([\d.,]+)\s*lbs?\b/gi, (m, p1) => {
+                let g = parseFloat(p1.replace(',', '.')) * 453.592;
+                return `${Math.round(g / 10) * 10} g`;
+            });
+        } else if (forceImperial) {
+            str = str.replace(/([\d.,]+)\s*ml\b/gi, (m, p1) => {
+                let floz = parseFloat(p1.replace(',', '.')) / 29.5735;
+                return `${(Math.round(floz * 2) / 2)} fl oz`;
+            });
+            str = str.replace(/([\d.,]+)\s*k?g\b/gi, (m, p1) => {
+                let val = parseFloat(p1.replace(',', '.'));
+                if (m.toLowerCase().includes('kg')) val = val * 1000;
+                let oz = val / 28.3495;
+                return `${(Math.round(oz * 2) / 2)} oz`;
+            });
+        }
+
+        if (!/\d/.test(str)) return str;
+        const regex = /(^|[:,]\s*|\b)(\d+(?:[.,]\d+)?(?:\s*-\s*\d+(?:[.,]\d+)?)?(?:\/\d+)?)\s*([a-zA-Z]*)/g;
+        let match;
+        const tempRegex = new RegExp(regex);
+
+        while ((match = tempRegex.exec(str)) !== null) {
+            const pre = match[1];
+            const numStr = match[2];
+            const unitStr = match[3] ? match[3].toLowerCase() : '';
+            if (numStr === '00' || numStr === '0') continue; 
+            
+            const roundSmart = (val) => {
+                if (['g', 'gr', 'ml'].includes(unitStr)) {
+                    if (val >= 200) return Math.round(val / 10) * 10;
+                    if (val >= 50) return Math.round(val / 5) * 5;
+                    return Math.round(val);
+                }
+                if (val >= 10) return Math.round(val);
+                let step = Math.round(val * 4) / 4; 
+                return step > 0 ? step : 0.25;
+            };
+
+            let newNumStr;
+            if (numStr.includes('-')) {
+                const parts = numStr.split('-');
+                newNumStr = roundSmart(parseFloat(parts[0].replace(',', '.')) * ratio) + "-" + roundSmart(parseFloat(parts[1].replace(',', '.')) * ratio);
+            } else if (numStr.includes('/')) {
+                const parts = numStr.split('/');
+                let val = (parseFloat(parts[0]) / parseFloat(parts[1])) * ratio;
+                newNumStr = (ratio === 1 && !forceMetric && !forceImperial) ? numStr : roundSmart(val); 
+            } else {
+                newNumStr = roundSmart(parseFloat(numStr.replace(',', '.')) * ratio);
+            }
+            str = str.substring(0, match.index + pre.length) + newNumStr + str.substring(match.index + pre.length + numStr.length);
+            break; 
+        }
+        return str;
+      }
+
+      function updateUI() {
+        display.textContent = currentPortions;
+        const ratio = currentPortions / basePortions;
+        
+        ingredients.forEach(el => {
+          const original = el.getAttribute('data-original');
+          if(original) {
+              
+              // FIX: Usa la variabile isMetric invece di forzare lang !== 'en'
+              el.innerHTML = scaleAndConvertIngredient(original, ratio, isMetric, !isMetric);
+          }
+        });
+
+        // FIX: Evita di ricalcolare i gradi a caso se non siamo in inglese!
+        if (lang === 'en' && tempValDisplay && baseTemp) {
+            tempValDisplay.textContent = isMetric ? fToC(baseTemp) : baseTemp;
+            tempUnitDisplay.textContent = isMetric ? "°C" : "°F";
+            document.querySelectorAll('.recipe-temp-val').forEach(el => el.textContent = isMetric ? fToC(baseTemp) : baseTemp);
+            document.querySelectorAll('.recipe-temp-unit').forEach(el => el.textContent = isMetric ? "°C" : "°F");
+        }
+
+        const schemaScript = document.getElementById('recipe-schema');
+        if (schemaScript) {
+          try {
+            const schemaData = JSON.parse(schemaScript.textContent);
+            schemaData.recipeYield = `${currentPortions} servings`;
+            schemaData.recipeIngredient = Array.from(ingredients).map(el => el.textContent.trim());
+            schemaScript.textContent = JSON.stringify(schemaData);
+          } catch(e) { console.error("Schema sync failed:", e); }
+        }
+      }
+      
+      btnMinus.addEventListener('click', () => { triggerHaptic(); if (currentPortions > 1) { currentPortions--; updateUI(); }});
+      btnPlus.addEventListener('click', () => { triggerHaptic(); if (currentPortions < 20) { currentPortions++; updateUI(); }});
+
+      if (btnImperial && btnMetric) {
+          btnImperial.addEventListener('click', () => { 
+            triggerHaptic();
+            isMetric = false; 
+            btnImperial.className = "px-2.5 py-1 text-[10px] md:text-xs font-bold rounded-full transition-colors bg-blue-600 text-white shadow-sm focus:outline-none"; 
+            btnMetric.className = "px-2.5 py-1 text-[10px] md:text-xs font-bold rounded-full transition-colors text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white focus:outline-none"; 
+            updateUI(); 
+          });
+          btnMetric.addEventListener('click', () => { 
+            triggerHaptic();
+            isMetric = true; 
+            btnMetric.className = "px-2.5 py-1 text-[10px] md:text-xs font-bold rounded-full transition-colors bg-blue-600 text-white shadow-sm focus:outline-none"; 
+            btnImperial.className = "px-2.5 py-1 text-[10px] md:text-xs font-bold rounded-full transition-colors text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white focus:outline-none"; 
+            updateUI(); 
+          });
+      }
+
+      const timeValue = parsedTime || 0; 
+      const kwhInput = document.getElementById('input-kwh');
+      const wattOvenInput = document.getElementById('input-watt-oven');
+      const wattAFInput = document.getElementById('input-watt-af');
+      const costOvenEl = document.getElementById('eco-cost-oven');
+      const costAFEl = document.getElementById('eco-cost-af');
+      const savedEl = document.getElementById('eco-saved-total');
+      const currSymbolEco = lang === 'en' ? '$' : '€';
+
+      function updateEco() {
+          if(!kwhInput || timeValue === 0) return;
+          const costPerKwh = parseFloat(kwhInput.value) || 0.28;
+          const wattOven = parseFloat(wattOvenInput.value) || 2200;
+          const wattAF = parseFloat(wattAFInput.value) || 1500;
+          
+          const hoursAF = timeValue / 60;
+          const hoursOven = (timeValue * 1.2) / 60;
+
+          const costOven = (wattOven / 1000) * hoursOven * costPerKwh;
+          const costAF = (wattAF / 1000) * hoursAF * costPerKwh;
+          const saved = costOven - costAF;
+
+          costOvenEl.innerText = currSymbolEco + costOven.toFixed(2);
+          costAFEl.innerText = currSymbolEco + costAF.toFixed(2);
+          savedEl.innerText = currSymbolEco + saved.toFixed(2);
+      }
+
+      if(kwhInput) {
+          kwhInput.addEventListener('input', updateEco);
+          wattOvenInput.addEventListener('input', updateEco);
+          wattAFInput.addEventListener('input', updateEco);
+          updateEco(); 
+      }
+    });
+  </script>
+</MainLayout>

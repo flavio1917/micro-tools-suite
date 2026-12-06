@@ -1,0 +1,63 @@
+---
+// Un solo segmento dinamico sotto uno strumento serve due tipi di pagina:
+// - codici errore: pagina del marchio (/strumenti/codici-errore-.../cosori/)
+// - riscaldare: pagina dedicata a un cibo (/strumenti/riscaldare-.../pizza/)
+import BrandIndexPage from '../../../../../components/air-fryer-errors/BrandIndexPage.astro';
+import ReheatFoodPage from '../../../../../components/seo-tools/ReheatFoodPage.astro';
+import { REHEAT_FOOD_IDS, REHEAT_FOOD_META } from '../../../../../i18n/pages/tools/reheat-foods';
+
+export async function getStaticPaths() {
+  const { rawV2Models } = await import('../../../../../lib/air-fryer-db');
+  
+  const tools = [
+    { id: 'errori', it: 'codici-errore-friggitrice-ad-aria', en: 'air-fryer-error-codes', es: 'codigos-error-freidora-aire', fr: 'codes-erreur-friteuse-air' }
+  ];
+  
+  const hubs = { it: 'strumenti', en: 'tools', es: 'herramientas', fr: 'outils' };
+  
+  // Find all unique brands
+  const brands = [...new Set(rawV2Models.filter(m => (m.error_codes || []).length).map(m => m.brand_slug))];
+  
+  const paths = [];
+  for (const lang of ['it', 'en', 'es', 'fr']) {
+    for (const t of tools) {
+      for (const brand of brands) {
+        // Collect models for this brand that have errors
+        const brandModels = rawV2Models.filter(m => 
+          m.brand_slug === brand && 
+          m.is_deduplication_validated !== false &&
+          m.metadata?.parsing_status !== 'manual_review' &&
+          !(m.duplicate_group && m.is_ambiguous) &&
+          m.seo_status !== 'fallback_only' &&
+          m.route_slug && 
+          ((m.error_codes && m.error_codes.length > 0) || (m.symptoms && m.symptoms.length > 0))
+        );
+
+        if (brandModels.length > 0) {
+          paths.push({
+            params: { lang: lang === 'it' ? undefined : lang, hub: hubs[lang as keyof typeof hubs], tool: t[lang as keyof typeof t], brand },
+            props: { toolId: t.id, actualLang: lang, brand, models: brandModels }
+          });
+        }
+      }
+    }
+  }
+  // Pagine dedicate "riscaldare <cibo>" sotto lo strumento Riscaldare.
+  const reheatTool = { it: 'riscaldare-cibo-friggitrice-ad-aria', en: 'reheat-food-air-fryer', es: 'recalentar-comida-freidora-aire', fr: 'rechauffer-aliments-friteuse-air' };
+  for (const lang of ['it', 'en', 'es', 'fr'] as const) {
+    for (const foodId of REHEAT_FOOD_IDS) {
+      paths.push({
+        params: { lang: lang === 'it' ? undefined : lang, hub: hubs[lang], tool: reheatTool[lang], brand: REHEAT_FOOD_META[foodId].slug[lang] },
+        props: { toolId: 'riscaldare', actualLang: lang, foodId },
+      });
+    }
+  }
+  return paths;
+}
+
+const { toolId, actualLang, brand, models, foodId } = Astro.props as any;
+---
+
+{toolId === 'riscaldare'
+  ? <ReheatFoodPage lang={actualLang} foodId={foodId} />
+  : <BrandIndexPage actualLang={actualLang} brand={brand} models={models} />}

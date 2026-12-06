@@ -1,6 +1,7 @@
 ---
 import "../styles/global.css";
-import Analytics from '@vercel/analytics/astro';
+import Analytics from "@vercel/analytics/astro";
+import { ClientRouter } from "astro:transitions";
 
 export interface Props {
   title?: string;
@@ -8,179 +9,306 @@ export interface Props {
   description?: string;
   ogImage?: string;
   recipeData?: any;
-  alternateUrls?: { 
-    it?: string; 
-    en?: string; 
-    es?: string; 
+  alternateUrls?: {
+    it?: string;
+    en?: string;
+    es?: string;
     fr?: string;
+    "x-default"?: string;
   };
+  noindex?: boolean;
 }
 
-const { 
-  title = "Convertitore Friggitrice ad Aria: Tempi e Gradi Online", 
+const {
+  title,
   lang = "it",
-  description = "Il miglior convertitore friggitrice ad aria online. Trasforma tempi e temperature da forno a Air Fryer in un click. Oltre 220 ricette ottimizzate.",
-  ogImage = "https://www.convertitorefriggitrice.it/og-image.jpg",
+  description,
+  ogImage = "https://www.crispissimo.com/og-image.jpg",
   recipeData,
-  alternateUrls
+  alternateUrls,
+  noindex = false,
 } = Astro.props;
 
-const canonicalURL = new URL(Astro.url.pathname, Astro.site || "https://www.convertitorefriggitrice.it").toString();
+import { useTranslations } from "../i18n/ui";
+import { infoPath } from "../lib/site-urls";
+import { buildRecipeSeoTitle, buildRecipeSeoDescription } from "../lib/recipe-seo";
 
-// FIX 1: Diamo sempre la priorità alla descrizione della ricetta, se esiste
-const finalDescription = recipeData?.description || description;
+const t = useTranslations(lang);
+const currentLocale = t.locale;
+const navRoutes = t.route;
+const currentLabels = t.nav;
 
-// FIX 2: Generazione Dati Strutturati Intelligente
-let schemaJson = null;
+const fallbackCanonical = new URL(Astro.url.pathname, Astro.site || "https://www.crispissimo.com").toString();
+const canonicalURL = alternateUrls?.[lang as keyof typeof alternateUrls] || fallbackCanonical;
+
+const homeAlternateUrls = {
+  it: "https://www.crispissimo.com/",
+  en: "https://www.crispissimo.com/en/",
+  es: "https://www.crispissimo.com/es/",
+  fr: "https://www.crispissimo.com/fr/",
+  "x-default": "https://www.crispissimo.com/"
+};
+const hasOwnAlternates = !!alternateUrls && Object.keys(alternateUrls).length > 0;
+// hreflang: solo se la pagina dichiara le PROPRIE versioni linguistiche.
+// (Prima le pagine senza traduzioni dichiaravano come alternative le homepage.)
+const finalAlternateUrls: Record<string, string | undefined> = hasOwnAlternates ? alternateUrls! : {};
+// Selettore lingua: se la pagina non ha traduzioni porta alle homepage (solo UI).
+const languageSwitcherUrls: Record<string, string | undefined> = hasOwnAlternates ? alternateUrls! : homeAlternateUrls;
+
+let finalTitle = title || t.title;
+let finalDescription = description || t.description;
+
+// Logica SEO per Ricette
 if (recipeData) {
-  // Funzione per estrarre solo i numeri (es. "12-14" diventa 12, "2 ore" diventa 120)
-  const getMinutes = (timeStr: any) => {
-    if (!timeStr) return 0;
-    const str = timeStr.toString().toLowerCase();
-    const numMatch = str.match(/\d+/);
-    if (!numMatch) return 0;
-    let val = parseInt(numMatch[0]);
-    if (str.includes('ore') || str.includes('ora') || str.includes('h')) {
-      val = val * 60; // Converte le ore in minuti
-    }
-    return val;
-  };
+  // Titolo: parola chiave + gancio, entro 60 caratteri (vedi src/lib/recipe-seo.ts).
+  finalTitle = buildRecipeSeoTitle(recipeData, lang);
 
-  const prepMin = getMinutes(recipeData.prep_time) || 10;
-  const cookMin = getMinutes(recipeData.time) || 15;
-  const totalMin = prepMin + cookMin;
+  // Description: frasi intere con parola chiave e dati reali (vedi src/lib/recipe-seo.ts).
+  finalDescription = buildRecipeSeoDescription(recipeData, lang);
 
-  schemaJson = JSON.stringify({
-    "@context": "https://schema.org/",
-    "@type": "Recipe",
-    "name": recipeData.title,
-    "image": [`https://www.convertitorefriggitrice.it${recipeData.image || `/images/recipes/${recipeData.slug}.webp`}`],
-    "description": finalDescription,
-    "prepTime": `PT${prepMin}M`,
-    "cookTime": `PT${cookMin}M`,
-    "totalTime": `PT${totalMin}M`,
-    "recipeYield": `${recipeData.portions || 2} servings`,
-    "recipeCategory": "Main Course",
-    "cookMethod": "Air Frying",
-    // Inseriamo le keywords se esistono nel tuo JSON
-"keywords": Array.isArray(recipeData.keywords) ? recipeData.keywords.join(", ") : (recipeData.keywords || "friggitrice ad aria, ricette"),    "recipeIngredient": recipeData.ingredients,
-    // Arricchiamo gli step con Nomi e Immagini per far contento Google
-    "recipeInstructions": recipeData.instructions ? recipeData.instructions.map((step: string, idx: number) => ({
-      "@type": "HowToStep",
-      "name": `Step ${idx + 1}`,
-      "text": step,
-      "url": `https://www.convertitorefriggitrice.it/recipes/${recipeData.slug}#step-${idx + 1}`,
-      "image": `https://www.convertitorefriggitrice.it/images/recipes/${recipeData.slug}/step_${idx + 1}.jpg`
-    })) : [],
-    "author": { "@type": "Organization", "name": "Convertitore Friggitrice" }
-  });
+  // Testi SEO scritti a mano (seoTitle / seoDescription nei dati): hanno la
+  // precedenza sulle versioni generate. Il marchio si aggiunge solo se il
+  // titolo resta entro i 60 caratteri visibili su Google.
+  const brandedTitle = `${finalTitle} | Crispissimo`;
+  if (brandedTitle.length <= 60) finalTitle = brandedTitle;
 }
 
-const disclaimers = {
-  it: "Trasparenza: In qualità di Affiliato Amazon, questo sito riceve un guadagno dagli acquisti idonei. I risultati della conversione sono stime basate su parametri standard (-20°C / -20% tempo). Controlla sempre la cottura.",
-  en: "Transparency: As an Amazon Associate, this site earns from qualifying purchases. Conversion results are estimates based on standard parameters (-40°F / -20% time). Always check your food.",
-  es: "Transparencia: Como Afiliado de Amazon, este sitio recibe una comisión por compras elegibles. Los resultados son estimaciones basadas en parámetros estándar (-20°C / -20% tiempo). Comprueba siempre la cocción.",
-  fr: "Transparence : En tant que Partenaire Amazon, ce site réalise un bénéfice sur les achats remplissant les conditions requises. Les résultats sont des estimations basées sur des paramètres standards (-20°C / -20% temps)."
+// Il marchio in coda al titolo si toglie se il titolo supera i 60 caratteri
+// visibili su Google: la parte utile non deve essere tagliata.
+if (finalTitle.length > 60 && finalTitle.endsWith(' | Crispissimo')) {
+  finalTitle = finalTitle.slice(0, -' | Crispissimo'.length);
+}
+
+const ogType = recipeData ? "article" : "website";
+const currentYear = new Date().getFullYear();
+
+// ==========================================
+// LOGICA MENU ATTIVO
+// ==========================================
+const currentPath = new URL(Astro.request.url).pathname;
+
+const isActive = (path: string) => {
+  if (path === navRoutes.home) {
+    return currentPath === navRoutes.home || currentPath === navRoutes.home.replace(/\/$/, "");
+  }
+  const cleanPath = path.split('#')[0];
+  return cleanPath.length > 1 && currentPath.startsWith(cleanPath);
 };
 
-const footerLabels = {
-  it: { about: "Chi Siamo", privacy: "Privacy", cookie: "Cookie", prefix: "" },
-  en: { about: "About Us", privacy: "Privacy", cookie: "Cookies", prefix: "/en" },
-  es: { about: "Quiénes Somos", privacy: "Privacidad", cookie: "Cookies", prefix: "/es" },
-  fr: { about: "À Propos", privacy: "Confidentialité", cookie: "Cookies", prefix: "/fr" }
-};
-
-const currentDisclaimer = disclaimers[lang as keyof typeof disclaimers] || disclaimers.it;
-const currentLabels = footerLabels[lang as keyof typeof footerLabels] || footerLabels.it;
+const baseLinkStyle = "text-sm font-semibold transition-all py-1 border-b-2";
+const inactiveStyle = "text-slate-600 border-transparent hover:text-orange-600 dark:text-slate-300 dark:hover:text-orange-400";
+const activeStyle = "text-orange-600 border-orange-600 dark:text-orange-400 dark:border-orange-400";
 ---
 
 <!doctype html>
-<html lang={lang} class="scroll-smooth bg-[#0B1120]">
+<html lang={lang} class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff7ed" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <meta name="generator" content={Astro.generator} />
-    
-    <title>{title}</title>
+
+    <link rel="preconnect" href="https://flagcdn.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <ClientRouter />
+
+    <title>{finalTitle}</title>
     <meta name="description" content={finalDescription} />
     <link rel="canonical" href={canonicalURL} />
-    
+    <meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"} />
     <meta name="google-site-verification" content="Tx2vsoQT33RAsPE5ydGss9ylFckhKM1DCAI59kyDlW8" />
-    <meta name="p:domain_verify" content="0513c10094fa04708fce47d2922e822b"/>
+    <meta name="p:domain_verify" content="0513c10094fa04708fce47d2922e822b" />
 
-    {alternateUrls?.it && <link rel="alternate" hreflang="it" href={alternateUrls.it} />}
-    {alternateUrls?.en && <link rel="alternate" hreflang="en-US" href={alternateUrls.en} />}
-    {alternateUrls?.es && <link rel="alternate" hreflang="es" href={alternateUrls.es} />}
-    {alternateUrls?.fr && <link rel="alternate" hreflang="fr" href={alternateUrls.fr} />}
-    {alternateUrls?.it && <link rel="alternate" hreflang="x-default" href={alternateUrls.it} />}
+    {Object.keys(finalAlternateUrls).length > 0 && (
+      <>
+        {finalAlternateUrls.it && <link rel="alternate" hreflang="it" href={finalAlternateUrls.it} />}
+        {finalAlternateUrls.en && <link rel="alternate" hreflang="en" href={finalAlternateUrls.en} />}
+        {finalAlternateUrls.es && <link rel="alternate" hreflang="es" href={finalAlternateUrls.es} />}
+        {finalAlternateUrls.fr && <link rel="alternate" hreflang="fr" href={finalAlternateUrls.fr} />}
+        {finalAlternateUrls["x-default"] ? (
+           <link rel="alternate" hreflang="x-default" href={finalAlternateUrls["x-default"]} />
+        ) : finalAlternateUrls.it ? (
+           <link rel="alternate" hreflang="x-default" href={finalAlternateUrls.it} />
+        ) : null}
+      </>
+    )}
 
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:url" content={canonicalURL} />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content={finalTitle} />
     <meta property="og:description" content={finalDescription} />
     <meta property="og:image" content={ogImage} />
+    <meta property="og:image:alt" content={finalTitle} />
+    <meta property="og:locale" content={currentLocale} />
 
-    {schemaJson && (
-      <script type="application/ld+json" set:html={schemaJson} />
-    )}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content={canonicalURL} />
+    <meta name="twitter:title" content={finalTitle} />
+    <meta name="twitter:description" content={finalDescription} />
+    <meta name="twitter:image" content={ogImage} />
+
+    <style is:global>
+      :root { color-scheme: light; }
+      html.dark { color-scheme: dark; }
+      body { font-family: "Raleway", system-ui, sans-serif; }
+      h1, h2, h3, h4, h5, h6 { font-family: "Montserrat", system-ui, sans-serif; }
+    </style>
+
+    <script is:inline>
+      function applyStoredTheme() {
+        try {
+          const theme = localStorage.getItem("crispissimo-theme") || "light";
+          const isDark = theme === "dark";
+          document.documentElement.classList.toggle("dark", isDark);
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {}
+      }
+      applyStoredTheme();
+      document.addEventListener('astro:after-swap', applyStoredTheme);
+    </script>
   </head>
-  
-  <body class="bg-[#0B1120] text-slate-300 min-h-screen flex flex-col font-sans antialiased selection:bg-blue-500 selection:text-white">
-    
-    {alternateUrls && (
-      <header class="w-full flex justify-center px-4 pt-3 pb-1 md:pt-4 md:pb-2">
-        <div class="flex items-center gap-4 bg-slate-900/60 backdrop-blur-md border border-slate-700/50 rounded-full px-5 py-2 shadow-lg">
-          {alternateUrls.it && (
-            <a href={alternateUrls.it} title="Italiano" class="flex items-center justify-center">
-              <img src="https://flagcdn.com/it.svg" alt="IT" class={`w-5 md:w-6 h-auto rounded-[2px] transition-all duration-300 ${lang === 'it' ? 'scale-110 drop-shadow-[0_0_8px_rgba(255,255,255,0.4)]' : 'grayscale opacity-40 hover:grayscale-0 hover:opacity-100 hover:scale-110'}`} />
-            </a>
-          )}
-          {alternateUrls.en && (
-            <a href={alternateUrls.en} title="English" class="flex items-center justify-center">
-              <img src="https://flagcdn.com/gb.svg" alt="EN" class={`w-5 md:w-6 h-auto rounded-[2px] transition-all duration-300 ${lang === 'en' ? 'scale-110 drop-shadow-[0_0_8px_rgba(255,255,255,0.4)]' : 'grayscale opacity-40 hover:grayscale-0 hover:opacity-100 hover:scale-110'}`} />
-            </a>
-          )}
-          {alternateUrls.es && (
-            <a href={alternateUrls.es} title="Español" class="flex items-center justify-center">
-              <img src="https://flagcdn.com/es.svg" alt="ES" class={`w-5 md:w-6 h-auto rounded-[2px] transition-all duration-300 ${lang === 'es' ? 'scale-110 drop-shadow-[0_0_8px_rgba(255,255,255,0.4)]' : 'grayscale opacity-40 hover:grayscale-0 hover:opacity-100 hover:scale-110'}`} />
-            </a>
-          )}
-          {alternateUrls.fr && (
-            <a href={alternateUrls.fr} title="Français" class="flex items-center justify-center">
-              <img src="https://flagcdn.com/fr.svg" alt="FR" class={`w-5 md:w-6 h-auto rounded-[2px] transition-all duration-300 ${lang === 'fr' ? 'scale-110 drop-shadow-[0_0_8px_rgba(255,255,255,0.4)]' : 'grayscale opacity-40 hover:grayscale-0 hover:opacity-100 hover:scale-110'}`} />
-            </a>
-          )}
-        </div>
-      </header>
-    )}
 
-    <main class="flex-grow w-full px-4 pb-4 pt-1">
+  <body class="min-h-screen flex flex-col bg-orange-50 text-slate-800 antialiased selection:bg-orange-200 selection:text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-slate-200">
+    <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/85">
+      <div class="mx-auto max-w-7xl px-4">
+        <div class="flex h-14 md:h-16 items-center justify-between gap-3 md:gap-4">
+          
+          <a href={navRoutes.home} class="shrink-0 text-xl md:text-2xl font-black tracking-tight text-orange-600 transition-colors hover:text-orange-700 dark:text-orange-400 dark:hover:text-orange-300" style="font-family: 'Montserrat', system-ui, sans-serif;">
+            Crispissimo
+          </a>
+
+          <nav class="hidden items-center gap-6 md:flex">
+            <a href={navRoutes.home} class={`${baseLinkStyle} ${isActive(navRoutes.home) ? activeStyle : inactiveStyle}`}>
+              {currentLabels.recipes}
+            </a>
+            <a href={navRoutes.converter} class={`${baseLinkStyle} ${isActive(navRoutes.converter) ? activeStyle : inactiveStyle}`}>
+              {currentLabels.converter}
+            </a>
+            <a href={navRoutes.tools} class={`${baseLinkStyle} ${isActive(navRoutes.tools) ? activeStyle : inactiveStyle}`}>
+              {currentLabels.tools}
+            </a>
+          </nav>
+
+          <div class="flex items-center gap-2 sm:gap-3">
+            <div class="flex items-center gap-1.5 rounded-full border border-slate-200 bg-white/80 px-2 py-1 shadow-sm dark:border-slate-700 dark:bg-slate-900/80 sm:gap-2 sm:px-3 sm:py-1.5" aria-label={currentLabels.language}>
+              {["it", "en", "es", "fr"].map((l) => {
+                const absoluteUrl = languageSwitcherUrls[l];
+                if (!absoluteUrl) return null;
+
+                // FIX FONDAMENTALE 1: Manteniamo il path relativo per non farti sbattere fuori dal localhost
+                let targetUrl = absoluteUrl;
+                try {
+                  const parsed = new URL(absoluteUrl);
+                  const currentSearch = Astro.url.search;
+                  targetUrl = parsed.pathname + (parsed.search || currentSearch) + parsed.hash;
+                } catch(e) {}
+
+                // FIX FONDAMENTALE 2: data-astro-reload spegne il cache di ViewTransitions per i18n
+                return (
+                  <a href={targetUrl} data-astro-reload aria-label={l.toUpperCase()} class="flex items-center justify-center lang-switch-link" onclick="if(window.location.search && !this.href.includes('?')) this.href += window.location.search;">
+                    <img src={`https://flagcdn.com/${l === "en" ? "gb" : l}.svg`} alt={l.toUpperCase()} width="24" height="18" class={`h-auto w-5 rounded-[2px] transition-all duration-200 md:w-6 ${lang === l ? "scale-110 opacity-100 ring-2 ring-orange-400/70" : "opacity-50 grayscale hover:scale-110 hover:opacity-100 hover:grayscale-0"}`} />
+                  </a>
+                );
+              })}
+            </div>
+
+            <button type="button" data-theme-toggle class="inline-flex h-9 w-9 md:h-10 md:w-10 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-sm transition-colors hover:border-orange-300 hover:text-orange-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-orange-400 dark:hover:text-orange-400" aria-label={currentLabels.themeToggle}>
+              <span data-theme-icon aria-hidden="true">🌙</span>
+              <span class="sr-only">{currentLabels.themeToggle}</span>
+            </button>
+          </div>
+        </div>
+
+        <nav class="flex items-center justify-center gap-6 pb-2 -mt-1 md:hidden overflow-x-auto whitespace-nowrap">
+          <a href={navRoutes.home} class={`${baseLinkStyle} ${isActive(navRoutes.home) ? activeStyle : inactiveStyle}`}>
+            {currentLabels.recipes}
+          </a>
+          <a href={navRoutes.converter} class={`${baseLinkStyle} ${isActive(navRoutes.converter) ? activeStyle : inactiveStyle}`}>
+            {currentLabels.converter}
+          </a>
+          <a href={navRoutes.tools} class={`${baseLinkStyle} ${isActive(navRoutes.tools) ? activeStyle : inactiveStyle}`}>
+            {currentLabels.tools}
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-grow w-full px-4 py-6">
       <slot />
     </main>
 
-    <footer class="bg-[#0F172A] border-t border-slate-800 mt-auto py-8 pb-[100px] text-center font-sans relative z-10">
-      <div class="max-w-[480px] mx-auto px-6 space-y-5">
-        <div class="p-3 bg-slate-900/50 rounded-xl border border-slate-800 shadow-inner text-justify">
-          <p class="text-[9px] text-slate-500 leading-relaxed italic">
-            <strong>{currentDisclaimer}</strong>
-          </p>
+    <footer class="mt-auto border-t border-slate-200 bg-white py-10 dark:border-slate-800 dark:bg-slate-950">
+      <div class="mx-auto max-w-7xl px-4">
+        <div class="grid gap-8 md:grid-cols-[1.3fr_auto] md:items-start">
+          <div class="space-y-4">
+            <a href={navRoutes.home} class="inline-block text-2xl font-black tracking-tight text-orange-600 dark:text-orange-400" style="font-family: 'Montserrat', system-ui, sans-serif;">Crispissimo</a>
+            <p class="max-w-xl text-sm leading-relaxed text-slate-600 dark:text-slate-400">{currentLabels.brandTagline}</p>
+            <p class="text-sm font-medium text-slate-500 dark:text-slate-500">{currentLabels.footerNote}</p>
+          </div>
+
+          <nav class="flex flex-wrap gap-x-5 gap-y-3 text-sm font-semibold">
+            <a href={navRoutes.home} class="text-slate-700 transition-colors hover:text-orange-600 dark:text-slate-200 dark:hover:text-orange-400">{currentLabels.recipes}</a>
+            <a href={navRoutes.converter} class="text-slate-700 transition-colors hover:text-orange-600 dark:text-slate-200 dark:hover:text-orange-400">{currentLabels.converter}</a>
+            <a href={navRoutes.tools} class="text-slate-700 transition-colors hover:text-orange-600 dark:text-slate-200 dark:hover:text-orange-400">{currentLabels.tools}</a>
+            <a href="/privacy/" class="text-slate-700 transition-colors hover:text-orange-600 dark:text-slate-200 dark:hover:text-orange-400">{currentLabels.privacy}</a>
+            <a href="/cookies/" class="text-slate-700 transition-colors hover:text-orange-600 dark:text-slate-200 dark:hover:text-orange-400">{currentLabels.cookies}</a>
+            <a href={infoPath(lang)} class="text-slate-700 transition-colors hover:text-orange-600 dark:text-slate-200 dark:hover:text-orange-400">{currentLabels.about}</a>
+          </nav>
         </div>
-        
-        <nav class="flex justify-center gap-4 text-[10px] text-slate-400 font-medium tracking-wide">
-          <a href={`${currentLabels.prefix}/info`} class="hover:text-[#F59E0B] transition-colors">{currentLabels.about}</a>
-          <span>•</span>
-          <a href={`${currentLabels.prefix}/privacy`} class="hover:text-[#F59E0B] transition-colors">{currentLabels.privacy}</a>
-          <span>•</span>
-          <a href={`${currentLabels.prefix}/cookies`} class="hover:text-[#F59E0B] transition-colors">{currentLabels.cookie}</a>
-        </nav>
-        
-        <p class="text-[9px] text-slate-600 font-mono italic">
-          © {new Date().getFullYear()} convertitorefriggitrice.it
-        </p>
+
+        <div class="mt-8 border-t border-slate-200 pt-6 dark:border-slate-800">
+          <p class="max-w-4xl text-xs leading-relaxed text-slate-500 dark:text-slate-500">{currentLabels.disclaimer}</p>
+          <p class="mt-4 text-xs text-slate-400 dark:text-slate-600">© {currentYear} Crispissimo</p>
+        </div>
       </div>
     </footer>
 
+    <script is:inline>
+      (() => {
+        const themeKey = "crispissimo-theme";
+        const root = document.documentElement;
+
+        const applyTheme = (theme) => {
+          const isDark = theme === "dark";
+          root.classList.toggle("dark", isDark);
+          root.setAttribute("data-theme", theme);
+          
+          const metaThemeColor = document.querySelector('meta[name="theme-color"]');
+          if (metaThemeColor) metaThemeColor.setAttribute("content", isDark ? "#020617" : "#fff7ed");
+          
+          document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
+            button.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+            const icon = button.querySelector("[data-theme-icon]");
+            if (icon) icon.textContent = isDark ? "☀️" : "🌙";
+          });
+        };
+
+        const toggleTheme = () => {
+          const currentTheme = root.classList.contains("dark") ? "dark" : "light";
+          const nextTheme = currentTheme === "dark" ? "light" : "dark";
+          try { localStorage.setItem(themeKey, nextTheme); } catch {}
+          applyTheme(nextTheme);
+        };
+
+        const initTheme = () => {
+          let savedTheme = "light";
+          try { savedTheme = localStorage.getItem(themeKey) || "light"; } catch {}
+          applyTheme(savedTheme);
+
+          document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
+            button.onclick = null; 
+            button.onclick = toggleTheme;
+          });
+        };
+
+        document.addEventListener("DOMContentLoaded", initTheme);
+        document.addEventListener("astro:page-load", initTheme);
+      })();
+    </script>
     <Analytics />
   </body>
 </html>
