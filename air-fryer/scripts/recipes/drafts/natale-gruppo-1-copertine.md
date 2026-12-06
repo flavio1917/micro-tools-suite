@@ -12,7 +12,7 @@ Crea UNA foto di copertina per un sito di ricette per friggitrice ad aria. Forma
 L'immagine allegata serve solo come riferimento per luce, colori, tavolo e atmosfera: non copiarne il cibo, i piatti né gli oggetti.
 
 STILE
-- Food photography realistica, scura e d'atmosfera (low-key, chiaroscuro), da cena della Vigilia.
+- Food photography realistica, scura e d'atmosfera (low-key, chiaroscuro), da feste natalizie.
 - Sfondo buio, quasi nero, che sfuma nell'ombra: nessuna parete visibile, NESSUNA finestra, tenda o luce del giorno.
 - Una sola luce calda e radente da sinistra, fuori campo: fa brillare il cibo e lascia in ombra il resto.
 - Tavolo di legno rustico scuro e vissuto; profondità di campo ridotta; inquadratura a 3/4 ravvicinata.

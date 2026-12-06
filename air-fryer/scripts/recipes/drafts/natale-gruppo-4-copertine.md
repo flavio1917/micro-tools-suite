@@ -4,12 +4,12 @@ Funziona come il gruppo 1: una chat nuova per ogni copertina, con allegata la co
 
 **1. Cotechino in crosta** (cartella `cotechino-in-crosta`)
 ```
-SOGGETTO: un cotechino avvolto nella pasta sfoglia dorata e lucida, decorata con piccole stelle di sfoglia e semi di sesamo, tagliato a fette spesse: si vedono il cerchio rosato del cotechino, uno strato verde di spinaci e la sfoglia croccante intorno. Su un tagliere di legno, accanto a una ciotolina di lenticchie. Sul fondo, sfocati: un rametto di agrifoglio e un tovagliolo rosso.
+SOGGETTO: un cotechino avvolto nella pasta sfoglia dorata e lucida, decorata con piccole stelle di sfoglia e semi di sesamo, in parte tagliato a fette spesse 1,5 cm: si vedono il cerchio rosato del cotechino, uno strato verde di spinaci e la sfoglia croccante intorno. Su un tagliere di legno, accanto a una ciotolina di lenticchie. Sul fondo, sfocati: un rametto di agrifoglio e un tovagliolo rosso.
 ```
 
 **2. Tortellini croccanti** (cartella `tortellini-croccanti`)
 ```
-SOGGETTO: una ciotola di ceramica scura piena di tortellini dorati e croccanti, con le pieghe ben definite, cosparsi di parmigiano grattugiato e rosmarino tritato; accanto una ciotolina di sugo di pomodoro rosso per intingerli, con un tortellino appena immerso. Sul fondo, sfocati: un pezzo di Parmigiano Reggiano e un rametto di rosmarino.
+SOGGETTO: una ciotola di ceramica scura piena di piccoli tortellini (circa 3 cm, la classica forma ad anello), dorati e croccanti, con le pieghe ben definite, cosparsi di parmigiano grattugiato e rosmarino tritato; accanto una ciotolina di sugo di pomodoro rosso per intingerli, con un tortellino appena immerso. Sul fondo, sfocati: un pezzo di Parmigiano Reggiano e un rametto di rosmarino.
 ```
 
 **3. Galette des rois** (cartella `galette-des-rois`)

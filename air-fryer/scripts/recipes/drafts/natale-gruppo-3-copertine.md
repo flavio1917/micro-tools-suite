@@ -14,12 +14,12 @@ SOGGETTO: arrosto di vitello legato con lo spago, crosticina dorata, con rametti
 
 **3. Filetto di maiale ripieno** (cartella `filetto-maiale-ripieno-prugne`)
 ```
-SOGGETTO: filetto di maiale avvolto in fette di pancetta croccante e dorata, legato con lo spago, tagliato a fette spesse 2 cm: al centro di ogni fetta si vede il ripieno scuro di prugne, albicocche arancioni e pinoli, la carne è chiara e succosa. Su un tagliere di legno. Sul fondo, sfocati: una ciotolina di prugne secche, qualche albicocca secca e rametti di timo.
+SOGGETTO: filetto di maiale avvolto in fette di pancetta croccante e dorata, tagliato a fette spesse 2 cm: al centro di ogni fetta si vede il ripieno scuro di prugne, albicocche arancioni e pinoli, la carne è chiara e succosa. Su un tagliere di legno. Sul fondo, sfocati: una ciotolina di prugne secche, qualche albicocca secca e rametti di timo.
 ```
 
 **4. Galletti arrosto aglio e limone** (cartella `galletti-arrosto-limone-aglio`)
 ```
-SOGGETTO: due galletti arrosto interi, piccoli, con la pelle dorata, croccante e lucida, spolverata di paprika e timo, le cosce legate con lo spago; spicchi di limone arrostiti e rametti di rosmarino intorno. Su un piatto ovale di ceramica scura. Sul fondo, sfocati: un limone tagliato a metà, una testa d'aglio e rosmarino fresco.
+SOGGETTO: due galletti arrosto interi, piccoli, con la pelle dorata, croccante e lucida, spolverata di paprika e timo, le cosce legate con lo spago; dalla cavità spuntano un quarto di limone e un rametto di rosmarino, altri spicchi di limone arrostiti intorno. Su un piatto ovale di ceramica scura. Sul fondo, sfocati: un limone tagliato a metà, una testa d'aglio e rosmarino fresco.
 ```
 
 **5. Croquetas di prosciutto crudo** (cartella `crocchette-prosciutto-crudo`)
