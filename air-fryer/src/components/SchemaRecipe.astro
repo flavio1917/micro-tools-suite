@@ -74,9 +74,9 @@ if (recipe.nutrition) {
 let cuisine = "International";
 if (recipe.isItalian === true || recipe.isItalian === "true") cuisine = "Italian";
 
-// Date reali dalla cronologia git del file dati della ricetta (scripts/recipes/recipe-dates.py):
-// prima comparsa e ultima modifica del contenuto. Mai date inventate o rigenerate a ogni
-// build: se la ricetta non è nel file delle date, i due campi restano fuori.
+// Date da src/data/recipe-dates.json (scripts/recipes/recipe-dates.py): pubblicazione solo se il
+// commit che ha introdotto la ricetta non era un import in blocco, modifica solo da un campo
+// esplicito nei dati. Mai date inventate o rigenerate a ogni build: senza dato il campo resta fuori.
 const recipeDate = (recipeDates as Record<string, Record<string, { published?: string; modified?: string }>>)[lang]?.[recipe.slug];
 const schema = {
   "@context": "https://schema.org/",

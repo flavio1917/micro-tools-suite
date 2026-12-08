@@ -1,24 +1,22 @@
-"""Date reali delle ricette (pubblicazione e ultima modifica) dalla cronologia git.
+"""Date di pubblicazione delle ricette dalla cronologia git, solo quando sono affidabili.
 
 Uso (dalla cartella air-fryer, con la cronologia completa: git fetch --unshallow):
     python3 scripts/recipes/recipe-dates.py
 
-Scrive src/data/recipe-dates.json, letto da src/components/SchemaRecipe.astro per
-datePublished e dateModified. Le date non si inventano: una ricetta compare nel
-file solo se si trova nella cronologia del suo file dati (src/data/recipes-<lingua>.json,
-seguendo anche il vecchio nome src/data/recipes.json).
+Scrive src/data/recipe-dates.json, letto da src/components/SchemaRecipe.astro e da
+scripts/seo-check.mjs. Le date non si inventano:
 
-- published: giorno del primo commit sul ramo in cui la ricetta compare nel file dati
-  della sua lingua. La ricetta si segue all'indietro anche se ha cambiato slug,
-  immagine o titolo (basta che uno dei tre coincida da un commit al precedente) e
-  anche se per un periodo è stata tolta e poi ripristinata.
-- modified: giorno dell'ultimo commit che ha cambiato il contenuto mostrato in pagina
-  (titolo, descrizione, ingredienti, procedimento, consiglio, tempi, temperatura,
-  porzioni, valori nutrizionali, immagine). Non contano i soli campi SEO (seoTitle,
-  seoDescription, seoH1, keywords) né lo slug. Si scrive solo se è dopo published.
+- published: giorno (data autore) del primo commit che ha introdotto lo slug nel file dati
+  della sua lingua (src/data/recipes-<lingua>.json, seguendo anche il vecchio nome
+  src/data/recipes.json), SOLO se quel commit ha aggiunto al massimo 10 ricette a quel
+  file. Un commit con più ricette è un import in blocco: la sua data non è quella in cui
+  la ricetta è andata online, quindi la data si omette.
+- modified: solo se la ricetta ha un campo esplicito "dateModified" nei dati (AAAA-MM-GG).
+  Le date dei commit non valgono come modifiche reali.
 
-Va rieseguito dopo aver aggiunto o modificato ricette (e committato i dati):
-le ricette non ancora presenti nella cronologia restano senza date.
+Ogni ricetta attuale compare nel file: {} vuol dire "valutata, nessuna data affidabile".
+Una ricetta assente dal file non è ancora stata valutata (seo-check lo segnala):
+va rieseguito dopo aver aggiunto o rinominato ricette e committato i dati.
 """
 import json
 import os
@@ -28,8 +26,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # air-fryer/
 OUT = os.path.join(ROOT, 'src', 'data', 'recipe-dates.json')
 LANGS = ['it', 'en', 'es', 'fr']
-CONTENT_FIELDS = ['title', 'description', 'ingredients', 'instructions', 'tip', 'temp', 'time',
-                  'prep_time', 'portions', 'nutrition', 'image', 'alt']
+MAX_ADDED = 10  # oltre questo numero di ricette aggiunte in un commit, la data non è affidabile
 
 
 def git(*args):
@@ -37,15 +34,15 @@ def git(*args):
 
 
 def history(lang):
-    """Commit che toccano il file dati della lingua, dal più vecchio: (sha, giorno, percorso)."""
+    """Commit che toccano il file dati della lingua, dal più vecchio: (sha, giorno autore, percorso)."""
     rel = f'src/data/recipes-{lang}.json'
     # niente --reverse: con --follow git perde i commit precedenti alla rinomina
-    out = git('log', '--follow', '--format=@%H %cI', '--name-only', '--', rel)
+    out = git('log', '--follow', '--format=@%H %ad', '--date=short', '--name-only', '--', rel)
     commits, cur = [], None
     for line in out.splitlines():
         if line.startswith('@'):
-            sha, date = line[1:].split(' ', 1)
-            cur = [sha, date[:10], None]
+            sha, day = line[1:].split(' ', 1)
+            cur = [sha, day, None]
             commits.append(cur)
         elif line.strip() and cur is not None:
             cur[2] = line.strip()  # percorso relativo alla radice del repository, come vuole git show
@@ -59,56 +56,29 @@ def load(sha, path):
         return None  # file assente o JSON non valido in quel commit: lo si salta
 
 
-def ids(r):
-    return {('slug', r.get('slug')), ('image', r.get('image') or r.get('slug')), ('title', r.get('title'))}
-
-
-def content(r):
-    return json.dumps({k: r.get(k) for k in CONTENT_FIELDS}, sort_keys=True, ensure_ascii=False)
-
-
 def dates_for(lang):
-    commits = history(lang)
-    snapshots = []
-    for sha, day, path in commits:
+    first = {}  # slug -> (giorno, ricette aggiunte da quel commit)
+    before = set()
+    for sha, day, path in history(lang):
         data = load(sha, path)
-        if isinstance(data, list):
-            snapshots.append((day, [r for r in data if isinstance(r, dict) and r.get('slug')]))
-    if not snapshots:
-        return {}
+        if not isinstance(data, list):
+            continue
+        slugs = {r['slug'] for r in data if isinstance(r, dict) and r.get('slug')}
+        added = slugs - before
+        for slug in added:
+            first.setdefault(slug, (day, len(added)))
+        before = slugs
     current = json.load(open(os.path.join(ROOT, 'src', 'data', f'recipes-{lang}.json'), encoding='utf-8'))
     result = {}
     for r in current:
         if not r.get('slug'):
             continue
-        want = ids(r)
-        found = []  # (giorno, contenuto) dal più recente al più vecchio
-        gap = False
-        for day, recipes in reversed(snapshots):
-            # dopo un commit in cui la ricetta mancava vale solo lo stesso slug o la
-            # stessa immagine (un titolo uguale da solo non basta a dire che è lei)
-            usable = {i for i in want if i[1] is not None and (not gap or i[0] != 'title')}
-            match = next((x for x in recipes if ids(x) & usable), None)
-            if match is None:
-                # assente in questo commit: non ancora creata, oppure tolta e poi
-                # rimessa (es. 5 ricette italiane tolte a marzo e rimesse il 16/11):
-                # si continua a cercare più indietro
-                gap = bool(found)
-                continue
-            found.append((day, content(match)))
-            want = ids(match)
-            gap = False
-        if not found:
-            continue
-        found.reverse()  # dal più vecchio
-        published = found[0][0]
-        modified = published
-        for (d0, c0), (d1, c1) in zip(found, found[1:]):
-            if c1 != c0:
-                modified = d1
-        entry = {'published': published}
-        if modified > published:
-            entry['modified'] = modified
+        entry = {}
+        day, added = first.get(r['slug'], (None, 0))
+        if day and added <= MAX_ADDED:
+            entry['published'] = day
+        if r.get('dateModified'):
+            entry['modified'] = r['dateModified']
         result[r['slug']] = entry
     return result
 
@@ -122,7 +92,7 @@ def main():
         f.write('\n')
     for lang in LANGS:
         total = sum(1 for r in json.load(open(os.path.join(ROOT, 'src', 'data', f'recipes-{lang}.json'), encoding='utf-8')) if r.get('slug'))
-        print(f'{lang}: {len(out[lang])}/{total} ricette con data di pubblicazione, '
+        print(f'{lang}: {sum(1 for v in out[lang].values() if "published" in v)}/{total} ricette con data di pubblicazione, '
               f'{sum(1 for v in out[lang].values() if "modified" in v)} con data di modifica')
 
 

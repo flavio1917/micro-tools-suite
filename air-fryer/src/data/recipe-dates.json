@@ -1,2474 +1,778 @@
 {
   "en": {
-    "abruzzese-lamb-skewers": {
-      "modified": "2026-09-26",
-      "published": "2026-03-09"
-    },
-    "air-fried-giudia-style-artichokes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "air-fried-onion-rings": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "air-fried-pickles": {
-      "modified": "2026-12-05",
-      "published": "2026-03-09"
-    },
-    "air-fried-whole-sausages": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "air-fryer-breaded-cod": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "air-fryer-calamari-and-shrimp": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "air-fryer-crispy-calamari-rings": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "air-fryer-falafel": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "air-fryer-gnocchi-appetizer-bites": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "air-fryer-grilled-cheese": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "air-fryer-mixed-fried-fish": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "air-fryer-sausage-and-potatoes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "air-fryer-stuffed-meatloaf": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "air-fryer-stuffed-zucchini-blossoms": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "apple-chips": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "apple-puff-pastries": {
-      "modified": "2026-12-05",
-      "published": "2026-03-09"
-    },
-    "ascolana-style-olives": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "asian-turkey-burgers": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "bacon-wrapped-shrimp": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "bacon-wrapped-stuffed-jalapenos": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
+    "abruzzese-lamb-skewers": {},
+    "air-fried-giudia-style-artichokes": {},
+    "air-fried-onion-rings": {},
+    "air-fried-pickles": {},
+    "air-fried-whole-sausages": {},
+    "air-fryer-breaded-cod": {},
+    "air-fryer-calamari-and-shrimp": {},
+    "air-fryer-crispy-calamari-rings": {},
+    "air-fryer-falafel": {},
+    "air-fryer-gnocchi-appetizer-bites": {},
+    "air-fryer-grilled-cheese": {},
+    "air-fryer-mixed-fried-fish": {},
+    "air-fryer-sausage-and-potatoes": {},
+    "air-fryer-stuffed-meatloaf": {},
+    "air-fryer-stuffed-zucchini-blossoms": {},
+    "apple-chips": {},
+    "apple-puff-pastries": {},
+    "ascolana-style-olives": {},
+    "asian-turkey-burgers": {},
+    "bacon-wrapped-shrimp": {},
+    "bacon-wrapped-stuffed-jalapenos": {},
     "baked-scallops-on-the-shell": {
       "published": "2026-12-06"
     },
-    "balsamic-glazed-brussels-sprouts": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "balsamic-mustard-steak": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "banana-mascarpone-cake": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "banana-walnut-mini-loaf": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "bbq-candied-bacon": {
-      "modified": "2026-12-05",
-      "published": "2026-03-09"
-    },
-    "beef-cheese-skewers": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "beef-coriander-kofta": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "beef-empanadas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "blooming-onion": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "blueberry-ginger-scones": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "bone-in-pork-chops": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "balsamic-glazed-brussels-sprouts": {},
+    "balsamic-mustard-steak": {},
+    "banana-mascarpone-cake": {},
+    "banana-walnut-mini-loaf": {},
+    "bbq-candied-bacon": {},
+    "beef-cheese-skewers": {},
+    "beef-coriander-kofta": {},
+    "beef-empanadas": {},
+    "blooming-onion": {},
+    "blueberry-ginger-scones": {},
+    "bone-in-pork-chops": {},
     "boudin-blanc-apples": {
       "published": "2026-12-05"
     },
-    "breaded-eggplant-medallions": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "breaded-mushrooms": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "breakfast-muffin-sandwich": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "breakfast-pizza-egg-ham": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "brussels-sprouts-with-pancetta": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "buttermilk-fried-chicken": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cajun-catfish": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cajun-chicken-tenders": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cajun-spiced-french-fries": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cajun-style-shrimp": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "breaded-eggplant-medallions": {},
+    "breaded-mushrooms": {},
+    "breakfast-muffin-sandwich": {},
+    "breakfast-pizza-egg-ham": {},
+    "brussels-sprouts-with-pancetta": {},
+    "buttermilk-fried-chicken": {},
+    "cajun-catfish": {},
+    "cajun-chicken-tenders": {},
+    "cajun-spiced-french-fries": {},
+    "cajun-style-shrimp": {},
     "casatiello-napoletano": {
-      "modified": "2026-04-07",
       "published": "2026-03-23"
     },
-    "cauliflower-ranch-bites": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cereal-crusted-chicken-bites-mustard-sauce": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cheddar-biscuits": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "cheeseburger-sliders": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cheesy-corn-muffins": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cheesy-potato-cake": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chicken-fajita-quesadillas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chicken-spring-rolls": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chicken-tikka-drumsticks": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chickpea-spinach-burgers": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chocolate-chip-muffins": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "christmas-sugar-cookies": {
-      "published": "2026-12-06"
-    },
-    "citrus-scented-lamb-chops": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "classic-hamburger": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "classic-italian-breaded-cutlet-air-fryer": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "coconut-crusted-shrimp": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "coffee-cocoa-streusel-muffins": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "cauliflower-ranch-bites": {},
+    "cereal-crusted-chicken-bites-mustard-sauce": {},
+    "cheddar-biscuits": {},
+    "cheeseburger-sliders": {},
+    "cheesy-corn-muffins": {},
+    "cheesy-potato-cake": {},
+    "chicken-fajita-quesadillas": {},
+    "chicken-spring-rolls": {},
+    "chicken-tikka-drumsticks": {},
+    "chickpea-spinach-burgers": {},
+    "chocolate-chip-muffins": {},
+    "christmas-sugar-cookies": {},
+    "citrus-scented-lamb-chops": {},
+    "classic-hamburger": {},
+    "classic-italian-breaded-cutlet-air-fryer": {},
+    "coconut-crusted-shrimp": {},
+    "coffee-cocoa-streusel-muffins": {},
     "colombian-bunuelos": {
       "published": "2026-12-05"
     },
-    "cornish-hens": {
-      "published": "2026-12-06"
-    },
-    "cosori-bbq-glazed-chicken-mix": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "cornish-hens": {},
+    "cosori-bbq-glazed-chicken-mix": {},
     "costolette-agnello": {
-      "modified": "2026-04-07",
       "published": "2026-03-23"
     },
-    "cotechino-in-puff-pastry": {
-      "published": "2026-12-06"
-    },
-    "crispy-air-fryer-baby-squid": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "crispy-curry-shrimp": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "crispy-kale-chips": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "crispy-potato-chips": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "crispy-roman-artichokes": {
-      "modified": "2026-04-08",
-      "published": "2026-03-09"
-    },
+    "cotechino-in-puff-pastry": {},
+    "crispy-air-fryer-baby-squid": {},
+    "crispy-curry-shrimp": {},
+    "crispy-kale-chips": {},
+    "crispy-potato-chips": {},
+    "crispy-roman-artichokes": {},
     "crispy-salt-cod": {
       "published": "2026-12-05"
     },
-    "crispy-tortellini": {
-      "published": "2026-12-06"
-    },
-    "crispy-vegetable-samosas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "dark-chocolate-souffle": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "deluxe-hamburger": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "eggplant-parmesan": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "eggs-in-cocotte-with-bacon": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "five-spice-chicken-thighs": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "fluffy-cranberry-muffins": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "fluffy-seasonal-frittata": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "french-toast-sticks": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "fried-mozzarella-bites": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "fried-mozzarella-sandwich": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "frozen-crinkle-cut-fries": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "frozen-curly-fries": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "frozen-fish-cakes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "frozen-fish-sticks": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "frozen-potato-wedges": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "frozen-skin-on-fries": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "galette-des-rois": {
-      "published": "2026-12-06"
-    },
-    "garlic-parmesan-baguette": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "garlic-parmesan-chicken-wings": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "crispy-tortellini": {},
+    "crispy-vegetable-samosas": {},
+    "dark-chocolate-souffle": {},
+    "deluxe-hamburger": {},
+    "eggplant-parmesan": {},
+    "eggs-in-cocotte-with-bacon": {},
+    "five-spice-chicken-thighs": {},
+    "fluffy-cranberry-muffins": {},
+    "fluffy-seasonal-frittata": {},
+    "french-toast-sticks": {},
+    "fried-mozzarella-bites": {},
+    "fried-mozzarella-sandwich": {},
+    "frozen-crinkle-cut-fries": {},
+    "frozen-curly-fries": {},
+    "frozen-fish-cakes": {},
+    "frozen-fish-sticks": {},
+    "frozen-potato-wedges": {},
+    "frozen-skin-on-fries": {},
+    "galette-des-rois": {},
+    "garlic-parmesan-baguette": {},
+    "garlic-parmesan-chicken-wings": {},
     "garlic-shrimp-shell-on": {
       "published": "2026-12-05"
     },
-    "golden-avocado-wedges": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "golden-crispy-shrimp": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "golden-pork-tenderloin-roast": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "grandmas-meatballs-with-sauce": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "gratinated-bell-pepper-strips-with-capers": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "greek-lamb-shoulder": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "greek-style-fries": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "grilled-eggplant-pesto": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "grilled-fish-tacos": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "grilled-sea-bream-with-olives": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "halloumi-vegetable-skewers": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "ham-croquettes": {
-      "published": "2026-12-06"
-    },
-    "hasselback-potatoes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "golden-avocado-wedges": {},
+    "golden-crispy-shrimp": {},
+    "golden-pork-tenderloin-roast": {},
+    "grandmas-meatballs-with-sauce": {},
+    "gratinated-bell-pepper-strips-with-capers": {},
+    "greek-lamb-shoulder": {},
+    "greek-style-fries": {},
+    "grilled-eggplant-pesto": {},
+    "grilled-fish-tacos": {},
+    "grilled-sea-bream-with-olives": {},
+    "halloumi-vegetable-skewers": {},
+    "ham-croquettes": {},
+    "hasselback-potatoes": {},
     "herb-butter-turkey-breast": {
       "published": "2026-12-06"
     },
-    "homemade-corn-tortilla-chips": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "homemade-french-fries": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "homemade-golden-fish-sticks": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "homemade-corn-tortilla-chips": {},
+    "homemade-french-fries": {},
+    "homemade-golden-fish-sticks": {},
     "homemade-hash-browns": {
-      "modified": "2026-04-16",
       "published": "2026-04-02"
     },
     "honey-glazed-ham": {
       "published": "2026-12-06"
     },
-    "honey-lemon-chicken-drumsticks": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "honey-roasted-carrots": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "honey-soy-glazed-carrots": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "honey-lemon-chicken-drumsticks": {},
+    "honey-roasted-carrots": {},
+    "honey-soy-glazed-carrots": {},
     "honey-spiced-duck-breast": {
       "published": "2026-12-06"
     },
-    "honey-sriracha-chicken-wings": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "italian-meatballs": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "japanese-glazed-meatballs": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "jerk-chicken-wings": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "ketchup-mustard-glazed-chicken-wings": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "korean-beef-skewers": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "lemon-blueberry-coconut-muffins": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "lemon-butter-salmon": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "lemon-garlic-chicken-drumsticks": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "light-arancini-and-suppli": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "ligurian-stuffed-zucchini": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "mediterranean-lamb-meatballs": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "mexican-style-puff-pastry-bites": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "mini-apple-pies": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "mini-panettone": {
-      "published": "2026-12-06"
-    },
+    "honey-sriracha-chicken-wings": {},
+    "italian-meatballs": {},
+    "japanese-glazed-meatballs": {},
+    "jerk-chicken-wings": {},
+    "ketchup-mustard-glazed-chicken-wings": {},
+    "korean-beef-skewers": {},
+    "lemon-blueberry-coconut-muffins": {},
+    "lemon-butter-salmon": {},
+    "lemon-garlic-chicken-drumsticks": {},
+    "light-arancini-and-suppli": {},
+    "ligurian-stuffed-zucchini": {},
+    "mediterranean-lamb-meatballs": {},
+    "mexican-style-puff-pastry-bites": {},
+    "mini-apple-pies": {},
+    "mini-panettone": {},
     "mini-pastiera-napoletana": {
-      "modified": "2026-04-07",
       "published": "2026-03-23"
     },
-    "mini-pepperoni-pizzas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "mini-pepperoni-pizzas": {},
     "mini-torta-pasqualina": {
-      "modified": "2026-04-07",
       "published": "2026-03-23"
     },
-    "mustard-glazed-chicken-thighs": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "mustard-sausage-spiral": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "new-york-strip-steak-chimichurri": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "new-york-style-hot-dog": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "ninja-air-fryer-corn-on-the-cob": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
-    },
-    "nutella-jam-puff-pastry-cornetti": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "mustard-glazed-chicken-thighs": {},
+    "mustard-sausage-spiral": {},
+    "new-york-strip-steak-chimichurri": {},
+    "new-york-style-hot-dog": {},
+    "ninja-air-fryer-corn-on-the-cob": {},
+    "nutella-jam-puff-pastry-cornetti": {},
     "orange-garlic-pork-roast": {
       "published": "2026-12-06"
     },
-    "oregano-confit-cherry-tomatoes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "panko-crusted-cod": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "paprika-roasted-chickpeas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "parmesan-crusted-asparagus": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "parmesan-zucchini-fries": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pasta-omelette": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pigs-in-a-blanket": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pork-and-prosciutto-rolls": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "pork-katsu": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pork-tenderloin-with-vegetables": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "potato-croquettes-panzarotti": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "oregano-confit-cherry-tomatoes": {},
+    "panko-crusted-cod": {},
+    "paprika-roasted-chickpeas": {},
+    "parmesan-crusted-asparagus": {},
+    "parmesan-zucchini-fries": {},
+    "pasta-omelette": {},
+    "pigs-in-a-blanket": {},
+    "pork-and-prosciutto-rolls": {},
+    "pork-katsu": {},
+    "pork-tenderloin-with-vegetables": {},
+    "potato-croquettes-panzarotti": {},
     "prime-rib-roast": {
       "published": "2026-12-06"
     },
-    "prosciutto-wrapped-asparagus": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "prosciutto-wrapped-asparagus": {},
     "puff-pastry-christmas-tree": {
       "published": "2026-12-06"
     },
-    "quick-apulian-panzerotti": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "quick-focaccia-flatbread": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "quick-mini-pizzas": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "ricotta-castagnole-carnival": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "roasted-baby-potatoes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "roasted-buttered-corn": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "roasted-cauliflower-tahini-sauce": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "roasted-chestnuts-air-fryer": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "roasted-diced-rosemary-potatoes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "roasted-fennel-wedges-lemon": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "roasted-garlic-broccoli": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "roasted-green-beans": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "roasted-mushrooms": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "roasted-potatoes-spicy-mayo": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "roman-suppli-al-telefono": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "rosca-de-reyes": {
-      "published": "2026-12-06"
-    },
-    "rosemary-veal-roast": {
-      "published": "2026-12-06"
-    },
-    "rustic-herb-roasted-chicken": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "rustic-pear-tart": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "rustic-sausage-and-potatoes": {
-      "modified": "2026-11-04",
-      "published": "2026-03-09"
-    },
-    "rustic-spiced-potato-wedges": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "santa-maria-ribeye-steak": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "sausage-stuffed-mushrooms": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "savory-ricotta-spinach-tart": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "scotch-eggs": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "shawarma-lamb-skewers": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "sicilian-ragu-arancini": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "simple-chicken-breasts": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "simple-roasted-asparagus": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "simple-roasted-eggplant": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "simple-salmon-fillets": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "soft-coconut-macaroons": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "soft-lemon-loaf-cake": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "soft-rosemary-focaccia": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "spiced-curry-coconut-cod": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "spicy-crispy-edamame": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "steak-horseradish-sandwich": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "strawberry-scones": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "quick-apulian-panzerotti": {},
+    "quick-focaccia-flatbread": {},
+    "quick-mini-pizzas": {},
+    "ricotta-castagnole-carnival": {},
+    "roasted-baby-potatoes": {},
+    "roasted-buttered-corn": {},
+    "roasted-cauliflower-tahini-sauce": {},
+    "roasted-chestnuts-air-fryer": {},
+    "roasted-diced-rosemary-potatoes": {},
+    "roasted-fennel-wedges-lemon": {},
+    "roasted-garlic-broccoli": {},
+    "roasted-green-beans": {},
+    "roasted-mushrooms": {},
+    "roasted-potatoes-spicy-mayo": {},
+    "roman-suppli-al-telefono": {},
+    "rosca-de-reyes": {},
+    "rosemary-veal-roast": {},
+    "rustic-herb-roasted-chicken": {},
+    "rustic-pear-tart": {},
+    "rustic-sausage-and-potatoes": {},
+    "rustic-spiced-potato-wedges": {},
+    "santa-maria-ribeye-steak": {},
+    "sausage-stuffed-mushrooms": {},
+    "savory-ricotta-spinach-tart": {},
+    "scotch-eggs": {},
+    "shawarma-lamb-skewers": {},
+    "sicilian-ragu-arancini": {},
+    "simple-chicken-breasts": {},
+    "simple-roasted-asparagus": {},
+    "simple-roasted-eggplant": {},
+    "simple-salmon-fillets": {},
+    "soft-coconut-macaroons": {},
+    "soft-lemon-loaf-cake": {},
+    "soft-rosemary-focaccia": {},
+    "spiced-curry-coconut-cod": {},
+    "spicy-crispy-edamame": {},
+    "steak-horseradish-sandwich": {},
+    "strawberry-scones": {},
     "struffoli-honey-balls": {
       "published": "2026-12-05"
     },
-    "stuffed-bell-peppers": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "stuffed-eggplant-mozzarella": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "stuffed-french-toast": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "stuffed-pizza-roll": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "stuffed-pork-tenderloin": {
-      "published": "2026-12-06"
-    },
-    "stuffed-tomatoes-and-bell-peppers": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "stuffed-whole-chicken": {
-      "published": "2026-12-06"
-    },
-    "summer-salmon-crispy-salad": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "sweet-and-sour-red-onions": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "sweet-and-spicy-north-carolina-pork-chops": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "sweet-mustard-crusted-steaks": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "sweet-potato-fries": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "teriyaki-glazed-salmon": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "stuffed-bell-peppers": {},
+    "stuffed-eggplant-mozzarella": {},
+    "stuffed-french-toast": {},
+    "stuffed-pizza-roll": {},
+    "stuffed-pork-tenderloin": {},
+    "stuffed-tomatoes-and-bell-peppers": {},
+    "stuffed-whole-chicken": {},
+    "summer-salmon-crispy-salad": {},
+    "sweet-and-sour-red-onions": {},
+    "sweet-and-spicy-north-carolina-pork-chops": {},
+    "sweet-mustard-crusted-steaks": {},
+    "sweet-potato-fries": {},
+    "teriyaki-glazed-salmon": {},
     "teriyaki-pork-skewers": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
+      "published": "2026-03-15"
     },
-    "tomato-and-basil-bruschetta": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "turmeric-cauliflower": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "vegetarian-bagels": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "whole-baked-potatoes": {
-      "modified": "2026-12-08",
-      "published": "2026-03-09"
-    },
-    "whole-bbq-glazed-chicken": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "whole-garlic-chicken": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "whole-roasted-bell-peppers": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "yogurt-marinated-chicken-skewers": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "yogurt-rosemary-chicken-thighs": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "zucchini-parmesan-chips": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "zucchini-ricotta-boats": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    }
+    "tomato-and-basil-bruschetta": {},
+    "turmeric-cauliflower": {},
+    "vegetarian-bagels": {},
+    "whole-baked-potatoes": {},
+    "whole-bbq-glazed-chicken": {},
+    "whole-garlic-chicken": {},
+    "whole-roasted-bell-peppers": {},
+    "yogurt-marinated-chicken-skewers": {},
+    "yogurt-rosemary-chicken-thighs": {},
+    "zucchini-parmesan-chips": {},
+    "zucchini-ricotta-boats": {}
   },
   "es": {
-    "aceitunas-a-la-ascolana": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "albondigas-cordero-menta": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "albondigas-de-la-abuela-con-salsa": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "albondigas-italianas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "albondigas-japonesas": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "alcachofas-crujientes-a-la-romana": {
-      "modified": "2026-04-08",
-      "published": "2026-03-09"
-    },
-    "alcachofas-estilo-judia-freidora-aire": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "alitas-miel-sriracha": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "alitas-pollo-ajo-parmesano": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "alitas-pollo-jerk": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "alitas-pollo-ketchup-mostaza": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "anillos-de-calamar-fritos": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "arancini-sicilianos-ragu": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "arancini-suppli-freidora-aire": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "aceitunas-a-la-ascolana": {},
+    "albondigas-cordero-menta": {},
+    "albondigas-de-la-abuela-con-salsa": {},
+    "albondigas-italianas": {},
+    "albondigas-japonesas": {},
+    "alcachofas-crujientes-a-la-romana": {},
+    "alcachofas-estilo-judia-freidora-aire": {},
+    "alitas-miel-sriracha": {},
+    "alitas-pollo-ajo-parmesano": {},
+    "alitas-pollo-jerk": {},
+    "alitas-pollo-ketchup-mostaza": {},
+    "anillos-de-calamar-fritos": {},
+    "arancini-sicilianos-ragu": {},
+    "arancini-suppli-freidora-aire": {},
     "arbol-de-hojaldre-navideno": {
       "published": "2026-12-06"
     },
-    "aros-de-cebolla": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "arrosticini-abruzzesi-freidora-aire": {
-      "modified": "2026-09-26",
-      "published": "2026-03-09"
-    },
+    "aros-de-cebolla": {},
+    "arrosticini-abruzzesi-freidora-aire": {},
     "asian-turkey-burgers": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
+      "published": "2026-04-16"
     },
     "bacalao-crujiente": {
       "published": "2026-12-05"
     },
     "bacon-wrapped-stuffed-jalapenos": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
+      "published": "2026-04-16"
     },
-    "bagels-vegetales": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "barquitas-calabacin-ricotta": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "bastoncitos-calabacin-parmesano": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "berenjenas-asadas-sencillas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "berenjenas-parrilla-pesto": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "berenjenas-rellenas-mozzarella": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "biscuits-de-queso-cheddar": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "bistec-new-york-chimichurri": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "bizcocho-esponjoso-de-limon": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "bocaditos-coliflor-salsa-ranch": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "bocaditos-de-mozzarella-fritos": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "bocaditos-pollo-cereales": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "bollitos-suaves-de-coco": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "bollos-arandanos-jengibre": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "bollos-de-fresa": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "bagels-vegetales": {},
+    "barquitas-calabacin-ricotta": {},
+    "bastoncitos-calabacin-parmesano": {},
+    "berenjenas-asadas-sencillas": {},
+    "berenjenas-parrilla-pesto": {},
+    "berenjenas-rellenas-mozzarella": {},
+    "biscuits-de-queso-cheddar": {},
+    "bistec-new-york-chimichurri": {},
+    "bizcocho-esponjoso-de-limon": {},
+    "bocaditos-coliflor-salsa-ranch": {},
+    "bocaditos-de-mozzarella-fritos": {},
+    "bocaditos-pollo-cereales": {},
+    "bollitos-suaves-de-coco": {},
+    "bollos-arandanos-jengibre": {},
+    "bollos-de-fresa": {},
     "boudin-blanc-manzanas": {
       "published": "2026-12-05"
     },
     "brochetas-cerdo-teriyaki": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
+      "published": "2026-03-15"
     },
-    "brochetas-cordero-shawarma": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "brochetas-de-queso-y-ternera": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "brochetas-halloumi-verduras": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "brochetas-pollo-yogur": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "brochetas-ternera-coreanas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "brocoli-asados-ajo": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "bruschette-tomate-albahaca": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "brochetas-cordero-shawarma": {},
+    "brochetas-de-queso-y-ternera": {},
+    "brochetas-halloumi-verduras": {},
+    "brochetas-pollo-yogur": {},
+    "brochetas-ternera-coreanas": {},
+    "brocoli-asados-ajo": {},
+    "bruschette-tomate-albahaca": {},
     "bunuelos-colombianos": {
       "published": "2026-12-05"
     },
-    "calabacines-rellenos-estilo-liguria": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "calamaretti-fritos-crujientes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "calabacines-rellenos-estilo-liguria": {},
+    "calamaretti-fritos-crujientes": {},
     "casatiello-napoletano": {
-      "modified": "2026-04-07",
       "published": "2026-03-23"
     },
-    "castagnole-ricotta": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "castanas-asadas-freidora-aire": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cebolla-en-flor": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cebollas-rojas-agridulces": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cerdo-katsu": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "champiñones-asados": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "champiñones-empanados": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "champiñones-rellenos-salchicha": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chips-calabacin-parmesano": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chips-de-maiz-caseras": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chips-de-manzana": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chips-de-patata-crujientes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chips-kale-crujientes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chuletas-cerdo-estilo-north-carolina": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chuletas-cerdo-hueso": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chuletón-a-las-hierbas-aromaticas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "coles-bruselas-panceta": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "coles-de-bruselas-glaseadas-al-balsamico": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "coliflor-curcuma": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "coliflor-salsa-tahini": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "coronitas-hojaldre-mexicana": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "costillas-cordero-limon": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "castagnole-ricotta": {},
+    "castanas-asadas-freidora-aire": {},
+    "cebolla-en-flor": {},
+    "cebollas-rojas-agridulces": {},
+    "cerdo-katsu": {},
+    "champiñones-asados": {},
+    "champiñones-empanados": {},
+    "champiñones-rellenos-salchicha": {},
+    "chips-calabacin-parmesano": {},
+    "chips-de-maiz-caseras": {},
+    "chips-de-manzana": {},
+    "chips-de-patata-crujientes": {},
+    "chips-kale-crujientes": {},
+    "chuletas-cerdo-estilo-north-carolina": {},
+    "chuletas-cerdo-hueso": {},
+    "chuletón-a-las-hierbas-aromaticas": {},
+    "coles-bruselas-panceta": {},
+    "coles-de-bruselas-glaseadas-al-balsamico": {},
+    "coliflor-curcuma": {},
+    "coliflor-salsa-tahini": {},
+    "coronitas-hojaldre-mexicana": {},
+    "costillas-cordero-limon": {},
     "costolette-agnello": {
-      "modified": "2026-04-07",
       "published": "2026-03-23"
     },
-    "cotechino-en-hojaldre": {
-      "published": "2026-12-06"
-    },
-    "croissants-hojaldre-rellenos": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "croquetas-de-jamon": {
-      "published": "2026-12-06"
-    },
-    "croquetas-patatas-panzarotti": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "cotechino-en-hojaldre": {},
+    "croissants-hojaldre-rellenos": {},
+    "croquetas-de-jamon": {},
+    "croquetas-patatas-panzarotti": {},
     "deluxe-hamburger": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
+      "published": "2026-04-16"
     },
-    "dorada-parrilla-aceitunas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "edamame-especiados-crujientes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "empanadas-de-carne": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "esparragos-asados-sencillos": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "esparragos-envueltos-en-jamon": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "esparragos-gratinados-parmesano": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "espiral-de-salchicha-a-la-mostaza": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "falafel-airfryer": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "filete-empanado-italiano": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "filete-mostaza-balsamico": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "filetes-bagre-cajun": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "filetes-costilla-mostaza": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "filetes-de-salmon-sencillos": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "flores-de-calabacin-rebozadas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "focaccia-esponjosa-romero": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "focaccia-rapida-al-aceite": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "dorada-parrilla-aceitunas": {},
+    "edamame-especiados-crujientes": {},
+    "empanadas-de-carne": {},
+    "esparragos-asados-sencillos": {},
+    "esparragos-envueltos-en-jamon": {},
+    "esparragos-gratinados-parmesano": {},
+    "espiral-de-salchicha-a-la-mostaza": {},
+    "falafel-airfryer": {},
+    "filete-empanado-italiano": {},
+    "filete-mostaza-balsamico": {},
+    "filetes-bagre-cajun": {},
+    "filetes-costilla-mostaza": {},
+    "filetes-de-salmon-sencillos": {},
+    "flores-de-calabacin-rebozadas": {},
+    "focaccia-esponjosa-romero": {},
+    "focaccia-rapida-al-aceite": {},
     "fried-mozzarella-sandwich": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
+      "published": "2026-04-16"
     },
-    "frittata-de-maccheroni-pasta-omelette": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "frittata-verduras-mixtas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "fritura-de-calamares-y-gambas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "fritura-de-pescado-de-paranza": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "gajos-de-aguacate-dorados": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "gajos-de-patata-rusticos": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "gajos-hinojo-limon": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "gajos-patata-congelados": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "galette-des-rois-roscon-frances": {
-      "published": "2026-12-06"
-    },
-    "galletas-de-navidad-glaseadas": {
-      "published": "2026-12-06"
-    },
-    "gallinitas-cornish-asadas": {
-      "published": "2026-12-06"
-    },
-    "gambas-al-coco": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "gambas-crujientes-al-curry": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "gambas-doradas-crujientes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "gambas-envueltas-en-beicon": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "gambas-estilo-cajun": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "garbanzos-tostados-paprika": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "gnocchi-fritos-aperitivo": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "frittata-de-maccheroni-pasta-omelette": {},
+    "frittata-verduras-mixtas": {},
+    "fritura-de-calamares-y-gambas": {},
+    "fritura-de-pescado-de-paranza": {},
+    "gajos-de-aguacate-dorados": {},
+    "gajos-de-patata-rusticos": {},
+    "gajos-hinojo-limon": {},
+    "gajos-patata-congelados": {},
+    "galette-des-rois-roscon-frances": {},
+    "galletas-de-navidad-glaseadas": {},
+    "gallinitas-cornish-asadas": {},
+    "gambas-al-coco": {},
+    "gambas-crujientes-al-curry": {},
+    "gambas-doradas-crujientes": {},
+    "gambas-envueltas-en-beicon": {},
+    "gambas-estilo-cajun": {},
+    "garbanzos-tostados-paprika": {},
+    "gnocchi-fritos-aperitivo": {},
     "hamburgesas-berenjena-empanados": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
+      "published": "2026-03-13"
     },
-    "hamburguesa-clasica": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "hamburguesas-garbanzos-espinacas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "hojaldres-manzana": {
-      "modified": "2026-12-05",
-      "published": "2026-03-09"
-    },
-    "huevos-a-la-escocesa": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "huevos-en-cocotte-con-panceta": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
+    "hamburguesa-clasica": {},
+    "hamburguesas-garbanzos-espinacas": {},
+    "hojaldres-manzana": {},
+    "huevos-a-la-escocesa": {},
+    "huevos-en-cocotte-con-panceta": {},
     "jamon-glaseado-miel": {
       "published": "2026-12-06"
     },
-    "judias-verdes-asadas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "kofta-ternera-cilantro": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
+    "judias-verdes-asadas": {},
+    "kofta-ternera-cilantro": {},
     "langostinos-al-ajillo": {
       "published": "2026-12-05"
     },
     "magret-de-pato-miel-especias": {
       "published": "2026-12-06"
     },
-    "maiz-tostado-mantequilla": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "maiz-tostado-mantequilla": {},
     "mazorcas-de-maiz": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
+      "published": "2026-03-15"
     },
-    "merluza-al-curry": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "merluza-costra-panko": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "mini-hamburguesas-con-queso": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "mini-pan-de-platano-y-nueces": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "mini-panetones": {
-      "published": "2026-12-06"
-    },
+    "merluza-al-curry": {},
+    "merluza-costra-panko": {},
+    "mini-hamburguesas-con-queso": {},
+    "mini-pan-de-platano-y-nueces": {},
+    "mini-panetones": {},
     "mini-pastiera-napoletana": {
-      "modified": "2026-04-07",
       "published": "2026-03-23"
     },
-    "mini-pizzas-pepperoni": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "mini-pizzas-rapidas": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "mini-tartas-manzana": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "mini-pizzas-pepperoni": {},
+    "mini-pizzas-rapidas": {},
+    "mini-tartas-manzana": {},
     "mini-torta-pasqualina": {
-      "modified": "2026-04-07",
       "published": "2026-03-23"
     },
-    "muffin-de-arandanos-rojos": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "muffin-sandwich-desayuno": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "muffins-cafe-cacao-streusel": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "muffins-gotas-chocolate": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "muffins-limon-arandanos": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "muffins-rusticos-maiz-queso": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "muslos-de-pollo-cinco-especias": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "muslos-pollo-ajo-limon": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "muslos-pollo-limon-miel": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "muslos-pollo-mostaza": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "muslos-pollo-tikka": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "muslos-pollo-yogur-romero": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "muffin-de-arandanos-rojos": {},
+    "muffin-sandwich-desayuno": {},
+    "muffins-cafe-cacao-streusel": {},
+    "muffins-gotas-chocolate": {},
+    "muffins-limon-arandanos": {},
+    "muffins-rusticos-maiz-queso": {},
+    "muslos-de-pollo-cinco-especias": {},
+    "muslos-pollo-ajo-limon": {},
+    "muslos-pollo-limon-miel": {},
+    "muslos-pollo-mostaza": {},
+    "muslos-pollo-tikka": {},
+    "muslos-pollo-yogur-romero": {},
     "new-york-style-hot-dog": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
+      "published": "2026-04-16"
     },
-    "paletilla-cordero-griega": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "palitos-de-batata-dulce-paprika": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "palitos-de-pan-frances": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "palitos-de-pescado-congelados": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "palitos-de-pescado-dorados-caseros": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pan-de-ajo-parmesano": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "panzerotti-pugliesi-rapidos": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "parmigiana-de-berenjenas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pastel-de-carne-relleno-freidora-aire": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pastel-patatas-fundente": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pastel-platano-mascarpone": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pastelitos-pescado-congelados": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "patatas-enteras-horneadas": {
-      "modified": "2026-12-08",
-      "published": "2026-03-09"
-    },
-    "patatas-espiral-congeladas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "patatas-fritas-cajun": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "patatas-fritas-caseras": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "patatas-griegas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "patatas-hasselback": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "patatas-horno-dados-romero": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "patatas-nuevas-asadas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "patatas-nuevas-con-mayonesa-picante": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "patatas-onduladas-congeladas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "patatas-rusticas-con-piel-congeladas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "paletilla-cordero-griega": {},
+    "palitos-de-batata-dulce-paprika": {},
+    "palitos-de-pan-frances": {},
+    "palitos-de-pescado-congelados": {},
+    "palitos-de-pescado-dorados-caseros": {},
+    "pan-de-ajo-parmesano": {},
+    "panzerotti-pugliesi-rapidos": {},
+    "parmigiana-de-berenjenas": {},
+    "pastel-de-carne-relleno-freidora-aire": {},
+    "pastel-patatas-fundente": {},
+    "pastel-platano-mascarpone": {},
+    "pastelitos-pescado-congelados": {},
+    "patatas-enteras-horneadas": {},
+    "patatas-espiral-congeladas": {},
+    "patatas-fritas-cajun": {},
+    "patatas-fritas-caseras": {},
+    "patatas-griegas": {},
+    "patatas-hasselback": {},
+    "patatas-horno-dados-romero": {},
+    "patatas-nuevas-asadas": {},
+    "patatas-nuevas-con-mayonesa-picante": {},
+    "patatas-onduladas-congeladas": {},
+    "patatas-rusticas-con-piel-congeladas": {},
     "pechuga-de-pavo-navidena": {
       "published": "2026-12-06"
     },
-    "pechugas-de-pollo-jugosas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pepinillos-fritos": {
-      "modified": "2026-12-05",
-      "published": "2026-03-09"
-    },
-    "pescado-con-patatas-estilo-ingles": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "pechugas-de-pollo-jugosas": {},
+    "pepinillos-fritos": {},
+    "pescado-con-patatas-estilo-ingles": {},
     "pierna-de-cerdo-navidena": {
       "published": "2026-12-06"
     },
-    "pimientos-enteros-asados": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pimientos-gratinados-alcaparras": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pimientos-rellenos-carne": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pizza-de-desayuno": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pollo-asado-ajo-hierbas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "pimientos-enteros-asados": {},
+    "pimientos-gratinados-alcaparras": {},
+    "pimientos-rellenos-carne": {},
+    "pizza-de-desayuno": {},
+    "pollo-asado-ajo-hierbas": {},
     "pollo-barbacoa": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
+      "published": "2026-03-15"
     },
-    "pollo-entero-al-ajo": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pollo-entero-barbacoa": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pollo-frito-suero-leche": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pollo-relleno-navideno": {
-      "published": "2026-12-06"
-    },
+    "pollo-entero-al-ajo": {},
+    "pollo-entero-barbacoa": {},
+    "pollo-frito-suero-leche": {},
+    "pollo-relleno-navideno": {},
     "pork-and-prosciutto-rolls": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
+      "published": "2026-04-16"
     },
     "prime-rib-lomo-alto-asado": {
       "published": "2026-12-06"
     },
-    "quesadillas-mexicanas-pollo": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "redondo-de-ternera-asado": {
-      "published": "2026-12-06"
-    },
-    "rollitos-primavera-pollo": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "quesadillas-mexicanas-pollo": {},
+    "redondo-de-ternera-asado": {},
+    "rollitos-primavera-pollo": {},
     "roman-suppli-al-telefono": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
+      "published": "2026-04-16"
     },
-    "roscon-de-reyes": {
-      "published": "2026-12-06"
-    },
-    "salchicha-patatas-cubos": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "salchicha-y-patatas-a-la-rustica": {
-      "modified": "2026-11-04",
-      "published": "2026-03-09"
-    },
-    "salchichas-en-hojaldre": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "salchichas-enteras-asadas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "salmon-glaseado-estilo-oriental": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "salmon-mantequilla-limon": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "salmon-tomate-pepino": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "samosas-de-verduras-crujientes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "sandwich-bistec-rabanillo": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "sandwich-de-queso-fundido": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "solomillo-cerdo-dorado": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "solomillo-cerdo-verduras": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "solomillo-de-cerdo-relleno": {
-      "published": "2026-12-06"
-    },
-    "souffle-de-chocolate": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "stromboli-relleno": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "roscon-de-reyes": {},
+    "salchicha-patatas-cubos": {},
+    "salchicha-y-patatas-a-la-rustica": {},
+    "salchichas-en-hojaldre": {},
+    "salchichas-enteras-asadas": {},
+    "salmon-glaseado-estilo-oriental": {},
+    "salmon-mantequilla-limon": {},
+    "salmon-tomate-pepino": {},
+    "samosas-de-verduras-crujientes": {},
+    "sandwich-bistec-rabanillo": {},
+    "sandwich-de-queso-fundido": {},
+    "solomillo-cerdo-dorado": {},
+    "solomillo-cerdo-verduras": {},
+    "solomillo-de-cerdo-relleno": {},
+    "souffle-de-chocolate": {},
+    "stromboli-relleno": {},
     "struffoli-napolitanos": {
       "published": "2026-12-05"
     },
-    "tacos-pescado-parrilla": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "tarta-rustica-de-peras": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "tarta-salada-ricotta-espinacas": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "tenders-de-pollo-cajun": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "tocino-caramelizado-bbq": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "tomates-cherry-confit-oregano": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "tortellini-crujientes": {
-      "published": "2026-12-06"
-    },
+    "tacos-pescado-parrilla": {},
+    "tarta-rustica-de-peras": {},
+    "tarta-salada-ricotta-espinacas": {},
+    "tenders-de-pollo-cajun": {},
+    "tocino-caramelizado-bbq": {},
+    "tomates-cherry-confit-oregano": {},
+    "tortellini-crujientes": {},
     "tortitas-de-patata-hash-browns": {
-      "modified": "2026-04-16",
       "published": "2026-04-02"
     },
-    "tostadas-francesas-rellenas": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "verduras-rellenas-arroz-carne": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "tostadas-francesas-rellenas": {},
+    "verduras-rellenas-arroz-carne": {},
     "vieiras-gratinadas": {
       "published": "2026-12-06"
     },
-    "zanahorias-asadas-miel": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "zanahorias-soja-miel": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    }
+    "zanahorias-asadas-miel": {},
+    "zanahorias-soja-miel": {}
   },
   "fr": {
-    "ailes-de-poulet-ail-parmesan": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "ailes-de-poulet-jerk": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "ailes-miel-sriracha": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "ailes-poulet-ketchup-moutarde": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "amaretti-au-coco": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "anneaux-calamars-frits": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "anneaux-d-oignon": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "arancini-siciliens-ragout": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "arancini-suppli-friteuse-air": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "arrosticini-abruzzesi-friteuse-air": {
-      "modified": "2026-09-26",
-      "published": "2026-03-09"
-    },
-    "artichauts-a-la-juive-friteuse-air": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "artichauts-croquants-romaine": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
-    },
+    "ailes-de-poulet-ail-parmesan": {},
+    "ailes-de-poulet-jerk": {},
+    "ailes-miel-sriracha": {},
+    "ailes-poulet-ketchup-moutarde": {},
+    "amaretti-au-coco": {},
+    "anneaux-calamars-frits": {},
+    "anneaux-d-oignon": {},
+    "arancini-siciliens-ragout": {},
+    "arancini-suppli-friteuse-air": {},
+    "arrosticini-abruzzesi-friteuse-air": {},
+    "artichauts-a-la-juive-friteuse-air": {},
+    "artichauts-croquants-romaine": {},
     "asian-turkey-burgers": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
+      "published": "2026-04-16"
     },
-    "asperges-enroulees-jambon": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "asperges-roties-simples": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "asperges-vertes-gratininees-au-parmesan": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "aubergines-farcees-mozzarella": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "aubergines-grillees-pesto": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "aubergines-roties-simples": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "avocat-frit": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "asperges-enroulees-jambon": {},
+    "asperges-roties-simples": {},
+    "asperges-vertes-gratininees-au-parmesan": {},
+    "aubergines-farcees-mozzarella": {},
+    "aubergines-grillees-pesto": {},
+    "aubergines-roties-simples": {},
+    "avocat-frit": {},
     "bacon-wrapped-stuffed-jalapenos": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
+      "published": "2026-04-16"
     },
-    "bagel-vegetariens": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "bateaux-courgettes-ricotta": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "batonnets-courgettes-parmesan": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "batonnets-de-poisson-maison": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "batonnets-french-toast": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "batonnets-patate-douce-paprika": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "bbq-bacon": {
-      "modified": "2026-12-05",
-      "published": "2026-03-09"
-    },
-    "bifteck-moutarde-balsamique": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "biscuits-au-cheddar": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "blancs-de-poulet-simples": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "bouchees-poulet-cereales": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "bagel-vegetariens": {},
+    "bateaux-courgettes-ricotta": {},
+    "batonnets-courgettes-parmesan": {},
+    "batonnets-de-poisson-maison": {},
+    "batonnets-french-toast": {},
+    "batonnets-patate-douce-paprika": {},
+    "bbq-bacon": {},
+    "bifteck-moutarde-balsamique": {},
+    "biscuits-au-cheddar": {},
+    "blancs-de-poulet-simples": {},
+    "bouchees-poulet-cereales": {},
     "boudin-blanc-pommes": {
       "published": "2026-12-05"
     },
-    "boulettes-agneau-mediterraneennes": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "boulettes-de-grand-mere-a-la-sauce-tomate": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "boulettes-italiennes-maison": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "boulettes-japonaise": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "brioche-des-rois-roscon": {
-      "published": "2026-12-06"
-    },
-    "brochettes-agneau-shawarma": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "brochettes-boeuf-coreennes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "brochettes-boeuf-teriyaki": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "brochettes-halloumi-legumes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "boulettes-agneau-mediterraneennes": {},
+    "boulettes-de-grand-mere-a-la-sauce-tomate": {},
+    "boulettes-italiennes-maison": {},
+    "boulettes-japonaise": {},
+    "brioche-des-rois-roscon": {},
+    "brochettes-agneau-shawarma": {},
+    "brochettes-boeuf-coreennes": {},
+    "brochettes-boeuf-teriyaki": {},
+    "brochettes-halloumi-legumes": {},
     "brochettes-porc-teriyaki": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
+      "published": "2026-03-15"
     },
-    "brochettes-poulet-yaourt": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "brocolis-rôtis-ail": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "bruschetta-tomate-basilic": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "brochettes-poulet-yaourt": {},
+    "brocolis-rôtis-ail": {},
+    "bruschetta-tomate-basilic": {},
     "bunuelos-colombiens": {
       "published": "2026-12-05"
     },
-    "burger-pois-chiches-epinards": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "bâtonnets-de-poisson-surgelés": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "carottes-roties-miel": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "carottes-soja-miel": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "burger-pois-chiches-epinards": {},
+    "bâtonnets-de-poisson-surgelés": {},
+    "carottes-roties-miel": {},
+    "carottes-soja-miel": {},
     "casatiello-napoletano": {
-      "modified": "2026-04-07",
       "published": "2026-03-23"
     },
-    "castagnole-ricotta-carnaval": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "champignons-panes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "champignons-rôtis": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chapeaux-de-champignons-farcis-saucisse": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chataignes-grillees-friteuse-air": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chips-chou-noir": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chips-courgette-parmesan": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chips-de-mais-maison": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chips-de-pomme": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chips-de-pommes-de-terre-croquantes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chou-fleur-curcuma": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "chou-fleur-sauce-tahini": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "choux-de-bruxelles-glaces-au-balsamique": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "choux-de-bruxelles-lardons": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "coquelets-rotis-citron-ail": {
-      "published": "2026-12-06"
-    },
+    "castagnole-ricotta-carnaval": {},
+    "champignons-panes": {},
+    "champignons-rôtis": {},
+    "chapeaux-de-champignons-farcis-saucisse": {},
+    "chataignes-grillees-friteuse-air": {},
+    "chips-chou-noir": {},
+    "chips-courgette-parmesan": {},
+    "chips-de-mais-maison": {},
+    "chips-de-pomme": {},
+    "chips-de-pommes-de-terre-croquantes": {},
+    "chou-fleur-curcuma": {},
+    "chou-fleur-sauce-tahini": {},
+    "choux-de-bruxelles-glaces-au-balsamique": {},
+    "choux-de-bruxelles-lardons": {},
+    "coquelets-rotis-citron-ail": {},
     "coquilles-saint-jacques-gratinees": {
       "published": "2026-12-06"
     },
-    "cornichons-frits": {
-      "modified": "2026-12-05",
-      "published": "2026-03-09"
-    },
+    "cornichons-frits": {},
     "costolette-agnello": {
-      "modified": "2026-04-07",
       "published": "2026-03-23"
     },
-    "cote-de-boeuf-aux-herbes-aromatiques": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cotechino-en-croute": {
-      "published": "2026-12-06"
-    },
-    "cotes-agneau-citron": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cotes-de-porc-a-l-os": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cotes-de-porc-caroline-du-nord": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cotolette-porc-katsu": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "courgettes-farcies-ligure": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "crevettes-bacon": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "crevettes-coco": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "crevettes-croustillantes-curry": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "crevettes-dorees-croustillantes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "crevettes-style-cajun": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "croquetas-au-jambon-cru": {
-      "published": "2026-12-06"
-    },
-    "croquettes-de-pommes-de-terre-panzarotti": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cuisses-de-poulet-ail-citron": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cuisses-de-poulet-moutarde": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "cuisses-de-poulet-yaourt-romarin": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "cote-de-boeuf-aux-herbes-aromatiques": {},
+    "cotechino-en-croute": {},
+    "cotes-agneau-citron": {},
+    "cotes-de-porc-a-l-os": {},
+    "cotes-de-porc-caroline-du-nord": {},
+    "cotolette-porc-katsu": {},
+    "courgettes-farcies-ligure": {},
+    "crevettes-bacon": {},
+    "crevettes-coco": {},
+    "crevettes-croustillantes-curry": {},
+    "crevettes-dorees-croustillantes": {},
+    "crevettes-style-cajun": {},
+    "croquetas-au-jambon-cru": {},
+    "croquettes-de-pommes-de-terre-panzarotti": {},
+    "cuisses-de-poulet-ail-citron": {},
+    "cuisses-de-poulet-moutarde": {},
+    "cuisses-de-poulet-yaourt-romarin": {},
     "deluxe-hamburger": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
+      "published": "2026-04-16"
     },
-    "edamame-epices-croquants": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "empanadas-de-boeuf": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "epaule-agneau-grecque": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "edamame-epices-croquants": {},
+    "empanadas-de-boeuf": {},
+    "epaule-agneau-grecque": {},
     "epuissettes-de-mais": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
+      "published": "2026-03-15"
     },
-    "escalope-panee-cotoletta": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "falafel": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "faux-filet-de-boeuf-chimichurri": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "feuilletés-saucisses": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "filet-de-dorade-grillee-tomates": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "filet-de-porc-et-legumes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "filet-mignon-de-porc-farci": {
-      "published": "2026-12-06"
-    },
-    "filets-saumon-simples": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "fish-and-chips": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "fleur-doignon": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "fleurs-de-courgettes-frites": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "focaccia-moelleuse-romarin": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "focaccia-rapide-huile-d-olive": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "focaccine-a-la-fraise": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "escalope-panee-cotoletta": {},
+    "falafel": {},
+    "faux-filet-de-boeuf-chimichurri": {},
+    "feuilletés-saucisses": {},
+    "filet-de-dorade-grillee-tomates": {},
+    "filet-de-porc-et-legumes": {},
+    "filet-mignon-de-porc-farci": {},
+    "filets-saumon-simples": {},
+    "fish-and-chips": {},
+    "fleur-doignon": {},
+    "fleurs-de-courgettes-frites": {},
+    "focaccia-moelleuse-romarin": {},
+    "focaccia-rapide-huile-d-olive": {},
+    "focaccine-a-la-fraise": {},
     "fried-mozzarella-sandwich": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
+      "published": "2026-04-16"
     },
-    "frites-epices-cajun": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "frites-grecques": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "frites-maison-classiques": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "frites-ondulees-congelees": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "frites-rustiques-congelees": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "frittata-di-maccheroni-pates": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "frittata-legumes-mixtes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "friture-de-calamars-et-crevettes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "friture-de-petits-poissons-paranza": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "galette-de-pommes-de-terre-filante": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "galette-des-rois": {
-      "published": "2026-12-06"
-    },
+    "frites-epices-cajun": {},
+    "frites-grecques": {},
+    "frites-maison-classiques": {},
+    "frites-ondulees-congelees": {},
+    "frites-rustiques-congelees": {},
+    "frittata-di-maccheroni-pates": {},
+    "frittata-legumes-mixtes": {},
+    "friture-de-calamars-et-crevettes": {},
+    "friture-de-petits-poissons-paranza": {},
+    "galette-de-pommes-de-terre-filante": {},
+    "galette-des-rois": {},
     "galettes-de-pommes-de-terre-hash-browns": {
-      "modified": "2026-04-16",
       "published": "2026-04-02"
     },
     "gambas-ail-persil": {
       "published": "2026-12-05"
     },
-    "gateau-au-citron": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "gateau-banane-mascarpone": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "gnocchis-frits-aperitif": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "hamburger-classique": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "haricots-verts-rôtis": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "gateau-au-citron": {},
+    "gateau-banane-mascarpone": {},
+    "gnocchis-frits-aperitif": {},
+    "hamburger-classique": {},
+    "haricots-verts-rôtis": {},
     "jambon-glace-miel": {
       "published": "2026-12-06"
     },
-    "kofta-boeuf-coriandre": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "legumes-farcis-riz-viande": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "kofta-boeuf-coriandre": {},
+    "legumes-farcis-riz-viande": {},
     "magret-de-canard-miel-epices": {
       "published": "2026-12-06"
     },
-    "mais-toste-beurre": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "medaillons-aubergine-panes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "mini-burgers-au-fromage": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "mini-croissants-pate-feuilletee": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "mini-panettones": {
-      "published": "2026-12-06"
-    },
+    "mais-toste-beurre": {},
+    "medaillons-aubergine-panes": {},
+    "mini-burgers-au-fromage": {},
+    "mini-croissants-pate-feuilletee": {},
+    "mini-panettones": {},
     "mini-pastiera-napoletana": {
-      "modified": "2026-04-07",
       "published": "2026-03-23"
     },
-    "mini-pizza-pepperoni": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "mini-pizzas": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "mini-tarte-pommes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "mini-pizza-pepperoni": {},
+    "mini-pizzas": {},
+    "mini-tarte-pommes": {},
     "mini-torta-pasqualina": {
-      "modified": "2026-04-07",
       "published": "2026-03-24"
     },
-    "morceaux-chou-fleur-sauce-ranch": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "morsures-mozzarella-frites": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "morue-au-curry": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "morceaux-chou-fleur-sauce-ranch": {},
+    "morsures-mozzarella-frites": {},
+    "morue-au-curry": {},
     "morue-croustillante": {
       "published": "2026-12-05"
     },
-    "morue-croute-panko": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "muffins-aux-myrtilles-rouges": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "muffins-aux-pépites-de-chocolat": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "muffins-cafe-streusel": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "muffins-citron-myrtilles": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "muffins-fromage-mais": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "nems-poulet-croustillants": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "morue-croute-panko": {},
+    "muffins-aux-myrtilles-rouges": {},
+    "muffins-aux-pépites-de-chocolat": {},
+    "muffins-cafe-streusel": {},
+    "muffins-citron-myrtilles": {},
+    "muffins-fromage-mais": {},
+    "nems-poulet-croustillants": {},
     "new-york-style-hot-dog": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
+      "published": "2026-04-16"
     },
-    "oeuf-a-la-scotch": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "oeuf-en-cocotte-avec-lardons": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "oignons-rouges-aigre-doux": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "olives-ascolana": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pain-ail": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pain-banane-noix": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pain-de-viande-farcie-friteuse-air": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pain-perdu-fourre-dore": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "panzerotti-des-pouilles-rapides": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "parmigiana-d-aubergines": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "petits-calmars-frits-croustillants": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pilons-de-poulet-tikka": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pilons-poulet-miel-citron": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pizza-matinale-oeuf-jambon": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pizzettes-fiesta": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pois-chiches-rôtis-paprika": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "poisson-chat-cajun": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "poivrons-entiers-rotis": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "poivrons-farcis": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "poivrons-gratinés-câpres": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pommes-de-terre-en-des-romarin": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pommes-de-terre-en-quartiers": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pommes-de-terre-en-quartiers-congelees": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pommes-de-terre-entiere-au-four": {
-      "modified": "2026-12-08",
-      "published": "2026-03-09"
-    },
-    "pommes-de-terre-hasselback": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pommes-de-terre-nouvelles-roties": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "pommes-de-terre-roties-mayonnaise-pimentee": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "oeuf-a-la-scotch": {},
+    "oeuf-en-cocotte-avec-lardons": {},
+    "oignons-rouges-aigre-doux": {},
+    "olives-ascolana": {},
+    "pain-ail": {},
+    "pain-banane-noix": {},
+    "pain-de-viande-farcie-friteuse-air": {},
+    "pain-perdu-fourre-dore": {},
+    "panzerotti-des-pouilles-rapides": {},
+    "parmigiana-d-aubergines": {},
+    "petits-calmars-frits-croustillants": {},
+    "pilons-de-poulet-tikka": {},
+    "pilons-poulet-miel-citron": {},
+    "pizza-matinale-oeuf-jambon": {},
+    "pizzettes-fiesta": {},
+    "pois-chiches-rôtis-paprika": {},
+    "poisson-chat-cajun": {},
+    "poivrons-entiers-rotis": {},
+    "poivrons-farcis": {},
+    "poivrons-gratinés-câpres": {},
+    "pommes-de-terre-en-des-romarin": {},
+    "pommes-de-terre-en-quartiers": {},
+    "pommes-de-terre-en-quartiers-congelees": {},
+    "pommes-de-terre-entiere-au-four": {},
+    "pommes-de-terre-hasselback": {},
+    "pommes-de-terre-nouvelles-roties": {},
+    "pommes-de-terre-roties-mayonnaise-pimentee": {},
     "pork-and-prosciutto-rolls": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
+      "published": "2026-04-16"
     },
     "poulet-barbecue": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
+      "published": "2026-03-15"
     },
-    "poulet-cinq-epices": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "poulet-entier-a-l-ail": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "poulet-entier-barbecue": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "poulet-farci-de-noel": {
-      "published": "2026-12-06"
-    },
-    "poulet-frit-babeurre": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "poulet-roti-ail-herbes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "poulet-cinq-epices": {},
+    "poulet-entier-a-l-ail": {},
+    "poulet-entier-barbecue": {},
+    "poulet-farci-de-noel": {},
+    "poulet-frit-babeurre": {},
+    "poulet-roti-ail-herbes": {},
     "prime-rib-cote-de-boeuf": {
       "published": "2026-12-06"
     },
-    "quartiers-fenouil-citron": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "quesadillas-fajitas-poulet": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "quartiers-fenouil-citron": {},
+    "quesadillas-fajitas-poulet": {},
     "roman-suppli-al-telefono": {
-      "modified": "2026-04-16",
-      "published": "2026-03-09"
+      "published": "2026-04-16"
     },
     "roti-de-dinde": {
       "published": "2026-12-06"
@@ -2476,975 +780,300 @@
     "roti-de-porc-orange": {
       "published": "2026-12-06"
     },
-    "roti-de-veau-romarin": {
-      "published": "2026-12-06"
-    },
-    "roti-filet-mignon-de-porc": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "roule-pizza-farcie": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "sables-de-noel-glaces": {
-      "published": "2026-12-06"
-    },
-    "samosas-vegetales": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "sandwich-muffin-petit-dejeuner": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "sandwich-steak-raifort": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
+    "roti-de-veau-romarin": {},
+    "roti-filet-mignon-de-porc": {},
+    "roule-pizza-farcie": {},
+    "sables-de-noel-glaces": {},
+    "samosas-vegetales": {},
+    "sandwich-muffin-petit-dejeuner": {},
+    "sandwich-steak-raifort": {},
     "sapin-feuillete-pesto": {
       "published": "2026-12-06"
     },
-    "saucisse-et-pommes-de-terre-en-cubes": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "saucisse-et-pommes-de-terre-rustiques": {
-      "modified": "2026-11-04",
-      "published": "2026-03-09"
-    },
-    "saucisse-spirale-grillee": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "saucisses-entieres-roties": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "saumon-beurre-citron": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "saumon-glace-teriyaki": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "saumon-tomate-concombre": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "scones-myrtilles-gingembre": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "souffle-chocolat": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "spirales-de-pommes-de-terre-congelees": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "steaks-de-contrefilet-moutarde": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
+    "saucisse-et-pommes-de-terre-en-cubes": {},
+    "saucisse-et-pommes-de-terre-rustiques": {},
+    "saucisse-spirale-grillee": {},
+    "saucisses-entieres-roties": {},
+    "saumon-beurre-citron": {},
+    "saumon-glace-teriyaki": {},
+    "saumon-tomate-concombre": {},
+    "scones-myrtilles-gingembre": {},
+    "souffle-chocolat": {},
+    "spirales-de-pommes-de-terre-congelees": {},
+    "steaks-de-contrefilet-moutarde": {},
     "struffoli-napolitains": {
       "published": "2026-12-05"
     },
-    "tacos-de-poisson-grille": {
-      "modified": "2026-03-27",
-      "published": "2026-03-09"
-    },
-    "tarte-poires-rustique": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "tarte-salee-ricotta-epinards": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "tartelettes-pommes": {
-      "modified": "2026-12-05",
-      "published": "2026-03-09"
-    },
-    "tenders-de-poulet-cajun": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "toast-fromagere-a-la-poele": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "tomates-cerises-confites-origan": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    },
-    "tortellini-croustillants": {
-      "published": "2026-12-06"
-    },
-    "tortini-de-poisson-congeles": {
-      "modified": "2026-04-07",
-      "published": "2026-03-09"
-    }
+    "tacos-de-poisson-grille": {},
+    "tarte-poires-rustique": {},
+    "tarte-salee-ricotta-epinards": {},
+    "tartelettes-pommes": {},
+    "tenders-de-poulet-cajun": {},
+    "toast-fromagere-a-la-poele": {},
+    "tomates-cerises-confites-origan": {},
+    "tortellini-croustillants": {},
+    "tortini-de-poisson-congeles": {}
   },
   "it": {
-    "air-fried-pickles": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "air-fried-whole-sausages": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
+    "air-fried-pickles": {},
+    "air-fried-whole-sausages": {},
     "alberello-pasta-sfoglia-pesto": {
       "published": "2026-12-06"
     },
-    "ali-miele-sriracha": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "ali-pollo-aglio-parmigiano": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "ali-pollo-jerk": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "ali-pollo-ketchup-senape": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "amaretti-al-cocco": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "anelli-calamari-fritti": {
-      "modified": "2026-04-07",
-      "published": "2026-02-24"
-    },
-    "anelli-cipolla": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "apple-puff-pastries": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "arancini-siciliani-ragu": {
-      "modified": "2026-04-07",
-      "published": "2026-03-04"
-    },
-    "arancini-suppli-aria": {
-      "modified": "2026-04-07",
-      "published": "2026-02-24"
-    },
-    "arrosticini-abruzzesi": {
-      "modified": "2026-09-26",
-      "published": "2026-02-24"
-    },
+    "ali-miele-sriracha": {},
+    "ali-pollo-aglio-parmigiano": {},
+    "ali-pollo-jerk": {},
+    "ali-pollo-ketchup-senape": {},
+    "amaretti-al-cocco": {},
+    "anelli-calamari-fritti": {},
+    "anelli-cipolla": {},
+    "apple-puff-pastries": {},
+    "arancini-siciliani-ragu": {},
+    "arancini-suppli-aria": {},
+    "arrosticini-abruzzesi": {},
     "arrosto-fesa-tacchino": {
       "published": "2026-12-06"
     },
-    "arrosto-filetto-maiale": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "arrosto-vitello-rosmarino": {
-      "published": "2026-12-06"
-    },
-    "asian-turkey-burgers": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "asparagi-arrostiti-semplici": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "asparagi-avvolti-prosciutto": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "asparagi-gratinati-parmigiano": {
-      "modified": "2026-04-07",
-      "published": "2026-02-20"
-    },
-    "avocado-fritti": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
+    "arrosto-filetto-maiale": {},
+    "arrosto-vitello-rosmarino": {},
+    "asian-turkey-burgers": {},
+    "asparagi-arrostiti-semplici": {},
+    "asparagi-avvolti-prosciutto": {},
+    "asparagi-gratinati-parmigiano": {},
+    "avocado-fritti": {},
     "baccala-croccante": {
       "published": "2026-12-05"
     },
-    "bacchette-pollo-tikka": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "bacon-wrapped-stuffed-jalapenos": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "bagel-vegetariani": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "barchette-zucchine-ricotta": {
-      "modified": "2026-04-07",
-      "published": "2026-02-20"
-    },
-    "bastoncini-french-toast": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "bastoncini-pesce-surgelati": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "bbq-bacon": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "beef-cheese-skewers": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "beef-coriander-kofta": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "biscotti-al-cheddar": {
-      "modified": "2026-03-27",
-      "published": "2026-02-16"
-    },
-    "biscotti-natale-glassati": {
-      "published": "2026-12-06"
-    },
-    "bistecca-costata-santa-maria": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "bistecca-mostarda-balsamica": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "bistecca-new-york-chimichurri": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "bistecche-costata-senape": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "bocconcini-cavolfiore-salsa-ranch": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
+    "bacchette-pollo-tikka": {},
+    "bacon-wrapped-stuffed-jalapenos": {},
+    "bagel-vegetariani": {},
+    "barchette-zucchine-ricotta": {},
+    "bastoncini-french-toast": {},
+    "bastoncini-pesce-surgelati": {},
+    "bbq-bacon": {},
+    "beef-cheese-skewers": {},
+    "beef-coriander-kofta": {},
+    "biscotti-al-cheddar": {},
+    "biscotti-natale-glassati": {},
+    "bistecca-costata-santa-maria": {},
+    "bistecca-mostarda-balsamica": {},
+    "bistecca-new-york-chimichurri": {},
+    "bistecche-costata-senape": {},
+    "bocconcini-cavolfiore-salsa-ranch": {},
     "boudin-blanc-mele": {
       "published": "2026-12-05"
     },
-    "braciole-maiale-north-carolina": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "braciole-maiale-osso": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "broccoli-arrosto-aglio": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "bruschette-pomodoro-basilico": {
-      "modified": "2026-04-07",
-      "published": "2026-03-04"
-    },
+    "braciole-maiale-north-carolina": {},
+    "braciole-maiale-osso": {},
+    "broccoli-arrosto-aglio": {},
+    "bruschette-pomodoro-basilico": {},
     "bunuelos-colombiani": {
       "published": "2026-12-05"
     },
-    "burger-ceci-spinaci": {
-      "modified": "2026-04-07",
-      "published": "2026-02-20"
-    },
-    "cajun-di-pollo": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "calamaretti-fritti-croccanti": {
-      "modified": "2026-04-07",
-      "published": "2026-03-04"
-    },
-    "caldarroste-friggitrice-aria": {
-      "modified": "2026-04-07",
-      "published": "2026-02-24"
-    },
+    "burger-ceci-spinaci": {},
+    "cajun-di-pollo": {},
+    "calamaretti-fritti-croccanti": {},
+    "caldarroste-friggitrice-aria": {},
     "capesante-gratinate": {
       "published": "2026-12-06"
     },
-    "carciofi-alla-giudia-aria": {
-      "modified": "2026-04-07",
-      "published": "2026-02-24"
-    },
-    "carciofi-croccanti": {
-      "modified": "2026-04-08",
-      "published": "2026-03-04"
-    },
-    "carote-arrosto-miele": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "carote-soia-miele": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
+    "carciofi-alla-giudia-aria": {},
+    "carciofi-croccanti": {},
+    "carote-arrosto-miele": {},
+    "carote-soia-miele": {},
     "casatiello-napoletano": {
-      "modified": "2026-04-07",
       "published": "2026-03-23"
     },
-    "castagnole-ricotta": {
-      "modified": "2026-04-07",
-      "published": "2026-03-04"
-    },
-    "cavoletti-bruxelles-pancetta": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "cavoletti-glassati-balsamico": {
-      "modified": "2026-04-07",
-      "published": "2026-02-20"
-    },
-    "cavolfiore-curcuma": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "cavolfiore-salsa-tahina": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "ceci-tostati-paprika": {
-      "modified": "2026-04-07",
-      "published": "2026-02-20"
-    },
-    "cheeseburger-sliders": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "chips-cavolo-nero": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "chips-di-mela": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "chips-patate-croccanti": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "chips-zucchine-parmigiano": {
-      "modified": "2026-04-07",
-      "published": "2026-02-20"
-    },
-    "cipolla-fiorita": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "cipolle-rosse-agrodolce": {
-      "modified": "2026-04-07",
-      "published": "2026-02-20"
-    },
-    "cornetti-sfoglia-ripieni": {
-      "modified": "2026-04-07",
-      "published": "2026-02-24"
-    },
-    "cosce-pollo-aglio-limone": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "cosce-pollo-senape": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "cosce-pollo-yogurt-rosmarino": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
+    "castagnole-ricotta": {},
+    "cavoletti-bruxelles-pancetta": {},
+    "cavoletti-glassati-balsamico": {},
+    "cavolfiore-curcuma": {},
+    "cavolfiore-salsa-tahina": {},
+    "ceci-tostati-paprika": {},
+    "cheeseburger-sliders": {},
+    "chips-cavolo-nero": {},
+    "chips-di-mela": {},
+    "chips-patate-croccanti": {},
+    "chips-zucchine-parmigiano": {},
+    "cipolla-fiorita": {},
+    "cipolle-rosse-agrodolce": {},
+    "cornetti-sfoglia-ripieni": {},
+    "cosce-pollo-aglio-limone": {},
+    "cosce-pollo-senape": {},
+    "cosce-pollo-yogurt-rosmarino": {},
     "cosciotto-maiale-arancia": {
       "published": "2026-12-06"
     },
     "costolette-agnello": {
-      "modified": "2026-04-07",
       "published": "2026-03-23"
     },
-    "costolette-agnello-limone": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "cotechino-in-crosta": {
-      "published": "2026-12-06"
-    },
-    "cotoletta-fettina-panata": {
-      "modified": "2026-04-07",
-      "published": "2026-02-24"
-    },
-    "cotoletta-melanzane": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "crocchette-patate-panzarotti": {
-      "modified": "2026-04-07",
-      "published": "2026-02-24"
-    },
-    "crocchette-pesce-fritte": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "crocchette-pollo-salsa-senape": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "crocchette-prosciutto-crudo": {
-      "published": "2026-12-06"
-    },
-    "crostata-pere-rustica": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "dark-chocolate-souffle": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "deluxe-hamburger": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "edamame-speziati-croccanti": {
-      "modified": "2026-04-07",
-      "published": "2026-02-20"
-    },
-    "empanadas-di-manzo": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "fagiolini-arrosto": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "falafel": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "filetti-salmone-semplici": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "filetto-maiale-ripieno-prugne": {
-      "published": "2026-12-06"
-    },
-    "filetto-maiale-verdure": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "fiori-di-zucca-pastella": {
-      "modified": "2026-04-07",
-      "published": "2026-03-04"
-    },
-    "fish-and-chips": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "focaccia-morbida-rosmarino": {
-      "modified": "2026-04-07",
-      "published": "2026-03-04"
-    },
-    "focaccia-schiacciatina-veloce": {
-      "modified": "2026-04-07",
-      "published": "2026-02-24"
-    },
-    "focaccine-alla-fragola": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "focaccine-mirtilli-zenzero": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "fried-mozzarella-sandwich": {
-      "modified": "2026-04-17",
-      "published": "2026-03-04"
-    },
-    "frittata-di-maccheroni": {
-      "modified": "2026-04-07",
-      "published": "2026-03-04"
-    },
-    "frittata-verdure-miste": {
-      "modified": "2026-04-07",
-      "published": "2026-02-20"
-    },
+    "costolette-agnello-limone": {},
+    "cotechino-in-crosta": {},
+    "cotoletta-fettina-panata": {},
+    "cotoletta-melanzane": {},
+    "crocchette-patate-panzarotti": {},
+    "crocchette-pesce-fritte": {},
+    "crocchette-pollo-salsa-senape": {},
+    "crocchette-prosciutto-crudo": {},
+    "crostata-pere-rustica": {},
+    "dark-chocolate-souffle": {},
+    "deluxe-hamburger": {},
+    "edamame-speziati-croccanti": {},
+    "empanadas-di-manzo": {},
+    "fagiolini-arrosto": {},
+    "falafel": {},
+    "filetti-salmone-semplici": {},
+    "filetto-maiale-ripieno-prugne": {},
+    "filetto-maiale-verdure": {},
+    "fiori-di-zucca-pastella": {},
+    "fish-and-chips": {},
+    "focaccia-morbida-rosmarino": {},
+    "focaccia-schiacciatina-veloce": {},
+    "focaccine-alla-fragola": {},
+    "focaccine-mirtilli-zenzero": {},
+    "fried-mozzarella-sandwich": {},
+    "frittata-di-maccheroni": {},
+    "frittata-verdure-miste": {},
     "frittelle-di-patate-hash-brown": {
-      "modified": "2026-04-07",
       "published": "2026-04-02"
     },
-    "fritto-greco": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "frittura-calamari-e-gamberi": {
-      "modified": "2026-04-07",
-      "published": "2026-03-04"
-    },
-    "frittura-di-paranza": {
-      "modified": "2026-04-07",
-      "published": "2026-03-04"
-    },
-    "funghi-arrostiti": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "funghi-panati": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "funghi-ripieni-salsiccia": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "galette-des-rois": {
-      "published": "2026-12-06"
-    },
-    "galletti-arrosto-limone-aglio": {
-      "published": "2026-12-06"
-    },
-    "gamberetti-bacon": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "gamberetti-stile-cajun": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "gamberi-al-cocco": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "gamberi-croccanti-curry": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "gamberi-dorati-fritti": {
-      "modified": "2026-04-07",
-      "published": "2026-03-04"
-    },
+    "fritto-greco": {},
+    "frittura-calamari-e-gamberi": {},
+    "frittura-di-paranza": {},
+    "funghi-arrostiti": {},
+    "funghi-panati": {},
+    "funghi-ripieni-salsiccia": {},
+    "galette-des-rois": {},
+    "galletti-arrosto-limone-aglio": {},
+    "gamberetti-bacon": {},
+    "gamberetti-stile-cajun": {},
+    "gamberi-al-cocco": {},
+    "gamberi-croccanti-curry": {},
+    "gamberi-dorati-fritti": {},
     "gamberoni-aglio-prezzemolo": {
       "published": "2026-12-05"
     },
-    "gnocchi-fritti-aperitivo": {
-      "modified": "2026-04-07",
-      "published": "2026-03-04"
-    },
-    "grilled-cheese": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "grilled-fish-tacos": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "hamburger-classico": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "involtini-primavera-pollo": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "japanese-glazed-meatballs": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "korean-beef-skewers": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "maiale-katsu": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "maiali-in-coperta": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "mais-tostato-burro": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "mediterranean-lamb-meatballs": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "melanzane-arrostite-semplici": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "melanzane-grigliate-pesto": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "melanzane-ripiene-mozzarella": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "merluzzo-al-curry": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "merluzzo-crosta-panko": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "mini-panettone": {
-      "published": "2026-12-06"
-    },
+    "gnocchi-fritti-aperitivo": {},
+    "grilled-cheese": {},
+    "grilled-fish-tacos": {},
+    "hamburger-classico": {},
+    "involtini-primavera-pollo": {},
+    "japanese-glazed-meatballs": {},
+    "korean-beef-skewers": {},
+    "maiale-katsu": {},
+    "maiali-in-coperta": {},
+    "mais-tostato-burro": {},
+    "mediterranean-lamb-meatballs": {},
+    "melanzane-arrostite-semplici": {},
+    "melanzane-grigliate-pesto": {},
+    "melanzane-ripiene-mozzarella": {},
+    "merluzzo-al-curry": {},
+    "merluzzo-crosta-panko": {},
+    "mini-panettone": {},
     "mini-pastiera-napoletana": {
-      "modified": "2026-04-07",
       "published": "2026-03-23"
     },
-    "mini-pizza-pepperoni": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "mini-pizze": {
-      "modified": "2026-03-27",
-      "published": "2026-02-16"
-    },
-    "mini-torta-mele": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
+    "mini-pizza-pepperoni": {},
+    "mini-pizze": {},
+    "mini-torta-mele": {},
     "mini-torta-pasqualina": {
-      "modified": "2026-04-07",
       "published": "2026-03-23"
     },
-    "morsi-mozzarella-fritti": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "muffin-caffe-streusel": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "muffin-formaggio-mais": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "muffin-gocce-cioccolato": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "muffin-limone-mirtilli": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "muffin-mirtilli-rossi": {
-      "modified": "2026-03-27",
-      "published": "2026-02-16"
-    },
-    "mustard-sausage-spiral": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "new-york-style-hot-dog": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "olive-ascolana": {
-      "modified": "2026-04-07",
-      "published": "2026-03-04"
-    },
-    "orata-griglia-pomodori": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "pane-aglio": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "pane-banana-noci": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
+    "morsi-mozzarella-fritti": {},
+    "muffin-caffe-streusel": {},
+    "muffin-formaggio-mais": {},
+    "muffin-gocce-cioccolato": {},
+    "muffin-limone-mirtilli": {},
+    "muffin-mirtilli-rossi": {},
+    "mustard-sausage-spiral": {},
+    "new-york-style-hot-dog": {},
+    "olive-ascolana": {},
+    "orata-griglia-pomodori": {},
+    "pane-aglio": {},
+    "pane-banana-noci": {},
     "pannocchie-mais": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
+      "published": "2026-03-15"
     },
-    "panzerotti-pugliesi-rapidi": {
-      "modified": "2026-04-07",
-      "published": "2026-03-04"
-    },
-    "parmigiana-di-melanzane": {
-      "modified": "2026-04-07",
-      "published": "2026-03-04"
-    },
-    "patate-a-spicchi": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "patate-al-forno-intere": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "patate-arrosto-maionese-piccante": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "patate-forno-cubetti-rosmarino": {
-      "modified": "2026-04-07",
-      "published": "2026-02-24"
-    },
-    "patate-hasselback": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "patate-novelle-arrosto": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "patate-spicchi-surgelate": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "patatine-buccia-surgelate": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "patatine-dolci-fritte": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "patatine-fritte-cajun": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "patatine-fritte-fatte-in-casa": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "patatine-ondulate-surgelate": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "patatine-spirale-surgelate": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "patatine-tortilla": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "peperoni-arrostiti-interi": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "peperoni-gratinati-capperi": {
-      "modified": "2026-04-07",
-      "published": "2026-02-20"
-    },
-    "peperoni-ripieni": {
-      "modified": "2026-04-07",
-      "published": "2026-03-04"
-    },
-    "pesce-gatto-cajun": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "petti-pollo-semplici": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
+    "panzerotti-pugliesi-rapidi": {},
+    "parmigiana-di-melanzane": {},
+    "patate-a-spicchi": {},
+    "patate-al-forno-intere": {},
+    "patate-arrosto-maionese-piccante": {},
+    "patate-forno-cubetti-rosmarino": {},
+    "patate-hasselback": {},
+    "patate-novelle-arrosto": {},
+    "patate-spicchi-surgelate": {},
+    "patatine-buccia-surgelate": {},
+    "patatine-dolci-fritte": {},
+    "patatine-fritte-cajun": {},
+    "patatine-fritte-fatte-in-casa": {},
+    "patatine-ondulate-surgelate": {},
+    "patatine-spirale-surgelate": {},
+    "patatine-tortilla": {},
+    "peperoni-arrostiti-interi": {},
+    "peperoni-gratinati-capperi": {},
+    "peperoni-ripieni": {},
+    "pesce-gatto-cajun": {},
+    "petti-pollo-semplici": {},
     "petto-anatra-miele-spezie": {
       "published": "2026-12-06"
     },
-    "pizza-da-colazione": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "pizzette-fiestas": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "pollo-arrosto-aglio-erbe": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
+    "pizza-da-colazione": {},
+    "pizzette-fiestas": {},
+    "pollo-arrosto-aglio-erbe": {},
     "pollo-barbecue": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
+      "published": "2026-03-15"
     },
-    "pollo-cinque-spezie": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "pollo-fritto-latticello": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "pollo-intero-aglio": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "pollo-intero-barbecue": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "pollo-limone-miele": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "pollo-ripieno-natale": {
-      "published": "2026-12-06"
-    },
-    "polpette-della-nonna-sugo": {
-      "modified": "2026-04-07",
-      "published": "2026-03-04"
-    },
-    "polpette-italiane": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "polpettone-ripieno-aria": {
-      "modified": "2026-04-07",
-      "published": "2026-02-24"
-    },
-    "pomodorini-confit-origano": {
-      "modified": "2026-04-07",
-      "published": "2026-02-20"
-    },
-    "pork-and-prosciutto-rolls": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
+    "pollo-cinque-spezie": {},
+    "pollo-fritto-latticello": {},
+    "pollo-intero-aglio": {},
+    "pollo-intero-barbecue": {},
+    "pollo-limone-miele": {},
+    "pollo-ripieno-natale": {},
+    "polpette-della-nonna-sugo": {},
+    "polpette-italiane": {},
+    "polpettone-ripieno-aria": {},
+    "pomodorini-confit-origano": {},
+    "pork-and-prosciutto-rolls": {},
     "prime-rib-costata-arrosto": {
       "published": "2026-12-06"
     },
     "prosciutto-cotto-glassato-miele": {
       "published": "2026-12-06"
     },
-    "quesadillas-fajita-pollo": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "roman-suppli-al-telefono": {
-      "modified": "2026-04-17",
-      "published": "2026-03-04"
-    },
-    "roscon-de-reyes": {
-      "published": "2026-12-06"
-    },
-    "salmone-burro-limone": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "salmone-glassato-teriyaki": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "salmone-pomodoro-cetriolo": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "salsiccia-e-patate": {
-      "modified": "2026-11-04",
-      "published": "2026-02-24"
-    },
-    "salsiccia-patate-cubetti": {
-      "modified": "2026-04-07",
-      "published": "2026-02-24"
-    },
+    "quesadillas-fajita-pollo": {},
+    "roman-suppli-al-telefono": {},
+    "roscon-de-reyes": {},
+    "salmone-burro-limone": {},
+    "salmone-glassato-teriyaki": {},
+    "salmone-pomodoro-cetriolo": {},
+    "salsiccia-e-patate": {},
+    "salsiccia-patate-cubetti": {},
     "samosa-vegetali": {
-      "modified": "2026-04-07",
       "published": "2026-02-16"
     },
-    "sandwich-muffin-colazione": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "shawarma-lamb-skewers": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "spalla-agnello-greca": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "spicchi-finocchio-limone": {
-      "modified": "2026-04-07",
-      "published": "2026-02-20"
-    },
-    "spiedini-halloumi-verdure": {
-      "modified": "2026-04-07",
-      "published": "2026-02-20"
-    },
-    "spiedini-pollo-yogurt": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "steak-horseradish-sandwich": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "stromboli": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
+    "sandwich-muffin-colazione": {},
+    "shawarma-lamb-skewers": {},
+    "spalla-agnello-greca": {},
+    "spicchi-finocchio-limone": {},
+    "spiedini-halloumi-verdure": {},
+    "spiedini-pollo-yogurt": {},
+    "steak-horseradish-sandwich": {},
+    "stromboli": {},
     "struffoli": {
       "published": "2026-12-05"
     },
-    "stuffed-french-toast": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "teriyaki-pork-skewers": {
-      "modified": "2026-04-17",
-      "published": "2026-02-16"
-    },
-    "torta-al-limone": {
-      "modified": "2026-03-27",
-      "published": "2026-02-16"
-    },
-    "torta-banana-mascarpone": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "torta-salata-ricotta-spinaci": {
-      "modified": "2026-04-07",
-      "published": "2026-02-24"
-    },
-    "tortellini-croccanti": {
-      "published": "2026-12-06"
-    },
-    "tortino-patate-filante": {
-      "modified": "2026-04-07",
-      "published": "2026-02-20"
-    },
-    "uovo-allo-scotch": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "uovo-in-vaso-cotto": {
-      "modified": "2026-03-27",
-      "published": "2026-02-16"
-    },
-    "verdure-ripiene-riso-carne": {
-      "modified": "2026-04-07",
-      "published": "2026-02-24"
-    },
-    "zucchine-fritte": {
-      "modified": "2026-04-07",
-      "published": "2026-02-16"
-    },
-    "zucchine-ripiene-ligure": {
-      "modified": "2026-04-07",
-      "published": "2026-03-04"
-    }
+    "stuffed-french-toast": {},
+    "teriyaki-pork-skewers": {},
+    "torta-al-limone": {},
+    "torta-banana-mascarpone": {},
+    "torta-salata-ricotta-spinaci": {},
+    "tortellini-croccanti": {},
+    "tortino-patate-filante": {},
+    "uovo-allo-scotch": {},
+    "uovo-in-vaso-cotto": {},
+    "verdure-ripiene-riso-carne": {},
+    "zucchine-fritte": {},
+    "zucchine-ripiene-ligure": {}
   }
 }
