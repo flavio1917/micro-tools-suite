@@ -1,7 +1,7 @@
 export const content = {
   elettrico: {
-    it: { title: "⚠️ Sicurezza Elettrica e Responsabilità", text: "Lavorare vicino alla serpentina o manipolare i circuiti comporta il rischio di scosse elettriche fatali. La macchina DEVE essere scollegata e fredda. ConvertitoreFriggitrice declina ogni responsabilità per danni a cose o lesioni a persone." },
-    en: { title: "⚠️ Electrical Safety and Liability", text: "Working near the heating coil or manipulating circuits carries a risk of fatal electric shock. The machine MUST be unplugged and cold. AirFryerConverter disclaims all liability for property damage or personal injury." },
+    it: { title: "⚠️ Sicurezza Elettrica e Responsabilità", text: "Lavorare vicino alla serpentina o manipolare i circuiti comporta il rischio di scosse elettriche fatali. La macchina DEVE essere scollegata e fredda. Crispissimo declina ogni responsabilità per danni a cose o lesioni a persone." },
+    en: { title: "⚠️ Electrical Safety and Liability", text: "Working near the heating coil or manipulating circuits carries a risk of fatal electric shock. The machine MUST be unplugged and cold. Crispissimo disclaims all liability for property damage or personal injury." },
     es: { title: "⚠️ Seguridad Eléctrica y Responsabilidad", text: "Trabajar cerca de la resistencia o manipular circuitos conlleva riesgo de descarga eléctrica. La máquina DEBE estar desenchufada y fría. El autor declina toda responsabilidad por daños o lesiones." },
     fr: { title: "⚠️ Sécurité Électrique et Responsabilité", text: "Travailler près de la résistance implique des risques de choc électrique. L'appareil DOIT être débranché et froid. L'auteur décline toute responsabilité en cas de dommage ou de blessure." }
   },
