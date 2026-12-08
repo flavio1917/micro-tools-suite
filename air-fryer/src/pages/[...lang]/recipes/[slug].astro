@@ -2,7 +2,7 @@
 import MainLayout from '../../../layouts/MainLayout.astro';
 import AmazonAffiliate from '../../../components/ads/AmazonAffiliate.astro';
 import ReheatTip from '../../../components/seo-tools/ReheatTip.astro';
-import { reheatGuideForRecipe } from '../../../i18n/pages/tools/reheat-foods';
+import { reheatGuideForRecipe, REHEAT_FOODS, type ReheatLang } from '../../../i18n/pages/tools/reheat-foods';
 import { productForRecipe } from '../../../lib/affiliate';
 import StarRating from '../../../components/StarRating.astro';
 import SchemaRecipe from '../../../components/SchemaRecipe.astro';
@@ -36,9 +36,14 @@ const { recipe, lang } = Astro.props;
 
 import { useRecipeTranslations } from '../../../i18n/recipe';
 
-const t = useRecipeTranslations(lang, recipe);
-
 const baseImageName = recipe.image || recipe.slug;
+
+// Riquadro "Avanzi" e FAQ "Come riscaldare gli avanzi?": stesso cibo e stessi
+// valori (REHEAT_FOODS[lang][cibo].temp/.time), così le due risposte non si contraddicono.
+const reheatFoodId = reheatGuideForRecipe(recipesIt.find((r: any) => (r.image || r.slug) === baseImageName));
+const reheatBox = reheatFoodId ? REHEAT_FOODS[lang as ReheatLang]?.[reheatFoodId] : null;
+
+const t = useRecipeTranslations(lang, recipe, reheatBox ? { temp: reheatBox.temp, time: reheatBox.time } : null);
 const imagePath = `/images/recipes/${baseImageName}.webp`;
 const defaultPortions = parseInt(recipe.portions) || 2;
 
@@ -363,7 +368,7 @@ const alternateUrls = Object.fromEntries(
         </div>
       )}
 
-      <ReheatTip lang={lang as string} foodId={reheatGuideForRecipe(recipesIt.find((r: any) => (r.image || r.slug) === baseImageName))} />
+      <ReheatTip lang={lang as string} foodId={reheatFoodId} />
 
       <div class="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/50 rounded-2xl p-6 md:p-8 shadow-sm dark:shadow-xl mt-4 mb-8 hide-on-print transition-colors">
           <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-6 flex items-center gap-3 transition-colors"><span class="text-3xl">❓</span> {t.faqTitle}</h2>
