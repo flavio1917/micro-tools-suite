@@ -2116,6 +2116,7 @@
   {
     "slug": "salsiccia-e-patate",
     "title": "Salsiccia e Patate Rustiche al Rosmarino (Sapore di Casa)",
+    "seoTitle": "Salsiccia e Patate al Rosmarino in Friggitrice ad Aria",
     "emoji": "🥔",
     "temp": 190,
     "time": "22",
@@ -4035,6 +4036,7 @@
   {
     "slug": "pollo-cinque-spezie",
     "title": "Sovracosce Orientali alle Cinque Spezie (Laccatura Perfetta)",
+    "seoTitle": "Sovracosce alle Cinque Spezie in Friggitrice ad Aria",
     "emoji": "🍗",
     "temp": 190,
     "time": "18",
@@ -9537,6 +9539,7 @@
   {
     "slug": "pork-and-prosciutto-rolls",
     "title": "Involtini di Maiale e Prosciutto Crudo",
+    "seoTitle": "Involtini di Maiale e Prosciutto in Friggitrice ad Aria",
     "emoji": "🥓",
     "temp": 200,
     "time": "10",
@@ -9678,6 +9681,7 @@
   {
     "slug": "mediterranean-lamb-meatballs",
     "title": "Polpette di Agnello Mediterranee alla Menta",
+    "seoTitle": "Polpette di Agnello alla Menta in Friggitrice ad Aria",
     "emoji": "🧆",
     "temp": 200,
     "time": "11",
@@ -9724,6 +9728,7 @@
   {
     "slug": "japanese-glazed-meatballs",
     "title": "Polpette Giapponesi Glassate Soia e Miso",
+    "seoTitle": "Polpette Giapponesi Soia e Miso in Friggitrice ad Aria",
     "emoji": "🍡",
     "temp": 200,
     "time": "11",
@@ -9772,6 +9777,7 @@
   {
     "slug": "air-fried-whole-sausages",
     "title": "Salsicce Intere Arrostite alla Perfezione",
+    "seoTitle": "Salsicce Intere Arrostite in Friggitrice ad Aria",
     "emoji": "🌭",
     "temp": 200,
     "time": "8",
@@ -9910,6 +9916,7 @@
   {
     "slug": "shawarma-lamb-skewers",
     "title": "Spiedini di Agnello Speziati allo Shawarma",
+    "seoTitle": "Spiedini di Agnello allo Shawarma in Friggitrice ad Aria",
     "emoji": "🍢",
     "temp": 200,
     "time": "9",
@@ -9960,6 +9967,7 @@
   {
     "slug": "teriyaki-pork-skewers",
     "title": "Spiedini di Maiale Glassati al Teriyaki",
+    "seoTitle": "Spiedini di Maiale al Teriyaki in Friggitrice ad Aria",
     "emoji": "🍢",
     "temp": 200,
     "time": "9",
@@ -10060,6 +10068,7 @@
   {
     "slug": "beef-cheese-skewers",
     "title": "Involtini di Manzo Ripieni di Formaggio",
+    "seoTitle": "Involtini di Manzo al Formaggio in Friggitrice ad Aria",
     "emoji": "🍢",
     "temp": 175,
     "time": "6",
@@ -10302,6 +10311,7 @@
   {
     "slug": "stuffed-french-toast",
     "title": "Toast Francese Farcito con Crema al Formaggio",
+    "seoTitle": "Toast Francese Farcito al Formaggio in Friggitrice ad Aria",
     "emoji": "🍞",
     "temp": 175,
     "time": "10",
