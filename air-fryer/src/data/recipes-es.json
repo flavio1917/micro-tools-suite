@@ -1730,7 +1730,7 @@
     "prep_time": "10",
     "portions": "3",
     "ingredients": [
-      "3 salchichas de cerdo, tipo luganega o napolitana",
+      "350 g de salchicha de cerdo, tipo luganega o napolitana",
       "400 g de patatas de pulpa amarilla",
       "1 rama de romero fresco",
       "1 diente de ajo",
@@ -1740,12 +1740,12 @@
     ],
     "description": "El dúo reconfortante italiano definitivo. Al asarse juntos, los jugos de la salchicha infunden las patatas, creando un plato con bordes crujientes y un sabor tradicional profundo en 20 minutos.",
     "instructions": [
-      "Pele las patatas y córtelas en trozos de aproximadamente 2 cm. Sazone con aceite, sal, pimienta, romero y el diente de ajo pelado.",
-      "Corte las salchichas en trozos o déjelas enteras, pinchando la piel.",
-      "Coloque todos los ingredientes en el recipiente de cocción.",
+      "Pele las patatas, córtelas en cubos de 2-3 cm y sumérjalas en agua fría durante 10 minutos. Escúrralas, séquelas completamente y sazónelas con aceite, sal, pimienta, romero y el diente de ajo pelado.",
+      "Corte la salchicha en trozos de aproximadamente 4-5 cm o déjela entera, pinchando la piel.",
+      "Coloque todos los ingredientes en una sola capa en el recipiente de cocción.",
       "Cocine a 190°C durante 22 minutos. Agite el recipiente cada 7-8 minutos para garantizar una cocción uniforme."
     ],
-    "tip": "Utilice una cantidad mínima de aceite para las patatas. La grasa liberada por la salchicha durante la cocción será suficiente para sazonarlas.",
+    "tip": "Utilice una cantidad mínima de aceite para las patatas. La grasa liberada por la salchicha durante la cocción será suficiente para sazonarlas. Corte las patatas en cubos de tamaño uniforme para garantizar una cocción homogénea.",
     "isItalian": true,
     "image": "salsiccia-e-patate",
     "keywords": [

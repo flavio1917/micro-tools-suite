@@ -2083,7 +2083,7 @@
       "salt_g": 2.1
     },
     "ingredients": [
-      "3 salsicce di suino",
+      "350 g di salsiccia di suino",
       "400 g di patate a pasta gialla",
       "1 rametto di rosmarino",
       "1 spicchio d'aglio",
@@ -2092,12 +2092,12 @@
     ],
     "description": "Il grande classico della cucina di casa: cuocendo insieme, i succhi della salsiccia insaporiscono le patate al rosmarino, che diventano dorate e croccanti ai bordi. Pronto in circa 22 minuti.",
     "instructions": [
-      "Pelate le patate e tagliatele a cubetti di circa 2 cm. Conditele con olio, sale, pepe, rosmarino e lo spicchio d'aglio pelato.",
-      "Tagliate le salsicce a pezzi o, in alternativa, inciderle mantenendole intere.",
-      "Disponete tutti gli ingredienti nel cestello di cottura.",
+      "Pelate le patate, tagliatele a cubetti di circa 2-3 cm e immergetele in acqua fredda per 10 minuti. Scolatele, asciugatele con cura e conditele con olio, sale, pepe, rosmarino e lo spicchio d'aglio pelato.",
+      "Tagliate la salsiccia a pezzi di circa 4-5 cm o, in alternativa, incidetela mantenendola intera.",
+      "Disponete tutti gli ingredienti in un unico strato nel cestello di cottura.",
       "Cuocete a 190°C per 22 minuti. Scuotere il cestello ogni 7-8 minuti per garantire una cottura uniforme."
     ],
-    "tip": "Limitare la quantità di olio per il condimento. Il grasso rilasciato dalla salsiccia durante la cottura sarà sufficiente a insaporire le patate.",
+    "tip": "Limitare la quantità di olio per il condimento. Il grasso rilasciato dalla salsiccia durante la cottura sarà sufficiente a insaporire le patate. Mantenere una dimensione uniforme dei cubetti di patata per garantire una cottura omogenea.",
     "keywords": [
       "Carne",
       "Verdure",
