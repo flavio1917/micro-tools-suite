@@ -2086,6 +2086,7 @@
   },
   {
     "title": "Frito Mixto Crujiente de Calamares y Gambas",
+    "seoTitle": "Frito Mixto de Calamares y Gambas en Freidora de Aire",
     "slug": "fritura-de-calamares-y-gambas",
     "keywords": [
       "Pescado",
@@ -2349,6 +2350,7 @@
   {
     "slug": "patatas-fritas-cajun",
     "title": "Patatas Fritas Crujientes con Especias Cajún",
+    "seoTitle": "Patatas Fritas Crujientes Cajún en Freidora de Aire",
     "emoji": "🍟",
     "temp": 195,
     "time": "20",
@@ -2463,6 +2465,7 @@
   {
     "slug": "pollo-frito-suero-leche",
     "title": "Pollo Frito con Suero de Leche al Estilo Sureño",
+    "seoTitle": "Pollo Frito con Suero de Leche en Freidora de Aire",
     "emoji": "🍗",
     "temp": 195,
     "time": "25",
@@ -7835,6 +7838,7 @@
   {
     "slug": "hamburguesas-garbanzos-espinacas",
     "title": "Hamburguesa Vegana de Garbanzos y Espinacas (Dorada en 14 Min)",
+    "seoTitle": "Hamburguesa de Garbanzos y Espinacas en Freidora de Aire",
     "emoji": "🍔",
     "temp": 180,
     "time": "14",
