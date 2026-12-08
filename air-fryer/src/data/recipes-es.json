@@ -1132,45 +1132,6 @@
     "image": "polpettone-ripieno-aria"
   },
   {
-    "slug": "salchicha-patatas-cubos",
-    "title": "Salchicha y Patatas en Dados (Plato Único Rápido)",
-    "emoji": "🥘",
-    "temp": 195,
-    "time": "20",
-    "prep_time": "10",
-    "portions": "3",
-    "isItalian": true,
-    "ingredients": [
-      "350 g de salchicha de cerdo, fresca",
-      "400 g de patatas",
-      "2 cucharadas de aceite de oliva virgen extra",
-      "1 diente de ajo",
-      "Romero fresco al gusto",
-      "Sal y pimienta negra molida al gusto"
-    ],
-    "description": "Salchicha y patatas: el plato único salvacenas listo en solo 20 minutos. Patatas doradas extracrujientes y salchicha jugosa perfectamente desgrasada gracias al flujo de aire caliente.",
-    "instructions": [
-      "Cortar las patatas en cubos de 2-3 cm. Sumergirlas en agua fría durante 10 minutos. Escurrir y secar completamente.",
-      "Cortar la salchicha en trozos de aproximadamente 3-4 cm.",
-      "En un recipiente, combinar las patatas, la salchicha, el diente de ajo, el romero, el aceite, la sal y la pimienta. Mezclar para distribuir uniformemente el condimento.",
-      "Transferir la mezcla a la cesta. Cocinar a 195°C durante 20-25 minutos.",
-      "Agitar la cesta cada 7-8 minutos para asegurar una cocción uniforme."
-    ],
-    "source": "Tradición Italiana",
-    "tip": "Cortar las patatas en cubos de tamaño uniforme para garantizar una cocción homogénea.",
-    "big_image_prompt": "A rustic Italian dish of roasted sausage chunks and golden diced potatoes (salsiccia e patate) with fresh rosemary sprigs, served in a black cast iron skillet. Hearty, warm, home-cooked meal.",
-    "keywords": [
-      "Carne",
-      "Verduras",
-      "Guarnición",
-      "Patatas",
-      "Salchicha",
-      "Crujiente",
-      "plato combinado"
-    ],
-    "image": "salsiccia-patate-cubetti"
-  },
-  {
     "slug": "arrosticini-abruzzesi-freidora-aire",
     "seoTitle": "Arrosticini en Freidora de Aire: Tiempo y Temperatura",
     "title": "Arrosticini en freidora de aire",

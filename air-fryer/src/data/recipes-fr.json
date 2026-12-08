@@ -1127,46 +1127,6 @@
     "image": "polpettone-ripieno-aria"
   },
   {
-    "slug": "saucisse-et-pommes-de-terre-en-cubes",
-    "title": "Saucisse et Pommes de Terre en Dés (Plat Unique Rapide)",
-    "emoji": "🥘",
-    "temp": 195,
-    "time": "20",
-    "prep_time": "10",
-    "portions": "3",
-    "isItalian": true,
-    "ingredients": [
-      "350 g de saucisse de porc",
-      "400 g de pommes de terre",
-      "2 cuillères à soupe d'huile d'olive",
-      "1 gousse d'ail",
-      "1 brin de romarin",
-      "Sel",
-      "Poivre noir"
-    ],
-    "description": "Saucisse et pommes de terre : le plat unique gain de temps prêt en seulement 20 minutes. Pommes de terre dorées extra-croustillantes et saucisse juteuse parfaitement dégraissée grâce au flux d'air chaud.",
-    "instructions": [
-      "Peler les pommes de terre et les tailler en dés de 2-3 cm. Les immerger dans l'eau froide pendant 10 minutes, puis les sécher complètement.",
-      "Détailler la saucisse en morceaux de taille égale.",
-      "Dans un récipient, assaisonner les dés de pommes de terre et les morceaux de saucisse avec l'ail, le romarin, l'huile d'olive, le sel et le poivre, en mélangeant pour un enrobage uniforme.",
-      "Disposer la préparation sur une plaque de cuisson. Cuire à 195°C pendant 20-25 minutes.",
-      "Remuer toutes les 7-8 minutes pour garantir une cuisson homogène."
-    ],
-    "source": "Tradition Italienne",
-    "tip": "Tailler les pommes de terre en dés de taille égale pour assurer une cuisson homogène.",
-    "big_image_prompt": "A rustic Italian dish of roasted sausage chunks and golden diced potatoes (salsiccia e patate) with fresh rosemary sprigs, served in a black cast iron skillet. Hearty, warm, home-cooked meal.",
-    "keywords": [
-      "Viande",
-      "Légumes",
-      "Plat principal",
-      "Protéiné",
-      "plat unique",
-      "saucisse grillée",
-      "pommes de terre rissolées"
-    ],
-    "image": "salsiccia-patate-cubetti"
-  },
-  {
     "slug": "arrosticini-abruzzesi-friteuse-air",
     "seoTitle": "Arrosticini à la Friteuse à Air : Temps et Température",
     "title": "Arrosticini à la friteuse à air",

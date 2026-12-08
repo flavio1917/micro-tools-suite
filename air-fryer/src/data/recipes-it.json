@@ -1299,58 +1299,6 @@
     ]
   },
   {
-    "slug": "salsiccia-patate-cubetti",
-    "title": "Salsiccia e Patate a Cubetti (Piatto Unico Rapido)",
-    "emoji": "🥘",
-    "temp": 195,
-    "time": "20",
-    "prep_time": "10",
-    "portions": "3",
-    "nutrition": {
-      "kcal": 490,
-      "proteins_g": 18,
-      "carbs_g": 24,
-      "sugars_g": 2,
-      "fats_g": 35,
-      "saturated_fats_g": 12,
-      "salt_g": 2.2
-    },
-    "ingredients": [
-      "350 g salsiccia di maiale",
-      "400 g patate",
-      "2 cucchiai olio extravergine d'oliva",
-      "1 spicchio d'aglio",
-      "Rosmarino fresco q.b.",
-      "Sale q.b.",
-      "Pepe nero q.b."
-    ],
-    "description": "Salsiccia e patate: il piatto unico salva-cena pronto in soli 20 minuti. Patate dorate croccantissime e salsiccia succosa sgrassata alla perfezione grazie al flusso d'aria calda.",
-    "instructions": [
-      "Pelare le patate, tagliarle a cubetti di circa 2-3 cm e immergerle in acqua fredda per 10 minuti. Scolare e asciugare con cura.",
-      "Tagliare la salsiccia in pezzi di circa 4-5 cm.",
-      "In una ciotola, unire patate, salsiccia, aglio, rosmarino, olio, sale e pepe. Mescolare per distribuire uniformemente il condimento.",
-      "Disporre il composto in un unico strato nel cestello. Cuocere a 195°C per 20-25 minuti.",
-      "Agitare il cestello ogni 7-8 minuti per assicurare una cottura omogenea."
-    ],
-    "source": "Tradizione Italiana",
-    "tip": "Mantenere una dimensione uniforme dei cubetti di patata per garantire una cottura omogenea.",
-    "big_image_prompt": "A rustic Italian dish of roasted sausage chunks and golden diced potatoes (salsiccia e patate) with fresh rosemary sprigs, served in a black cast iron skillet. Hearty, warm, home-cooked meal.",
-    "keywords": [
-      "Carne",
-      "Verdure",
-      "Secondo",
-      "Proteico",
-      "Salsiccia",
-      "Patate",
-      "cena in 15 minuti",
-      "contorno saporito",
-      "piatto unico Friggitrice ad Aria"
-    ],
-    "seoTitle": "Salsiccia e Patate in Friggitrice ad Aria (20 Min)",
-    "seoH1": "Salsiccia e patate a cubetti in friggitrice ad aria",
-    "seoDescription": "Salsiccia e patate a cubetti in friggitrice ad aria: piatto unico in 20 minuti a 195°C, patate dorate e salsiccia succosa senza grasso in eccesso."
-  },
-  {
     "slug": "arrosticini-abruzzesi",
     "seoTitle": "Arrosticini in Friggitrice ad Aria: 8 Minuti a 200°C",
     "title": "Arrosticini in friggitrice ad aria",

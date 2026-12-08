@@ -1122,44 +1122,6 @@
     "is_sanitized": true
   },
   {
-    "slug": "air-fryer-sausage-and-potatoes",
-    "title": "Diced Sausage and Potatoes (Quick One-Pan Meal)",
-    "emoji": "🥘",
-    "temp": 385,
-    "time": "20",
-    "prep_time": "10",
-    "portions": "3",
-    "ingredients": [
-      "12.5 oz (350g) Italian Pork Sausage",
-      "14 oz (400g) Potatoes, peeled",
-      "2 tbsp Olive Oil",
-      "1 whole Garlic Clove",
-      "Fresh Rosemary Sprigs",
-      "Salt",
-      "Black Pepper"
-    ],
-    "description": "Sausage and potatoes: the time-saving one-pan meal ready in just 20 minutes. Extra-crispy golden potatoes and juicy sausage perfectly degreased thanks to the hot air flow.",
-    "instructions": [
-      "Cut potatoes into 1-inch (2-3 cm) cubes. Soak in cold water for 10 minutes, then dry thoroughly.",
-      "Cut sausage into 2-inch (5 cm) chunks.",
-      "In a bowl, combine potatoes, sausage, garlic, rosemary, olive oil, salt, and pepper. Mix until evenly coated.",
-      "Arrange the mixture in a single layer in the cooking basket. Cook at 385°F (195°C) for 20-25 minutes.",
-      "Shake the basket every 7-8 minutes to ensure even cooking and browning."
-    ],
-    "source": "Italian Tradition",
-    "tip": "Ensure potatoes are cut into uniform cubes to promote even cooking. Larger pieces may not cook through completely.",
-    "big_image_prompt": "A rustic Italian dish of roasted sausage chunks and golden diced potatoes (salsiccia e patate) with fresh rosemary sprigs, served in a black cast iron skillet. Hearty, warm, home-cooked meal.",
-    "keywords": [
-      "Meat",
-      "Main Course",
-      "High-Protein",
-      "Quick"
-    ],
-    "isItalian": true,
-    "image": "salsiccia-patate-cubetti",
-    "is_sanitized": true
-  },
-  {
     "slug": "abruzzese-lamb-skewers",
     "seoTitle": "Air Fryer Arrosticini: Cooking Time and Temperature",
     "title": "Air Fryer Arrosticini",
