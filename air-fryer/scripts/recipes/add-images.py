@@ -2,14 +2,19 @@
 """Prepara le immagini di una ricetta nel formato del sito.
 
   copertina -> public/images/recipes/<image>.webp        (quadrata 1024x1024, ritaglio centrale)
-  passaggi  -> public/images/recipes/<image>/step_N.jpg  (lato lungo 1280 px, nell'ordine dato)
+  passaggi  -> public/images/recipes/<image>/step_N.jpg      960x720, JPEG (riserva e dati strutturati)
+               public/images/recipes/<image>/step_N.webp     960x720, per desktop e telefoni ad alta densità
+               public/images/recipes/<image>/step_N-640.webp 640x480, per la maggior parte dei telefoni
+               Tutte ritagliate al centro in 4:3, così hanno la stessa misura; la pagina sceglie
+               la versione giusta con srcset.
 
 Uso:
   python3 scripts/recipes/add-images.py <image> --cover copertina.png
   python3 scripts/recipes/add-images.py <image> --steps foto1.png foto2.png ...
   (le due opzioni si possono usare insieme)
 
-Nei passaggi "-" lascia quel numero senza foto: "--steps a.jpg - c.jpg" crea step_1 e step_3.
+Nei passaggi "-" lascia quel numero senza foto: "--steps a.jpg - c.jpg" crea step_1 e step_3
+(e cancella un'eventuale foto già presente per il passaggio 2).
 Nella copertina le bande uniformi bianche o trasparenti sui bordi vengono tolte prima del ritaglio.
 Con --cx si sposta il ritaglio quadrato in orizzontale: 0.5 è il centro (predefinito), 0.45 un po'
 a sinistra, 0.55 un po' a destra. Serve quando il piatto non è al centro della foto.
@@ -19,6 +24,20 @@ from PIL import Image, ImageOps
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.abspath(os.path.join(HERE, '..', '..', 'public', 'images', 'recipes'))
+STEP_W, STEP_H = 960, 720
+STEP_SMALL_W = 640
+
+
+def crop_ratio(im, rw, rh):
+    """Ritaglio centrale alle proporzioni rw:rh."""
+    w, h = im.size
+    if w * rh > h * rw:
+        nw = round(h * rw / rh)
+        x0 = (w - nw) // 2
+        return im.crop((x0, 0, x0 + nw, h))
+    nh = round(w * rh / rw)
+    y0 = (h - nh) // 2
+    return im.crop((0, y0, w, y0 + nh))
 
 
 def open_rgb(path):
@@ -69,16 +88,23 @@ def main():
         im.save(dest, 'WEBP', quality=82, method=6)
         print('copertina', dest, f'{os.path.getsize(dest) // 1024} KB')
     for i, p in enumerate(a.steps, 1):
+        folder = os.path.join(OUT, a.image)
+        names = [f'step_{i}.jpg', f'step_{i}.webp', f'step_{i}-{STEP_SMALL_W}.webp']
         if p == '-':
+            for n in names:
+                if os.path.exists(os.path.join(folder, n)):
+                    os.remove(os.path.join(folder, n))
             print('passaggio', i, 'senza foto')
             continue
-        im = open_rgb(p)
-        im.thumbnail((1280, 1280), Image.LANCZOS)
-        os.makedirs(os.path.join(OUT, a.image), exist_ok=True)
-        dest = os.path.join(OUT, a.image, f'step_{i}.jpg')
-        im.save(dest, 'JPEG', quality=85, optimize=True, progressive=True)
-        print('passaggio', i, dest, im.size, f'{os.path.getsize(dest) // 1024} KB')
-
+        os.makedirs(folder, exist_ok=True)
+        big = crop_ratio(open_rgb(p), 4, 3).resize((STEP_W, STEP_H), Image.LANCZOS)
+        small = big.resize((STEP_SMALL_W, STEP_SMALL_W * STEP_H // STEP_W), Image.LANCZOS)
+        jpg, webp, webp_s = (os.path.join(folder, n) for n in names)
+        big.save(jpg, 'JPEG', quality=80, optimize=True, progressive=True)
+        big.save(webp, 'WEBP', quality=76, method=6)
+        small.save(webp_s, 'WEBP', quality=76, method=6)
+        kb = lambda f: os.path.getsize(f) // 1024
+        print(f'passaggio {i}: jpg {kb(jpg)} KB, webp {kb(webp)} KB, webp 640 {kb(webp_s)} KB')
 
 if __name__ == '__main__':
     main()

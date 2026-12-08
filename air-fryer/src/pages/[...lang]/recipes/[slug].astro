@@ -54,6 +54,17 @@ const sharedStepImages = (recipe.instructions || []).map((_: string, index: numb
   if (canVerifyStepImages && !fs.existsSync(path.join(recipesImagesRoot, relPath))) return "";
   return `/images/recipes/${relPath}`;
 });
+// Formato standard (scripts/recipes/add-images.py): step_N.jpg 960x720 più step_N.webp (960)
+// e step_N-640.webp. Se ci sono le versioni WebP il telefono scarica quella da 640 px e il
+// desktop quella da 960; width/height riservano lo spazio e la pagina non salta al caricamento.
+// Le foto vecchie senza WebP restano come prima.
+const stepImageSizes = "(min-width: 768px) 448px, calc(100vw - 170px)";
+const stepWebpSrcset = sharedStepImages.map((src: string) => {
+  if (!src || !canVerifyStepImages) return "";
+  const base = src.replace(/^\/images\/recipes\//, '').replace(/\.jpg$/, '');
+  const hasAll = ['.webp', '-640.webp'].every(ext => fs.existsSync(path.join(recipesImagesRoot, base + ext)));
+  return hasAll ? `/images/recipes/${base}-640.webp 640w, /images/recipes/${base}.webp 960w` : "";
+});
 const cleanTime = recipe.time ? recipe.time.toString().replace(/\s*(minutes|mins|min)\s*/gi, '') : "--";
 
 const rawPrep = recipe.prep_time ? recipe.prep_time.toString().toLowerCase() : "";
@@ -282,7 +293,14 @@ const alternateUrls = Object.fromEntries(
                   <p class="text-slate-700 dark:text-slate-300 print:text-black leading-relaxed text-lg print:text-[15px] instruction-text mb-4 print:mb-1 transition-colors" set:html={enrichText(step)}></p>
                   {sharedStepImages && sharedStepImages[index] && sharedStepImages[index] !== "" && (
                     <div class="mb-4 hide-on-print">
-                      <img src={sharedStepImages[index]} alt={`${recipe.title} – ${t.stepLabel} ${index + 1}`} class="w-full md:max-w-md rounded-xl shadow-md border border-slate-200 dark:border-slate-700 object-cover transition-colors" loading="lazy" onerror="this.parentElement.style.display='none';" />
+                      {stepWebpSrcset[index] ? (
+                        <picture>
+                          <source type="image/webp" srcset={stepWebpSrcset[index]} sizes={stepImageSizes} />
+                          <img src={sharedStepImages[index]} width="960" height="720" alt={`${recipe.title} – ${t.stepLabel} ${index + 1}`} class="w-full h-auto md:max-w-md rounded-xl shadow-md border border-slate-200 dark:border-slate-700 object-cover transition-colors" loading="lazy" decoding="async" onerror="this.closest('.mb-4').style.display='none';" />
+                        </picture>
+                      ) : (
+                        <img src={sharedStepImages[index]} alt={`${recipe.title} – ${t.stepLabel} ${index + 1}`} class="w-full md:max-w-md rounded-xl shadow-md border border-slate-200 dark:border-slate-700 object-cover transition-colors" loading="lazy" onerror="this.parentElement.style.display='none';" />
+                      )}
                     </div>
                   )}
                 </div>
