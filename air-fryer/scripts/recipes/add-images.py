@@ -15,6 +15,8 @@ Uso:
 
 Nei passaggi "-" lascia quel numero senza foto: "--steps a.jpg - c.jpg" crea step_1 e step_3
 (e cancella un'eventuale foto già presente per il passaggio 2).
+Con --start si comincia da un altro numero, senza toccare gli altri passaggi:
+"--start 4 --steps d.jpg" aggiorna solo step_4.
 Nella copertina le bande uniformi bianche o trasparenti sui bordi vengono tolte prima del ritaglio.
 Con --cx si sposta il ritaglio quadrato in orizzontale: 0.5 è il centro (predefinito), 0.45 un po'
 a sinistra, 0.55 un po' a destra. Serve quando il piatto non è al centro della foto.
@@ -74,6 +76,7 @@ def main():
     ap.add_argument('image')
     ap.add_argument('--cover')
     ap.add_argument('--steps', nargs='*', default=[])
+    ap.add_argument('--start', type=int, default=1, help='numero del primo passaggio dato in --steps')
     ap.add_argument('--cx', type=float, default=0.5, help='centro orizzontale del ritaglio della copertina (0-1)')
     a = ap.parse_args()
     if a.cover:
@@ -87,7 +90,7 @@ def main():
         dest = os.path.join(OUT, f'{a.image}.webp')
         im.save(dest, 'WEBP', quality=82, method=6)
         print('copertina', dest, f'{os.path.getsize(dest) // 1024} KB')
-    for i, p in enumerate(a.steps, 1):
+    for i, p in enumerate(a.steps, a.start):
         folder = os.path.join(OUT, a.image)
         names = [f'step_{i}.jpg', f'step_{i}.webp', f'step_{i}-{STEP_SMALL_W}.webp']
         if p == '-':
