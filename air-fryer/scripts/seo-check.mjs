@@ -8,6 +8,7 @@
 //  4. ogni hreflang punta a una pagina esistente il cui canonical coincide con l'URL dichiarato;
 //  5. le date dei dati strutturati Recipe sono solo quelle reali di src/data/recipe-dates.json
 //     (ricavate dalla cronologia git con scripts/recipes/recipe-dates.py): nessuna data inventata.
+//     Una ricetta in sitemap senza datePublished è solo un avviso: va rilanciato lo script.
 //
 // Uso:  node scripts/seo-check.mjs [cartella-build]   (default: dist/client)
 // Esce con codice 1 se trova errori.
@@ -84,12 +85,19 @@ for (const loc of sitemapIndex.matchAll(/<loc>([^<]+)<\/loc>/g)) {
   if (/<lastmod>|<changefreq>|<priority>/.test(xml)) addError('sitemap', `${loc[1]} contiene lastmod/changefreq/priority non affidabili`);
   for (const u of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) sitemapUrls.push(u[1]);
 }
+const recipeNodes = (html) => [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
+  .flatMap((m) => { try { return [].concat(JSON.parse(m[1])); } catch { return []; } })
+  .filter((n) => n && n['@type'] === 'Recipe');
 for (const url of sitemapUrls) {
   const file = fileForPath(new URL(url).pathname);
   if (!file) { addError('sitemap', `URL senza pagina: ${url}`); continue; }
   const info = pageInfo(file);
   if (info.noindex) addError('sitemap', `URL noindex in sitemap: ${url}`);
   if (info.canonical !== decode(url)) addError('sitemap', `URL diverso dal canonical: ${url} -> ${info.canonical}`);
+  // Ricetta nuova o rinominata non ancora in src/data/recipe-dates.json (vedi regola 5)
+  if (recipeNodes(info.html).some((n) => !n.datePublished)) {
+    addWarning('ricette senza datePublished (rilancia scripts/recipes/recipe-dates.py dopo il commit)', toPath(url));
+  }
 }
 
 // ---- 2-5. Controlli per pagina --------------------------------------------------
