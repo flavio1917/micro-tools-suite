@@ -1,5 +1,6 @@
 ---
 import { infoUrl } from '../lib/site-urls';
+import recipeDates from '../data/recipe-dates.json';
 export interface Props {
   recipe: any;
   lang?: string;
@@ -61,9 +62,10 @@ if (recipe.nutrition) {
 let cuisine = "International";
 if (recipe.isItalian === true || recipe.isItalian === "true") cuisine = "Italian";
 
-// Nessuna data nel markup: le ricette non hanno una data di pubblicazione o di
-// revisione reale, e date inventate o rigenerate a ogni build sono dati
-// strutturati fuorvianti. datePublished/dateModified sono campi facoltativi.
+// Date reali dalla cronologia git del file dati della ricetta (scripts/recipes/recipe-dates.py):
+// prima comparsa e ultima modifica del contenuto. Mai date inventate o rigenerate a ogni
+// build: se la ricetta non è nel file delle date, i due campi restano fuori.
+const recipeDate = (recipeDates as Record<string, Record<string, { published?: string; modified?: string }>>)[lang]?.[recipe.slug];
 const schema = {
   "@context": "https://schema.org/",
   "@type": "Recipe",
@@ -76,6 +78,8 @@ const schema = {
     "url": authorUrl 
   },
   "description": recipe.description,
+  "datePublished": recipeDate?.published,
+  "dateModified": recipeDate?.modified,
   "prepTime": prepTimeISO,
   "cookTime": cookTimeISO,
   "totalTime": totalTimeISO,

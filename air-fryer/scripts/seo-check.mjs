@@ -6,13 +6,15 @@
 //  2. ogni link interno <a href="/..."> punta a una pagina esistente e al suo URL canonico;
 //  3. ogni <img src="/..."> punta a un file esistente;
 //  4. ogni hreflang punta a una pagina esistente il cui canonical coincide con l'URL dichiarato;
-//  5. nessun dato strutturato Recipe dichiara date (non abbiamo date reali di pubblicazione/revisione).
+//  5. le date dei dati strutturati Recipe sono solo quelle reali di src/data/recipe-dates.json
+//     (ricavate dalla cronologia git con scripts/recipes/recipe-dates.py): nessuna data inventata.
 //
 // Uso:  node scripts/seo-check.mjs [cartella-build]   (default: dist/client)
 // Esce con codice 1 se trova errori.
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const SITE = 'https://www.crispissimo.com';
 const root = path.resolve(process.argv[2] || 'dist/client');
@@ -21,6 +23,9 @@ if (!fs.existsSync(path.join(root, 'sitemap-index.xml'))) {
   console.error(`seo-check: sitemap-index.xml non trovato in ${root}. Esegui prima la build.`);
   process.exit(1);
 }
+
+// Date reali delle ricette per lingua e slug (vedi regola 5)
+const recipeDates = JSON.parse(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'src', 'data', 'recipe-dates.json'), 'utf8'));
 
 const errors = new Map(); // categoria -> Set di messaggi
 const addError = (category, message) => {
@@ -142,7 +147,11 @@ for (const file of htmlFiles) {
     try { data = JSON.parse(m[1]); } catch { addError('dati strutturati', `JSON-LD non valido (da ${from})`); continue; }
     for (const node of [].concat(data)) {
       if (node && node['@type'] === 'Recipe' && (node.datePublished || node.dateModified)) {
-        addError('dati strutturati', `Recipe con date dichiarate (da ${from})`);
+        const r = decode(from).match(/^\/(?:(en|es|fr)\/)?recipes\/([^/]+)\/?$/);
+        const real = r ? recipeDates[r[1] || 'it']?.[r[2]] : undefined;
+        if (!real || node.datePublished !== real.published || node.dateModified !== real.modified) {
+          addError('dati strutturati', `Recipe con date diverse da src/data/recipe-dates.json (da ${from})`);
+        }
       }
       // FAQPage: ogni domanda deve essere visibile nella pagina (regola Google sui dati strutturati)
       if (node && node['@type'] === 'FAQPage' && Array.isArray(node.mainEntity)) {
