@@ -1,4 +1,6 @@
 ---
+import fs from 'node:fs';
+import path from 'node:path';
 import { infoUrl } from '../lib/site-urls';
 import recipeDates from '../data/recipe-dates.json';
 export interface Props {
@@ -29,6 +31,16 @@ const totalTimeISO = totalMin > 0 ? `PT${totalMin}M` : undefined;
 const baseImageName = recipe.image || recipe.slug;
 const baseUrl = "https://www.crispissimo.com/images/recipes";
 const imageUrl = `${baseUrl}/${baseImageName}.webp`;
+
+// Foto principale nei formati che Google consiglia per Recipe (1:1, 4:3, 16:9), creati da
+// scripts/recipes/add-images.py: l'1:1 è la copertina stessa se è quadrata, altrimenti
+// <image>-1x1.webp. Se i ritagli non ci sono resta la sola copertina.
+const recipesImagesRoot = path.join(process.cwd(), 'public', 'images', 'recipes');
+const hasFormat = (name: string) => fs.existsSync(path.join(recipesImagesRoot, `${baseImageName}-${name}.webp`));
+const formatUrl = (name: string) => `${baseUrl}/${baseImageName}-${name}.webp`;
+const images = hasFormat('4x3') && hasFormat('16x9')
+  ? [hasFormat('1x1') ? formatUrl('1x1') : imageUrl, formatUrl('4x3'), formatUrl('16x9')]
+  : [imageUrl];
 
 const authorUrl = infoUrl(lang);
 
@@ -70,7 +82,7 @@ const schema = {
   "@context": "https://schema.org/",
   "@type": "Recipe",
   "name": recipe.title,
-  "image": [imageUrl],
+  "image": images,
   "author": {
     "@type": "Person",
     "name": "Flavio Refrigeri",
