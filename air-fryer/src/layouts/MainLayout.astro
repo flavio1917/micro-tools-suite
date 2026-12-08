@@ -31,12 +31,20 @@ const {
 
 import { useTranslations } from "../i18n/ui";
 import { infoPath } from "../lib/site-urls";
+import { hubToolsData } from "../i18n/hub";
 import { buildRecipeSeoTitle, buildRecipeSeoDescription } from "../lib/recipe-seo";
 
 const t = useTranslations(lang);
 const currentLocale = t.locale;
 const navRoutes = t.route;
 const currentLabels = t.nav;
+
+// Elenco completo degli strumenti nel footer: ogni pagina del sito linka tutti gli
+// strumenti della sua lingua, così Google li trova e li scansiona più spesso
+// (prima ricevevano 5-20 link interni ciascuno su oltre 900 pagine).
+const footerToolsLang = (["it", "en", "es", "fr"].includes(lang) ? lang : "it") as keyof typeof hubToolsData;
+const footerTools = [...hubToolsData[footerToolsLang].guides, ...hubToolsData[footerToolsLang].calculators]
+  .map((tool) => ({ href: `${navRoutes.tools}/${tool.link}/`, title: tool.title }));
 
 const fallbackCanonical = new URL(Astro.url.pathname, Astro.site || "https://www.crispissimo.com").toString();
 const canonicalURL = alternateUrls?.[lang as keyof typeof alternateUrls] || fallbackCanonical;
@@ -259,6 +267,16 @@ const activeStyle = "text-orange-600 border-orange-600 dark:text-orange-400 dark
             <a href={infoPath(lang)} class="text-slate-700 transition-colors hover:text-orange-600 dark:text-slate-200 dark:hover:text-orange-400">{currentLabels.about}</a>
           </nav>
         </div>
+
+        <nav aria-label={currentLabels.tools} class="mt-8 border-t border-slate-200 pt-6 dark:border-slate-800">
+          <p class="mb-3 text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400"><a href={navRoutes.tools} class="hover:text-orange-600 dark:hover:text-orange-400">{currentLabels.tools}</a></p>
+          <ul class="grid grid-cols-2 gap-x-5 gap-y-2 text-sm sm:grid-cols-3 lg:grid-cols-5">
+            {footerTools.map((tool) => (
+              <li><a href={tool.href} class="text-slate-600 transition-colors hover:text-orange-600 dark:text-slate-300 dark:hover:text-orange-400">{tool.title}</a></li>
+            ))}
+            <li><a href={navRoutes.converter} class="text-slate-600 transition-colors hover:text-orange-600 dark:text-slate-300 dark:hover:text-orange-400">{currentLabels.converter}</a></li>
+          </ul>
+        </nav>
 
         <div class="mt-8 border-t border-slate-200 pt-6 dark:border-slate-800">
           <p class="max-w-4xl text-xs leading-relaxed text-slate-500 dark:text-slate-500">{currentLabels.disclaimer}</p>

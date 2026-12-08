@@ -1,5 +1,6 @@
 {
   "redirects": [
+    {"source": "/sitemap-0.xml", "destination": "/sitemap-index.xml", "permanent": true},
     { "source": "/en/indexOld", "destination": "/en/", "permanent": true },
     { "source": "/es/indexOld", "destination": "/es/", "permanent": true },
     { "source": "/fr/indexOld", "destination": "/fr/", "permanent": true },

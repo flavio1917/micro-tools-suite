@@ -44,6 +44,14 @@ const CANONICAL_WITHOUT_TRAILING_SLASH = new RegExp(
   '|^/(?:convertitore|en/converter|es/convertidor|fr/convertisseur)/$'
 );
 
+// Strumenti e convertitore di ogni lingua (hub compreso), per le sitemap per sezione.
+const SECTION_TOOLS = {
+  it: /^\/(?:strumenti|convertitore)(?:\/|$)/,
+  en: /^\/en\/(?:tools|converter)(?:\/|$)/,
+  es: /^\/es\/(?:herramientas|convertidor)(?:\/|$)/,
+  fr: /^\/fr\/(?:outils|convertisseur)(?:\/|$)/,
+};
+
 export default defineConfig({
   site: 'https://www.crispissimo.com',
   
@@ -64,6 +72,19 @@ export default defineConfig({
     // pagine è un segnale falso, changefreq e priority sono ignorati da Google.
     sitemap({
       filter: (page) => !isNoindexModelPage(page) && !NOINDEX_RECIPE_PATHS.has(decodeURI(new URL(page).pathname).replace(/\/$/, '')),
+      // Una sitemap per sezione e lingua: in Search Console (Sitemap -> Visualizza
+      // indicizzazione delle pagine) si vede quante pagine di ognuna sono in indice.
+      // Le pagine che non rientrano in nessun gruppo finiscono in sitemap-pages-0.xml.
+      chunks: {
+        'tools-it': (item) => (SECTION_TOOLS.it.test(new URL(item.url).pathname) ? item : undefined),
+        'tools-en': (item) => (SECTION_TOOLS.en.test(new URL(item.url).pathname) ? item : undefined),
+        'tools-es': (item) => (SECTION_TOOLS.es.test(new URL(item.url).pathname) ? item : undefined),
+        'tools-fr': (item) => (SECTION_TOOLS.fr.test(new URL(item.url).pathname) ? item : undefined),
+        'recipes-it': (item) => (/^\/recipes\//.test(new URL(item.url).pathname) ? item : undefined),
+        'recipes-en': (item) => (/^\/en\/recipes\//.test(new URL(item.url).pathname) ? item : undefined),
+        'recipes-es': (item) => (/^\/es\/recipes\//.test(new URL(item.url).pathname) ? item : undefined),
+        'recipes-fr': (item) => (/^\/fr\/recipes\//.test(new URL(item.url).pathname) ? item : undefined),
+      },
       serialize: (item) => {
         const url = new URL(item.url);
         if (CANONICAL_WITHOUT_TRAILING_SLASH.test(decodeURI(url.pathname))) {
