@@ -132,19 +132,20 @@ export function productLink(lang: string, id: ProductId, brand?: string): string
 const has = (text: string, words: string[]) => words.some((w) => text.includes(w));
 
 // Categorie della ricetta (campo keywords) che indicano un dolce.
-const DESSERT_CATEGORIES = ['dolce', 'dessert'];
+const DESSERT_CATEGORIES = ['dolce', 'dolci', 'dessert'];
 
 // Ricette: si usa sempre il testo della ricetta italiana (stessa logica in tutte le lingue).
 // Gli stampi in silicone ("Dolci e sformati") vanno solo ai dolci, riconosciuti dalla
 // categoria "Dolce": cercare parole nel testo li dava anche a ricette salate
 // ("paprika dolce", "agrodolce", "torta salata", "muffin" salati, "frittelle" di patate).
+// Per lo spray si cerca "arancin" (arancini) e non "aranc", che prendeva anche l'arancia.
 export function productForRecipe(recipeIt: { title?: string; ingredients?: string[]; keywords?: string[] } | undefined): ProductId {
   if (!recipeIt) return 'liners';
   const text = [recipeIt.title, ...(recipeIt.ingredients || []), ...(recipeIt.keywords || [])].join(' ').toLowerCase();
   const isDessert = (recipeIt.keywords || []).some((k) => DESSERT_CATEGORIES.includes(k.trim().toLowerCase()));
   if (has(text, ['spiedin', 'arrosticin', 'kebab', 'skewer'])) return 'skewers';
   if (isDessert) return 'molds';
-  if (has(text, ['pangrattato', 'panatura', 'impanat', 'cotolett', 'patatine', 'crocchett', 'fritt', 'nugget', 'chips', 'anelli', 'bastoncin', 'suppl', 'aranc', 'olive ascolan'])) return 'oilspray';
+  if (has(text, ['pangrattato', 'panatura', 'impanat', 'cotolett', 'patatine', 'crocchett', 'fritt', 'nugget', 'chips', 'anelli', 'bastoncin', 'suppl', 'arancin', 'olive ascolan'])) return 'oilspray';
   if (has(text, ['pollo', 'manzo', 'maiale', 'agnello', 'bistecc', 'carne', 'salsicc', 'costin', 'arrosto', 'tacchino', 'vitello', 'hamburger', 'polpett', 'filetto'])) return 'thermometer';
   return 'liners';
 }
