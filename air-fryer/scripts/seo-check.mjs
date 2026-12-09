@@ -9,6 +9,8 @@
 //  5. le date dei dati strutturati Recipe sono solo quelle reali di src/data/recipe-dates.json
 //     (ricavate dalla cronologia git con scripts/recipes/recipe-dates.py): nessuna data inventata.
 //     Una ricetta in sitemap non ancora valutata dallo script è solo un avviso: va rilanciato.
+//  6. i minuti scritti nel nome della ricetta (title, seoTitle, seoH1) coincidono con il tempo
+//     di cottura (scripts/recipes/check-name-times.mjs); le ore diverse dalla cottura sono avvisi.
 //
 // Uso:  node scripts/seo-check.mjs [cartella-build]   (default: dist/client)
 // Esce con codice 1 se trova errori.
@@ -16,6 +18,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { checkNameTimes, loadDatasets, describe } from './recipes/check-name-times.mjs';
 
 const SITE = 'https://www.crispissimo.com';
 const root = path.resolve(process.argv[2] || 'dist/client');
@@ -38,6 +41,13 @@ const addWarning = (category, message) => {
   if (!warnings.has(category)) warnings.set(category, new Set());
   warnings.get(category).add(message);
 };
+
+// ---- Regola 6: tempi nel nome delle ricette ---------------------------------
+{
+  const { errors: e, warnings: w } = checkNameTimes(loadDatasets(path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'src', 'data')));
+  for (const x of e) addError('tempo nel nome della ricetta diverso dalla cottura', describe(x));
+  for (const x of w) addWarning('ore nel nome della ricetta diverse dalla cottura (da verificare)', describe(x));
+}
 
 // ---- Raccolta pagine HTML ---------------------------------------------------
 const htmlFiles = [];
