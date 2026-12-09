@@ -142,15 +142,15 @@ const alternateUrls = Object.fromEntries(
   <!-- Testata: in modalità scura foto scurita con testo sovrapposto (invariata);
        in modalità chiara foto luminosa che sfuma nella pagina, con titolo,
        descrizione e voto sotto la foto su fondo chiaro. -->
-  <div class="relative w-full overflow-hidden hero-bg-print-hide bg-orange-50 dark:bg-slate-900 dark:h-[38vh] dark:min-h-[300px] md:dark:h-[45vh]">
-    <div class="relative h-[30vh] min-h-[220px] md:h-[40vh] dark:absolute dark:inset-0 dark:h-auto dark:min-h-0 md:dark:h-auto">
+  <div class="relative w-full overflow-hidden recipe-hero bg-orange-50 dark:bg-slate-900 dark:h-[38vh] dark:min-h-[300px] md:dark:h-[45vh]">
+    <div class="relative h-[30vh] min-h-[220px] md:h-[40vh] hero-bg-print-hide dark:absolute dark:inset-0 dark:h-auto dark:min-h-0 md:dark:h-auto">
       <img src={imagePath} alt={recipe.alt || recipe.title} fetchpriority="high" decoding="async" class="absolute inset-0 h-full w-full object-cover dark:opacity-80" />
       <div class="absolute inset-0 hidden dark:block bg-gradient-to-t from-slate-950 via-slate-900/60 to-slate-950/40 pointer-events-none"></div>
       <div class="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-black/35 to-transparent pointer-events-none dark:hidden"></div>
       <div class="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-orange-50 via-orange-50/60 to-transparent pointer-events-none dark:hidden"></div>
     </div>
     
-    <div class="absolute top-4 md:top-6 left-0 right-0 z-[60] px-3 md:px-4 w-full">
+    <div class="absolute top-4 md:top-6 left-0 right-0 z-[60] px-3 md:px-4 w-full hero-bg-print-hide">
       <div class="max-w-5xl mx-auto flex justify-between items-center relative h-10 md:h-11">
         
         <a href={t.backLink} aria-label={t.back} class="flex items-center justify-center h-full w-10 md:w-auto md:px-4 bg-slate-800/90 backdrop-blur-md text-white border border-slate-600/50 shadow-xl rounded-full hover:bg-slate-700 transition-all cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500">
@@ -168,17 +168,17 @@ const alternateUrls = Object.fromEntries(
       </div>
     </div>
     
-    <div class="relative max-w-5xl mx-auto px-4 -mt-6 pb-2 dark:mt-0 dark:h-full flex flex-col justify-end dark:pb-10 md:dark:pb-14 z-20 text-center pointer-events-none">
+    <div class="recipe-hero-text relative max-w-5xl mx-auto px-4 -mt-6 pb-2 dark:mt-0 dark:h-full flex flex-col justify-end dark:pb-10 md:dark:pb-14 z-20 text-center pointer-events-none">
 
       <h1 class="text-2xl md:text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-white mb-2 leading-tight dark:drop-shadow-[0_4px_4px_rgba(0,0,0,0.8)] px-2">
         {buildRecipeH1(recipe, lang)}
       </h1>
       
-      <p class="text-sm md:text-lg text-slate-600 dark:text-slate-300 max-w-4xl mx-auto font-medium dark:drop-shadow-md border-t border-orange-200 dark:border-white/20 pt-2 md:pt-3 mt-1 px-3 leading-relaxed mb-4">
+      <p class="recipe-hero-desc text-sm md:text-lg text-slate-600 dark:text-slate-300 max-w-4xl mx-auto font-medium dark:drop-shadow-md border-t border-orange-200 dark:border-white/20 pt-2 md:pt-3 mt-1 px-3 leading-relaxed mb-4">
         {recipe.description}
       </p>
       
-      <div class="flex justify-center items-center relative z-[9999] pointer-events-auto cursor-pointer hover:scale-105 transition-transform mb-3">
+      <div class="hide-on-print flex justify-center items-center relative z-[9999] pointer-events-auto cursor-pointer hover:scale-105 transition-transform mb-3">
          <StarRating slug={baseImageName} title={recipe.title} lang={lang} />
       </div>
     </div>
@@ -194,11 +194,6 @@ const alternateUrls = Object.fromEntries(
       </ol>
     </nav>
     
-    <div class="hidden print:block print:mb-8 text-center print-section">
-       <div class="text-3xl font-black text-black mb-3">{recipe.title}</div>
-       <p class="text-sm text-gray-800 max-w-3xl mx-auto">{recipe.description}</p>
-    </div>
-
     <div class="flex flex-wrap justify-center items-center gap-2.5 md:gap-4 mb-8 relative z-30 hide-on-print">
       <button id="btn-jump" aria-label={t.jump} class="flex items-center gap-1.5 px-3.5 py-2 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-600 rounded-full text-[10px] md:text-xs font-bold text-slate-700 dark:text-white transition-all shadow-sm active:scale-95 cursor-pointer focus:outline-none focus:ring-2 focus:ring-orange-500">
         ⬇️ <span class="hidden sm:inline">{t.jump}</span>
@@ -318,52 +313,38 @@ const alternateUrls = Object.fromEntries(
       </div>
 
       {hasNutrition && (
+        <!-- Un solo markup per schermo e stampa: in stampa (classi .nutri-print-*
+             in global.css) i quattro riquadri diventano una riga compatta senza emoji. -->
         <div class="mb-8 print-clean-bg print-section">
-          <div class="hide-on-print">
-            <div class="flex items-baseline justify-between mb-4">
+          <div>
+            <div class="flex items-baseline justify-between mb-4 nutri-print-head">
               <h2 class="text-2xl font-bold text-slate-900 dark:text-white transition-colors">{t.nutriTitle}</h2>
               <span class="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-wider font-semibold transition-colors">{t.nutriSub}</span>
             </div>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-              <div class="bg-white dark:bg-slate-800/50 bg-gradient-to-b from-orange-50 to-transparent dark:from-orange-500/20 dark:to-transparent border border-orange-200 dark:border-orange-500/30 rounded-xl p-4 flex flex-col items-center justify-center text-center shadow-sm transition-colors">
-                <span class="text-2xl mb-2">🔥</span><span class="text-slate-900 dark:text-white font-bold text-xl transition-colors">{baseNutrition.kcal}</span><span class="text-orange-600 dark:text-orange-400 text-[10px] font-bold uppercase tracking-wider transition-colors">{t.lblKcal}</span>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 nutri-print-row">
+              <div class="bg-white dark:bg-slate-800/50 bg-gradient-to-b from-orange-50 to-transparent dark:from-orange-500/20 dark:to-transparent border border-orange-200 dark:border-orange-500/30 rounded-xl p-4 flex flex-col items-center justify-center text-center shadow-sm transition-colors nutri-print-cell">
+                <span class="text-2xl mb-2 hide-on-print">🔥</span><span class="text-slate-900 dark:text-white font-bold text-xl transition-colors">{baseNutrition.kcal}</span><span class="text-orange-600 dark:text-orange-400 text-[10px] font-bold uppercase tracking-wider transition-colors">{t.lblKcal}</span>
               </div>
-              <div class="bg-white dark:bg-slate-800/50 bg-gradient-to-b from-red-50 to-transparent dark:from-red-500/20 dark:to-transparent border border-red-200 dark:border-red-500/30 rounded-xl p-4 flex flex-col items-center justify-center text-center shadow-sm transition-colors">
-                <span class="text-2xl mb-2">🥩</span><span class="text-slate-900 dark:text-white font-bold text-xl transition-colors">{baseNutrition.proteins_g}g</span><span class="text-red-600 dark:text-red-400 text-[10px] font-bold uppercase tracking-wider transition-colors">{t.lblPro}</span>
+              <div class="bg-white dark:bg-slate-800/50 bg-gradient-to-b from-red-50 to-transparent dark:from-red-500/20 dark:to-transparent border border-red-200 dark:border-red-500/30 rounded-xl p-4 flex flex-col items-center justify-center text-center shadow-sm transition-colors nutri-print-cell">
+                <span class="text-2xl mb-2 hide-on-print">🥩</span><span class="text-slate-900 dark:text-white font-bold text-xl transition-colors">{baseNutrition.proteins_g}g</span><span class="text-red-600 dark:text-red-400 text-[10px] font-bold uppercase tracking-wider transition-colors">{t.lblPro}</span>
               </div>
-              <div class="bg-white dark:bg-slate-800/50 bg-gradient-to-b from-blue-50 to-transparent dark:from-blue-500/20 dark:to-transparent border border-blue-200 dark:border-blue-500/30 rounded-xl p-4 flex flex-col items-center justify-center text-center shadow-sm transition-colors">
-                <span class="text-2xl mb-2">🍞</span><span class="text-slate-900 dark:text-white font-bold text-xl transition-colors">{baseNutrition.carbs_g}g</span><span class="text-blue-600 dark:text-blue-400 text-[10px] font-bold uppercase tracking-wider transition-colors">{t.lblCarbs}</span>
+              <div class="bg-white dark:bg-slate-800/50 bg-gradient-to-b from-blue-50 to-transparent dark:from-blue-500/20 dark:to-transparent border border-blue-200 dark:border-blue-500/30 rounded-xl p-4 flex flex-col items-center justify-center text-center shadow-sm transition-colors nutri-print-cell">
+                <span class="text-2xl mb-2 hide-on-print">🍞</span><span class="text-slate-900 dark:text-white font-bold text-xl transition-colors">{baseNutrition.carbs_g}g</span><span class="text-blue-600 dark:text-blue-400 text-[10px] font-bold uppercase tracking-wider transition-colors">{t.lblCarbs}</span>
               </div>
-              <div class="bg-white dark:bg-slate-800/50 bg-gradient-to-b from-yellow-50 to-transparent dark:from-yellow-500/20 dark:to-transparent border border-yellow-200 dark:border-yellow-500/30 rounded-xl p-4 flex flex-col items-center justify-center text-center shadow-sm transition-colors">
-                <span class="text-2xl mb-2">🥑</span><span class="text-slate-900 dark:text-white font-bold text-xl transition-colors">{baseNutrition.fats_g}g</span><span class="text-yellow-600 dark:text-yellow-400 text-[10px] font-bold uppercase tracking-wider transition-colors">{t.lblFat}</span>
+              <div class="bg-white dark:bg-slate-800/50 bg-gradient-to-b from-yellow-50 to-transparent dark:from-yellow-500/20 dark:to-transparent border border-yellow-200 dark:border-yellow-500/30 rounded-xl p-4 flex flex-col items-center justify-center text-center shadow-sm transition-colors nutri-print-cell">
+                <span class="text-2xl mb-2 hide-on-print">🥑</span><span class="text-slate-900 dark:text-white font-bold text-xl transition-colors">{baseNutrition.fats_g}g</span><span class="text-yellow-600 dark:text-yellow-400 text-[10px] font-bold uppercase tracking-wider transition-colors">{t.lblFat}</span>
               </div>
-            </div>
-          </div>
-
-          <div class="hidden print:block">
-            <div class="border-b border-gray-300 pb-2 mb-4 flex justify-between items-end">
-              <p class="text-xl font-bold text-black uppercase">{t.nutriTitle}</p>
-              <span class="text-[10px] text-gray-500 uppercase">{t.nutriSub}</span>
-            </div>
-            <div class="flex justify-around items-center py-2 bg-gray-50 rounded border border-gray-200">
-               <div class="text-center"><span class="block text-xl font-bold text-black">{baseNutrition.kcal}</span><span class="text-[10px] font-bold uppercase text-gray-500">{t.lblKcal}</span></div>
-               <div class="text-center"><span class="block text-xl font-bold text-black">{baseNutrition.proteins_g}g</span><span class="text-[10px] font-bold uppercase text-gray-500">{t.lblPro}</span></div>
-               <div class="text-center"><span class="block text-xl font-bold text-black">{baseNutrition.carbs_g}g</span><span class="text-[10px] font-bold uppercase text-gray-500">{t.lblCarbs}</span></div>
-               <div class="text-center"><span class="block text-xl font-bold text-black">{baseNutrition.fats_g}g</span><span class="text-[10px] font-bold uppercase text-gray-500">{t.lblFat}</span></div>
             </div>
           </div>
         </div>
       )}
 
       {recipe.tip && (
+        <!-- Un solo markup per schermo e stampa (stile di stampa: .tip-print-* in global.css). -->
         <div class="print-section">
-          <div class="bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/20 rounded-2xl p-6 md:p-8 transition-colors hide-on-print">
-            <h4 class="text-2xl font-bold text-amber-700 dark:text-amber-400 mb-4 transition-colors flex items-center gap-2">💡 {t.tipTitle}</h4>
-            <p class="text-amber-900 dark:text-amber-100 text-lg italic transition-colors">"{recipe.tip}"</p>
-          </div>
-          <div class="hidden print:block p-4 border border-gray-300 bg-gray-50 rounded-lg">
-             <h4 class="text-lg font-bold text-black mb-2 uppercase">{t.tipTitle}</h4>
-             <p class="text-black italic text-sm">"{recipe.tip}"</p>
+          <div class="bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/20 rounded-2xl p-6 md:p-8 transition-colors tip-print-box">
+            <h4 class="text-2xl font-bold text-amber-700 dark:text-amber-400 mb-4 transition-colors flex items-center gap-2 tip-print-title">💡 {t.tipTitle}</h4>
+            <p class="text-amber-900 dark:text-amber-100 text-lg italic transition-colors tip-print-text">"{recipe.tip}"</p>
           </div>
         </div>
       )}

@@ -92,6 +92,22 @@
   
 
   img { max-width: 100% !important; display: none !important; }
+
+  /* Schede ricetta: titolo, introduzione, valori nutrizionali e consiglio dello chef
+     usano in stampa lo stesso markup dello schermo (prima c'era una seconda copia
+     nascosta, solo per la stampa). Della testata si nascondono foto, barra in alto e voto. */
+  .recipe-hero { height: auto !important; min-height: 0 !important; overflow: visible !important; background: none !important; margin-bottom: 1rem !important; }
+  .recipe-hero-text { display: block !important; height: auto !important; margin: 0 !important; padding: 0 !important; }
+  .recipe-hero h1 { font-size: 1.875rem !important; line-height: 2.25rem !important; font-weight: 900 !important; margin: 0 0 0.75rem !important; padding: 0 !important; filter: none !important; }
+  .recipe-hero-desc { font-size: 0.875rem !important; line-height: 1.25rem !important; font-weight: 400 !important; max-width: 48rem !important; margin: 0 auto !important; padding: 0 !important; border: 0 !important; filter: none !important; }
+  .nutri-print-head { align-items: flex-end !important; border-bottom: 1px solid #d1d5db !important; padding-bottom: 0.5rem !important; }
+  .nutri-print-head h2 { font-size: 1.25rem !important; line-height: 1.75rem !important; text-transform: uppercase; margin-bottom: 0 !important; }
+  .nutri-print-head span { font-size: 10px !important; font-weight: 400 !important; letter-spacing: normal !important; }
+  .nutri-print-row { display: flex !important; justify-content: space-around !important; align-items: center !important; gap: 0 !important; padding: 0.5rem 0 !important; background: #f9fafb !important; border: 1px solid #e5e7eb !important; border-radius: 0.25rem !important; }
+  .nutri-print-cell { background: none !important; border: 0 !important; border-radius: 0 !important; padding: 0 !important; }
+  .tip-print-box { padding: 1rem !important; background: #f9fafb !important; border: 1px solid #d1d5db !important; border-radius: 0.5rem !important; }
+  .tip-print-title { font-size: 1.125rem !important; line-height: 1.75rem !important; text-transform: uppercase; margin-bottom: 0.5rem !important; }
+  .tip-print-text { font-size: 0.875rem !important; line-height: 1.25rem !important; }
 }
 @layer components {
   /* --- CONTENITORI --- */
