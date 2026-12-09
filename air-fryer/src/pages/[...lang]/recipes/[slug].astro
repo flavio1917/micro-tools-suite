@@ -719,13 +719,15 @@ const alternateUrls = Object.fromEntries(
           const hoursAF = timeValue / 60;
           const hoursOven = (timeValue * 1.2) / 60;
 
-          const costOven = (wattOven / 1000) * hoursOven * costPerKwh;
-          const costAF = (wattAF / 1000) * hoursAF * costPerKwh;
-          const saved = costOven - costAF;
+          // Prima si arrotondano i due costi al centesimo, poi il risparmio è la differenza
+          // dei valori arrotondati (in centesimi interi): a schermo Forno − Friggitrice = Risparmio.
+          const centsOven = Math.round((wattOven / 1000) * hoursOven * costPerKwh * 100);
+          const centsAF = Math.round((wattAF / 1000) * hoursAF * costPerKwh * 100);
+          const centsSaved = centsOven - centsAF;
 
-          costOvenEl.innerText = currSymbolEco + costOven.toFixed(2);
-          costAFEl.innerText = currSymbolEco + costAF.toFixed(2);
-          savedEl.innerText = currSymbolEco + saved.toFixed(2);
+          costOvenEl.innerText = currSymbolEco + (centsOven / 100).toFixed(2);
+          costAFEl.innerText = currSymbolEco + (centsAF / 100).toFixed(2);
+          savedEl.innerText = currSymbolEco + (centsSaved / 100).toFixed(2);
       }
 
       if(kwhInput) {
