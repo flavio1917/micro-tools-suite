@@ -1,0 +1,190 @@
+---
+import type { AirFryerModel } from '../../types/air-fryer';
+import { aggregateBrandMessages, aggregateBrandSuggestions } from '../../lib/air-fryer-brand-aggregation';
+import { getLocalizedErrorContent } from '../../lib/air-fryer-error-i18n';
+import ErrorCodeCard from './ErrorCodeCard.astro';
+
+export interface Props {
+  brand: string;
+  brandModels: AirFryerModel[];
+  isUnlisted?: boolean;
+  lang?: string;
+}
+
+const { brand, brandModels, isUnlisted = false, lang = 'it' } = Astro.props;
+
+import { errorsUiTranslations } from '../../data/i18n/errors-ui';
+const t = (errorsUiTranslations as any)[lang]?.brandOverview || (errorsUiTranslations as any)['it'].brandOverview;
+
+import { getSearchIndex } from '../../lib/air-fryer-search-index';
+const searchIndex = getSearchIndex('it'); // Using IT for metadata purposes
+const allBrandModels = searchIndex.filter(m => m.brand_slug === brand.toLowerCase() && m.type === 'model');
+
+const aggregatedMessages = aggregateBrandMessages(brandModels);
+const aggregatedSuggestions = aggregateBrandSuggestions(brandModels);
+
+import { toSafeAnchorId } from '../../lib/air-fryer-anchor';
+import { rawV2Models } from '../../lib/air-fryer-db';
+import { getAirFryerErrorModelUrl, getAirFryerErrorBrandUrl } from '../../lib/air-fryer-error-routes';
+const modelPageUrl = (canonicalSlug: string, brandSlug: string) => {
+  const m = rawV2Models.find((x: any) => x.canonical_slug === canonicalSlug && x.route_slug);
+  return m
+    ? getAirFryerErrorModelUrl(lang as any, m.brand_slug, m.route_slug)
+    : getAirFryerErrorBrandUrl(lang as any, brandSlug);
+};
+
+---
+<div class="af-brand-overview bg-white dark:bg-[#151b2b] rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-6 sm:p-8 mb-6">
+  
+  <header class="mb-8 border-b border-slate-100 dark:border-slate-800 pb-6">
+    {isUnlisted ? (
+      <>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mb-4">
+          {t.unlistedTitle.replace('{brand}', `<span class="text-blue-600 dark:text-blue-400">${brand}</span>`)}
+        </h2>
+        <div class="bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-400 p-4 rounded-r-lg mb-4">
+          <p class="text-amber-800 dark:text-amber-300 font-medium" set:html={t.unlistedWarning.replace('{brand}', brand)}></p>
+        </div>
+        <div class="flex items-center gap-3">
+          <span class="inline-flex items-center gap-1.5 px-4 py-2 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-bold rounded-lg text-sm border border-slate-200 dark:border-slate-700">
+            <svg class="w-4 h-4 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
+            {t.searchManual}
+          </span>
+          <span class="text-xs text-slate-500 dark:text-slate-400 italic">{t.searchManualHint}</span>
+        </div>
+      </>
+    ) : (
+      <>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mb-4" set:html={t.documentedTitle.replace('{brand}', `<span class="text-blue-600 dark:text-blue-400">${brand}</span>`)}>
+        </h2>
+        <div class="bg-blue-50 dark:bg-blue-900/20 border-l-4 border-blue-400 p-4 rounded-r-lg">
+          <p class="text-blue-800 dark:text-blue-300 font-medium" set:html={t.documentedWarning.replace('{brand}', brand)}></p>
+        </div>
+      </>
+    )}
+  </header>
+
+  <div class="space-y-10">
+    
+    {!isUnlisted && allBrandModels.length > 0 && (
+      <section>
+        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-6 flex items-center gap-2">
+          <svg class="w-5 h-5 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" /></svg>
+          {t.modelsTitle.replace('{brand}', brand)}
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          {allBrandModels.map(item => {
+            const isAmbiguous = item.is_ambiguous;
+            const badgeClass = isAmbiguous 
+              ? "bg-orange-50 dark:bg-orange-900/30 text-orange-700 dark:text-orange-400 border-orange-200 dark:border-orange-800"
+              : "bg-emerald-50 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 border-emerald-200 dark:border-emerald-800";
+            const badgeText = isAmbiguous ? t.badgeAmbiguous : t.badgeVerified;
+            const btnText = t.btnSeeInfo;
+            
+            // Build the appropriate fallback URL
+            // Link alla pagina statica del modello (mai URL con parametri: Google le
+            // tratta come duplicati dell'hub). Se il modello non ha una pagina, si
+            // resta sulla pagina del brand.
+            const href = modelPageUrl(item.canonical_slug, item.brand_slug);
+
+            return (
+              <a href={href} class="group block border border-slate-200 dark:border-slate-700 rounded-xl overflow-hidden hover:border-blue-300 dark:hover:border-blue-700 transition-colors bg-white dark:bg-slate-800" onclick="window.dispatchEvent(new Event('diagnostic-search-update'))">
+                <div class="flex items-center p-4 gap-4 h-full">
+                  <div class="w-20 h-20 shrink-0 bg-slate-50 dark:bg-slate-900 rounded-lg p-2 flex items-center justify-center border border-slate-100 dark:border-slate-800">
+                    {item.image_path ? (
+                      <img src={item.image_path} alt={item.primary_display_name} class="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal" loading="lazy" />
+                    ) : (
+                      <svg class="w-8 h-8 text-slate-300 dark:text-slate-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
+                    )}
+                  </div>
+                  <div class="flex-1 flex flex-col justify-center h-full">
+                    <span class={`inline-block w-fit text-[10px] font-bold px-2 py-0.5 rounded-full border mb-2 uppercase ${badgeClass}`}>
+                      {badgeText}
+                    </span>
+                    <h4 class="font-bold text-slate-900 dark:text-white line-clamp-2 leading-tight group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                      {item.primary_display_name}
+                    </h4>
+                    <span class="text-xs font-mono text-slate-500 dark:text-slate-400 mt-1">{item.model_spec}</span>
+                    <div class="mt-3 text-sm font-semibold text-blue-600 dark:text-blue-400 flex items-center gap-1">
+                      {btnText} <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+                    </div>
+                  </div>
+                </div>
+              </a>
+            );
+          })}
+        </div>
+      </section>
+    )}
+
+    {/* Messaggi Aggregati */}
+    <section>
+      <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-6 flex items-center gap-2">
+        <svg class="w-5 h-5 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+        {t.codesTitle}
+      </h3>
+      
+      {aggregatedMessages.length > 0 ? (
+        <>
+          <div class="flex flex-wrap gap-2 mb-6">
+            {aggregatedMessages.map(msg => {
+              const anchorId = toSafeAnchorId(`brand-${brand}-error`, msg.code);
+              let label = msg.display_code || msg.code;
+              if (msg.sourceModelId) {
+                const loc = getLocalizedErrorContent(lang, msg.sourceModelId, msg);
+                label = loc.displayCode;
+              }
+              if (label && typeof label === 'string') {
+                label = label.replace(/[.。]\s*$/, '');
+              }
+              return (
+                <a href={`#${anchorId}`} 
+                   onclick={`event.preventDefault(); document.getElementById('${anchorId}')?.scrollIntoView({behavior: 'smooth', block: 'start'}); history.pushState(null, '', window.location.pathname + window.location.search + '#${anchorId}');`}
+                   class="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 rounded-lg text-sm font-bold border border-slate-200 dark:border-slate-700 transition-colors">
+                  {label}
+                </a>
+              );
+            })}
+          </div>
+          <div class="space-y-4">
+            {aggregatedMessages.map(msg => (
+              <ErrorCodeCard 
+                error={msg} 
+                sourceModelName={msg.primaryDisplayName || msg.sourceModelName} 
+                sourceModelSpec={msg.sourceModelSpec}
+                modelCanonicalSlug={msg.sourceModelId}
+                lang={lang}
+                contextPrefix={`brand-${brand}`}
+              />
+            ))}
+          </div>
+        </>
+      ) : (
+        <p class="text-slate-500 dark:text-slate-400 italic">{t.noCodesDesc.replace('{brand}', brand)}</p>
+      )}
+    </section>
+
+    {/* Suggerimenti Comuni del Brand */}
+    {aggregatedSuggestions.length > 0 && (
+      <section class="mt-10">
+        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-6 flex items-center gap-2">
+          <svg class="w-5 h-5 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" /></svg>
+          {t.symptomsTitle.replace('{brand}', brand)}
+        </h3>
+        <div class="bg-slate-50 dark:bg-slate-800/30 rounded-xl p-6 border border-slate-200 dark:border-slate-700">
+          <ul class="space-y-3 text-slate-700 dark:text-slate-300">
+            {aggregatedSuggestions.map(sugg => (
+              <li class="flex items-start gap-3">
+                <span class="text-blue-500 dark:text-blue-400 mt-1 flex-shrink-0">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
+                </span>
+                <span>{sugg}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )}
+
+  </div>
+</div>
