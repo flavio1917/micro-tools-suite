@@ -7,6 +7,7 @@ import { rawV2Models } from '../../lib/air-fryer-db';
 import { pageErrorsSeoTranslations } from '../../data/i18n/page-errors-seo';
 import { getAirFryerErrorHubUrl } from '../../lib/air-fryer-error-routes';
 import { toSafeAnchorId } from '../../lib/air-fryer-anchor';
+import { brandDisplayName } from '../../lib/brand-display';
 
 export interface Props {
   lang: 'it' | 'en' | 'es' | 'fr';
@@ -15,7 +16,6 @@ export interface Props {
 const { lang } = Astro.props;
 const seoData = pageErrorsSeoTranslations[lang] || pageErrorsSeoTranslations['it'];
 const hubUrl = getAirFryerErrorHubUrl(lang);
-const capitalize = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 // Stessi filtri di src/pages/[...lang]/[hub]/[tool]/[brand]/index.astro.
 const brandsWithCodes = new Set(rawV2Models.filter((m) => (m.error_codes || []).length).map((m) => m.brand_slug));
@@ -121,7 +121,7 @@ const summary = ['E1', 'E2', 'E3', 'E4']
               {rows.map((row) => (
                 <tr class="bg-white dark:bg-slate-900/40">
                   <td class="px-4 py-3 whitespace-nowrap">
-                    <a href={`${hubUrl}${row.brand}/#${toSafeAnchorId('code', row.code)}`} class="font-bold text-orange-600 dark:text-orange-400 hover:underline">{capitalize(row.brand)}</a>
+                    <a href={`${hubUrl}${row.brand}/#${toSafeAnchorId('code', row.code)}`} class="font-bold text-orange-600 dark:text-orange-400 hover:underline">{brandDisplayName(row.brand)}</a>
                     {row.code.toUpperCase() !== group && <span class="ml-1 font-mono text-xs text-slate-500 dark:text-slate-400">{row.code}</span>}
                   </td>
                   <td class="px-4 py-3 text-slate-700 dark:text-slate-300 min-w-[13rem]">{row.meaning}</td>

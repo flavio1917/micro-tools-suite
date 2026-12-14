@@ -12,11 +12,14 @@ export interface Props {
 }
 
 const { brand, brandModels, isUnlisted = false, lang = 'it' } = Astro.props;
+// Nei testi il nome della marca (brand-display.ts: «De'Longhi»); brand resta lo slug per filtri e URL.
+const brandLabel = brandSpelling(brand);
 
 import { errorsUiTranslations } from '../../data/i18n/errors-ui';
 const t = (errorsUiTranslations as any)[lang]?.brandOverview || (errorsUiTranslations as any)['it'].brandOverview;
 
 import { getSearchIndex } from '../../lib/air-fryer-search-index';
+import { brandSpelling } from '../../lib/brand-display';
 const searchIndex = getSearchIndex('it'); // Using IT for metadata purposes
 const allBrandModels = searchIndex.filter(m => m.brand_slug === brand.toLowerCase() && m.type === 'model');
 
@@ -40,10 +43,10 @@ const modelPageUrl = (canonicalSlug: string, brandSlug: string) => {
     {isUnlisted ? (
       <>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mb-4">
-          {t.unlistedTitle.replace('{brand}', `<span class="text-blue-600 dark:text-blue-400">${brand}</span>`)}
+          {t.unlistedTitle.replace('{brand}', `<span class="text-blue-600 dark:text-blue-400">${brandLabel}</span>`)}
         </h2>
         <div class="bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-400 p-4 rounded-r-lg mb-4">
-          <p class="text-amber-800 dark:text-amber-300 font-medium" set:html={t.unlistedWarning.replace('{brand}', brand)}></p>
+          <p class="text-amber-800 dark:text-amber-300 font-medium" set:html={t.unlistedWarning.replace('{brand}', brandLabel)}></p>
         </div>
         <div class="flex items-center gap-3">
           <span class="inline-flex items-center gap-1.5 px-4 py-2 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-bold rounded-lg text-sm border border-slate-200 dark:border-slate-700">
@@ -55,10 +58,10 @@ const modelPageUrl = (canonicalSlug: string, brandSlug: string) => {
       </>
     ) : (
       <>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mb-4" set:html={t.documentedTitle.replace('{brand}', `<span class="text-blue-600 dark:text-blue-400">${brand}</span>`)}>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mb-4" set:html={t.documentedTitle.replace('{brand}', `<span class="text-blue-600 dark:text-blue-400">${brandLabel}</span>`)}>
         </h2>
         <div class="bg-blue-50 dark:bg-blue-900/20 border-l-4 border-blue-400 p-4 rounded-r-lg">
-          <p class="text-blue-800 dark:text-blue-300 font-medium" set:html={t.documentedWarning.replace('{brand}', brand)}></p>
+          <p class="text-blue-800 dark:text-blue-300 font-medium" set:html={t.documentedWarning.replace('{brand}', brandLabel)}></p>
         </div>
       </>
     )}
@@ -70,7 +73,7 @@ const modelPageUrl = (canonicalSlug: string, brandSlug: string) => {
       <section>
         <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-6 flex items-center gap-2">
           <svg class="w-5 h-5 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" /></svg>
-          {t.modelsTitle.replace('{brand}', brand)}
+          {t.modelsTitle.replace('{brand}', brandLabel)}
         </h3>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           {allBrandModels.map(item => {
@@ -160,7 +163,7 @@ const modelPageUrl = (canonicalSlug: string, brandSlug: string) => {
           </div>
         </>
       ) : (
-        <p class="text-slate-500 dark:text-slate-400 italic">{t.noCodesDesc.replace('{brand}', brand)}</p>
+        <p class="text-slate-500 dark:text-slate-400 italic">{t.noCodesDesc.replace('{brand}', brandLabel)}</p>
       )}
     </section>
 
@@ -169,7 +172,7 @@ const modelPageUrl = (canonicalSlug: string, brandSlug: string) => {
       <section class="mt-10">
         <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-6 flex items-center gap-2">
           <svg class="w-5 h-5 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" /></svg>
-          {t.symptomsTitle.replace('{brand}', brand)}
+          {t.symptomsTitle.replace('{brand}', brandLabel)}
         </h3>
         <div class="bg-slate-50 dark:bg-slate-800/30 rounded-xl p-6 border border-slate-200 dark:border-slate-700">
           <ul class="space-y-3 text-slate-700 dark:text-slate-300">

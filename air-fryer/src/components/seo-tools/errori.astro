@@ -9,13 +9,13 @@ import { faqErrorsTranslations } from '../../data/i18n/faq-errors';
 import { pageErrorsSeoTranslations } from '../../data/i18n/page-errors-seo';
 import { getAirFryerErrorHubUrl } from '../../lib/air-fryer-error-routes';
 import { homeUrl, toolsHubUrl } from '../../lib/site-urls';
+import { brandDisplayName } from '../../lib/brand-display';
 
 import { errorsUiTranslations } from '../../data/i18n/errors-ui';
 import { problemGuidesI18n } from '../../data/i18n/problem-guides';
 
 // Trova marchi disponibili nel db per SEO pages
 const availableBrands = getErrorBrands();
-const capitalize = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export interface Props {
   lang?: 'it' | 'en' | 'es' | 'fr';
@@ -115,7 +115,7 @@ const faqSchema = {
       <p class="font-semibold text-slate-800 dark:text-slate-200 mb-3">{seoData.resetBrandsLabel}</p>
       <ul class="flex flex-wrap gap-3 mb-6">
         {availableBrands.map((b) => (
-          <li><a href={`${hubUrl}${b}/#reset`} class="inline-block px-4 py-2 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 font-semibold text-orange-600 dark:text-orange-400 hover:bg-white dark:hover:bg-slate-800 transition-colors">{capitalize(b)}</a></li>
+          <li><a href={`${hubUrl}${b}/#reset`} class="inline-block px-4 py-2 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 font-semibold text-orange-600 dark:text-orange-400 hover:bg-white dark:hover:bg-slate-800 transition-colors">{brandDisplayName(b)}</a></li>
         ))}
       </ul>
       <a href={seoData.resetGuideUrl} class="inline-flex items-center gap-2 font-semibold text-blue-600 dark:text-blue-400 hover:underline">
@@ -135,7 +135,7 @@ const faqSchema = {
         {availableBrands.map(b => (
           <a href={`${hubUrl}${b}/`} class="group block p-6 bg-slate-50 dark:bg-slate-900/50 rounded-2xl hover:bg-white dark:hover:bg-slate-800 transition-all duration-300 border border-slate-200 dark:border-slate-700/50 shadow-sm hover:shadow-md">
             <div class="flex items-center justify-between mb-2">
-              <h3 class="text-lg font-semibold text-orange-600 dark:text-orange-400 group-hover:text-orange-700 dark:group-hover:text-orange-300 transition-colors">{capitalize(b)}</h3>
+              <h3 class="text-lg font-semibold text-orange-600 dark:text-orange-400 group-hover:text-orange-700 dark:group-hover:text-orange-300 transition-colors">{brandDisplayName(b)}</h3>
               <svg class="w-5 h-5 text-slate-400 group-hover:text-orange-500 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
             </div>
           </a>

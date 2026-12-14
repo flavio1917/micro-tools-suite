@@ -10,6 +10,7 @@ import { rawV2Models } from '../../lib/air-fryer-db';
 import { errorsUiTranslations } from '../../data/i18n/errors-ui';
 import { toSafeAnchorId } from '../../lib/air-fryer-anchor';
 import { getLocalizedErrorContent } from '../../lib/air-fryer-error-i18n';
+import { brandSpelling } from '../../lib/brand-display';
 
 export interface Props {
   model: AirFryerModel;
@@ -73,7 +74,7 @@ const HeaderWrapper = linkUrl ? 'div' : 'summary';
         )}
         <div>
           <div class="flex flex-wrap items-center gap-2 sm:gap-3 mb-1">
-            <span class="text-sm font-bold text-blue-600 dark:text-blue-400 uppercase tracking-wider">{model.brand}</span>
+            <span class="text-sm font-bold text-blue-600 dark:text-blue-400 uppercase tracking-wider">{brandSpelling(model.brand)}</span>
             
             <div class="flex gap-2">
               {isDual ? (

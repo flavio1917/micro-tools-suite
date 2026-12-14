@@ -8,6 +8,7 @@ import GenericAirFryerGuidance from './GenericAirFryerGuidance.astro';
 
 import { errorsUiTranslations } from '../../data/i18n/errors-ui';
 import { getSearchIndex } from '../../lib/air-fryer-search-index';
+import { brandDisplayName } from '../../lib/brand-display';
 
 export interface Props {
   models: AirFryerModel[];
@@ -43,7 +44,7 @@ const searchIndex = getSearchIndex(lang);
           data-brand={brand}
           aria-pressed="false"
         >
-          {brand.charAt(0).toUpperCase() + brand.slice(1)}
+          {brandDisplayName(brand)}
         </button>
       ))}
       <button
@@ -273,7 +274,9 @@ const searchIndex = getSearchIndex(lang);
             defaultGenericEl?.classList.remove('hidden');
           } else {
             // STATE B: Brand Overview
-            if (statusText) statusText.textContent = msgBrandSelected.replace('{brand}', brand.toUpperCase());
+            // Nome dal pulsante della marca (brand-display.ts: «De'Longhi»), non dallo slug.
+            const chipLabel = document.querySelector(`.af-brand-chip[data-brand="${brand}"]`)?.textContent?.trim() || brand;
+            if (statusText) statusText.textContent = msgBrandSelected.replace('{brand}', chipLabel.toUpperCase());
             statusMessageContainer?.classList.remove('hidden');
             stateB?.classList.remove('hidden');
             const view = document.querySelector(`.af-brand-view[data-brand="${brand}"]`);

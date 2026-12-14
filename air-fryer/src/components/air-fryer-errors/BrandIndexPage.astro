@@ -9,15 +9,14 @@ import AirFryerModelCard from './AirFryerModelCard.astro';
 import { airFryerModels } from '../../lib/air-fryer-db';
 import { toSafeAnchorId } from '../../lib/air-fryer-anchor';
 import { brandResetAnswers } from '../../data/i18n/brand-error-faqs';
+import { brandDisplayName } from '../../lib/brand-display';
 
 const { actualLang, brand, models } = Astro.props;
 const lang = actualLang as 'it' | 'en' | 'es' | 'fr';
 
 const seoData = pageErrorsSeoTranslations[lang] || pageErrorsSeoTranslations['it'];
 
-// Helper to capitalize brand
-const capitalize = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
-const brandName = capitalize(brand);
+const brandName = brandDisplayName(brand);
 
 // ---- Tabella dei codici del marchio, ricavata dai modelli documentati ----
 // Testi dal database: si tiene solo la prima frase (alcuni manuali Philips
