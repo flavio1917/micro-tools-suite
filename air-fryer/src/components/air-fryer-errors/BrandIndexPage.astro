@@ -84,9 +84,16 @@ const fitTo = (tpl: string, max: number) => {
   }
   return fill(tpl, 1);
 };
-const metaTitle = fitTo(seoData.brandMetaTitle || "", 60);
-const metaDescription = fitTo(seoData.brandMetaDescription || "", 160);
 const h1 = (seoData.brandH1 || "").replace('{brand}', brandName);
+const intro = (seoData.brandIntro || "").replace('{brand}', brandName);
+// Senza codici in tabella i template darebbero «:  e soluzioni»: si usano H1 e introduzione.
+const truncateAt = (text: string, max: number) => {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max - 1);
+  return `${cut.slice(0, cut.lastIndexOf(' ') > 0 ? cut.lastIndexOf(' ') : cut.length).replace(/[\s,;:.]+$/, '')}…`;
+};
+const metaTitle = topCodes.length > 0 ? fitTo(seoData.brandMetaTitle || "", 60) : `${h1} | Crispissimo`;
+const metaDescription = topCodes.length > 0 ? fitTo(seoData.brandMetaDescription || "", 160) : truncateAt(intro, 160);
 const listModels = (names: string[]) => names.length > 3 ? `${names.slice(0, 3).join(', ')} ${seoData.brandAndMore || ''}`.trim() : names.join(', ');
 const codeFaqs = topCodes.map((code) => {
   const row = codeMap.get(code)!;
@@ -95,7 +102,6 @@ const codeFaqs = topCodes.map((code) => {
     answer: (seoData.brandCodeFaqA || '').replace('{meaning}', row.meaning).replace(/{code}/g, code).replace('{models}', listModels(row.models)),
   };
 }).filter((f) => f.question && f.answer);
-const intro = (seoData.brandIntro || "").replace('{brand}', brandName);
 
 const hubUrl = getAirFryerErrorHubUrl(lang);
 
