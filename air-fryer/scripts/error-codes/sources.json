@@ -110,6 +110,17 @@
       "manual": { "url": "https://www.mediaexpert.pl/products/files/60/6080844/47706_User_Manual.pdf", "host": "retailer", "language": "it", "pdf_page": 1, "printed_page": null, "file": "xiaomi_47706.pdf" },
       "photo": { "url": "https://i02.appmifile.com/346_operatorx_operatorx_opx/10/08/2023/64a4bd7b6aaf15f7322f1e94e2571c83.png", "host": "official" },
       "codes": ["xiaomi_maf10_e1", "xiaomi_maf10_e2"]
+    },
+    {
+      "id": "xiaomi-maf-w6051",
+      "brand": "Xiaomi", "brand_slug": "xiaomi",
+      "route_slug": "maf-w6051",
+      "model_spec": "MAF-W6051",
+      "names": { "it": "Xiaomi Air Fryer 6,5 L", "en": "Xiaomi Air Fryer 6.5L", "es": "Xiaomi Air Fryer 6,5 L", "fr": "Xiaomi Air Fryer 6,5 L" },
+      "specs": { "capacity_liters": 6.5, "wattage": 1700, "basket_count": 1 },
+      "manual": { "url": "https://www.mi.com/global/support/faq/details/KA-645868/", "host": "official", "language": "en", "pdf_page": null, "printed_page": null, "file": "xiaomi_ka645868.html", "type": "html" },
+      "photo": { "url": null, "host": null },
+      "codes": ["xiaomi_w6051_e03", "xiaomi_w6051_e04"]
     }
   ],
   "codes": {
@@ -250,6 +261,24 @@
         "en": "The sensor has a short circuit. Contact Xiaomi after-sales service.",
         "es": "El sensor tiene un cortocircuito. Ponte en contacto con el servicio posventa de Xiaomi.",
         "fr": "Le capteur est en court-circuit. Contactez le service après-vente Xiaomi."
+      }
+    },
+    "xiaomi_w6051_e03": {
+      "code": "E03", "display_code": "E03", "aliases": ["E3"], "severity": "hardware", "quote": "will display an E03/E04 error code", "quote_extra": "after-sales service",
+      "text": {
+        "it": "Sulla Xiaomi Air Fryer 6,5 L il codice E03 indica che il sensore di temperatura NTC non riesce a rilevare il calore nella camera di cottura. Secondo Xiaomi la causa può essere il sensore NTC o la resistenza. Premi il tasto di accensione per mettere la friggitrice in standby, attendi 5-10 minuti e riprova con una temperatura superiore a 100 °C. Riprendi a usarla solo quando funziona normalmente; se E03 resta, contatta l'assistenza Xiaomi.",
+        "en": "On the Xiaomi Air Fryer 6.5L, code E03 means the NTC temperature sensor cannot detect the heat inside the cooking chamber. According to Xiaomi, the cause may be the NTC sensor or the heating element. Press the power button to put the fryer in standby, wait 5–10 minutes and try again at a temperature above 100 °C. Only use it again once it works normally; if E03 persists, contact Xiaomi after-sales service.",
+        "es": "En la Xiaomi Air Fryer 6,5 L, el código E03 indica que el sensor de temperatura NTC no detecta el calor dentro de la cámara de cocción. Según Xiaomi, la causa puede ser el sensor NTC o la resistencia. Pulsa el botón de encendido para poner la freidora en espera, espera 5-10 minutos y vuelve a intentarlo a una temperatura superior a 100 °C. Úsala de nuevo solo cuando funcione con normalidad; si E03 persiste, contacta con el servicio posventa de Xiaomi.",
+        "fr": "Sur la Xiaomi Air Fryer 6,5 L, le code E03 indique que le capteur de température NTC ne détecte pas la chaleur dans la chambre de cuisson. Selon Xiaomi, la cause peut être le capteur NTC ou la résistance. Appuyez sur le bouton marche pour mettre la friteuse en veille, attendez 5 à 10 minutes et réessayez à une température supérieure à 100 °C. Ne la réutilisez que lorsqu'elle fonctionne normalement ; si E03 persiste, contactez le service après-vente Xiaomi."
+      }
+    },
+    "xiaomi_w6051_e04": {
+      "code": "E04", "display_code": "E04", "aliases": ["E4"], "severity": "hardware", "quote": "will display an E03/E04 error code", "quote_extra": "after-sales service",
+      "text": {
+        "it": "Sulla Xiaomi Air Fryer 6,5 L il codice E04 indica che il sensore di temperatura NTC non riesce a rilevare il calore nella camera di cottura. Secondo Xiaomi la causa può essere il sensore NTC o la resistenza. Premi il tasto di accensione per mettere la friggitrice in standby, attendi 5-10 minuti e riprova con una temperatura superiore a 100 °C. Riprendi a usarla solo quando funziona normalmente; se E04 resta, contatta l'assistenza Xiaomi.",
+        "en": "On the Xiaomi Air Fryer 6.5L, code E04 means the NTC temperature sensor cannot detect the heat inside the cooking chamber. According to Xiaomi, the cause may be the NTC sensor or the heating element. Press the power button to put the fryer in standby, wait 5–10 minutes and try again at a temperature above 100 °C. Only use it again once it works normally; if E04 persists, contact Xiaomi after-sales service.",
+        "es": "En la Xiaomi Air Fryer 6,5 L, el código E04 indica que el sensor de temperatura NTC no detecta el calor dentro de la cámara de cocción. Según Xiaomi, la causa puede ser el sensor NTC o la resistencia. Pulsa el botón de encendido para poner la freidora en espera, espera 5-10 minutos y vuelve a intentarlo a una temperatura superior a 100 °C. Úsala de nuevo solo cuando funcione con normalidad; si E04 persiste, contacta con el servicio posventa de Xiaomi.",
+        "fr": "Sur la Xiaomi Air Fryer 6,5 L, le code E04 indique que le capteur de température NTC ne détecte pas la chaleur dans la chambre de cuisson. Selon Xiaomi, la cause peut être le capteur NTC ou la résistance. Appuyez sur le bouton marche pour mettre la friteuse en veille, attendez 5 à 10 minutes et réessayez à une température supérieure à 100 °C. Ne la réutilisez que lorsqu'elle fonctionne normalement ; si E04 persiste, contactez le service après-vente Xiaomi."
       }
     }
   }
