@@ -22,6 +22,7 @@ export interface PageErrorsSeoData {
   brandCodeFaqQ?: string;
   brandCodeFaqA?: string;
   brandAndMore?: string;
+  brandSeeTable?: string;
   brandSymptomsH2?: string;
   brandColProblem?: string;
   brandColSolution?: string;
@@ -62,6 +63,7 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     brandCodeFaqQ: "Cosa significa l'errore {code} sulla friggitrice ad aria {brand}?",
     brandCodeFaqA: "{meaning} Il codice {code} è documentato su: {models}.",
     brandAndMore: "e altri",
+    brandSeeTable: "Per gli altri modelli vedi la tabella.",
     brandSymptomsH2: "Problemi senza codice sulle friggitrici {brand}",
     brandColProblem: "Problema",
     brandColSolution: "Causa e soluzione",
@@ -151,6 +153,7 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     brandCodeFaqQ: "What does error {code} mean on a {brand} air fryer?",
     brandCodeFaqA: "{meaning} Code {code} is documented on: {models}.",
     brandAndMore: "and more",
+    brandSeeTable: "For other models, see the table.",
     brandSymptomsH2: "{brand} air fryer problems without an error code",
     brandColProblem: "Problem",
     brandColSolution: "Cause and fix",
@@ -240,6 +243,7 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     brandCodeFaqQ: "¿Qué significa el error {code} en la freidora de aire {brand}?",
     brandCodeFaqA: "{meaning} El código {code} está documentado en: {models}.",
     brandAndMore: "y otros",
+    brandSeeTable: "Para los demás modelos, consulta la tabla.",
     brandSymptomsH2: "Problemas sin código en las freidoras {brand}",
     brandColProblem: "Problema",
     brandColSolution: "Causa y solución",
@@ -329,6 +333,7 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     brandCodeFaqQ: "Que signifie l'erreur {code} sur une friteuse à air {brand} ?",
     brandCodeFaqA: "{meaning} Le code {code} est documenté sur : {models}.",
     brandAndMore: "et autres",
+    brandSeeTable: "Pour les autres modèles, consultez le tableau.",
     brandSymptomsH2: "Problèmes sans code sur les friteuses {brand}",
     brandColProblem: "Problème",
     brandColSolution: "Cause et solution",

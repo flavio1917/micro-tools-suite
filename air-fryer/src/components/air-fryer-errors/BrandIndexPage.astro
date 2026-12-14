@@ -20,9 +20,11 @@ const brandName = capitalize(brand);
 // ---- Tabella dei codici del marchio, ricavata dai modelli documentati ----
 // Testi dal database: si tiene solo la prima frase (alcuni manuali Philips
 // contengono pezzi di altre sezioni incollati dopo la spiegazione).
+// Una frase finisce con . ! ? seguiti da uno spazio: «6.5L» non spezza la frase.
+const SENTENCE = /(?:[^.!?]|[.!?](?=[^\s.!?]))+[.!?]+(?=\s|$)/g;
 const firstSentences = (text: string, max = 170) => {
   const one = (text || '').replace(/\s*\n\s*/g, ' ').replace(/\s+/g, ' ').trim();
-  const parts = one.match(/[^.!?]+[.!?]+/g) || [one];
+  const parts = one.match(SENTENCE) || [one];
   let out = '';
   for (const part of parts) {
     const next = `${out} ${part.trim()}`.trim();
@@ -40,6 +42,13 @@ const displayCodesOf = (c: any): string[] => {
   const parts = String(c.display_code || c.code || '').split('/').map((p) => p.trim()).filter(Boolean);
   return parts.length > 0 && parts.every((p) => CODE_PART.test(p)) ? parts : [];
 };
+const firstSentence = (text: string) => {
+  const one = (text || '').replace(/\s+/g, ' ').trim();
+  return (one.match(SENTENCE) || [one])[0] || '';
+};
+// Chiave del significato: prima frase, minuscola, spazi compressi, senza punteggiatura finale.
+// Lo stesso codice con significati diversi (es. Cosori E3 su cestello singolo e doppio) dà righe separate.
+const meaningKey = (text: string) => firstSentence(text).toLowerCase().trim().replace(/[\s.!?;:,]+$/, '');
 type CodeRow = { code: string; meaning: string; clean: boolean; severity: string; models: string[] };
 const codeMap = new Map<string, CodeRow>();
 for (const m of models as any[]) {
@@ -48,16 +57,17 @@ for (const m of models as any[]) {
     for (const code of displayCodesOf(c)) {
       const loc = c.localized?.[lang] || c.localized?.en || {};
       const raw = loc.diagnosis || '';
-      const row = codeMap.get(code) || { code, meaning: '', clean: false, severity: loc.severity_label || '', models: [] };
+      const key = `${code}|${meaningKey(raw)}`;
+      const row = codeMap.get(key) || { code, meaning: '', clean: false, severity: loc.severity_label || '', models: [] };
       const clean = !raw.includes('\n');
-      // A parità di codice preferiamo la spiegazione senza testo incollato, poi la più corta.
+      // A parità di significato preferiamo la spiegazione senza testo incollato, poi la più corta.
       if (!row.meaning || (clean && !row.clean) || (clean === row.clean && firstSentences(raw).length < row.meaning.length)) {
         row.meaning = firstSentences(raw);
         row.clean = clean;
         row.severity = loc.severity_label || row.severity;
       }
       if (!row.models.includes(modelName)) row.models.push(modelName);
-      codeMap.set(code, row);
+      codeMap.set(key, row);
     }
   }
 }
@@ -72,8 +82,13 @@ for (const m of models as any[]) {
     if (problem && solution && !symptomRows.some((r) => r.problem === problem)) symptomRows.push({ problem, solution });
   }
 }
-const codeRows = [...codeMap.values()].filter((r) => r.meaning).sort((a, b) => byCode(a.code, b.code));
-const topCodes = [...codeRows].sort((a, b) => b.models.length - a.models.length || byCode(a.code, b.code)).slice(0, 4).map((r) => r.code).sort(byCode);
+// Una riga per codice + significato: ordine per codice, poi per numero di modelli decrescente.
+const codeRows = [...codeMap.values()].filter((r) => r.meaning).sort((a, b) => byCode(a.code, b.code) || b.models.length - a.models.length);
+const rowsByCode = new Map<string, CodeRow[]>();
+for (const row of codeRows) rowsByCode.set(row.code, [...(rowsByCode.get(row.code) || []), row]);
+// I codici più diffusi contano i codici distinti, non le righe.
+const modelCount = (code: string) => new Set(rowsByCode.get(code)!.flatMap((r) => r.models)).size;
+const topCodes = [...rowsByCode.keys()].sort((a, b) => modelCount(b) - modelCount(a) || byCode(a, b)).slice(0, 4).sort(byCode);
 
 // Titolo e description con i codici reali, entro 60 e 160 caratteri.
 const fill = (tpl: string, n: number) => tpl.replace(/{brand}/g, brandName).replace('{codes}', topCodes.slice(0, n).join(', '));
@@ -95,11 +110,20 @@ const truncateAt = (text: string, max: number) => {
 const metaTitle = topCodes.length > 0 ? fitTo(seoData.brandMetaTitle || "", 60) : `${h1} | Crispissimo`;
 const metaDescription = topCodes.length > 0 ? fitTo(seoData.brandMetaDescription || "", 160) : truncateAt(intro, 160);
 const listModels = (names: string[]) => names.length > 3 ? `${names.slice(0, 3).join(', ')} ${seoData.brandAndMore || ''}`.trim() : names.join(', ');
+// Una sola domanda per codice. Se il codice ha più significati la risposta li elenca
+// («{significato A} ({modelli A}). {significato B} ({modelli B}).»), al massimo 3, poi rimanda alla tabella.
+const MAX_FAQ_MEANINGS = 3;
 const codeFaqs = topCodes.map((code) => {
-  const row = codeMap.get(code)!;
+  const rows = rowsByCode.get(code)!;
+  const answer = rows.length === 1
+    ? (seoData.brandCodeFaqA || '').replace('{meaning}', rows[0].meaning).replace(/{code}/g, code).replace('{models}', listModels(rows[0].models))
+    : [
+        ...rows.slice(0, MAX_FAQ_MEANINGS).map((r) => `${firstSentence(r.meaning).replace(/[\s.!?;:,]+$/, '')} (${listModels(r.models)}).`),
+        ...(rows.length > MAX_FAQ_MEANINGS ? [seoData.brandSeeTable || ''] : []),
+      ].join(' ').trim();
   return {
     question: (seoData.brandCodeFaqQ || '').replace('{code}', code).replace(/{brand}/g, brandName),
-    answer: (seoData.brandCodeFaqA || '').replace('{meaning}', row.meaning).replace(/{code}/g, code).replace('{models}', listModels(row.models)),
+    answer,
   };
 }).filter((f) => f.question && f.answer);
 
