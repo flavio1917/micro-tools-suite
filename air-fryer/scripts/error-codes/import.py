@@ -20,6 +20,8 @@ SEVERITY = {
     'hardware': ('high', 'red', {'it': ('Riparazione Hardware', 'Alta'), 'en': ('Hardware Repair', 'High'), 'es': ('Reparación de Hardware', 'Alta'), 'fr': ('Réparation Matérielle', 'Haute')}),
     'power': ('high', 'red', {'it': ('Errore Alimentazione Elettrica', 'Alta'), 'en': ('Electrical Power Supply Error', 'High'), 'es': ('Error de Alimentación Eléctrica', 'Alta'), 'fr': ("Erreur d'Alimentation Électrique", 'Haute')}),
     'ambient': ('medium', 'yellow', {'it': ('Ripristino Termico Ambientale', 'Media'), 'en': ('Environmental Thermal Restoration', 'Medium'), 'es': ('Restablecimiento Térmico Ambiental', 'Media'), 'fr': ('Restauration Thermique Ambiante', 'Moyenne')}),
+    'user_check': ('low', 'green', {'it': ('Controllo Utente', 'Bassa'), 'en': ('User Check', 'Low'), 'es': ('Comprobación del Usuario', 'Baja'), 'fr': ('Vérification Utilisateur', 'Basse')}),
+    'cooldown': ('medium', 'yellow', {'it': ('Spegnimento e Raffreddamento', 'Media'), 'en': ('Switch Off and Cool Down', 'Medium'), 'es': ('Apagado y Enfriamiento', 'Media'), 'fr': ('Arrêt et Refroidissement', 'Moyenne')}),
 }
 
 
