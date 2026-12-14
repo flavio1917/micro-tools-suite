@@ -18,7 +18,7 @@ export const faqErrorsTranslations: Record<string, FaqErrorsTranslation> = {
       },
       {
         question: "Cosa significano i codici di errore E1 o E2?",
-        answer: "Nella maggior parte dei modelli (es. Cosori, Xiaomi, Princess), i codici E1 ed E2 indicano un problema al sensore di temperatura (circuito aperto o cortocircuito). Non tentare di ripararlo da solo: scollega l'apparecchio e contatta l'assistenza clienti."
+        answer: "Dipende dalla marca. Su Cosori, Instant, Xiaomi e su alcune Cecotec, E1 ed E2 indicano un circuito aperto o un cortocircuito, di solito nel sensore di temperatura. Sulle Airfryer Philips delle serie 1000, 2000 e 3000, invece, E1 compare quando l'apparecchio è troppo freddo, e sulla serie 1000 E2 indica che il divisorio non è installato. Trovi tutti i significati nella tabella per marca in questa pagina."
       },
       {
         question: "Come faccio a resettare la friggitrice ad aria?",
@@ -43,7 +43,7 @@ export const faqErrorsTranslations: Record<string, FaqErrorsTranslation> = {
       },
       {
         question: "What do the E1 or E2 error codes mean?",
-        answer: "In most models (e.g., Cosori, Xiaomi, Princess), the E1 and E2 codes indicate a problem with the temperature sensor (open circuit or short circuit). Do not try to repair it yourself: unplug the appliance and contact customer support."
+        answer: "It depends on the brand. On Cosori, Instant, Xiaomi and some Cecotec models, E1 and E2 indicate an open circuit or a short circuit, usually in the temperature sensor. On Philips Airfryer 1000, 2000 and 3000 series, E1 instead appears when the appliance is too cold, and on the 1000 series E2 means the divider is not installed. You can find every meaning in the brand-by-brand table on this page."
       },
       {
         question: "How do I reset my air fryer?",
@@ -68,7 +68,7 @@ export const faqErrorsTranslations: Record<string, FaqErrorsTranslation> = {
       },
       {
         question: "¿Qué significan los códigos de error E1 o E2?",
-        answer: "En la mayoría de los modelos (ej. Cosori, Xiaomi, Princess), los códigos E1 y E2 indican un problema con el sensor de temperatura (circuito abierto o cortocircuito). No intente repararlo usted mismo: desenchufe el aparato y contacte con atención al cliente."
+        answer: "Depende de la marca. En Cosori, Instant, Xiaomi y algunas Cecotec, E1 y E2 indican un circuito abierto o un cortocircuito, normalmente en el sensor de temperatura. En las Airfryer Philips de las series 1000, 2000 y 3000, en cambio, E1 aparece cuando el aparato está demasiado frío, y en la serie 1000 E2 indica que el separador no está instalado. Encontrarás todos los significados en la tabla por marca de esta página."
       },
       {
         question: "¿Cómo reinicio mi freidora de aire?",
@@ -93,7 +93,7 @@ export const faqErrorsTranslations: Record<string, FaqErrorsTranslation> = {
       },
       {
         question: "Que signifient les codes d'erreur E1 ou E2 ?",
-        answer: "Dans la plupart des modèles (ex. Cosori, Xiaomi, Princess), les codes E1 et E2 indiquent un problème au niveau du capteur de température (circuit ouvert ou court-circuit). N'essayez pas de le réparer vous-même : débranchez l'appareil et contactez le service client."
+        answer: "Cela dépend de la marque. Sur les Cosori, Instant, Xiaomi et certaines Cecotec, E1 et E2 indiquent un circuit ouvert ou un court-circuit, généralement dans le capteur de température. Sur les Airfryer Philips des séries 1000, 2000 et 3000, en revanche, E1 apparaît quand l'appareil est trop froid, et sur la série 1000 E2 signifie que le séparateur n'est pas installé. Vous trouverez toutes les significations dans le tableau par marque de cette page."
       },
       {
         question: "Comment réinitialiser ma friteuse à air ?",
