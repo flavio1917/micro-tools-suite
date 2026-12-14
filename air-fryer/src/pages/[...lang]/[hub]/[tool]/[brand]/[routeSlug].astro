@@ -11,6 +11,7 @@ import { toSafeAnchorId } from '../../../../../lib/air-fryer-anchor';
 import { getEffectiveSeoStatus } from '../../../../../data/air-fryer-overrides';
 import { homeUrl, toolsHubUrl } from '../../../../../lib/site-urls';
 import { brandDisplayName } from '../../../../../lib/brand-display';
+import { variantLines } from '../../../../../data/air-fryer-variants';
 import type { AirFryerModelV2 } from '../../../../../types/air-fryer-v2';
 
 export async function getStaticPaths() {
@@ -228,7 +229,9 @@ const faqSchema = modelFaqs.length > 0 ? {
     <div class="mb-10">
       <h1 class="text-3xl md:text-4xl font-black text-slate-900 dark:text-white mb-4" style="font-family: 'Montserrat', system-ui, sans-serif;">
         {h1}
-      </h1>
+      </h1>{variantLines(model.canonical_slug, lang).map((line) => (
+        <p class="mb-2 text-sm text-slate-600 dark:text-slate-400">{line.before}<a href={line.url} target="_blank" rel="noopener noreferrer" class="font-semibold text-orange-600 dark:text-orange-400 underline hover:no-underline">{line.manual}</a>{line.after}</p>
+      ))}
       <h2 class="text-xl md:text-2xl font-bold text-slate-900 dark:text-white mt-8 mb-4">{codesH2}</h2>
       {(() => {
         const v1Model = airFryerModels.find(m => m.id === model.canonical_slug);

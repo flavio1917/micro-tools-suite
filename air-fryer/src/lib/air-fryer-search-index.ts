@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { rawV2Models } from './air-fryer-db';
 import { errorsUiTranslations } from '../data/i18n/errors-ui';
+import { variantModelSpecs } from '../data/air-fryer-variants';
 
 export interface SearchIndexItem {
   type?: 'model' | 'brand' | 'code' | 'symptom';
@@ -65,7 +66,8 @@ export function getSearchIndex(lang: string): SearchIndexItem[] {
         brand_display_name: (model.brand || model.brand_slug).toUpperCase(),
         model_spec: model.model_spec,
         primary_display_name: displayName,
-        display_names: allDisplayNames.length > 0 ? allDisplayNames : [model.model_spec],
+        // display_names fa da alias nella ricerca (corrispondenza esatta): ci vanno anche i codici delle varianti.
+        display_names: [...(allDisplayNames.length > 0 ? allDisplayNames : [model.model_spec]), ...variantModelSpecs(model.canonical_slug)],
         seo_status: model.seo_status || 'indexable',
         is_ambiguous: isAmbiguous,
         searchable_codes: (model.error_codes || []).map((ec: any) => ec.code),

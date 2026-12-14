@@ -10,6 +10,7 @@ import { airFryerModels } from '../../lib/air-fryer-db';
 import { toSafeAnchorId } from '../../lib/air-fryer-anchor';
 import { brandResetAnswers } from '../../data/i18n/brand-error-faqs';
 import { brandDisplayName } from '../../lib/brand-display';
+import { variantLines } from '../../data/air-fryer-variants';
 
 const { actualLang, brand, models } = Astro.props;
 const lang = actualLang as 'it' | 'en' | 'es' | 'fr';
@@ -257,12 +258,23 @@ const faqSchema = brandFaqs.length > 0 ? {
         
         if (!v1Model) return null;
 
-        return (
+        const card = (
           <AirFryerModelCard 
             model={v1Model} 
             lang={lang} 
             linkUrl={modelUrl}
           />
+        );
+        // Varianti con gli stessi codici (air-fryer-variants.ts): riga sotto la scheda del modello.
+        const lines = variantLines(model.canonical_slug, lang);
+        if (!lines.length) return card;
+        return (
+          <div>
+            {card}
+            {lines.map((line) => (
+              <p class="-mt-4 px-2 text-sm text-slate-600 dark:text-slate-400">{line.before}<a href={line.url} target="_blank" rel="noopener noreferrer" class="font-semibold text-orange-600 dark:text-orange-400 underline hover:no-underline">{line.manual}</a>{line.after}</p>
+            ))}
+          </div>
         );
       })}
     </div>
