@@ -31,7 +31,9 @@ export function getManualLabel(url: string, lang: 'it'|'en'|'fr'|'es'): string {
       hostname.includes('cecotec.') ||
       hostname.includes('instantappliances.') ||
       hostname.includes('instantbrands.') ||
-      hostname.includes('tefal.')
+      hostname.includes('tefal.') ||
+      hostname.includes('ninjakitchen.') ||
+      hostname.includes('delonghigroup.')
     ) {
       return officialWord;
     }
