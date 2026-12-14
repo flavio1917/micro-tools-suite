@@ -23,6 +23,11 @@ export interface PageErrorsSeoData {
   brandCodeFaqA?: string;
   brandAndMore?: string;
   brandSeeTable?: string;
+  jumpLabel?: string;
+  codeSummaryH2?: string;
+  codeSummaryH3?: string;
+  codeSummaryIntro?: string;
+  colBrand?: string;
   brandSymptomsH2?: string;
   brandColProblem?: string;
   brandColSolution?: string;
@@ -64,6 +69,11 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     brandCodeFaqA: "{meaning} Il codice {code} è documentato su: {models}.",
     brandAndMore: "e altri",
     brandSeeTable: "Per gli altri modelli vedi la tabella.",
+    jumpLabel: "Vai a:",
+    codeSummaryH2: "Cosa significano E1, E2, E3 ed E4, marca per marca",
+    codeSummaryH3: "Errore {code} sulla friggitrice ad aria: cosa significa",
+    codeSummaryIntro: "Lo stesso codice può voler dire cose diverse a seconda della marca e del modello. Trova la riga della tua friggitrice: ogni significato viene dal manuale indicato nella pagina della marca.",
+    colBrand: "Marca",
     brandSymptomsH2: "Problemi senza codice sulle friggitrici {brand}",
     brandColProblem: "Problema",
     brandColSolution: "Causa e soluzione",
@@ -154,6 +164,11 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     brandCodeFaqA: "{meaning} Code {code} is documented on: {models}.",
     brandAndMore: "and more",
     brandSeeTable: "For other models, see the table.",
+    jumpLabel: "Jump to:",
+    codeSummaryH2: "What E1, E2, E3 and E4 mean, brand by brand",
+    codeSummaryH3: "{code} error on an air fryer: what it means",
+    codeSummaryIntro: "The same code can mean different things depending on the brand and model. Find the row for your air fryer: each meaning comes from the manual cited on the brand page.",
+    colBrand: "Brand",
     brandSymptomsH2: "{brand} air fryer problems without an error code",
     brandColProblem: "Problem",
     brandColSolution: "Cause and fix",
@@ -244,6 +259,11 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     brandCodeFaqA: "{meaning} El código {code} está documentado en: {models}.",
     brandAndMore: "y otros",
     brandSeeTable: "Para los demás modelos, consulta la tabla.",
+    jumpLabel: "Ir a:",
+    codeSummaryH2: "Qué significan E1, E2, E3 y E4, marca por marca",
+    codeSummaryH3: "Error {code} en la freidora de aire: qué significa",
+    codeSummaryIntro: "El mismo código puede significar cosas distintas según la marca y el modelo. Busca la fila de tu freidora: cada significado procede del manual citado en la página de la marca.",
+    colBrand: "Marca",
     brandSymptomsH2: "Problemas sin código en las freidoras {brand}",
     brandColProblem: "Problema",
     brandColSolution: "Causa y solución",
@@ -334,6 +354,11 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     brandCodeFaqA: "{meaning} Le code {code} est documenté sur : {models}.",
     brandAndMore: "et autres",
     brandSeeTable: "Pour les autres modèles, consultez le tableau.",
+    jumpLabel: "Aller à :",
+    codeSummaryH2: "Que signifient E1, E2, E3 et E4, marque par marque",
+    codeSummaryH3: "Erreur {code} sur une friteuse à air : ce qu'elle signifie",
+    codeSummaryIntro: "Un même code peut signifier des choses différentes selon la marque et le modèle. Trouvez la ligne de votre friteuse : chaque signification provient du manuel cité sur la page de la marque.",
+    colBrand: "Marque",
     brandSymptomsH2: "Problèmes sans code sur les friteuses {brand}",
     brandColProblem: "Problème",
     brandColSolution: "Cause et solution",

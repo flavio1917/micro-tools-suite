@@ -1,0 +1,137 @@
+---
+// Hub dei codici errore: cosa significano E1, E2, E3 ed E4 marca per marca.
+// Stessi modelli e stessa logica delle pagine di marca (BrandIndexPage.astro):
+// una riga per marca + codice + significato, con link al codice esatto nella pagina di marca.
+// Tutto il testo è nell'HTML statico e visibile (niente hidden, sr-only o <details>).
+import { rawV2Models } from '../../lib/air-fryer-db';
+import { pageErrorsSeoTranslations } from '../../data/i18n/page-errors-seo';
+import { getAirFryerErrorHubUrl } from '../../lib/air-fryer-error-routes';
+import { toSafeAnchorId } from '../../lib/air-fryer-anchor';
+
+export interface Props {
+  lang: 'it' | 'en' | 'es' | 'fr';
+}
+
+const { lang } = Astro.props;
+const seoData = pageErrorsSeoTranslations[lang] || pageErrorsSeoTranslations['it'];
+const hubUrl = getAirFryerErrorHubUrl(lang);
+const capitalize = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+
+// Stessi filtri di src/pages/[...lang]/[hub]/[tool]/[brand]/index.astro.
+const brandsWithCodes = new Set(rawV2Models.filter((m) => (m.error_codes || []).length).map((m) => m.brand_slug));
+const pageModels = rawV2Models.filter((m) =>
+  brandsWithCodes.has(m.brand_slug) &&
+  m.is_deduplication_validated !== false &&
+  m.metadata?.parsing_status !== 'manual_review' &&
+  !(m.duplicate_group && m.is_ambiguous) &&
+  m.seo_status !== 'fallback_only' &&
+  m.route_slug &&
+  ((m.error_codes && m.error_codes.length > 0) || (m.symptoms && m.symptoms.length > 0))
+);
+
+// Stesse funzioni di BrandIndexPage.astro (codici sul display, prima frase, chiave del significato).
+const SENTENCE = /(?:[^.!?]|[.!?](?=[^\s.!?]))+[.!?]+(?=\s|$)/g;
+const firstSentences = (text: string, max = 170) => {
+  const one = (text || '').replace(/\s*\n\s*/g, ' ').replace(/\s+/g, ' ').trim();
+  const parts = one.match(SENTENCE) || [one];
+  let out = '';
+  for (const part of parts) {
+    const next = `${out} ${part.trim()}`.trim();
+    if (next.length > max) break;
+    out = next;
+  }
+  return out || one.slice(0, max);
+};
+const meaningKey = (text: string) => {
+  const one = (text || '').replace(/\s+/g, ' ').trim();
+  return ((one.match(SENTENCE) || [one])[0] || '').toLowerCase().trim().replace(/[\s.!?;:,]+$/, '');
+};
+const CODE_PART = /^[A-Z]{1,3}(?:\.\s?)?\d{0,3}$/i;
+const displayCodesOf = (c: any): string[] => {
+  const parts = String(c.display_code || c.code || '').split('/').map((p) => p.trim()).filter(Boolean);
+  return parts.length > 0 && parts.every((p) => CODE_PART.test(p)) ? parts : [];
+};
+const codeNum = (c: string) => Number((c.match(/\d+/) || ['999'])[0]);
+const byCode = (a: string, b: string) => codeNum(a) - codeNum(b) || a.length - b.length || a.localeCompare(b);
+const listModels = (names: string[]) => names.length > 3 ? `${names.slice(0, 3).join(', ')} ${seoData.brandAndMore || ''}`.trim() : names.join(', ');
+
+// Solo E1–E4, anche scritti E01–E04 (display_code o aliases): Er. 1, E021, E12... restano esclusi.
+const SUMMARY_CODE = /^E0?([1-4])$/i;
+type SummaryRow = { brand: string; code: string; meaning: string; clean: boolean; models: string[] };
+const groups = new Map<string, Map<string, SummaryRow>>();
+for (const m of pageModels) {
+  const modelName = `${m.model_names?.[lang] || m.model_names?.en || m.model_spec}${m.model_spec ? ` (${m.model_spec})` : ''}`;
+  for (const c of m.error_codes || []) {
+    const parts = displayCodesOf(c);
+    if (parts.length === 0) continue;
+    // Per ogni codice della riga: il gruppo E1–E4 e il codice esatto della pagina di marca (per l'ancora).
+    const targets: { group: string; code: string }[] = [];
+    for (const p of parts) {
+      const hit = p.match(SUMMARY_CODE);
+      if (hit) targets.push({ group: `E${hit[1]}`, code: p });
+    }
+    if (targets.length === 0) {
+      const alias = (c.aliases || []).map((a: string) => String(a).trim().match(SUMMARY_CODE)).find(Boolean);
+      if (alias) targets.push({ group: `E${alias[1]}`, code: parts[0] });
+    }
+    const loc = c.localized?.[lang] || c.localized?.en || {};
+    const raw = loc.diagnosis || '';
+    const clean = !raw.includes('\n');
+    for (const { group, code } of targets) {
+      const rows = groups.get(group) || new Map<string, SummaryRow>();
+      const key = `${m.brand_slug}|${code}|${meaningKey(raw)}`;
+      const row = rows.get(key) || { brand: m.brand_slug, code, meaning: '', clean: false, models: [] };
+      if (!row.meaning || (clean && !row.clean) || (clean === row.clean && firstSentences(raw).length < row.meaning.length)) {
+        row.meaning = firstSentences(raw);
+        row.clean = clean;
+      }
+      if (!row.models.includes(modelName)) row.models.push(modelName);
+      rows.set(key, row);
+      groups.set(group, rows);
+    }
+  }
+}
+const summary = ['E1', 'E2', 'E3', 'E4']
+  .map((group) => ({
+    group,
+    rows: [...(groups.get(group)?.values() || [])]
+      .filter((r) => r.meaning)
+      .sort((a, b) => a.brand.localeCompare(b.brand) || byCode(a.code, b.code) || b.models.length - a.models.length),
+  }))
+  .filter((g) => g.rows.length > 0);
+---
+
+{summary.length > 0 && (
+  <section aria-labelledby="codici-per-marca" class="mb-16">
+    <h2 id="codici-per-marca" class="text-2xl font-bold text-slate-900 dark:text-white mb-4 scroll-mt-24">{seoData.codeSummaryH2}</h2>
+    <p class="tool-text text-base md:text-lg text-slate-600 dark:text-slate-300 leading-relaxed mb-8">{seoData.codeSummaryIntro}</p>
+    {summary.map(({ group, rows }) => (
+      <div class="mb-10">
+        <h3 id={toSafeAnchorId('code', group)} class="text-xl font-bold text-slate-900 dark:text-white mb-4 scroll-mt-24">{(seoData.codeSummaryH3 || '').replace('{code}', group)}</h3>
+        <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-700">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-slate-50 dark:bg-slate-800/60 text-slate-700 dark:text-slate-200">
+              <tr>
+                <th class="px-4 py-3 font-bold">{seoData.colBrand}</th>
+                <th class="px-4 py-3 font-bold">{seoData.brandColMeaning}</th>
+                <th class="px-4 py-3 font-bold">{seoData.brandColModels}</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
+              {rows.map((row) => (
+                <tr class="bg-white dark:bg-slate-900/40">
+                  <td class="px-4 py-3 whitespace-nowrap">
+                    <a href={`${hubUrl}${row.brand}/#${toSafeAnchorId('code', row.code)}`} class="font-bold text-orange-600 dark:text-orange-400 hover:underline">{capitalize(row.brand)}</a>
+                    {row.code.toUpperCase() !== group && <span class="ml-1 font-mono text-xs text-slate-500 dark:text-slate-400">{row.code}</span>}
+                  </td>
+                  <td class="px-4 py-3 text-slate-700 dark:text-slate-300 min-w-[16rem]">{row.meaning}</td>
+                  <td class="px-4 py-3 text-slate-500 dark:text-slate-400 min-w-[12rem]">{listModels(row.models)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    ))}
+  </section>
+)}

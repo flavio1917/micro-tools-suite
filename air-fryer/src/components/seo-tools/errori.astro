@@ -2,6 +2,7 @@
 import AmazonAffiliate from '../ads/AmazonAffiliate.astro';
 import MainLayout from '../../layouts/MainLayout.astro';
 import AirFryerDatabase from '../air-fryer-errors/AirFryerDatabase.astro';
+import HubCodeSummary from '../air-fryer-errors/HubCodeSummary.astro';
 import { airFryerModels, getErrorBrands } from '../../lib/air-fryer-db';
 import ErrorFaq from './ErrorFaq.astro';
 import { faqErrorsTranslations } from '../../data/i18n/faq-errors';
@@ -79,6 +80,12 @@ const faqSchema = {
       <p class="tool-text text-lg md:text-xl max-w-3xl mx-auto text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
         {seoData.introParagraph}
       </p>
+      <nav class="flex flex-wrap justify-center items-center gap-x-2 gap-y-1 text-sm md:text-base text-slate-600 dark:text-slate-300">
+        <span class="font-semibold">{seoData.jumpLabel}</span>
+        {['E1', 'E2', 'E3', 'E4'].map((code, i) => (
+          <>{i > 0 && <span aria-hidden="true" class="text-slate-400">·</span>}<a href={`#code-${code.toLowerCase()}`} class="font-mono font-bold text-orange-600 dark:text-orange-400 hover:underline">{code}</a></>
+        ))}
+      </nav>
     </header>
 
     <!-- H2 Eyebrow per Mantenere il branding precedente se utile -->
@@ -88,6 +95,8 @@ const faqSchema = {
     <div class="w-full max-w-4xl mx-auto mb-16">
       <AirFryerDatabase models={airFryerModels} lang={lang as 'it'|'en'|'es'|'fr'} />
     </div>
+
+    <HubCodeSummary lang={lang as 'it'|'en'|'es'|'fr'} />
 
     <AmazonAffiliate lang={lang} product="top3" />
     <ErrorFaq lang={lang as 'it' | 'en' | 'es' | 'fr'} />
