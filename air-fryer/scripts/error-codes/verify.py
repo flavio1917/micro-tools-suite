@@ -7,10 +7,16 @@ Per ogni modello:
   3. controlla che ogni frase originale ("quote" ed eventuale "quote_extra") sia presente;
   4. salva uno screenshot della pagina (evidence/<id>.png) come prova da mostrare.
 
+Fonti HTML (manual.type = "html", es. FAQ ufficiali Xiaomi e Tefal): la pagina viene scaricata nella
+stessa cache e il testo estratto con html.parser della libreria standard (senza script e stili);
+stessi controlli su quote e quote_extra, SHA-256 del file, nessuno screenshot. Se il testo atteso non
+c'è (pagina resa via JavaScript) l'errore è «pagina HTML senza testo».
+
 Uscita: verify-report.json con esito per modello e per codice. Exit code 1 se qualcosa non torna.
 Uso:  python3 scripts/error-codes/verify.py [--only <id>] [--no-download]
 """
 import hashlib, json, os, re, subprocess, sys, urllib.request
+from html.parser import HTMLParser
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -29,6 +35,34 @@ def page_text(pdf: str, page: int) -> str:
         r = subprocess.run(['pdftotext', *mode, '-f', str(page), '-l', str(page), pdf, '-'], capture_output=True, text=True)
         out.append(r.stdout)
     return '\n'.join(out)
+
+
+class _HtmlText(HTMLParser):
+    """Testo visibile di una pagina HTML: tutto tranne script, stili e template."""
+    SKIP = {'script', 'style', 'noscript', 'template'}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parts, self.skip = [], 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.SKIP:
+            self.skip += 1
+
+    def handle_endtag(self, tag):
+        if tag in self.SKIP and self.skip:
+            self.skip -= 1
+
+    def handle_data(self, data):
+        if not self.skip:
+            self.parts.append(data)
+
+
+def html_text(path: str) -> str:
+    parser = _HtmlText()
+    parser.feed(open(path, encoding='utf-8', errors='replace').read())
+    parser.close()
+    return ' '.join(parser.parts)
 
 
 def found(quote: str, text: str) -> bool:
@@ -52,6 +86,27 @@ def download(url: str, dest: str):
         f.write(r.read())
 
 
+def check_html(m: dict, src: dict, no_dl: bool) -> dict:
+    """Fonte HTML: scarica la pagina, ne estrae il testo e cerca quote/quote_extra di ogni codice."""
+    man = m['manual']
+    page = os.path.join(CACHE, man['file'])
+    if not os.path.exists(page) and not no_dl:
+        download(man['url'], page)
+    if not os.path.exists(page):
+        return {'id': m['id'], 'ok': False, 'type': 'html', 'error': 'pagina HTML non scaricabile'}
+    sha = hashlib.sha256(open(page, 'rb').read()).hexdigest()
+    text = html_text(page)
+    codes = []
+    for cid in m['codes']:
+        c = src['codes'][cid]
+        res = found(c['quote'], text) and (found(c['quote_extra'], text) if c.get('quote_extra') else True)
+        codes.append({'code': c['display_code'], 'quote': c['quote'], 'ok': res})
+    out = {'id': m['id'], 'ok': all(x['ok'] for x in codes), 'type': 'html', 'sha256': sha, 'pdf_page': None, 'codes': codes}
+    if not out['ok']:
+        out['error'] = 'pagina HTML senza testo'
+    return out
+
+
 def main():
     only = sys.argv[sys.argv.index('--only') + 1] if '--only' in sys.argv else None
     no_dl = '--no-download' in sys.argv
@@ -62,6 +117,13 @@ def main():
         if only and m['id'] != only:
             continue
         man = m['manual']
+        if man.get('type') == 'html':
+            res = check_html(m, src, no_dl)
+            report.append(res)
+            ok_all &= res['ok']
+            detail = res.get('error') or ', '.join(f"{x['code']}{'' if x['ok'] else ' ✗'}" for x in res['codes'])
+            print(f"{'OK ' if res['ok'] else 'ERR'} {m['id']:<22} html     {detail}")
+            continue
         pdf = os.path.join(CACHE, man['file'])
         if not os.path.exists(pdf) and not no_dl:
             download(man['url'], pdf)

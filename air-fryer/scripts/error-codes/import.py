@@ -3,6 +3,8 @@
 che hanno superato verify.py. I modelli già presenti con lo stesso canonical_slug vengono aggiornati.
 
 Foto: scripts/error-codes/photos/<id>.webp (600x600, sfondo bianco) -> public/images/air-fryers/<brand>/<id>.webp
+image_path resta vuoto se la foto non c'è né in photos/ né già in public/ (niente immagini rotte).
+Fonti HTML (manual.type = "html"): manual_page è null.
 Uso:  python3 scripts/error-codes/import.py
 """
 import json, os, shutil, sys
@@ -33,11 +35,14 @@ def main():
             skipped.append(m['id']); continue
         photo_src = os.path.join(HERE, 'photos', f"{m['id']}.webp")
         image_path = f"/images/air-fryers/{m['brand_slug']}/{m['id']}.webp"
+        dest = os.path.join(ROOT, 'public', image_path.lstrip('/'))
         if os.path.exists(photo_src):
-            dest = os.path.join(ROOT, 'public', image_path.lstrip('/'))
             os.makedirs(os.path.dirname(dest), exist_ok=True)
             shutil.copyfile(photo_src, dest)
-        source = {'manual_url': m['manual']['url'], 'specs_url': m['manual']['url'], 'manual_page': m['manual'].get('printed_page') or m['manual']['pdf_page'],
+        elif not os.path.exists(dest):
+            image_path = ''
+        manual_page = None if m['manual'].get('type') == 'html' else (m['manual'].get('printed_page') or m['manual'].get('pdf_page'))
+        source = {'manual_url': m['manual']['url'], 'specs_url': m['manual']['url'], 'manual_page': manual_page,
                   'manual_sha256': verified[m['id']].get('sha256'), 'verified_at': now[:10]}
         codes = []
         for cid in m['codes']:
