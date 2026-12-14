@@ -109,7 +109,12 @@ const truncateAt = (text: string, max: number) => {
   const cut = text.slice(0, max - 1);
   return `${cut.slice(0, cut.lastIndexOf(' ') > 0 ? cut.lastIndexOf(' ') : cut.length).replace(/[\s,;:.]+$/, '')}…`;
 };
-const metaTitle = topCodes.length > 0 ? fitTo(seoData.brandMetaTitle || "", 60) : `${h1} | Crispissimo`;
+// Se nessun codice principale contiene cifre (es. Ninja «E») il template a elenco si legge male:
+// title sul primo codice. La description resta quella del template a elenco.
+const noDigitCodes = topCodes.length > 0 && topCodes.every((code) => !/\d/.test(code));
+const metaTitle = noDigitCodes && seoData.brandMetaTitleNoDigits
+  ? seoData.brandMetaTitleNoDigits.replace(/{brand}/g, brandName).replace('{code}', topCodes[0])
+  : topCodes.length > 0 ? fitTo(seoData.brandMetaTitle || "", 60) : `${h1} | Crispissimo`;
 const metaDescription = topCodes.length > 0 ? fitTo(seoData.brandMetaDescription || "", 160) : truncateAt(intro, 160);
 const listModels = (names: string[]) => names.length > 3 ? `${names.slice(0, 3).join(', ')} ${seoData.brandAndMore || ''}`.trim() : names.join(', ');
 // Una sola domanda per codice. Se il codice ha più significati la risposta li elenca

@@ -12,6 +12,8 @@ export interface PageErrorsSeoData {
   modelH1?: string;
   brandMetaTitle?: string;
   brandMetaDescription?: string;
+  /** Title per le marche i cui codici principali non contengono cifre (es. Ninja «E»): {code} = primo codice. */
+  brandMetaTitleNoDigits?: string;
   brandH1?: string;
   brandIntro?: string;
   brandCodesH2?: string;
@@ -66,6 +68,7 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     modelMetaDescription: "Scopri codici errore, problemi comuni, controlli sicuri e manuale ufficiale di {brand} {model}.",
     modelH1: "Codici errore friggitrice ad aria {brand} {model}",
     brandMetaTitle: "Codici errore friggitrice {brand}: {codes} e soluzioni | Crispissimo",
+    brandMetaTitleNoDigits: "Friggitrice {brand} errore {code}: cosa significa e cosa fare | Crispissimo",
     brandMetaDescription: "Codici errore della friggitrice ad aria {brand} spiegati: {codes}. Cosa significano, come fare un riavvio sicuro e quando chiamare l'assistenza.",
     brandH1: "Codici errore friggitrice ad aria {brand}: significato e soluzioni",
     brandIntro: "Questa guida raccoglie i principali codici di errore documentati per le friggitrici ad aria {brand}. I dati derivano da fonti neutrali e manuali: seleziona il tuo modello per diagnosticare problemi e scoprire come forzare un riavvio sicuro, senza finte promesse di riparazioni fai-da-te.",
@@ -170,6 +173,7 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     modelMetaDescription: "Discover error codes, common problems, safety checks and official manual for {brand} {model}.",
     modelH1: "{brand} {model} Air Fryer Error Codes and Problems",
     brandMetaTitle: "{brand} Air Fryer Error Codes: {codes} Meaning & Fix | Crispissimo",
+    brandMetaTitleNoDigits: "{brand} air fryer {code} error: what it means and what to do | Crispissimo",
     brandMetaDescription: "{brand} air fryer error codes explained: {codes}. What each code means, how to reset your air fryer safely and when to contact support.",
     brandH1: "{brand} Air Fryer Error Codes: Meaning and Fixes",
     brandIntro: "This guide collects the main documented error codes for {brand} air fryers. The data comes from neutral sources and manuals: select your model to diagnose problems and find out how to safely restart the unit.",
@@ -274,6 +278,7 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     modelMetaDescription: "Descubra los códigos de error, problemas comunes, controles de seguridad y manual oficial de {brand} {model}.",
     modelH1: "Códigos de error de la freidora de aire {brand} {model}",
     brandMetaTitle: "Códigos de error freidora {brand}: {codes} y soluciones | Crispissimo",
+    brandMetaTitleNoDigits: "Freidora {brand} error {code}: qué significa y qué hacer | Crispissimo",
     brandMetaDescription: "Códigos de error de la freidora de aire {brand}: {codes}. Qué significa cada uno, cómo reiniciar con seguridad y cuándo llamar al servicio técnico.",
     brandH1: "Códigos de error de freidoras de aire {brand}: significado y soluciones",
     brandIntro: "Esta guía recopila los principales códigos de error documentados para freidoras de aire {brand}. Los datos provienen de fuentes neutrales: selecciona tu modelo para diagnosticar problemas y descubrir cómo forzar un reinicio seguro.",
@@ -378,6 +383,7 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     modelMetaDescription: "Découvrez les codes d'erreur, problèmes courants, contrôles de sécurité et le manuel officiel de {brand} {model}.",
     modelH1: "Codes d'erreur de la friteuse à air {brand} {model}",
     brandMetaTitle: "Codes erreur friteuse {brand} : {codes} et solutions | Crispissimo",
+    brandMetaTitleNoDigits: "Friteuse {brand} erreur {code} : signification et solutions | Crispissimo",
     brandMetaDescription: "Codes d'erreur de la friteuse à air {brand} : {codes}. Signification de chaque code, réinitialisation en toute sécurité et quand contacter le SAV.",
     brandH1: "Codes d'erreur des friteuses à air {brand} : signification et solutions",
     brandIntro: "Ce guide rassemble les principaux codes d'erreur documentés pour les friteuses à air {brand}. Les données proviennent de sources neutres : sélectionnez votre modèle pour diagnostiquer les problèmes et découvrir comment forcer un redémarrage en toute sécurité.",
