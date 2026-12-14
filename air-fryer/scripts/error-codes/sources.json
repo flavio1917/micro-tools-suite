@@ -121,6 +121,72 @@
       "manual": { "url": "https://www.mi.com/global/support/faq/details/KA-645868/", "host": "official", "language": "en", "pdf_page": null, "printed_page": null, "file": "xiaomi_ka645868.html", "type": "html" },
       "photo": { "url": null, "host": null },
       "codes": ["xiaomi_w6051_e03", "xiaomi_w6051_e04"]
+    },
+    {
+      "id": "ninja-af100eu",
+      "brand": "Ninja", "brand_slug": "ninja",
+      "route_slug": "air-fryer-af100eu",
+      "model_spec": "AF100EU",
+      "names": { "it": "Ninja Air Fryer 3,8 L", "en": "Ninja Air Fryer 3.8L", "es": "Ninja Air Fryer 3,8 L", "fr": "Ninja Air Fryer 3,8 L" },
+      "specs": { "capacity_liters": 3.8 },
+      "manual": { "url": "https://www.ogormans.co.uk/amfile/file/download/file/4755/product/17987/", "host": "retailer", "language": "en", "pdf_page": 8, "printed_page": 13, "file": "ninja_af100uk.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["ninja_e"]
+    },
+    {
+      "id": "ninja-af160eu",
+      "brand": "Ninja", "brand_slug": "ninja",
+      "route_slug": "air-fryer-max-af160eu",
+      "model_spec": "AF160EU",
+      "names": { "it": "Ninja Air Fryer MAX 5,2 L", "en": "Ninja Air Fryer MAX 5.2L", "es": "Ninja Air Fryer MAX 5,2 L", "fr": "Ninja Air Fryer MAX 5,2 L" },
+      "specs": { "capacity_liters": 5.2 },
+      "manual": { "url": "https://m.media-amazon.com/images/I/C1mmgpk94JL.pdf", "host": "retailer", "language": "en", "pdf_page": 24, "printed_page": 46, "file": "ninja_af160eu.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["ninja_e"]
+    },
+    {
+      "id": "ninja-af400eu",
+      "brand": "Ninja", "brand_slug": "ninja",
+      "route_slug": "foodi-max-dual-zone-af400eu",
+      "model_spec": "AF400EU",
+      "names": { "it": "Ninja Foodi MAX Dual Zone 9,5 L", "en": "Ninja Foodi MAX Dual Zone 9.5L", "es": "Ninja Foodi MAX Dual Zone 9,5 L", "fr": "Ninja Foodi MAX Dual Zone 9,5 L" },
+      "specs": { "capacity_liters": 9.5, "basket_count": 2 },
+      "manual": { "url": "https://m.media-amazon.com/images/I/C1BBoz4-0jL.pdf", "host": "retailer", "language": "en", "pdf_page": 8, "printed_page": 14, "file": "ninja_af400eu.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["ninja_e"]
+    },
+    {
+      "id": "ninja-sl400eu",
+      "brand": "Ninja", "brand_slug": "ninja",
+      "route_slug": "double-stack-xl-sl400eu",
+      "model_spec": "SL400EU",
+      "names": { "it": "Ninja Double Stack XL 9,5 L", "en": "Ninja Double Stack XL 9.5L", "es": "Ninja Double Stack XL 9,5 L", "fr": "Ninja Double Stack XL 9,5 L" },
+      "specs": { "capacity_liters": 9.5, "basket_count": 2 },
+      "manual": { "url": "https://www.costco.co.uk/mediapermalink/555544_Manual", "host": "retailer", "language": "en", "pdf_page": 8, "printed_page": 14, "file": "ninja_sl400uk.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["ninja_e"]
+    },
+    {
+      "id": "ninja-af500eu",
+      "brand": "Ninja", "brand_slug": "ninja",
+      "route_slug": "foodi-flexdrawer-af500eu",
+      "model_spec": "AF500EU",
+      "names": { "it": "Ninja Foodi FlexDrawer 10,4 L", "en": "Ninja Foodi FlexDrawer 10.4L", "es": "Ninja Foodi FlexDrawer 10,4 L", "fr": "Ninja Foodi FlexDrawer 10,4 L" },
+      "specs": { "capacity_liters": 10.4 },
+      "manual": { "url": "https://www.hwl.dk/document/8be1d89b-3311-4ed7-aa58-d67f03179a40/maf500_man-eng.pdf/download", "host": "retailer", "language": "en", "pdf_page": 10, "printed_page": 18, "file": "ninja_af500eu.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["ninja_e"]
+    },
+    {
+      "id": "delonghi-fh1394",
+      "brand": "De'Longhi", "brand_slug": "delonghi",
+      "route_slug": "multifry-fh1394",
+      "model_spec": "FH1394",
+      "names": { "it": "De'Longhi MultiFry", "en": "De'Longhi MultiFry", "es": "De'Longhi MultiFry", "fr": "De'Longhi MultiFry" },
+      "specs": {},
+      "manual": { "url": "https://dls.delonghigroup.com/files/docs/5/IT-5712510681.pdf", "host": "official", "language": "it", "pdf_page": 10, "printed_page": 9, "file": "delonghi_fh1394.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["delonghi_e1", "delonghi_e3", "delonghi_e5", "delonghi_e6"]
     }
   ],
   "codes": {
@@ -279,6 +345,51 @@
         "en": "On the Xiaomi Air Fryer 6.5L, code E04 means the NTC temperature sensor cannot detect the heat inside the cooking chamber. According to Xiaomi, the cause may be the NTC sensor or the heating element. Press the power button to put the fryer in standby, wait 5–10 minutes and try again at a temperature above 100 °C. Only use it again once it works normally; if E04 persists, contact Xiaomi after-sales service.",
         "es": "En la Xiaomi Air Fryer 6,5 L, el código E04 indica que el sensor de temperatura NTC no detecta el calor dentro de la cámara de cocción. Según Xiaomi, la causa puede ser el sensor NTC o la resistencia. Pulsa el botón de encendido para poner la freidora en espera, espera 5-10 minutos y vuelve a intentarlo a una temperatura superior a 100 °C. Úsala de nuevo solo cuando funcione con normalidad; si E04 persiste, contacta con el servicio posventa de Xiaomi.",
         "fr": "Sur la Xiaomi Air Fryer 6,5 L, le code E04 indique que le capteur de température NTC ne détecte pas la chaleur dans la chambre de cuisson. Selon Xiaomi, la cause peut être le capteur NTC ou la résistance. Appuyez sur le bouton marche pour mettre la friteuse en veille, attendez 5 à 10 minutes et réessayez à une température supérieure à 100 °C. Ne la réutilisez que lorsqu'elle fonctionne normalement ; si E04 persiste, contactez le service après-vente Xiaomi."
+      }
+    },
+    "ninja_e": {
+      "code": "E", "display_code": "E", "aliases": [], "severity": "hardware", "quote": "The unit is not functioning properly.",
+      "text": {
+        "it": "Il messaggio «E» sul display indica che la friggitrice Ninja non funziona correttamente. Il manuale non prevede reset né controlli da parte dell'utente: contatta il servizio clienti Ninja per riparazione o garanzia. Se invece lo schermo è solo nero, la friggitrice è in standby: premi il tasto di accensione.",
+        "en": "The “E” message on the display means the Ninja air fryer is not working properly. The manual gives no reset or user checks for this message: contact Ninja customer service for repair or warranty. If the screen is simply black, the unit is in standby: press the power button.",
+        "es": "El mensaje «E» en la pantalla indica que la freidora Ninja no funciona correctamente. El manual no prevé reinicio ni comprobaciones del usuario: contacta con el servicio de atención al cliente de Ninja para la reparación o la garantía. Si la pantalla solo está apagada, la unidad está en espera: pulsa el botón de encendido.",
+        "fr": "Le message « E » à l'écran indique que la friteuse Ninja ne fonctionne pas correctement. Le manuel ne prévoit ni réinitialisation ni vérification par l'utilisateur : contactez le service client Ninja pour une réparation ou la garantie. Si l'écran est simplement noir, l'appareil est en veille : appuyez sur le bouton marche."
+      }
+    },
+    "delonghi_e1": {
+      "code": "E1", "display_code": "E1", "aliases": ["EI"], "severity": "cooldown", "quote": "Il display visualizza EI ed emette 3 serie di", "quote_extra": "senza cibo",
+      "text": {
+        "it": "Sulla De'Longhi MultiFry il codice E1 (stampato «EI» nel manuale) compare con 3 serie di bip e indica un'anomalia di funzionamento. Spegni la friggitrice, lasciala raffreddare e verifica di non averla avviata senza cibo all'interno. Se l'anomalia persiste, rivolgiti a un centro assistenza De'Longhi autorizzato. Per resettare la MultiFry il manuale indica di tenere premuto per almeno 2 secondi il tasto avvio/arresto programmi.",
+        "en": "On the De'Longhi MultiFry, code E1 (printed “EI” in the manual) appears with 3 sets of beeps and signals a malfunction. Switch the fryer off, let it cool down and check that it was not started without food inside. If the fault persists, contact an authorised De'Longhi service centre. To reset the MultiFry, the manual says to hold the programme start/stop button for at least 2 seconds.",
+        "es": "En la De'Longhi MultiFry, el código E1 (impreso «EI» en el manual) aparece con 3 series de pitidos e indica una anomalía de funcionamiento. Apaga la freidora, déjala enfriar y comprueba que no se haya puesto en marcha sin alimentos dentro. Si la anomalía persiste, acude a un servicio técnico autorizado De'Longhi. Para reiniciar la MultiFry, el manual indica mantener pulsado al menos 2 segundos el botón de inicio/parada de programas.",
+        "fr": "Sur la De'Longhi MultiFry, le code E1 (imprimé « EI » dans le manuel) s'affiche avec 3 séries de bips et signale une anomalie de fonctionnement. Éteignez la friteuse, laissez-la refroidir et vérifiez qu'elle n'a pas été mise en marche sans aliments à l'intérieur. Si l'anomalie persiste, adressez-vous à un centre de service agréé De'Longhi. Pour réinitialiser la MultiFry, le manuel indique de maintenir la touche marche/arrêt des programmes enfoncée au moins 2 secondes."
+      }
+    },
+    "delonghi_e3": {
+      "code": "E3", "display_code": "E3", "aliases": [], "severity": "cooldown", "quote": "Il display visualizza E3 ed emette 5 serie di", "quote_extra": "senza cibo",
+      "text": {
+        "it": "Sulla De'Longhi MultiFry il codice E3 compare con 5 serie di bip e indica un'anomalia di funzionamento. Spegni la friggitrice, lasciala raffreddare e verifica di non averla avviata senza cibo all'interno. Se l'anomalia persiste, rivolgiti a un centro assistenza De'Longhi autorizzato. Per resettare la MultiFry il manuale indica di tenere premuto per almeno 2 secondi il tasto avvio/arresto programmi.",
+        "en": "On the De'Longhi MultiFry, code E3 appears with 5 sets of beeps and signals a malfunction. Switch the fryer off, let it cool down and check that it was not started without food inside. If the fault persists, contact an authorised De'Longhi service centre. To reset the MultiFry, the manual says to hold the programme start/stop button for at least 2 seconds.",
+        "es": "En la De'Longhi MultiFry, el código E3 aparece con 5 series de pitidos e indica una anomalía de funcionamiento. Apaga la freidora, déjala enfriar y comprueba que no se haya puesto en marcha sin alimentos dentro. Si la anomalía persiste, acude a un servicio técnico autorizado De'Longhi. Para reiniciar la MultiFry, el manual indica mantener pulsado al menos 2 segundos el botón de inicio/parada de programas.",
+        "fr": "Sur la De'Longhi MultiFry, le code E3 s'affiche avec 5 séries de bips et signale une anomalie de fonctionnement. Éteignez la friteuse, laissez-la refroidir et vérifiez qu'elle n'a pas été mise en marche sans aliments à l'intérieur. Si l'anomalie persiste, adressez-vous à un centre de service agréé De'Longhi. Pour réinitialiser la MultiFry, le manuel indique de maintenir la touche marche/arrêt des programmes enfoncée au moins 2 secondes."
+      }
+    },
+    "delonghi_e5": {
+      "code": "E5", "display_code": "E5", "aliases": [], "severity": "hardware", "quote": "Il display visualizza E5 ed emette 7 serie di",
+      "text": {
+        "it": "Sulla De'Longhi MultiFry il codice E5 compare con 7 serie di bip e richiede l'intervento dell'assistenza. Il manuale non prevede controlli da parte dell'utente: rivolgiti a un centro assistenza De'Longhi autorizzato.",
+        "en": "On the De'Longhi MultiFry, code E5 appears with 7 sets of beeps and needs a service repair. The manual gives no user checks: contact an authorised De'Longhi service centre.",
+        "es": "En la De'Longhi MultiFry, el código E5 aparece con 7 series de pitidos y requiere la intervención del servicio técnico. El manual no prevé comprobaciones del usuario: acude a un servicio técnico autorizado De'Longhi.",
+        "fr": "Sur la De'Longhi MultiFry, le code E5 s'affiche avec 7 séries de bips et nécessite l'intervention du service après-vente. Le manuel ne prévoit aucune vérification par l'utilisateur : adressez-vous à un centre de service agréé De'Longhi."
+      }
+    },
+    "delonghi_e6": {
+      "code": "E6", "display_code": "E6", "aliases": [], "severity": "hardware", "quote": "Il display visualizza E6 ed emette 7 serie di",
+      "text": {
+        "it": "Sulla De'Longhi MultiFry il codice E6 compare con 7 serie di bip e richiede l'intervento dell'assistenza. Il manuale non prevede controlli da parte dell'utente: rivolgiti a un centro assistenza De'Longhi autorizzato.",
+        "en": "On the De'Longhi MultiFry, code E6 appears with 7 sets of beeps and needs a service repair. The manual gives no user checks: contact an authorised De'Longhi service centre.",
+        "es": "En la De'Longhi MultiFry, el código E6 aparece con 7 series de pitidos y requiere la intervención del servicio técnico. El manual no prevé comprobaciones del usuario: acude a un servicio técnico autorizado De'Longhi.",
+        "fr": "Sur la De'Longhi MultiFry, le code E6 s'affiche avec 7 séries de bips et nécessite l'intervention du service après-vente. Le manuel ne prévoit aucune vérification par l'utilisateur : adressez-vous à un centre de service agréé De'Longhi."
       }
     }
   }

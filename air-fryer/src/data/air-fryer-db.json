@@ -3261,7 +3261,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-14T20:48:00.763676+00:00"
+    "updated_at": "2026-12-14T21:09:22.730921+00:00"
   },
   {
     "canonical_slug": "instant-afb6112ss",
@@ -3373,7 +3373,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-14T20:48:00.763676+00:00"
+    "updated_at": "2026-12-14T21:09:22.730921+00:00"
   },
   {
     "canonical_slug": "instant-daf8132ss",
@@ -3486,7 +3486,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-14T20:48:00.763676+00:00"
+    "updated_at": "2026-12-14T21:09:22.730921+00:00"
   },
   {
     "canonical_slug": "instant-afb9002bk",
@@ -3599,7 +3599,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-14T20:48:00.763676+00:00"
+    "updated_at": "2026-12-14T21:09:22.730921+00:00"
   },
   {
     "canonical_slug": "instant-afb6002bk",
@@ -3711,7 +3711,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-14T20:48:00.763676+00:00"
+    "updated_at": "2026-12-14T21:09:22.730921+00:00"
   },
   {
     "canonical_slug": "instant-afb6132bk",
@@ -3823,7 +3823,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-14T20:48:00.763676+00:00"
+    "updated_at": "2026-12-14T21:09:22.730921+00:00"
   },
   {
     "canonical_slug": "tefal-ah950",
@@ -4078,7 +4078,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-14T20:48:00.763676+00:00"
+    "updated_at": "2026-12-14T21:09:22.730921+00:00"
   },
   {
     "canonical_slug": "cecotec-03300",
@@ -4189,7 +4189,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-14T20:48:00.763676+00:00"
+    "updated_at": "2026-12-14T21:09:22.730921+00:00"
   },
   {
     "canonical_slug": "cecotec-109328",
@@ -4301,7 +4301,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-14T20:48:00.763676+00:00"
+    "updated_at": "2026-12-14T21:09:22.730921+00:00"
   },
   {
     "canonical_slug": "cecotec-03491",
@@ -4412,7 +4412,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-14T20:48:00.763676+00:00"
+    "updated_at": "2026-12-14T21:09:22.730921+00:00"
   },
   {
     "canonical_slug": "xiaomi-maf10",
@@ -4524,6 +4524,548 @@
         }
       }
     ],
-    "updated_at": "2026-12-14T20:48:00.763676+00:00"
+    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+  },
+  {
+    "canonical_slug": "ninja-af100eu",
+    "route_slug": "air-fryer-af100eu",
+    "brand_slug": "ninja",
+    "brand": "Ninja",
+    "model_names": {
+      "it": "Ninja Air Fryer 3,8 L",
+      "en": "Ninja Air Fryer 3.8L",
+      "es": "Ninja Air Fryer 3,8 L",
+      "fr": "Ninja Air Fryer 3,8 L"
+    },
+    "model_spec": "AF100EU",
+    "specs": {
+      "capacity_liters": 3.8
+    },
+    "source": {
+      "manual_url": "https://www.ogormans.co.uk/amfile/file/download/file/4755/product/17987/",
+      "specs_url": "https://www.ogormans.co.uk/amfile/file/download/file/4755/product/17987/",
+      "manual_page": 13,
+      "manual_sha256": "b95a8fa549c850ed2bc7c26ff57c97aec9210671e809cc76f3626cc6f516726e",
+      "verified_at": "2026-12-14"
+    },
+    "image_path": "",
+    "error_codes": [
+      {
+        "code": "E",
+        "display_code": "E",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Il messaggio «E» sul display indica che la friggitrice Ninja non funziona correttamente. Il manuale non prevede reset né controlli da parte dell'utente: contatta il servizio clienti Ninja per riparazione o garanzia. Se invece lo schermo è solo nero, la friggitrice è in standby: premi il tasto di accensione.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "The “E” message on the display means the Ninja air fryer is not working properly. The manual gives no reset or user checks for this message: contact Ninja customer service for repair or warranty. If the screen is simply black, the unit is in standby: press the power button.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "El mensaje «E» en la pantalla indica que la freidora Ninja no funciona correctamente. El manual no prevé reinicio ni comprobaciones del usuario: contacta con el servicio de atención al cliente de Ninja para la reparación o la garantía. Si la pantalla solo está apagada, la unidad está en espera: pulsa el botón de encendido.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Le message « E » à l'écran indique que la friteuse Ninja ne fonctionne pas correctement. Le manuel ne prévoit ni réinitialisation ni vérification par l'utilisateur : contactez le service client Ninja pour une réparation ou la garantie. Si l'écran est simplement noir, l'appareil est en veille : appuyez sur le bouton marche.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://www.ogormans.co.uk/amfile/file/download/file/4755/product/17987/",
+          "specs_url": "https://www.ogormans.co.uk/amfile/file/download/file/4755/product/17987/",
+          "manual_page": 13,
+          "manual_sha256": "b95a8fa549c850ed2bc7c26ff57c97aec9210671e809cc76f3626cc6f516726e",
+          "verified_at": "2026-12-14",
+          "quote": "The unit is not functioning properly."
+        }
+      }
+    ],
+    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+  },
+  {
+    "canonical_slug": "ninja-af160eu",
+    "route_slug": "air-fryer-max-af160eu",
+    "brand_slug": "ninja",
+    "brand": "Ninja",
+    "model_names": {
+      "it": "Ninja Air Fryer MAX 5,2 L",
+      "en": "Ninja Air Fryer MAX 5.2L",
+      "es": "Ninja Air Fryer MAX 5,2 L",
+      "fr": "Ninja Air Fryer MAX 5,2 L"
+    },
+    "model_spec": "AF160EU",
+    "specs": {
+      "capacity_liters": 5.2
+    },
+    "source": {
+      "manual_url": "https://m.media-amazon.com/images/I/C1mmgpk94JL.pdf",
+      "specs_url": "https://m.media-amazon.com/images/I/C1mmgpk94JL.pdf",
+      "manual_page": 46,
+      "manual_sha256": "06270ac0c413d820dd70e7f5c7b93c37dbe0f4a1708e7251d13a338596c484fc",
+      "verified_at": "2026-12-14"
+    },
+    "image_path": "",
+    "error_codes": [
+      {
+        "code": "E",
+        "display_code": "E",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Il messaggio «E» sul display indica che la friggitrice Ninja non funziona correttamente. Il manuale non prevede reset né controlli da parte dell'utente: contatta il servizio clienti Ninja per riparazione o garanzia. Se invece lo schermo è solo nero, la friggitrice è in standby: premi il tasto di accensione.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "The “E” message on the display means the Ninja air fryer is not working properly. The manual gives no reset or user checks for this message: contact Ninja customer service for repair or warranty. If the screen is simply black, the unit is in standby: press the power button.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "El mensaje «E» en la pantalla indica que la freidora Ninja no funciona correctamente. El manual no prevé reinicio ni comprobaciones del usuario: contacta con el servicio de atención al cliente de Ninja para la reparación o la garantía. Si la pantalla solo está apagada, la unidad está en espera: pulsa el botón de encendido.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Le message « E » à l'écran indique que la friteuse Ninja ne fonctionne pas correctement. Le manuel ne prévoit ni réinitialisation ni vérification par l'utilisateur : contactez le service client Ninja pour une réparation ou la garantie. Si l'écran est simplement noir, l'appareil est en veille : appuyez sur le bouton marche.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://m.media-amazon.com/images/I/C1mmgpk94JL.pdf",
+          "specs_url": "https://m.media-amazon.com/images/I/C1mmgpk94JL.pdf",
+          "manual_page": 46,
+          "manual_sha256": "06270ac0c413d820dd70e7f5c7b93c37dbe0f4a1708e7251d13a338596c484fc",
+          "verified_at": "2026-12-14",
+          "quote": "The unit is not functioning properly."
+        }
+      }
+    ],
+    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+  },
+  {
+    "canonical_slug": "ninja-af400eu",
+    "route_slug": "foodi-max-dual-zone-af400eu",
+    "brand_slug": "ninja",
+    "brand": "Ninja",
+    "model_names": {
+      "it": "Ninja Foodi MAX Dual Zone 9,5 L",
+      "en": "Ninja Foodi MAX Dual Zone 9.5L",
+      "es": "Ninja Foodi MAX Dual Zone 9,5 L",
+      "fr": "Ninja Foodi MAX Dual Zone 9,5 L"
+    },
+    "model_spec": "AF400EU",
+    "specs": {
+      "capacity_liters": 9.5,
+      "basket_count": 2
+    },
+    "source": {
+      "manual_url": "https://m.media-amazon.com/images/I/C1BBoz4-0jL.pdf",
+      "specs_url": "https://m.media-amazon.com/images/I/C1BBoz4-0jL.pdf",
+      "manual_page": 14,
+      "manual_sha256": "12b80f468987d5b268bade9e04b64d910d5e25da5f5319031db7929be3a2b7b7",
+      "verified_at": "2026-12-14"
+    },
+    "image_path": "",
+    "error_codes": [
+      {
+        "code": "E",
+        "display_code": "E",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Il messaggio «E» sul display indica che la friggitrice Ninja non funziona correttamente. Il manuale non prevede reset né controlli da parte dell'utente: contatta il servizio clienti Ninja per riparazione o garanzia. Se invece lo schermo è solo nero, la friggitrice è in standby: premi il tasto di accensione.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "The “E” message on the display means the Ninja air fryer is not working properly. The manual gives no reset or user checks for this message: contact Ninja customer service for repair or warranty. If the screen is simply black, the unit is in standby: press the power button.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "El mensaje «E» en la pantalla indica que la freidora Ninja no funciona correctamente. El manual no prevé reinicio ni comprobaciones del usuario: contacta con el servicio de atención al cliente de Ninja para la reparación o la garantía. Si la pantalla solo está apagada, la unidad está en espera: pulsa el botón de encendido.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Le message « E » à l'écran indique que la friteuse Ninja ne fonctionne pas correctement. Le manuel ne prévoit ni réinitialisation ni vérification par l'utilisateur : contactez le service client Ninja pour une réparation ou la garantie. Si l'écran est simplement noir, l'appareil est en veille : appuyez sur le bouton marche.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://m.media-amazon.com/images/I/C1BBoz4-0jL.pdf",
+          "specs_url": "https://m.media-amazon.com/images/I/C1BBoz4-0jL.pdf",
+          "manual_page": 14,
+          "manual_sha256": "12b80f468987d5b268bade9e04b64d910d5e25da5f5319031db7929be3a2b7b7",
+          "verified_at": "2026-12-14",
+          "quote": "The unit is not functioning properly."
+        }
+      }
+    ],
+    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+  },
+  {
+    "canonical_slug": "ninja-sl400eu",
+    "route_slug": "double-stack-xl-sl400eu",
+    "brand_slug": "ninja",
+    "brand": "Ninja",
+    "model_names": {
+      "it": "Ninja Double Stack XL 9,5 L",
+      "en": "Ninja Double Stack XL 9.5L",
+      "es": "Ninja Double Stack XL 9,5 L",
+      "fr": "Ninja Double Stack XL 9,5 L"
+    },
+    "model_spec": "SL400EU",
+    "specs": {
+      "capacity_liters": 9.5,
+      "basket_count": 2
+    },
+    "source": {
+      "manual_url": "https://www.costco.co.uk/mediapermalink/555544_Manual",
+      "specs_url": "https://www.costco.co.uk/mediapermalink/555544_Manual",
+      "manual_page": 14,
+      "manual_sha256": "3dbac0040d0233a6de99c9bc79dafc6243cbe935d186fa752eacdb65ea5d11d6",
+      "verified_at": "2026-12-14"
+    },
+    "image_path": "",
+    "error_codes": [
+      {
+        "code": "E",
+        "display_code": "E",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Il messaggio «E» sul display indica che la friggitrice Ninja non funziona correttamente. Il manuale non prevede reset né controlli da parte dell'utente: contatta il servizio clienti Ninja per riparazione o garanzia. Se invece lo schermo è solo nero, la friggitrice è in standby: premi il tasto di accensione.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "The “E” message on the display means the Ninja air fryer is not working properly. The manual gives no reset or user checks for this message: contact Ninja customer service for repair or warranty. If the screen is simply black, the unit is in standby: press the power button.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "El mensaje «E» en la pantalla indica que la freidora Ninja no funciona correctamente. El manual no prevé reinicio ni comprobaciones del usuario: contacta con el servicio de atención al cliente de Ninja para la reparación o la garantía. Si la pantalla solo está apagada, la unidad está en espera: pulsa el botón de encendido.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Le message « E » à l'écran indique que la friteuse Ninja ne fonctionne pas correctement. Le manuel ne prévoit ni réinitialisation ni vérification par l'utilisateur : contactez le service client Ninja pour une réparation ou la garantie. Si l'écran est simplement noir, l'appareil est en veille : appuyez sur le bouton marche.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://www.costco.co.uk/mediapermalink/555544_Manual",
+          "specs_url": "https://www.costco.co.uk/mediapermalink/555544_Manual",
+          "manual_page": 14,
+          "manual_sha256": "3dbac0040d0233a6de99c9bc79dafc6243cbe935d186fa752eacdb65ea5d11d6",
+          "verified_at": "2026-12-14",
+          "quote": "The unit is not functioning properly."
+        }
+      }
+    ],
+    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+  },
+  {
+    "canonical_slug": "ninja-af500eu",
+    "route_slug": "foodi-flexdrawer-af500eu",
+    "brand_slug": "ninja",
+    "brand": "Ninja",
+    "model_names": {
+      "it": "Ninja Foodi FlexDrawer 10,4 L",
+      "en": "Ninja Foodi FlexDrawer 10.4L",
+      "es": "Ninja Foodi FlexDrawer 10,4 L",
+      "fr": "Ninja Foodi FlexDrawer 10,4 L"
+    },
+    "model_spec": "AF500EU",
+    "specs": {
+      "capacity_liters": 10.4
+    },
+    "source": {
+      "manual_url": "https://www.hwl.dk/document/8be1d89b-3311-4ed7-aa58-d67f03179a40/maf500_man-eng.pdf/download",
+      "specs_url": "https://www.hwl.dk/document/8be1d89b-3311-4ed7-aa58-d67f03179a40/maf500_man-eng.pdf/download",
+      "manual_page": 18,
+      "manual_sha256": "0e18424e518fb5cddea458c6a69e08b81d2771d813b5d5e2f23de548eb2a656e",
+      "verified_at": "2026-12-14"
+    },
+    "image_path": "",
+    "error_codes": [
+      {
+        "code": "E",
+        "display_code": "E",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Il messaggio «E» sul display indica che la friggitrice Ninja non funziona correttamente. Il manuale non prevede reset né controlli da parte dell'utente: contatta il servizio clienti Ninja per riparazione o garanzia. Se invece lo schermo è solo nero, la friggitrice è in standby: premi il tasto di accensione.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "The “E” message on the display means the Ninja air fryer is not working properly. The manual gives no reset or user checks for this message: contact Ninja customer service for repair or warranty. If the screen is simply black, the unit is in standby: press the power button.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "El mensaje «E» en la pantalla indica que la freidora Ninja no funciona correctamente. El manual no prevé reinicio ni comprobaciones del usuario: contacta con el servicio de atención al cliente de Ninja para la reparación o la garantía. Si la pantalla solo está apagada, la unidad está en espera: pulsa el botón de encendido.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Le message « E » à l'écran indique que la friteuse Ninja ne fonctionne pas correctement. Le manuel ne prévoit ni réinitialisation ni vérification par l'utilisateur : contactez le service client Ninja pour une réparation ou la garantie. Si l'écran est simplement noir, l'appareil est en veille : appuyez sur le bouton marche.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://www.hwl.dk/document/8be1d89b-3311-4ed7-aa58-d67f03179a40/maf500_man-eng.pdf/download",
+          "specs_url": "https://www.hwl.dk/document/8be1d89b-3311-4ed7-aa58-d67f03179a40/maf500_man-eng.pdf/download",
+          "manual_page": 18,
+          "manual_sha256": "0e18424e518fb5cddea458c6a69e08b81d2771d813b5d5e2f23de548eb2a656e",
+          "verified_at": "2026-12-14",
+          "quote": "The unit is not functioning properly."
+        }
+      }
+    ],
+    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+  },
+  {
+    "canonical_slug": "delonghi-fh1394",
+    "route_slug": "multifry-fh1394",
+    "brand_slug": "delonghi",
+    "brand": "De'Longhi",
+    "model_names": {
+      "it": "De'Longhi MultiFry",
+      "en": "De'Longhi MultiFry",
+      "es": "De'Longhi MultiFry",
+      "fr": "De'Longhi MultiFry"
+    },
+    "model_spec": "FH1394",
+    "specs": {},
+    "source": {
+      "manual_url": "https://dls.delonghigroup.com/files/docs/5/IT-5712510681.pdf",
+      "specs_url": "https://dls.delonghigroup.com/files/docs/5/IT-5712510681.pdf",
+      "manual_page": 9,
+      "manual_sha256": "31292f099e87e3c059ae6f079860b2e2baebc2512e5ad3a976656ebd00ccca46",
+      "verified_at": "2026-12-14"
+    },
+    "image_path": "",
+    "error_codes": [
+      {
+        "code": "E1",
+        "display_code": "E1",
+        "aliases": [
+          "EI"
+        ],
+        "localized": {
+          "it": {
+            "diagnosis": "Sulla De'Longhi MultiFry il codice E1 (stampato «EI» nel manuale) compare con 3 serie di bip e indica un'anomalia di funzionamento. Spegni la friggitrice, lasciala raffreddare e verifica di non averla avviata senza cibo all'interno. Se l'anomalia persiste, rivolgiti a un centro assistenza De'Longhi autorizzato. Per resettare la MultiFry il manuale indica di tenere premuto per almeno 2 secondi il tasto avvio/arresto programmi.",
+            "user_symptom": "",
+            "classification": "Spegnimento e Raffreddamento",
+            "severity_label": "Media"
+          },
+          "en": {
+            "diagnosis": "On the De'Longhi MultiFry, code E1 (printed “EI” in the manual) appears with 3 sets of beeps and signals a malfunction. Switch the fryer off, let it cool down and check that it was not started without food inside. If the fault persists, contact an authorised De'Longhi service centre. To reset the MultiFry, the manual says to hold the programme start/stop button for at least 2 seconds.",
+            "user_symptom": "",
+            "classification": "Switch Off and Cool Down",
+            "severity_label": "Medium"
+          },
+          "es": {
+            "diagnosis": "En la De'Longhi MultiFry, el código E1 (impreso «EI» en el manual) aparece con 3 series de pitidos e indica una anomalía de funcionamiento. Apaga la freidora, déjala enfriar y comprueba que no se haya puesto en marcha sin alimentos dentro. Si la anomalía persiste, acude a un servicio técnico autorizado De'Longhi. Para reiniciar la MultiFry, el manual indica mantener pulsado al menos 2 segundos el botón de inicio/parada de programas.",
+            "user_symptom": "",
+            "classification": "Apagado y Enfriamiento",
+            "severity_label": "Media"
+          },
+          "fr": {
+            "diagnosis": "Sur la De'Longhi MultiFry, le code E1 (imprimé « EI » dans le manuel) s'affiche avec 3 séries de bips et signale une anomalie de fonctionnement. Éteignez la friteuse, laissez-la refroidir et vérifiez qu'elle n'a pas été mise en marche sans aliments à l'intérieur. Si l'anomalie persiste, adressez-vous à un centre de service agréé De'Longhi. Pour réinitialiser la MultiFry, le manuel indique de maintenir la touche marche/arrêt des programmes enfoncée au moins 2 secondes.",
+            "user_symptom": "",
+            "classification": "Arrêt et Refroidissement",
+            "severity_label": "Moyenne"
+          }
+        },
+        "severity_level": "medium",
+        "color": "yellow",
+        "source_language": "it",
+        "source": {
+          "manual_url": "https://dls.delonghigroup.com/files/docs/5/IT-5712510681.pdf",
+          "specs_url": "https://dls.delonghigroup.com/files/docs/5/IT-5712510681.pdf",
+          "manual_page": 9,
+          "manual_sha256": "31292f099e87e3c059ae6f079860b2e2baebc2512e5ad3a976656ebd00ccca46",
+          "verified_at": "2026-12-14",
+          "quote": "Il display visualizza EI ed emette 3 serie di"
+        }
+      },
+      {
+        "code": "E3",
+        "display_code": "E3",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Sulla De'Longhi MultiFry il codice E3 compare con 5 serie di bip e indica un'anomalia di funzionamento. Spegni la friggitrice, lasciala raffreddare e verifica di non averla avviata senza cibo all'interno. Se l'anomalia persiste, rivolgiti a un centro assistenza De'Longhi autorizzato. Per resettare la MultiFry il manuale indica di tenere premuto per almeno 2 secondi il tasto avvio/arresto programmi.",
+            "user_symptom": "",
+            "classification": "Spegnimento e Raffreddamento",
+            "severity_label": "Media"
+          },
+          "en": {
+            "diagnosis": "On the De'Longhi MultiFry, code E3 appears with 5 sets of beeps and signals a malfunction. Switch the fryer off, let it cool down and check that it was not started without food inside. If the fault persists, contact an authorised De'Longhi service centre. To reset the MultiFry, the manual says to hold the programme start/stop button for at least 2 seconds.",
+            "user_symptom": "",
+            "classification": "Switch Off and Cool Down",
+            "severity_label": "Medium"
+          },
+          "es": {
+            "diagnosis": "En la De'Longhi MultiFry, el código E3 aparece con 5 series de pitidos e indica una anomalía de funcionamiento. Apaga la freidora, déjala enfriar y comprueba que no se haya puesto en marcha sin alimentos dentro. Si la anomalía persiste, acude a un servicio técnico autorizado De'Longhi. Para reiniciar la MultiFry, el manual indica mantener pulsado al menos 2 segundos el botón de inicio/parada de programas.",
+            "user_symptom": "",
+            "classification": "Apagado y Enfriamiento",
+            "severity_label": "Media"
+          },
+          "fr": {
+            "diagnosis": "Sur la De'Longhi MultiFry, le code E3 s'affiche avec 5 séries de bips et signale une anomalie de fonctionnement. Éteignez la friteuse, laissez-la refroidir et vérifiez qu'elle n'a pas été mise en marche sans aliments à l'intérieur. Si l'anomalie persiste, adressez-vous à un centre de service agréé De'Longhi. Pour réinitialiser la MultiFry, le manuel indique de maintenir la touche marche/arrêt des programmes enfoncée au moins 2 secondes.",
+            "user_symptom": "",
+            "classification": "Arrêt et Refroidissement",
+            "severity_label": "Moyenne"
+          }
+        },
+        "severity_level": "medium",
+        "color": "yellow",
+        "source_language": "it",
+        "source": {
+          "manual_url": "https://dls.delonghigroup.com/files/docs/5/IT-5712510681.pdf",
+          "specs_url": "https://dls.delonghigroup.com/files/docs/5/IT-5712510681.pdf",
+          "manual_page": 9,
+          "manual_sha256": "31292f099e87e3c059ae6f079860b2e2baebc2512e5ad3a976656ebd00ccca46",
+          "verified_at": "2026-12-14",
+          "quote": "Il display visualizza E3 ed emette 5 serie di"
+        }
+      },
+      {
+        "code": "E5",
+        "display_code": "E5",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Sulla De'Longhi MultiFry il codice E5 compare con 7 serie di bip e richiede l'intervento dell'assistenza. Il manuale non prevede controlli da parte dell'utente: rivolgiti a un centro assistenza De'Longhi autorizzato.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "On the De'Longhi MultiFry, code E5 appears with 7 sets of beeps and needs a service repair. The manual gives no user checks: contact an authorised De'Longhi service centre.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "En la De'Longhi MultiFry, el código E5 aparece con 7 series de pitidos y requiere la intervención del servicio técnico. El manual no prevé comprobaciones del usuario: acude a un servicio técnico autorizado De'Longhi.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Sur la De'Longhi MultiFry, le code E5 s'affiche avec 7 séries de bips et nécessite l'intervention du service après-vente. Le manuel ne prévoit aucune vérification par l'utilisateur : adressez-vous à un centre de service agréé De'Longhi.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "it",
+        "source": {
+          "manual_url": "https://dls.delonghigroup.com/files/docs/5/IT-5712510681.pdf",
+          "specs_url": "https://dls.delonghigroup.com/files/docs/5/IT-5712510681.pdf",
+          "manual_page": 9,
+          "manual_sha256": "31292f099e87e3c059ae6f079860b2e2baebc2512e5ad3a976656ebd00ccca46",
+          "verified_at": "2026-12-14",
+          "quote": "Il display visualizza E5 ed emette 7 serie di"
+        }
+      },
+      {
+        "code": "E6",
+        "display_code": "E6",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Sulla De'Longhi MultiFry il codice E6 compare con 7 serie di bip e richiede l'intervento dell'assistenza. Il manuale non prevede controlli da parte dell'utente: rivolgiti a un centro assistenza De'Longhi autorizzato.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "On the De'Longhi MultiFry, code E6 appears with 7 sets of beeps and needs a service repair. The manual gives no user checks: contact an authorised De'Longhi service centre.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "En la De'Longhi MultiFry, el código E6 aparece con 7 series de pitidos y requiere la intervención del servicio técnico. El manual no prevé comprobaciones del usuario: acude a un servicio técnico autorizado De'Longhi.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Sur la De'Longhi MultiFry, le code E6 s'affiche avec 7 séries de bips et nécessite l'intervention du service après-vente. Le manuel ne prévoit aucune vérification par l'utilisateur : adressez-vous à un centre de service agréé De'Longhi.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "it",
+        "source": {
+          "manual_url": "https://dls.delonghigroup.com/files/docs/5/IT-5712510681.pdf",
+          "specs_url": "https://dls.delonghigroup.com/files/docs/5/IT-5712510681.pdf",
+          "manual_page": 9,
+          "manual_sha256": "31292f099e87e3c059ae6f079860b2e2baebc2512e5ad3a976656ebd00ccca46",
+          "verified_at": "2026-12-14",
+          "quote": "Il display visualizza E6 ed emette 7 serie di"
+        }
+      }
+    ],
+    "updated_at": "2026-12-14T21:09:22.730921+00:00"
   }
 ]
