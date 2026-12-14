@@ -60,7 +60,7 @@ export interface PageErrorsSeoData {
 export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
   it: {
     metaTitle: "Codici errore friggitrice ad aria: E1, E2, E3, E4 e reset | Crispissimo",
-    metaDescription: "Cosa vogliono dire E1, E2, E3 ed E4 sulla friggitrice ad aria, marca per marca, e come resettarla: manuali Philips, Cosori, Instant, Cecotec, Tefal e Xiaomi.",
+    metaDescription: "Cosa significano E1, E2, E3 ed E4 sulla friggitrice ad aria, marca per marca, e come resettarla: dai manuali di Philips, Cosori, Ninja, De'Longhi e altri.",
     h1: "Codici errore friggitrice ad aria: significato e soluzioni",
     modelMetaTitle: "{brand} {model}: codici errore friggitrice ad aria | Crispissimo",
     modelMetaDescription: "Scopri codici errore, problemi comuni, controlli sicuri e manuale ufficiale di {brand} {model}.",
@@ -164,7 +164,7 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
   },
   en: {
     metaTitle: "Air Fryer Error Codes: E1, E2, E3, E4 Meanings and Reset | Crispissimo",
-    metaDescription: "What E1, E2, E3 and E4 mean on an air fryer, brand by brand, and how to reset it: from the manuals of Philips, Cosori, Instant, Cecotec, Tefal and Xiaomi.",
+    metaDescription: "What E1, E2, E3 and E4 mean on an air fryer, brand by brand, and how to reset it: from the manuals of Philips, Cosori, Ninja, De'Longhi and more.",
     h1: "Air Fryer Error Codes: Meanings and Solutions",
     modelMetaTitle: "{brand} {model} Air Fryer Error Codes and Fixes | Crispissimo",
     modelMetaDescription: "Discover error codes, common problems, safety checks and official manual for {brand} {model}.",
@@ -268,7 +268,7 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
   },
   es: {
     metaTitle: "Códigos de error freidora de aire: E1, E2, E3, E4 y reinicio | Crispissimo",
-    metaDescription: "Qué significan E1, E2, E3 y E4 en la freidora de aire, marca por marca, y cómo reiniciarla: manuales de Philips, Cosori, Instant, Cecotec, Tefal y Xiaomi.",
+    metaDescription: "Qué significan E1, E2, E3 y E4 en la freidora de aire, marca por marca, y cómo reiniciarla: según los manuales de Philips, Cosori, Ninja, De'Longhi y otras.",
     h1: "Códigos de error de freidora de aire: significado y soluciones",
     modelMetaTitle: "{brand} {model}: códigos de error freidora de aire | Crispissimo",
     modelMetaDescription: "Descubra los códigos de error, problemas comunes, controles de seguridad y manual oficial de {brand} {model}.",
@@ -372,7 +372,7 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
   },
   fr: {
     metaTitle: "Codes d’erreur friteuse à air : E1 à E4 et réinitialisation | Crispissimo",
-    metaDescription: "Codes E1, E2, E3 et E4 d'une friteuse à air expliqués marque par marque, et comment la réinitialiser : manuels Philips, Cosori, Instant, Cecotec, Tefal, Xiaomi.",
+    metaDescription: "Ce que signifient E1, E2, E3 et E4 sur une friteuse à air, marque par marque, et comment la réinitialiser : manuels Philips, Cosori, Ninja, De'Longhi, etc.",
     h1: "Codes d’erreur friteuse à air : signification et solutions",
     modelMetaTitle: "{brand} {model} : codes erreur friteuse à air | Crispissimo",
     modelMetaDescription: "Découvrez les codes d'erreur, problèmes courants, contrôles de sécurité et le manuel officiel de {brand} {model}.",
