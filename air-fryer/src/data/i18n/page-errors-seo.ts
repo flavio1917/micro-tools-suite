@@ -28,6 +28,12 @@ export interface PageErrorsSeoData {
   codeSummaryH3?: string;
   codeSummaryIntro?: string;
   colBrand?: string;
+  jumpReset?: string;
+  resetH2?: string;
+  resetText?: string;
+  resetBrandsLabel?: string;
+  resetGuideLink?: string;
+  resetGuideUrl?: string;
   brandSymptomsH2?: string;
   brandColProblem?: string;
   brandColSolution?: string;
@@ -74,6 +80,12 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     codeSummaryH3: "Errore {code} sulla friggitrice ad aria: cosa significa",
     codeSummaryIntro: "Lo stesso codice può voler dire cose diverse a seconda della marca e del modello. Trova la riga della tua friggitrice: ogni significato viene dal manuale indicato nella pagina della marca.",
     colBrand: "Marca",
+    jumpReset: "Reset",
+    resetH2: "Come resettare la friggitrice ad aria",
+    resetText: "Non esiste un reset uguale per tutte le friggitrici. Molti manuali indicano di spegnere l'apparecchio, staccare la spina e ricollegarlo; per alcuni codici bisogna aspettare di più (sulle Philips con E1, da 15 a 60 minuti a temperatura ambiente secondo la serie), mentre i guasti al sensore di temperatura richiedono di solito l'assistenza. Se il codice ricompare dopo il riavvio, contatta l'assistenza della marca.",
+    resetBrandsLabel: "Cosa dice il manuale, marca per marca:",
+    resetGuideLink: "Guida completa al reset della friggitrice ad aria",
+    resetGuideUrl: "/strumenti/reset-friggitrice-ad-aria/",
     brandSymptomsH2: "Problemi senza codice sulle friggitrici {brand}",
     brandColProblem: "Problema",
     brandColSolution: "Causa e soluzione",
@@ -169,6 +181,12 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     codeSummaryH3: "{code} error on an air fryer: what it means",
     codeSummaryIntro: "The same code can mean different things depending on the brand and model. Find the row for your air fryer: each meaning comes from the manual cited on the brand page.",
     colBrand: "Brand",
+    jumpReset: "Reset",
+    resetH2: "How to reset an air fryer",
+    resetText: "There is no single reset that works for every air fryer. Many manuals say to switch the appliance off, unplug it and plug it back in; some codes need a longer wait (on Philips models with E1, 15 to 60 minutes at room temperature depending on the series), while temperature sensor faults usually need the manufacturer's service. If the code comes back after the restart, contact the brand's support.",
+    resetBrandsLabel: "What each manual says, brand by brand:",
+    resetGuideLink: "Full guide to resetting an air fryer",
+    resetGuideUrl: "/en/tools/air-fryer-reset/",
     brandSymptomsH2: "{brand} air fryer problems without an error code",
     brandColProblem: "Problem",
     brandColSolution: "Cause and fix",
@@ -264,6 +282,12 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     codeSummaryH3: "Error {code} en la freidora de aire: qué significa",
     codeSummaryIntro: "El mismo código puede significar cosas distintas según la marca y el modelo. Busca la fila de tu freidora: cada significado procede del manual citado en la página de la marca.",
     colBrand: "Marca",
+    jumpReset: "Reinicio",
+    resetH2: "Cómo reiniciar la freidora de aire",
+    resetText: "No existe un reinicio igual para todas las freidoras. Muchos manuales indican apagar el aparato, desenchufarlo y volver a enchufarlo; algunos códigos exigen esperar más (en las Philips con E1, de 15 a 60 minutos a temperatura ambiente según la serie), mientras que las averías del sensor de temperatura suelen requerir el servicio técnico. Si el código vuelve a aparecer tras el reinicio, contacta con el servicio de la marca.",
+    resetBrandsLabel: "Qué dice el manual, marca por marca:",
+    resetGuideLink: "Guía completa para reiniciar la freidora de aire",
+    resetGuideUrl: "/es/herramientas/reset-freidora-aire/",
     brandSymptomsH2: "Problemas sin código en las freidoras {brand}",
     brandColProblem: "Problema",
     brandColSolution: "Causa y solución",
@@ -359,6 +383,12 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     codeSummaryH3: "Erreur {code} sur une friteuse à air : ce qu'elle signifie",
     codeSummaryIntro: "Un même code peut signifier des choses différentes selon la marque et le modèle. Trouvez la ligne de votre friteuse : chaque signification provient du manuel cité sur la page de la marque.",
     colBrand: "Marque",
+    jumpReset: "Réinitialisation",
+    resetH2: "Comment réinitialiser une friteuse à air",
+    resetText: "Il n'existe pas de réinitialisation identique pour toutes les friteuses. De nombreux manuels indiquent d'éteindre l'appareil, de le débrancher puis de le rebrancher ; certains codes demandent d'attendre plus longtemps (sur les Philips avec E1, de 15 à 60 minutes à température ambiante selon la série), tandis que les pannes du capteur de température nécessitent généralement le SAV. Si le code réapparaît après le redémarrage, contactez le service client de la marque.",
+    resetBrandsLabel: "Ce que dit le manuel, marque par marque :",
+    resetGuideLink: "Guide complet pour réinitialiser une friteuse à air",
+    resetGuideUrl: "/fr/outils/reset-friteuse-air/",
     brandSymptomsH2: "Problèmes sans code sur les friteuses {brand}",
     brandColProblem: "Problème",
     brandColSolution: "Cause et solution",
