@@ -150,10 +150,16 @@ const breadcrumbSchema = {
   ]
 };
 
-const brandFaqs = [...codeFaqs, ...(seoData.brandFaqsTemplate || []).map(faq => ({
-  question: faq.question.replace(/{brand}/g, brandName),
-  answer: faq.answer.replace(/{brand}/g, brandName)
-}))];
+// La prima voce del template è la domanda generica su E1: serve solo se la marca ha E1
+// in tabella e non c'è già la domanda per codice su E1 (altrimenti sarebbe un doppione).
+const GENERIC_E1_FAQ_INDEX = 0;
+const showGenericE1Faq = rowsByCode.has('E1') && !topCodes.includes('E1');
+const brandFaqs = [...codeFaqs, ...(seoData.brandFaqsTemplate || [])
+  .filter((_, i) => i !== GENERIC_E1_FAQ_INDEX || showGenericE1Faq)
+  .map(faq => ({
+    question: faq.question.replace(/{brand}/g, brandName),
+    answer: faq.answer.replace(/{brand}/g, brandName)
+  }))];
 
 const faqSchema = brandFaqs.length > 0 ? {
   "@context": "https://schema.org",
