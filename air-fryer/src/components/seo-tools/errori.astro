@@ -11,6 +11,7 @@ import { getAirFryerErrorHubUrl } from '../../lib/air-fryer-error-routes';
 import { homeUrl, toolsHubUrl } from '../../lib/site-urls';
 
 import { errorsUiTranslations } from '../../data/i18n/errors-ui';
+import { problemGuidesI18n } from '../../data/i18n/problem-guides';
 
 // Trova marchi disponibili nel db per SEO pages
 const availableBrands = getErrorBrands();
@@ -26,6 +27,14 @@ const { lang = 'it' } = Astro.props;
 const seoData = pageErrorsSeoTranslations[lang as string] || pageErrorsSeoTranslations['it'];
 const t = errorsUiTranslations[lang] || errorsUiTranslations['it'];
 const hubUrl = getAirFryerErrorHubUrl(lang);
+// Guide ai problemi collegate da «Risorse utili»: il testo del link è l'H1 della guida.
+const guides = problemGuidesI18n[lang] || problemGuidesI18n['it'];
+const guideLinks = [
+  { url: seoData.resetGuideUrl, text: guides['reset']?.h1 },
+  { url: seoData.linkWontTurnOnUrl, text: guides['wont-turn-on']?.h1 },
+  { url: seoData.linkNotHeatingUrl, text: guides['not-heating']?.h1 },
+  { url: seoData.linkFanUrl, text: guides['fan-not-working']?.h1 },
+].filter((g) => g.url && g.text);
 
 // JSON-LD
 const alternateUrls = {
@@ -157,6 +166,14 @@ const faqSchema = {
             <svg class="w-5 h-5 text-slate-400 group-hover:text-blue-500 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
           </div>
         </a>
+        {guideLinks.map((g) => (
+          <a href={g.url} class="group block p-6 bg-slate-50 dark:bg-slate-900/50 rounded-2xl hover:bg-white dark:hover:bg-slate-800 transition-all duration-300 border border-slate-200 dark:border-slate-700/50 shadow-sm hover:shadow-md">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="text-lg font-semibold text-blue-600 dark:text-blue-400 group-hover:text-blue-700 dark:group-hover:text-blue-300 transition-colors">{g.text}</h3>
+              <svg class="w-5 h-5 text-slate-400 group-hover:text-blue-500 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </div>
+          </a>
+        ))}
       </div>
     </section>
 

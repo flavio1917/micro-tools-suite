@@ -34,6 +34,9 @@ export interface PageErrorsSeoData {
   resetBrandsLabel?: string;
   resetGuideLink?: string;
   resetGuideUrl?: string;
+  linkWontTurnOnUrl?: string;
+  linkNotHeatingUrl?: string;
+  linkFanUrl?: string;
   brandSymptomsH2?: string;
   brandColProblem?: string;
   brandColSolution?: string;
@@ -86,6 +89,9 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     resetBrandsLabel: "Cosa dice il manuale, marca per marca:",
     resetGuideLink: "Guida completa al reset della friggitrice ad aria",
     resetGuideUrl: "/strumenti/reset-friggitrice-ad-aria/",
+    linkWontTurnOnUrl: "/strumenti/friggitrice-ad-aria-non-si-accende/",
+    linkNotHeatingUrl: "/strumenti/friggitrice-ad-aria-non-scalda/",
+    linkFanUrl: "/strumenti/ventola-friggitrice-ad-aria-non-gira/",
     brandSymptomsH2: "Problemi senza codice sulle friggitrici {brand}",
     brandColProblem: "Problema",
     brandColSolution: "Causa e soluzione",
@@ -187,6 +193,9 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     resetBrandsLabel: "What each manual says, brand by brand:",
     resetGuideLink: "Full guide to resetting an air fryer",
     resetGuideUrl: "/en/tools/air-fryer-reset/",
+    linkWontTurnOnUrl: "/en/tools/air-fryer-wont-turn-on/",
+    linkNotHeatingUrl: "/en/tools/air-fryer-not-heating/",
+    linkFanUrl: "/en/tools/air-fryer-fan-not-working/",
     brandSymptomsH2: "{brand} air fryer problems without an error code",
     brandColProblem: "Problem",
     brandColSolution: "Cause and fix",
@@ -288,6 +297,9 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     resetBrandsLabel: "Qué dice el manual, marca por marca:",
     resetGuideLink: "Guía completa para reiniciar la freidora de aire",
     resetGuideUrl: "/es/herramientas/reset-freidora-aire/",
+    linkWontTurnOnUrl: "/es/herramientas/freidora-aire-no-enciende/",
+    linkNotHeatingUrl: "/es/herramientas/freidora-aire-no-calienta/",
+    linkFanUrl: "/es/herramientas/freidora-aire-ventilador-no-funciona/",
     brandSymptomsH2: "Problemas sin código en las freidoras {brand}",
     brandColProblem: "Problema",
     brandColSolution: "Causa y solución",
@@ -389,6 +401,9 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     resetBrandsLabel: "Ce que dit le manuel, marque par marque :",
     resetGuideLink: "Guide complet pour réinitialiser une friteuse à air",
     resetGuideUrl: "/fr/outils/reset-friteuse-air/",
+    linkWontTurnOnUrl: "/fr/outils/friteuse-air-ne-sallume-pas/",
+    linkNotHeatingUrl: "/fr/outils/friteuse-air-ne-chauffe-pas/",
+    linkFanUrl: "/fr/outils/friteuse-air-ventilateur-ne-marche-pas/",
     brandSymptomsH2: "Problèmes sans code sur les friteuses {brand}",
     brandColProblem: "Problème",
     brandColSolution: "Cause et solution",
