@@ -8,6 +8,7 @@ import { homeUrl, toolsHubUrl } from '../../lib/site-urls';
 import AirFryerModelCard from './AirFryerModelCard.astro';
 import { airFryerModels } from '../../lib/air-fryer-db';
 import { toSafeAnchorId } from '../../lib/air-fryer-anchor';
+import { brandResetAnswers } from '../../data/i18n/brand-error-faqs';
 
 const { actualLang, brand, models } = Astro.props;
 const lang = actualLang as 'it' | 'en' | 'es' | 'fr';
@@ -156,11 +157,13 @@ const breadcrumbSchema = {
 const GENERIC_E1_FAQ_INDEX = 0;
 // La seconda voce del template è «Come posso resettare…»: ha l'ancora #reset (link dall'hub).
 const RESET_FAQ_INDEX = 1;
+// Risposta al reset scritta per la marca (dai suoi manuali), se esiste per questa lingua.
+const brandResetAnswer = brandResetAnswers[brand]?.[lang];
 const showGenericE1Faq = rowsByCode.has('E1') && !topCodes.includes('E1');
 const brandFaqs: { question: string; answer: string; id?: string }[] = [...codeFaqs, ...(seoData.brandFaqsTemplate || [])
   .map((faq, i) => ({
     question: faq.question.replace(/{brand}/g, brandName),
-    answer: faq.answer.replace(/{brand}/g, brandName),
+    answer: i === RESET_FAQ_INDEX && brandResetAnswer ? brandResetAnswer : faq.answer.replace(/{brand}/g, brandName),
     id: i === RESET_FAQ_INDEX ? 'reset' : undefined,
     index: i,
   }))
