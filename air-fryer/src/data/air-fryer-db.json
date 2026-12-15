@@ -3168,7 +3168,7 @@
       "specs_url": "https://www.mi.com/global/support/faq/details/KA-645868/",
       "manual_page": null,
       "manual_sha256": "fae55962652c3a32a074e27b9638aea8d473f18684dbc326973008fc3487cfde",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-15"
     },
     "image_path": "/images/air-fryers/xiaomi/xiaomi-maf-w6051.webp",
     "error_codes": [
@@ -3212,7 +3212,7 @@
           "specs_url": "https://www.mi.com/global/support/faq/details/KA-645868/",
           "manual_page": null,
           "manual_sha256": "fae55962652c3a32a074e27b9638aea8d473f18684dbc326973008fc3487cfde",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "will display an E03/E04 error code"
         }
       },
@@ -3256,12 +3256,12 @@
           "specs_url": "https://www.mi.com/global/support/faq/details/KA-645868/",
           "manual_page": null,
           "manual_sha256": "fae55962652c3a32a074e27b9638aea8d473f18684dbc326973008fc3487cfde",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "will display an E03/E04 error code"
         }
       }
     ],
-    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
   },
   {
     "canonical_slug": "instant-afb6112ss",
@@ -3284,7 +3284,7 @@
       "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_5.7L_User_Manual_-_FINAL_8cd7cf76-55ab-4fe6-8c6a-6ca7e88d3891.pdf",
       "manual_page": 22,
       "manual_sha256": "f3b502afa7e492eceae29726ec336ef4074f6b53aaa3227eec3dd0e93d792519",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-15"
     },
     "image_path": "/images/air-fryers/instant/instant-afb6112ss.webp",
     "error_codes": [
@@ -3326,7 +3326,7 @@
           "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_5.7L_User_Manual_-_FINAL_8cd7cf76-55ab-4fe6-8c6a-6ca7e88d3891.pdf",
           "manual_page": 22,
           "manual_sha256": "f3b502afa7e492eceae29726ec336ef4074f6b53aaa3227eec3dd0e93d792519",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "E1 Open circuit."
         }
       },
@@ -3368,12 +3368,12 @@
           "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_5.7L_User_Manual_-_FINAL_8cd7cf76-55ab-4fe6-8c6a-6ca7e88d3891.pdf",
           "manual_page": 22,
           "manual_sha256": "f3b502afa7e492eceae29726ec336ef4074f6b53aaa3227eec3dd0e93d792519",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "E2 Temperature sensor short"
         }
       }
     ],
-    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
   },
   {
     "canonical_slug": "instant-daf8132ss",
@@ -3397,7 +3397,7 @@
       "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_Dual_User_Manual_-_FINAL_eeb61e3f-2a54-44bb-97f6-3a08d03b04da.pdf",
       "manual_page": 25,
       "manual_sha256": "c29e870db8cbb23f5f04d67c2e5bf1f57b04b9fd528d6254821fc190480a0204",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-15"
     },
     "image_path": "/images/air-fryers/instant/instant-daf8132ss.webp",
     "error_codes": [
@@ -3439,7 +3439,7 @@
           "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_Dual_User_Manual_-_FINAL_eeb61e3f-2a54-44bb-97f6-3a08d03b04da.pdf",
           "manual_page": 25,
           "manual_sha256": "c29e870db8cbb23f5f04d67c2e5bf1f57b04b9fd528d6254821fc190480a0204",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "E1 Open circuit."
         }
       },
@@ -3481,12 +3481,12 @@
           "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Instant_Vortex_Plus_ClearCook_Dual_User_Manual_-_FINAL_eeb61e3f-2a54-44bb-97f6-3a08d03b04da.pdf",
           "manual_page": 25,
           "manual_sha256": "c29e870db8cbb23f5f04d67c2e5bf1f57b04b9fd528d6254821fc190480a0204",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "E2 Temperature sensor short"
         }
       }
     ],
-    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
   },
   {
     "canonical_slug": "instant-afb9002bk",
@@ -3510,7 +3510,7 @@
       "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Stg1_Instant_Vortex_VersaZone_8_5L_Air_Fryer_GSG_SMW_Manual_design_only_file.pdf",
       "manual_page": 25,
       "manual_sha256": "137095c3cd9af5e140a9f4bcf20e26182505777a3de04d2a2f5b6989387d3e96",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-15"
     },
     "image_path": "/images/air-fryers/instant/instant-afb9002bk.webp",
     "error_codes": [
@@ -3552,7 +3552,7 @@
           "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Stg1_Instant_Vortex_VersaZone_8_5L_Air_Fryer_GSG_SMW_Manual_design_only_file.pdf",
           "manual_page": 25,
           "manual_sha256": "137095c3cd9af5e140a9f4bcf20e26182505777a3de04d2a2f5b6989387d3e96",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "E1 Open circuit."
         }
       },
@@ -3594,12 +3594,12 @@
           "specs_url": "https://cdn.shopify.com/s/files/1/3105/6660/files/Stg1_Instant_Vortex_VersaZone_8_5L_Air_Fryer_GSG_SMW_Manual_design_only_file.pdf",
           "manual_page": 25,
           "manual_sha256": "137095c3cd9af5e140a9f4bcf20e26182505777a3de04d2a2f5b6989387d3e96",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "E2 Temperature sensor short"
         }
       }
     ],
-    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
   },
   {
     "canonical_slug": "instant-afb6002bk",
@@ -3622,7 +3622,7 @@
       "specs_url": "https://www.qvc.com/footers/cd/pdf/K88804_Manual.pdf",
       "manual_page": 19,
       "manual_sha256": "02eb4310a9bf38190df411e0835a061ef9842e0a6494bbcb4c7a6743eaf2fc84",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-15"
     },
     "image_path": "/images/air-fryers/instant/instant-afb6002bk.webp",
     "error_codes": [
@@ -3664,7 +3664,7 @@
           "specs_url": "https://www.qvc.com/footers/cd/pdf/K88804_Manual.pdf",
           "manual_page": 19,
           "manual_sha256": "02eb4310a9bf38190df411e0835a061ef9842e0a6494bbcb4c7a6743eaf2fc84",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "E1 Open circuit."
         }
       },
@@ -3706,12 +3706,12 @@
           "specs_url": "https://www.qvc.com/footers/cd/pdf/K88804_Manual.pdf",
           "manual_page": 19,
           "manual_sha256": "02eb4310a9bf38190df411e0835a061ef9842e0a6494bbcb4c7a6743eaf2fc84",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "E2 Temperature sensor short"
         }
       }
     ],
-    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
   },
   {
     "canonical_slug": "instant-afb6132bk",
@@ -3734,7 +3734,7 @@
       "specs_url": "https://www.costco.co.uk/mediapermalink/643928_Manual",
       "manual_page": 22,
       "manual_sha256": "a0174decc1177487bfd3de935b9b5b29101314c03e6aeb09de24a6eaaae2d6e1",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-15"
     },
     "image_path": "/images/air-fryers/instant/instant-afb6132bk.webp",
     "error_codes": [
@@ -3776,7 +3776,7 @@
           "specs_url": "https://www.costco.co.uk/mediapermalink/643928_Manual",
           "manual_page": 22,
           "manual_sha256": "a0174decc1177487bfd3de935b9b5b29101314c03e6aeb09de24a6eaaae2d6e1",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "E1 Open circuit."
         }
       },
@@ -3818,12 +3818,12 @@
           "specs_url": "https://www.costco.co.uk/mediapermalink/643928_Manual",
           "manual_page": 22,
           "manual_sha256": "a0174decc1177487bfd3de935b9b5b29101314c03e6aeb09de24a6eaaae2d6e1",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "E2 Temperature sensor short"
         }
       }
     ],
-    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
   },
   {
     "canonical_slug": "tefal-ah950",
@@ -3845,7 +3845,7 @@
       "specs_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
       "manual_page": 10,
       "manual_sha256": "e50a9e24beb1e011309572ef4f5176ae8e407e0c9a45096ffe401341df6ed3d3",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-15"
     },
     "image_path": "/images/air-fryers/tefal/tefal-ah950.webp",
     "error_codes": [
@@ -3893,7 +3893,7 @@
           "specs_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
           "manual_page": 10,
           "manual_sha256": "e50a9e24beb1e011309572ef4f5176ae8e407e0c9a45096ffe401341df6ed3d3",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "Er. 1 or 2 The fan is not working."
         }
       },
@@ -3938,7 +3938,7 @@
           "specs_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
           "manual_page": 10,
           "manual_sha256": "e50a9e24beb1e011309572ef4f5176ae8e407e0c9a45096ffe401341df6ed3d3",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "Er. 3"
         }
       },
@@ -3983,7 +3983,7 @@
           "specs_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
           "manual_page": 10,
           "manual_sha256": "e50a9e24beb1e011309572ef4f5176ae8e407e0c9a45096ffe401341df6ed3d3",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "Er. 4"
         }
       },
@@ -4028,7 +4028,7 @@
           "specs_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
           "manual_page": 10,
           "manual_sha256": "e50a9e24beb1e011309572ef4f5176ae8e407e0c9a45096ffe401341df6ed3d3",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "Er. 5"
         }
       },
@@ -4073,12 +4073,12 @@
           "specs_url": "https://www.appliancesdirect.co.uk/PDFs/AH950840_UserManual1.PDF",
           "manual_page": 10,
           "manual_sha256": "e50a9e24beb1e011309572ef4f5176ae8e407e0c9a45096ffe401341df6ed3d3",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "Er. 6"
         }
       }
     ],
-    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
   },
   {
     "canonical_slug": "cecotec-03300",
@@ -4100,7 +4100,7 @@
       "specs_url": "https://www.mediaexpert.pl/products/files/67/6712838/instrukcja-obslugi-CECOTEC-CECOTEC-CECOFRY-RAIN.pdf",
       "manual_page": 22,
       "manual_sha256": "b37b6687e2a259d579613d1f69a409958e1be079ad9f3a4a52ae8f1c703608c1",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-15"
     },
     "image_path": "/images/air-fryers/cecotec/cecotec-03300.webp",
     "error_codes": [
@@ -4142,7 +4142,7 @@
           "specs_url": "https://www.mediaexpert.pl/products/files/67/6712838/instrukcja-obslugi-CECOTEC-CECOTEC-CECOFRY-RAIN.pdf",
           "manual_page": 22,
           "manual_sha256": "b37b6687e2a259d579613d1f69a409958e1be079ad9f3a4a52ae8f1c703608c1",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "E1"
         }
       },
@@ -4184,12 +4184,12 @@
           "specs_url": "https://www.mediaexpert.pl/products/files/67/6712838/instrukcja-obslugi-CECOTEC-CECOTEC-CECOFRY-RAIN.pdf",
           "manual_page": 22,
           "manual_sha256": "b37b6687e2a259d579613d1f69a409958e1be079ad9f3a4a52ae8f1c703608c1",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "E2"
         }
       }
     ],
-    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
   },
   {
     "canonical_slug": "cecotec-109328",
@@ -4212,7 +4212,7 @@
       "specs_url": "https://www.mediaexpert.pl/products/files/87/8754647/instrukcja-obslugi-CECOTEC-Cecofry-DuoLevel-10000.pdf",
       "manual_page": 29,
       "manual_sha256": "754978865bca364956f38b9b3c0e8ab3d142457bb3e4511f230f63afc74ff5e5",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-15"
     },
     "image_path": "/images/air-fryers/cecotec/cecotec-109328.webp",
     "error_codes": [
@@ -4254,7 +4254,7 @@
           "specs_url": "https://www.mediaexpert.pl/products/files/87/8754647/instrukcja-obslugi-CECOTEC-Cecofry-DuoLevel-10000.pdf",
           "manual_page": 29,
           "manual_sha256": "754978865bca364956f38b9b3c0e8ab3d142457bb3e4511f230f63afc74ff5e5",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "E1 Fault or open circuit in the internal cable."
         }
       },
@@ -4296,12 +4296,12 @@
           "specs_url": "https://www.mediaexpert.pl/products/files/87/8754647/instrukcja-obslugi-CECOTEC-Cecofry-DuoLevel-10000.pdf",
           "manual_page": 29,
           "manual_sha256": "754978865bca364956f38b9b3c0e8ab3d142457bb3e4511f230f63afc74ff5e5",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "E2 Fault or open circuit in the internal cable."
         }
       }
     ],
-    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
   },
   {
     "canonical_slug": "cecotec-03491",
@@ -4323,7 +4323,7 @@
       "specs_url": "https://cecotec.ua/upload/medialibrary/d35/y0mjge6zasg281sgbnelgrbhpgp60t3c.pdf",
       "manual_page": 49,
       "manual_sha256": "f9e43385afbce8a34080d394ecd7c1b3a8537fc7c2e001f73481a192da147eea",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-15"
     },
     "image_path": "/images/air-fryers/cecotec/cecotec-03491.webp",
     "error_codes": [
@@ -4365,7 +4365,7 @@
           "specs_url": "https://cecotec.ua/upload/medialibrary/d35/y0mjge6zasg281sgbnelgrbhpgp60t3c.pdf",
           "manual_page": 49,
           "manual_sha256": "f9e43385afbce8a34080d394ecd7c1b3a8537fc7c2e001f73481a192da147eea",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "“E1” appears on the display: the NTC thermistor is open."
         }
       },
@@ -4407,12 +4407,12 @@
           "specs_url": "https://cecotec.ua/upload/medialibrary/d35/y0mjge6zasg281sgbnelgrbhpgp60t3c.pdf",
           "manual_page": 49,
           "manual_sha256": "f9e43385afbce8a34080d394ecd7c1b3a8537fc7c2e001f73481a192da147eea",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "“E2” appears on the display: the NTC thermistor is short-circuited."
         }
       }
     ],
-    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
   },
   {
     "canonical_slug": "xiaomi-maf10",
@@ -4435,7 +4435,7 @@
       "specs_url": "https://www.mediaexpert.pl/products/files/60/6080844/47706_User_Manual.pdf",
       "manual_page": 1,
       "manual_sha256": "5b0d54d28ecd596d3051fcbb42f4324492edc8f6585f1711726f164e3eeb84f9",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-15"
     },
     "image_path": "/images/air-fryers/xiaomi/xiaomi-maf10.webp",
     "error_codes": [
@@ -4477,7 +4477,7 @@
           "specs_url": "https://www.mediaexpert.pl/products/files/60/6080844/47706_User_Manual.pdf",
           "manual_page": 1,
           "manual_sha256": "5b0d54d28ecd596d3051fcbb42f4324492edc8f6585f1711726f164e3eeb84f9",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "Il display visualizza E1."
         }
       },
@@ -4519,12 +4519,12 @@
           "specs_url": "https://www.mediaexpert.pl/products/files/60/6080844/47706_User_Manual.pdf",
           "manual_page": 1,
           "manual_sha256": "5b0d54d28ecd596d3051fcbb42f4324492edc8f6585f1711726f164e3eeb84f9",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "Il display visualizza E2."
         }
       }
     ],
-    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
   },
   {
     "canonical_slug": "ninja-af100eu",
@@ -4546,7 +4546,7 @@
       "specs_url": "https://www.ogormans.co.uk/amfile/file/download/file/4755/product/17987/",
       "manual_page": 13,
       "manual_sha256": "b95a8fa549c850ed2bc7c26ff57c97aec9210671e809cc76f3626cc6f516726e",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-15"
     },
     "image_path": "",
     "error_codes": [
@@ -4588,12 +4588,12 @@
           "specs_url": "https://www.ogormans.co.uk/amfile/file/download/file/4755/product/17987/",
           "manual_page": 13,
           "manual_sha256": "b95a8fa549c850ed2bc7c26ff57c97aec9210671e809cc76f3626cc6f516726e",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "The unit is not functioning properly."
         }
       }
     ],
-    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
   },
   {
     "canonical_slug": "ninja-af160eu",
@@ -4615,7 +4615,7 @@
       "specs_url": "https://m.media-amazon.com/images/I/C1mmgpk94JL.pdf",
       "manual_page": 46,
       "manual_sha256": "06270ac0c413d820dd70e7f5c7b93c37dbe0f4a1708e7251d13a338596c484fc",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-15"
     },
     "image_path": "",
     "error_codes": [
@@ -4657,12 +4657,12 @@
           "specs_url": "https://m.media-amazon.com/images/I/C1mmgpk94JL.pdf",
           "manual_page": 46,
           "manual_sha256": "06270ac0c413d820dd70e7f5c7b93c37dbe0f4a1708e7251d13a338596c484fc",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "The unit is not functioning properly."
         }
       }
     ],
-    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
   },
   {
     "canonical_slug": "ninja-af400eu",
@@ -4685,7 +4685,7 @@
       "specs_url": "https://m.media-amazon.com/images/I/C1BBoz4-0jL.pdf",
       "manual_page": 14,
       "manual_sha256": "12b80f468987d5b268bade9e04b64d910d5e25da5f5319031db7929be3a2b7b7",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-15"
     },
     "image_path": "",
     "error_codes": [
@@ -4727,12 +4727,12 @@
           "specs_url": "https://m.media-amazon.com/images/I/C1BBoz4-0jL.pdf",
           "manual_page": 14,
           "manual_sha256": "12b80f468987d5b268bade9e04b64d910d5e25da5f5319031db7929be3a2b7b7",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "The unit is not functioning properly."
         }
       }
     ],
-    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
   },
   {
     "canonical_slug": "ninja-sl400eu",
@@ -4755,7 +4755,7 @@
       "specs_url": "https://www.costco.co.uk/mediapermalink/555544_Manual",
       "manual_page": 14,
       "manual_sha256": "3dbac0040d0233a6de99c9bc79dafc6243cbe935d186fa752eacdb65ea5d11d6",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-15"
     },
     "image_path": "",
     "error_codes": [
@@ -4797,12 +4797,12 @@
           "specs_url": "https://www.costco.co.uk/mediapermalink/555544_Manual",
           "manual_page": 14,
           "manual_sha256": "3dbac0040d0233a6de99c9bc79dafc6243cbe935d186fa752eacdb65ea5d11d6",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "The unit is not functioning properly."
         }
       }
     ],
-    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
   },
   {
     "canonical_slug": "ninja-af500eu",
@@ -4824,7 +4824,7 @@
       "specs_url": "https://www.hwl.dk/document/8be1d89b-3311-4ed7-aa58-d67f03179a40/maf500_man-eng.pdf/download",
       "manual_page": 18,
       "manual_sha256": "0e18424e518fb5cddea458c6a69e08b81d2771d813b5d5e2f23de548eb2a656e",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-15"
     },
     "image_path": "",
     "error_codes": [
@@ -4866,12 +4866,12 @@
           "specs_url": "https://www.hwl.dk/document/8be1d89b-3311-4ed7-aa58-d67f03179a40/maf500_man-eng.pdf/download",
           "manual_page": 18,
           "manual_sha256": "0e18424e518fb5cddea458c6a69e08b81d2771d813b5d5e2f23de548eb2a656e",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "The unit is not functioning properly."
         }
       }
     ],
-    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
   },
   {
     "canonical_slug": "delonghi-fh1394",
@@ -4891,7 +4891,7 @@
       "specs_url": "https://dls.delonghigroup.com/files/docs/5/IT-5712510681.pdf",
       "manual_page": 9,
       "manual_sha256": "31292f099e87e3c059ae6f079860b2e2baebc2512e5ad3a976656ebd00ccca46",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-15"
     },
     "image_path": "",
     "error_codes": [
@@ -4935,7 +4935,7 @@
           "specs_url": "https://dls.delonghigroup.com/files/docs/5/IT-5712510681.pdf",
           "manual_page": 9,
           "manual_sha256": "31292f099e87e3c059ae6f079860b2e2baebc2512e5ad3a976656ebd00ccca46",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "Il display visualizza EI ed emette 3 serie di"
         }
       },
@@ -4977,7 +4977,7 @@
           "specs_url": "https://dls.delonghigroup.com/files/docs/5/IT-5712510681.pdf",
           "manual_page": 9,
           "manual_sha256": "31292f099e87e3c059ae6f079860b2e2baebc2512e5ad3a976656ebd00ccca46",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "Il display visualizza E3 ed emette 5 serie di"
         }
       },
@@ -5019,7 +5019,7 @@
           "specs_url": "https://dls.delonghigroup.com/files/docs/5/IT-5712510681.pdf",
           "manual_page": 9,
           "manual_sha256": "31292f099e87e3c059ae6f079860b2e2baebc2512e5ad3a976656ebd00ccca46",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "Il display visualizza E5 ed emette 7 serie di"
         }
       },
@@ -5061,11 +5061,120 @@
           "specs_url": "https://dls.delonghigroup.com/files/docs/5/IT-5712510681.pdf",
           "manual_page": 9,
           "manual_sha256": "31292f099e87e3c059ae6f079860b2e2baebc2512e5ad3a976656ebd00ccca46",
-          "verified_at": "2026-12-14",
+          "verified_at": "2026-12-15",
           "quote": "Il display visualizza E6 ed emette 7 serie di"
         }
       }
     ],
-    "updated_at": "2026-12-14T21:09:22.730921+00:00"
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
+  },
+  {
+    "canonical_slug": "ninja-fn101",
+    "route_slug": "crispi-fn101",
+    "brand_slug": "ninja",
+    "brand": "Ninja",
+    "model_names": {
+      "it": "Ninja Crispi",
+      "en": "Ninja Crispi",
+      "es": "Ninja Crispi",
+      "fr": "Ninja Crispi"
+    },
+    "model_spec": "FN101",
+    "specs": {},
+    "source": {
+      "manual_url": "https://www.electrodepot.be/media/wysiwyg/page/international/notice/pdf/N10016836.pdf",
+      "specs_url": "https://www.electrodepot.be/media/wysiwyg/page/international/notice/pdf/N10016836.pdf",
+      "manual_page": 37,
+      "manual_sha256": "d4d09eae791ccd361579be17a769d2f13709e11a7401ef40525e62d9574cc05b",
+      "verified_at": "2026-12-15"
+    },
+    "image_path": "",
+    "error_codes": [
+      {
+        "code": "LID",
+        "display_code": "LID",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "LID indica che il PowerPod della Ninja Crispi non è fissato bene sul contenitore in vetro. Allinea il PowerPod e appoggialo in piano sul contenitore; se usi il contenitore grande, inserisci a fondo l'adattatore.",
+            "user_symptom": "",
+            "classification": "Controllo Utente",
+            "severity_label": "Bassa"
+          },
+          "en": {
+            "diagnosis": "LID means the Ninja Crispi PowerPod is not secured properly on the glass container. Line up the PowerPod and seat it level on the container; with the large container, push the adapter fully into place.",
+            "user_symptom": "",
+            "classification": "User Check",
+            "severity_label": "Low"
+          },
+          "es": {
+            "diagnosis": "LID indica que el PowerPod de la Ninja Crispi no está bien fijado sobre el recipiente de vidrio. Alinea el PowerPod y apóyalo nivelado sobre el recipiente; con el recipiente grande, introduce el adaptador hasta el fondo.",
+            "user_symptom": "",
+            "classification": "Comprobación del Usuario",
+            "severity_label": "Baja"
+          },
+          "fr": {
+            "diagnosis": "LID indique que le PowerPod de la Ninja Crispi n'est pas bien fixé sur le récipient en verre. Alignez le PowerPod et posez-le à plat sur le récipient ; avec le grand récipient, enfoncez complètement l'adaptateur.",
+            "user_symptom": "",
+            "classification": "Vérification Utilisateur",
+            "severity_label": "Basse"
+          }
+        },
+        "severity_level": "low",
+        "color": "green",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://www.electrodepot.be/media/wysiwyg/page/international/notice/pdf/N10016836.pdf",
+          "specs_url": "https://www.electrodepot.be/media/wysiwyg/page/international/notice/pdf/N10016836.pdf",
+          "manual_page": 37,
+          "manual_sha256": "d4d09eae791ccd361579be17a769d2f13709e11a7401ef40525e62d9574cc05b",
+          "verified_at": "2026-12-15",
+          "quote": "Crispi PowerPod is not secured properly on Ninja glass container"
+        }
+      },
+      {
+        "code": "E",
+        "display_code": "E",
+        "aliases": [],
+        "localized": {
+          "it": {
+            "diagnosis": "Il messaggio «E» sul display indica che la friggitrice Ninja non funziona correttamente. Il manuale non prevede reset né controlli da parte dell'utente: contatta il servizio clienti Ninja per riparazione o garanzia. Se invece lo schermo è solo nero, la friggitrice è in standby: premi il tasto di accensione.",
+            "user_symptom": "",
+            "classification": "Riparazione Hardware",
+            "severity_label": "Alta"
+          },
+          "en": {
+            "diagnosis": "The “E” message on the display means the Ninja air fryer is not working properly. The manual gives no reset or user checks for this message: contact Ninja customer service for repair or warranty. If the screen is simply black, the unit is in standby: press the power button.",
+            "user_symptom": "",
+            "classification": "Hardware Repair",
+            "severity_label": "High"
+          },
+          "es": {
+            "diagnosis": "El mensaje «E» en la pantalla indica que la freidora Ninja no funciona correctamente. El manual no prevé reinicio ni comprobaciones del usuario: contacta con el servicio de atención al cliente de Ninja para la reparación o la garantía. Si la pantalla solo está apagada, la unidad está en espera: pulsa el botón de encendido.",
+            "user_symptom": "",
+            "classification": "Reparación de Hardware",
+            "severity_label": "Alta"
+          },
+          "fr": {
+            "diagnosis": "Le message « E » à l'écran indique que la friteuse Ninja ne fonctionne pas correctement. Le manuel ne prévoit ni réinitialisation ni vérification par l'utilisateur : contactez le service client Ninja pour une réparation ou la garantie. Si l'écran est simplement noir, l'appareil est en veille : appuyez sur le bouton marche.",
+            "user_symptom": "",
+            "classification": "Réparation Matérielle",
+            "severity_label": "Haute"
+          }
+        },
+        "severity_level": "high",
+        "color": "red",
+        "source_language": "en",
+        "source": {
+          "manual_url": "https://www.electrodepot.be/media/wysiwyg/page/international/notice/pdf/N10016836.pdf",
+          "specs_url": "https://www.electrodepot.be/media/wysiwyg/page/international/notice/pdf/N10016836.pdf",
+          "manual_page": 37,
+          "manual_sha256": "d4d09eae791ccd361579be17a769d2f13709e11a7401ef40525e62d9574cc05b",
+          "verified_at": "2026-12-15",
+          "quote": "The unit is not functioning properly."
+        }
+      }
+    ],
+    "updated_at": "2026-12-15T00:25:01.344493+00:00"
   }
 ]

@@ -178,6 +178,17 @@
       "codes": ["ninja_e"]
     },
     {
+      "id": "ninja-fn101",
+      "brand": "Ninja", "brand_slug": "ninja",
+      "route_slug": "crispi-fn101",
+      "model_spec": "FN101",
+      "names": { "it": "Ninja Crispi", "en": "Ninja Crispi", "es": "Ninja Crispi", "fr": "Ninja Crispi" },
+      "specs": {},
+      "manual": { "url": "https://www.electrodepot.be/media/wysiwyg/page/international/notice/pdf/N10016836.pdf", "host": "retailer", "language": "en", "pdf_page": 20, "printed_page": 37, "file": "ninja_fn101eu.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["ninja_lid", "ninja_e"]
+    },
+    {
       "id": "delonghi-fh1394",
       "brand": "De'Longhi", "brand_slug": "delonghi",
       "route_slug": "multifry-fh1394",
@@ -354,6 +365,15 @@
         "en": "The “E” message on the display means the Ninja air fryer is not working properly. The manual gives no reset or user checks for this message: contact Ninja customer service for repair or warranty. If the screen is simply black, the unit is in standby: press the power button.",
         "es": "El mensaje «E» en la pantalla indica que la freidora Ninja no funciona correctamente. El manual no prevé reinicio ni comprobaciones del usuario: contacta con el servicio de atención al cliente de Ninja para la reparación o la garantía. Si la pantalla solo está apagada, la unidad está en espera: pulsa el botón de encendido.",
         "fr": "Le message « E » à l'écran indique que la friteuse Ninja ne fonctionne pas correctement. Le manuel ne prévoit ni réinitialisation ni vérification par l'utilisateur : contactez le service client Ninja pour une réparation ou la garantie. Si l'écran est simplement noir, l'appareil est en veille : appuyez sur le bouton marche."
+      }
+    },
+    "ninja_lid": {
+      "code": "LID", "display_code": "LID", "aliases": [], "severity": "user_check", "quote": "Crispi PowerPod is not secured properly on Ninja glass container",
+      "text": {
+        "it": "LID indica che il PowerPod della Ninja Crispi non è fissato bene sul contenitore in vetro. Allinea il PowerPod e appoggialo in piano sul contenitore; se usi il contenitore grande, inserisci a fondo l'adattatore.",
+        "en": "LID means the Ninja Crispi PowerPod is not secured properly on the glass container. Line up the PowerPod and seat it level on the container; with the large container, push the adapter fully into place.",
+        "es": "LID indica que el PowerPod de la Ninja Crispi no está bien fijado sobre el recipiente de vidrio. Alinea el PowerPod y apóyalo nivelado sobre el recipiente; con el recipiente grande, introduce el adaptador hasta el fondo.",
+        "fr": "LID indique que le PowerPod de la Ninja Crispi n'est pas bien fixé sur le récipient en verre. Alignez le PowerPod et posez-le à plat sur le récipient ; avec le grand récipient, enfoncez complètement l'adaptateur."
       }
     },
     "delonghi_e1": {
