@@ -834,7 +834,7 @@
       "code": "E2", "display_code": "E2", "aliases": [], "severity": "hardware", "quote": "Top sensor has an open circuit", "quote_extra": "authorised service centre",
       "text": {
         "it": "Sulla Tefal Multicook ActiFry il codice E2 indica un circuito aperto del sensore di temperatura superiore. Tefal indica di rivolgersi a un centro assistenza autorizzato.",
-        "en": "On the Tefal Multicook ActiFry, code E2 means a open circuit in the top temperature sensor. Tefal advises contacting an authorised service centre.",
+        "en": "On the Tefal Multicook ActiFry, code E2 means an open circuit in the top temperature sensor. Tefal advises contacting an authorised service centre.",
         "es": "En la Tefal Multicook ActiFry, el código E2 indica un circuito abierto del sensor de temperatura superior. Tefal indica acudir a un servicio técnico autorizado.",
         "fr": "Sur la Tefal Multicook ActiFry, le code E2 indique un circuit ouvert du capteur de température supérieur. Tefal conseille de s'adresser à un centre de service agréé."
       }
@@ -852,7 +852,7 @@
       "code": "E4", "display_code": "E4", "aliases": [], "severity": "hardware", "quote": "Bottom sensor has an open circuit", "quote_extra": "authorised service centre",
       "text": {
         "it": "Sulla Tefal Multicook ActiFry il codice E4 indica un circuito aperto del sensore di temperatura inferiore. Tefal indica di rivolgersi a un centro assistenza autorizzato.",
-        "en": "On the Tefal Multicook ActiFry, code E4 means a open circuit in the bottom temperature sensor. Tefal advises contacting an authorised service centre.",
+        "en": "On the Tefal Multicook ActiFry, code E4 means an open circuit in the bottom temperature sensor. Tefal advises contacting an authorised service centre.",
         "es": "En la Tefal Multicook ActiFry, el código E4 indica un circuito abierto del sensor de temperatura inferior. Tefal indica acudir a un servicio técnico autorizado.",
         "fr": "Sur la Tefal Multicook ActiFry, le code E4 indique un circuit ouvert du capteur de température inférieur. Tefal conseille de s'adresser à un centre de service agréé."
       }
