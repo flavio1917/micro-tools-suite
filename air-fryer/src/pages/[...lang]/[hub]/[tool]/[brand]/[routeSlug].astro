@@ -160,10 +160,16 @@ const codesH2: string = ({
   es: `${displayNameStr}: códigos de error, causas y soluciones`,
   fr: `${displayNameStr} : codes d'erreur, causes et solutions`,
 } as Record<string, string>)[lang];
-const modelFaqs = (seoData.modelFaqsTemplate || []).map(faq => ({
-  question: faq.question.replace(/{brand}/g, brandNameStr).replace(/{model}/g, displayNameStr),
-  answer: faq.answer.replace(/{brand}/g, brandNameStr).replace(/{model}/g, displayNameStr)
-}));
+// Il nome mostrato contiene già la marca («Instant 140-3006-01»): «{brand} {model}» non deve diventare «Instant Instant 140-3006-01».
+const faqModelName = displayNameStr.trim();
+const faqFullName = faqModelName.toLowerCase().startsWith(brandNameStr.toLowerCase()) ? faqModelName : `${brandNameStr} ${faqModelName}`;
+const fillFaq = (s: string) => s.replace(/{brand} {model}/g, faqFullName).replace(/{brand}/g, brandNameStr).replace(/{model}/g, faqModelName);
+// La FAQ su E1/E2 compare solo se il modello ha E1 o E2 (anche scritti E01/E02).
+const hasE1E2 = validCodes.some((c: any) => /^E0?[12]$/i.test(String(c.code || '').replace(/[\s.]/g, '')));
+const isE1E2Faq = (faq: { question: string }) => /\bE1\b/.test(faq.question);
+const modelFaqs = (seoData.modelFaqsTemplate || [])
+  .filter(faq => hasE1E2 || !isE1E2Faq(faq))
+  .map(faq => ({ question: fillFaq(faq.question), answer: fillFaq(faq.answer) }));
 
 const faqSchema = modelFaqs.length > 0 ? {
   "@context": "https://schema.org",

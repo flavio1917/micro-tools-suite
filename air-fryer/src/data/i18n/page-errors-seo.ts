@@ -149,7 +149,7 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     modelFaqsTemplate: [
       {
         question: "Cosa significa E1 o E2 su {brand} {model}?",
-        answer: "I codici E1 e E2 su {brand} {model} segnalano solitamente un'anomalia o un guasto al sensore termico. Evita l'uso e scollega il dispositivo prima di richiedere assistenza."
+        answer: "Il significato di E1 ed E2 cambia da marca a marca e da modello a modello: per questo modello trovi la spiegazione del manuale nella tabella dei codici qui sopra."
       },
       {
         question: "Come pulire la resistenza di {brand} {model}?",
@@ -229,7 +229,7 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     modelFaqsTemplate: [
       {
         question: "What do E1 or E2 mean on the {brand} {model}?",
-        answer: "E1 and E2 on the {brand} {model} usually signal a fault or anomaly in the temperature sensor. Stop using it and unplug the appliance before contacting support."
+        answer: "What E1 and E2 mean varies by brand and model: for this model, see the manual's explanation in the code table above."
       },
       {
         question: "How do I clean the heating element of the {brand} {model}?",
@@ -359,7 +359,7 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     modelFaqsTemplate: [
       {
         question: "¿Qué significan E1 o E2 en {brand} {model}?",
-        answer: "Los códigos E1 y E2 en {brand} {model} suelen señalar una anomalía o fallo en el sensor térmico. Deja de usarla y desenchufa el dispositivo antes de solicitar asistencia."
+        answer: "El significado de E1 y E2 cambia según la marca y el modelo: para este modelo, consulta la explicación del manual en la tabla de códigos de arriba."
       },
       {
         question: "¿Cómo limpiar la resistencia de {brand} {model}?",
@@ -439,7 +439,7 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     modelFaqsTemplate: [
       {
         question: "Que signifient E1 ou E2 sur la {brand} {model} ?",
-        answer: "Les codes E1 et E2 sur la {brand} {model} signalent généralement une anomalie ou une panne de la sonde de température. Cessez de l'utiliser et débranchez l'appareil avant de contacter le SAV."
+        answer: "La signification de E1 et E2 varie selon la marque et le modèle : pour ce modèle, consultez l'explication du manuel dans le tableau des codes ci-dessus."
       },
       {
         question: "Comment nettoyer la résistance de la {brand} {model} ?",
