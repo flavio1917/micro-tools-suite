@@ -8,6 +8,7 @@ import { REHEAT_FOOD_IDS, REHEAT_FOOD_META } from '../../../../../i18n/pages/too
 
 export async function getStaticPaths() {
   const { rawV2Models } = await import('../../../../../lib/air-fryer-db');
+  const { isHiddenFromLists } = await import('../../../../../data/air-fryer-overrides');
   
   const tools = [
     { id: 'errori', it: 'codici-errore-friggitrice-ad-aria', en: 'air-fryer-error-codes', es: 'codigos-error-freidora-aire', fr: 'codes-erreur-friteuse-air' }
@@ -29,6 +30,7 @@ export async function getStaticPaths() {
           m.metadata?.parsing_status !== 'manual_review' &&
           !(m.duplicate_group && m.is_ambiguous) &&
           m.seo_status !== 'fallback_only' &&
+          !isHiddenFromLists(m.canonical_slug) &&
           m.route_slug && 
           ((m.error_codes && m.error_codes.length > 0) || (m.symptoms && m.symptoms.length > 0))
         );

@@ -4,6 +4,7 @@ import MainLayout from '../../layouts/MainLayout.astro';
 import AirFryerDatabase from '../air-fryer-errors/AirFryerDatabase.astro';
 import HubCodeSummary from '../air-fryer-errors/HubCodeSummary.astro';
 import { airFryerModels, getErrorBrands } from '../../lib/air-fryer-db';
+import { isHiddenFromLists } from '../../data/air-fryer-overrides';
 import ErrorFaq from './ErrorFaq.astro';
 import { faqErrorsTranslations } from '../../data/i18n/faq-errors';
 import { pageErrorsSeoTranslations } from '../../data/i18n/page-errors-seo';
@@ -104,7 +105,7 @@ const faqSchema = {
 
     <!-- NUOVO MOTORE DIAGNOSTICA (DiagnosticSearch via AirFryerDatabase) -->
     <div class="w-full max-w-4xl mx-auto mb-16">
-      <AirFryerDatabase models={airFryerModels} lang={lang as 'it'|'en'|'es'|'fr'} />
+      <AirFryerDatabase models={airFryerModels.filter((m) => !isHiddenFromLists(m.id))} lang={lang as 'it'|'en'|'es'|'fr'} />
     </div>
 
     <HubCodeSummary lang={lang as 'it'|'en'|'es'|'fr'} />

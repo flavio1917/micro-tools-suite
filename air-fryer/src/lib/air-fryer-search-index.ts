@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { rawV2Models } from './air-fryer-db';
+import { isHiddenFromLists } from '../data/air-fryer-overrides';
 import { errorsUiTranslations } from '../data/i18n/errors-ui';
 import { variantModelSpecs } from '../data/air-fryer-variants';
 
@@ -38,6 +39,7 @@ function slugify(text: string): string {
 
 export function getSearchIndex(lang: string): SearchIndexItem[] {
   return rawV2Models
+    .filter((model: any) => !isHiddenFromLists(model.canonical_slug))
     .map((model: any) => {
       const isAmbiguous = model.is_deduplication_validated === false;
       const variantSlug = isAmbiguous ? slugify(model.model_names?.[lang] || model.model_names?.it || '') : undefined;

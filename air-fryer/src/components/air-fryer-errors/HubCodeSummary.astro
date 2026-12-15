@@ -4,6 +4,7 @@
 // una riga per marca + codice + significato, con link al codice esatto nella pagina di marca.
 // Tutto il testo è nell'HTML statico e visibile (niente hidden, sr-only o <details>).
 import { rawV2Models } from '../../lib/air-fryer-db';
+import { isHiddenFromLists } from '../../data/air-fryer-overrides';
 import { pageErrorsSeoTranslations } from '../../data/i18n/page-errors-seo';
 import { getAirFryerErrorHubUrl } from '../../lib/air-fryer-error-routes';
 import { toSafeAnchorId } from '../../lib/air-fryer-anchor';
@@ -25,6 +26,7 @@ const pageModels = rawV2Models.filter((m) =>
   m.metadata?.parsing_status !== 'manual_review' &&
   !(m.duplicate_group && m.is_ambiguous) &&
   m.seo_status !== 'fallback_only' &&
+  !isHiddenFromLists(m.canonical_slug) &&
   m.route_slug &&
   ((m.error_codes && m.error_codes.length > 0) || (m.symptoms && m.symptoms.length > 0))
 );

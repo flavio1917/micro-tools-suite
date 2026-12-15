@@ -11,6 +11,9 @@ export interface ModelOverrides {
   route_slug?: string;
   seo_status_override?: SeoStatus;
   is_deduplication_validated?: boolean;
+  // La pagina resta raggiungibile (noindex, fuori sitemap) ma non compare in tabelle,
+  // liste e ricerca dell'hub e delle pagine di marca: nessun link interno la raggiunge.
+  hide_from_lists?: boolean;
   errors?: Record<string, ErrorOverride>;
 }
 
@@ -36,8 +39,18 @@ export const overrides: Record<string, ModelOverrides> = {
       'E9': { severity: 'caution' },
       'E12': { severity: 'caution' },
     }
+  },
+  // Doppione della TurboBlaze CAF-DC601 (stesso manuale): la pagina principale è
+  // turboblaze-6-0-quart-smart-air-fryer. Questa resta online ma fuori dalle liste.
+  'cosori-caf-dc601-kus-turboblaze-6-0-quart-air-fryer': {
+    hide_from_lists: true,
   }
 };
+
+// Modello da tenere fuori da tabelle, liste e ricerca (pagina comunque generata).
+export function isHiddenFromLists(canonicalSlug: string): boolean {
+  return overrides[canonicalSlug]?.hide_from_lists === true;
+}
 
 // Stato SEO effettivo di una pagina modello. Regola: indicizzabile SOLO se
 // esplicitamente validata qui con seo_status_override: 'indexable'; tutto il resto
