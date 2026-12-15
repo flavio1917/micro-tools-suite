@@ -236,7 +236,7 @@
       "id": "typhur-dome-2",
       "brand": "Typhur", "brand_slug": "typhur",
       "route_slug": "dome-2",
-      "model_spec": "",
+      "model_spec": "AF03",
       "names": { "it": "Typhur Dome 2", "en": "Typhur Dome 2", "es": "Typhur Dome 2", "fr": "Typhur Dome 2" },
       "specs": {},
       "manual": { "url": "https://images.thdstatic.com/catalog/pdfImages/33/3348b75890a941aa85c2ae3d80a18632.pdf", "host": "retailer", "language": "en", "pdf_page": 17, "printed_page": 14, "file": "typhur_dome_2.pdf" },
