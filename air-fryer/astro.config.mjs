@@ -9,7 +9,7 @@ import fs from 'node:fs';
 // src/data/air-fryer-overrides.ts. Tutte le altre sono noindex.
 // Questo file non può importare TypeScript: tenere la lista allineata a mano.
 // scripts/seo-check.mjs blocca la build se sitemap e meta robots non coincidono.
-const INDEXABLE_MODEL_PATHS = ['philips/na351', 'philips/na220-na221'];
+const INDEXABLE_MODEL_PATHS = ['philips/na351', 'philips/na220-na221', 'cosori/turboblaze-6-0-quart-smart-air-fryer'];
 const ERROR_HUB_PATHS = [
   'strumenti/codici-errore-friggitrice-ad-aria',
   'en/tools/air-fryer-error-codes',

@@ -40,6 +40,12 @@ export const overrides: Record<string, ModelOverrides> = {
       'E12': { severity: 'caution' },
     }
   },
+  // TurboBlaze CAF-DC601: pagina principale (URL invariato), codici dal manuale USA p.18.
+  'cosori-caf-dc601-kus-turboblaze-6-0-quart-smart-air-fryer': {
+    route_slug: 'turboblaze-6-0-quart-smart-air-fryer',
+    seo_status_override: 'indexable',
+    is_deduplication_validated: true,
+  },
   // Doppione della TurboBlaze CAF-DC601 (stesso manuale): la pagina principale è
   // turboblaze-6-0-quart-smart-air-fryer. Questa resta online ma fuori dalle liste.
   'cosori-caf-dc601-kus-turboblaze-6-0-quart-air-fryer': {
