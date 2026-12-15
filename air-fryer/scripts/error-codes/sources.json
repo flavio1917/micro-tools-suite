@@ -268,8 +268,8 @@
     {
       "id": "cosori-caf-dc112-aes",
       "brand": "Cosori", "brand_slug": "cosori",
-      "route_slug": "turbo-tower-pro-caf-dc112-aes",
-      "model_spec": "CAF-DC112-AES",
+      "route_slug": "turbo-tower-pro-caf-dc112-ade",
+      "model_spec": "CAF-DC112-ADE",
       "names": { "it": "Turbo Tower Pro", "en": "Turbo Tower Pro", "es": "Turbo Tower Pro", "fr": "Turbo Tower Pro" },
       "specs": { "basket_count": 2 },
       "manual": { "url": "https://m.media-amazon.com/images/I/91UHi6e5-jL.pdf", "host": "retailer", "language": "en", "pdf_page": 13, "printed_page": 13, "file": "cosori_caf_dc112.pdf" },
