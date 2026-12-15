@@ -17,6 +17,9 @@ export interface ModelOverrides {
   // Title scritto a mano per lingua, solo per la pagina modello (anche nel JSON-LD).
   // Se manca si usa il modello generico modelMetaTitle.
   meta_title?: Partial<Record<'it' | 'en' | 'es' | 'fr', string>>;
+  // Nome completo del modello nella pagina modello (H1, sottotitolo, description, FAQ,
+  // breadcrumb). Se manca si usa «Marca model_spec».
+  display_name?: string;
   errors?: Record<string, ErrorOverride>;
 }
 
@@ -48,6 +51,7 @@ export const overrides: Record<string, ModelOverrides> = {
     route_slug: 'turboblaze-6-0-quart-smart-air-fryer',
     seo_status_override: 'indexable',
     is_deduplication_validated: true,
+    display_name: 'Cosori TurboBlaze CAF-DC601-KUS',
     meta_title: {
       it: 'Cosori TurboBlaze CAF-DC601: codici errore e soluzioni',
       en: 'Cosori TurboBlaze CAF-DC601: error codes and fixes',
@@ -70,6 +74,11 @@ export function isHiddenFromLists(canonicalSlug: string): boolean {
 // Title scritto a mano per la pagina modello, se esiste per quella lingua.
 export function getModelMetaTitle(canonicalSlug: string, lang: 'it' | 'en' | 'es' | 'fr'): string | undefined {
   return overrides[canonicalSlug]?.meta_title?.[lang];
+}
+
+// Nome completo scritto a mano per la pagina modello, se esiste.
+export function getModelDisplayName(canonicalSlug: string): string | undefined {
+  return overrides[canonicalSlug]?.display_name;
 }
 
 // Stato SEO effettivo di una pagina modello. Regola: indicizzabile SOLO se
