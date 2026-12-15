@@ -14,6 +14,9 @@ export interface ModelOverrides {
   // La pagina resta raggiungibile (noindex, fuori sitemap) ma non compare in tabelle,
   // liste e ricerca dell'hub e delle pagine di marca: nessun link interno la raggiunge.
   hide_from_lists?: boolean;
+  // Title scritto a mano per lingua, solo per la pagina modello (anche nel JSON-LD).
+  // Se manca si usa il modello generico modelMetaTitle.
+  meta_title?: Partial<Record<'it' | 'en' | 'es' | 'fr', string>>;
   errors?: Record<string, ErrorOverride>;
 }
 
@@ -45,6 +48,12 @@ export const overrides: Record<string, ModelOverrides> = {
     route_slug: 'turboblaze-6-0-quart-smart-air-fryer',
     seo_status_override: 'indexable',
     is_deduplication_validated: true,
+    meta_title: {
+      it: 'Cosori TurboBlaze CAF-DC601: codici errore e soluzioni',
+      en: 'Cosori TurboBlaze CAF-DC601: error codes and fixes',
+      es: 'Cosori TurboBlaze CAF-DC601: códigos de error y soluciones',
+      fr: "Cosori TurboBlaze CAF-DC601 : codes d'erreur et solutions",
+    },
   },
   // Doppione della TurboBlaze CAF-DC601 (stesso manuale): la pagina principale è
   // turboblaze-6-0-quart-smart-air-fryer. Questa resta online ma fuori dalle liste.
@@ -56,6 +65,11 @@ export const overrides: Record<string, ModelOverrides> = {
 // Modello da tenere fuori da tabelle, liste e ricerca (pagina comunque generata).
 export function isHiddenFromLists(canonicalSlug: string): boolean {
   return overrides[canonicalSlug]?.hide_from_lists === true;
+}
+
+// Title scritto a mano per la pagina modello, se esiste per quella lingua.
+export function getModelMetaTitle(canonicalSlug: string, lang: 'it' | 'en' | 'es' | 'fr'): string | undefined {
+  return overrides[canonicalSlug]?.meta_title?.[lang];
 }
 
 // Stato SEO effettivo di una pagina modello. Regola: indicizzabile SOLO se

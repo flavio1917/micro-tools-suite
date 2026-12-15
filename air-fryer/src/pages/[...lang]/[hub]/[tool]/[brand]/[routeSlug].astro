@@ -8,7 +8,7 @@ import { pageErrorsSeoTranslations, modelMetaTemplate } from '../../../../../dat
 import { errorsUiTranslations } from '../../../../../data/i18n/errors-ui';
 import { getAirFryerErrorAlternateUrls, getAirFryerErrorHubUrl } from '../../../../../lib/air-fryer-error-routes';
 import { toSafeAnchorId } from '../../../../../lib/air-fryer-anchor';
-import { getEffectiveSeoStatus } from '../../../../../data/air-fryer-overrides';
+import { getEffectiveSeoStatus, getModelMetaTitle } from '../../../../../data/air-fryer-overrides';
 import { homeUrl, toolsHubUrl } from '../../../../../lib/site-urls';
 import { brandDisplayName } from '../../../../../lib/brand-display';
 import { variantLines } from '../../../../../data/air-fryer-variants';
@@ -87,7 +87,7 @@ const capitalize = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 const brandName = model.primary_display_name?.split(' ')[0] || model.brand_slug;
 const displayName = capitalize(model.primary_display_name || `${brandDisplayName(model.brand_slug)} ${model.model_spec}`);
-const title = (seoData.modelMetaTitle?.replace('{brand}', '').replace('{model}', displayName).trim() || `${displayName} Error Codes`).replace(/  +/g, ' ');
+const title = getModelMetaTitle(model.canonical_slug, lang) || (seoData.modelMetaTitle?.replace('{brand}', '').replace('{model}', displayName).trim() || `${displayName} Error Codes`).replace(/  +/g, ' ');
 const description = (modelMetaTemplate[lang]?.replace(/{brand}/g, brandDisplayName(model.brand_slug)).replace(/{model}/g, displayName).trim() || '').replace(/  +/g, ' ');
 const h1 = (seoData.modelH1?.replace('{brand}', '').replace('{model}', displayName).trim() || displayName).replace(/  +/g, ' ');
 
