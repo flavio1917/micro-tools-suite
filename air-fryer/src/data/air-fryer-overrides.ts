@@ -63,7 +63,12 @@ export const overrides: Record<string, ModelOverrides> = {
   // turboblaze-6-0-quart-smart-air-fryer. Questa resta online ma fuori dalle liste.
   'cosori-caf-dc601-kus-turboblaze-6-0-quart-air-fryer': {
     hide_from_lists: true,
-  }
+  },
+  // Doppione della Cosori CAF-R901-AUS (stesso manuale): la pagina principale è
+  // 9-0-quart-dual-basket-air-fryer. Questa resta online ma fuori dalle liste.
+  'cosori-caf-r901-aus-9-quart-double-air-fryer': {
+    hide_from_lists: true,
+  },
 };
 
 // Modello da tenere fuori da tabelle, liste e ricerca (pagina comunque generata).
