@@ -319,6 +319,28 @@
       "manual": { "url": "https://dam.groupeseb.com/m/24e7a644c7df704e/original/3206001430-IFU.pdf", "host": "official", "language": "en", "pdf_page": 16, "printed_page": 30, "file": "tefal_my741c40.pdf" },
       "photo": { "url": null, "host": null },
       "codes": ["tefal_my741_e1", "tefal_my741_e2", "tefal_my741_e3", "tefal_my741_e4"]
+    },
+    {
+      "id": "cosori-caf-dc601-kus-turboblaze-6-0-quart-smart-air-fryer",
+      "brand": "Cosori", "brand_slug": "cosori",
+      "route_slug": "turboblaze-6-0-quart-smart-air-fryer",
+      "model_spec": "CAF-DC601-KUS",
+      "names": { "it": "TurboBlaze 6.0-Quart Smart Air Fryer", "en": "TurboBlaze 6.0-Quart Smart Air Fryer", "es": "TurboBlaze 6.0-Quart Smart Air Fryer", "fr": "TurboBlaze 6.0-Quart Smart Air Fryer" },
+      "specs": { "capacity_liters": 5.7, "wattage": 1725, "basket_count": 1 },
+      "manual": { "url": "https://cosori.com/cdn/shop/files/TurboBlaze_Manual_US.pdf", "host": "official", "language": "en", "pdf_page": 18, "printed_page": 18, "file": "cosori_turboblaze_us.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["cosori_dc601_e01", "cosori_dc601_e02", "cosori_dc601_e04", "cosori_dc601_e21", "cosori_dc601_e22"]
+    },
+    {
+      "id": "cosori-caf-dc601-kus-turboblaze-6-0-quart-air-fryer",
+      "brand": "Cosori", "brand_slug": "cosori",
+      "route_slug": "turboblaze-6-0-quart-air-fryer",
+      "model_spec": "CAF-DC601-KUS",
+      "names": { "it": "TurboBlaze 6.0-Quart Air Fryer", "en": "TurboBlaze 6.0-Quart Air Fryer", "es": "TurboBlaze 6.0-Quart Air Fryer", "fr": "TurboBlaze 6.0-Quart Air Fryer" },
+      "specs": { "capacity_liters": 5.7, "wattage": 1725, "basket_count": 1 },
+      "manual": { "url": "https://cosori.com/cdn/shop/files/TurboBlaze_Manual_US.pdf", "host": "official", "language": "en", "pdf_page": 18, "printed_page": 18, "file": "cosori_turboblaze_us.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["cosori_dc601_e01", "cosori_dc601_e02", "cosori_dc601_e04", "cosori_dc601_e21", "cosori_dc601_e22"]
     }
   ],
   "codes": {
@@ -855,6 +877,51 @@
         "en": "On the Tefal Multicook ActiFry, code E4 means an open circuit in the bottom temperature sensor. Tefal advises contacting an authorised service centre.",
         "es": "En la Tefal Multicook ActiFry, el código E4 indica un circuito abierto del sensor de temperatura inferior. Tefal indica acudir a un servicio técnico autorizado.",
         "fr": "Sur la Tefal Multicook ActiFry, le code E4 indique un circuit ouvert du capteur de température inférieur. Tefal conseille de s'adresser à un centre de service agréé."
+      }
+    },
+    "cosori_dc601_e01": {
+      "code": "E01", "display_code": "E01", "aliases": [], "severity": "hardware", "quote": "There is an open circuit in the temperature monitor", "quote_extra": "Customer Support",
+      "text": {
+        "it": "C'è un circuito aperto nel sensore di temperatura. Contatta l'Assistenza Clienti.",
+        "en": "There is an open circuit in the temperature sensor. Contact Customer Service.",
+        "es": "Hay un circuito abierto en el sensor de temperatura. Contacta al Servicio de Atención al Cliente.",
+        "fr": "Il y a un circuit ouvert dans le capteur de température. Contactez le Service Après-Vente."
+      }
+    },
+    "cosori_dc601_e02": {
+      "code": "E02", "display_code": "E02", "aliases": [], "severity": "hardware", "quote": "There is a short circuit in the temperature monitor", "quote_extra": "Customer Support",
+      "text": {
+        "it": "C'è un cortocircuito nel sensore di temperatura. Contatta l'Assistenza Clienti.",
+        "en": "There is a short circuit in the temperature sensor. Contact Customer Service.",
+        "es": "Hay un cortocircuito en el sensor de temperatura. Contacta al Servicio de Atención al Cliente.",
+        "fr": "Il y a un court-circuit dans le capteur de température. Contactez le Service Après-Vente."
+      }
+    },
+    "cosori_dc601_e04": {
+      "code": "E04", "display_code": "E04", "aliases": [], "severity": "power", "quote": "Only use the air fryer with 120V, 60Hz outlets", "quote_extra": "Customer Support",
+      "text": {
+        "it": "La friggitrice ad aria è stata collegata a una presa da 220–240V. Spegni e scollega la friggitrice dalla corrente. Usa la friggitrice ad aria solo con prese da 120V, 60Hz.",
+        "en": "The air fryer has been plugged into a 220–240V outlet. Turn off and unplug the air fryer. Use the air fryer only with 120V, 60Hz outlets.",
+        "es": "La freidora de aire ha sido conectada a una toma de 220–240V. Apaga y desconecta la freidora de la corriente. Usa la freidora de aire solo con tomas de 120V, 60Hz.",
+        "fr": "La friteuse à air a été branchée sur une prise de 220–240V. Éteignez et débranchez la friteuse. Utilisez la friteuse à air uniquement avec des prises de 120V, 60Hz."
+      }
+    },
+    "cosori_dc601_e21": {
+      "code": "E21", "display_code": "E21", "aliases": [], "severity": "hardware", "quote": "There is an open circuit in the temperature monitor", "quote_extra": "Customer Support",
+      "text": {
+        "it": "C'è un circuito aperto nel sensore di temperatura. Contatta l'Assistenza Clienti.",
+        "en": "There is an open circuit in the temperature sensor. Contact Customer Service.",
+        "es": "Hay un circuito abierto en el sensor de temperatura. Contacta al Servicio de Atención al Cliente.",
+        "fr": "Il y a un circuit ouvert dans le capteur de température. Contactez le Service Après-Vente."
+      }
+    },
+    "cosori_dc601_e22": {
+      "code": "E22", "display_code": "E22", "aliases": [], "severity": "hardware", "quote": "There is a short circuit in the temperature monitor", "quote_extra": "Customer Support",
+      "text": {
+        "it": "C'è un cortocircuito nel sensore di temperatura. Contatta l'Assistenza Clienti.",
+        "en": "There is a short circuit in the temperature sensor. Contact Customer Service.",
+        "es": "Hay un cortocircuito en el sensor de temperatura. Contacta al Servicio de Atención al Cliente.",
+        "fr": "Il y a un court-circuit dans le capteur de température. Contactez le Service Après-Vente."
       }
     }
   }
