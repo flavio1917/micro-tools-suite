@@ -90,7 +90,10 @@ const rowsByCode = new Map<string, CodeRow[]>();
 for (const row of codeRows) rowsByCode.set(row.code, [...(rowsByCode.get(row.code) || []), row]);
 // I codici più diffusi contano i codici distinti, non le righe.
 const modelCount = (code: string) => new Set(rowsByCode.get(code)!.flatMap((r) => r.models)).size;
-const topCodes = [...rowsByCode.keys()].sort((a, b) => modelCount(b) - modelCount(a) || byCode(a, b)).slice(0, 4).sort(byCode);
+// Nel title e nelle FAQ i codici principali vanno per famiglia (lettere, poi numero): «E1, E2, Er. 1», non «E1, Er. 1, E2».
+const codeFamily = (c: string) => c.replace(/[^a-z]/gi, '').toUpperCase();
+const byFamily = (a: string, b: string) => codeFamily(a).localeCompare(codeFamily(b)) || byCode(a, b);
+const topCodes = [...rowsByCode.keys()].sort((a, b) => modelCount(b) - modelCount(a) || byCode(a, b)).slice(0, 4).sort(byFamily);
 
 // Titolo e description con i codici reali, entro 60 e 160 caratteri.
 const fill = (tpl: string, n: number) => tpl.replace(/{brand}/g, brandName).replace('{codes}', topCodes.slice(0, n).join(', '));
