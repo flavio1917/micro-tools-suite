@@ -198,6 +198,127 @@
       "manual": { "url": "https://dls.delonghigroup.com/files/docs/5/IT-5712510681.pdf", "host": "official", "language": "it", "pdf_page": 10, "printed_page": 9, "file": "delonghi_fh1394.pdf" },
       "photo": { "url": null, "host": null },
       "codes": ["delonghi_e1", "delonghi_e3", "delonghi_e5", "delonghi_e6"]
+    },
+    {
+      "id": "tower-t17177",
+      "brand": "Tower", "brand_slug": "tower",
+      "route_slug": "vortx-vision-t17177",
+      "model_spec": "T17177",
+      "names": { "it": "Tower Vortx Vision 9 L doppio cestello", "en": "Tower Vortx Vision 9L Dual Basket", "es": "Tower Vortx Vision 9 L doble cesta", "fr": "Tower Vortx Vision 9 L double panier" },
+      "specs": { "capacity_liters": 9, "basket_count": 2, "wattage": 2400 },
+      "manual": { "url": "https://xcdn.next.co.uk/pdfs/homeinstructions/Y29194.pdf", "host": "retailer", "language": "en", "pdf_page": 16, "printed_page": 16, "file": "tower_t17177.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["tower_e2", "tower_e4"]
+    },
+    {
+      "id": "gourmia-gaf818",
+      "brand": "Gourmia", "brand_slug": "gourmia",
+      "route_slug": "digital-air-fryer-gaf818",
+      "model_spec": "GAF818",
+      "names": { "it": "Gourmia friggitrice digitale 7,6 L", "en": "Gourmia 8-Qt Digital Air Fryer", "es": "Gourmia freidora digital 7,6 L", "fr": "Gourmia friteuse numérique 7,6 L" },
+      "specs": { "capacity_liters": 7.6 },
+      "manual": { "url": "https://costco.co.uk/mediapermalink/8686_UserManual", "host": "retailer", "language": "en", "pdf_page": 18, "printed_page": 18, "file": "gourmia_gaf818.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["gourmia_e01", "gourmia_e02", "gourmia_e03"]
+    },
+    {
+      "id": "chefman-rj38-sqpf-5t",
+      "brand": "Chefman", "brand_slug": "chefman",
+      "route_slug": "turbofry-touch-rj38-sqpf-5t",
+      "model_spec": "RJ38-SQPF-5T",
+      "names": { "it": "Chefman TurboFry Touch 5 QT", "en": "Chefman TurboFry Touch 5 QT", "es": "Chefman TurboFry Touch 5 QT", "fr": "Chefman TurboFry Touch 5 QT" },
+      "specs": { "capacity_liters": 4.7 },
+      "manual": { "url": "https://cdn.shopify.com/s/files/1/0576/5755/7158/files/RJ38-SQPF-5T-UG-US.pdf", "host": "official", "language": "en", "pdf_page": 16, "printed_page": 16, "file": "chefman_rj38_sqpf_5t.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["chefman_e1", "chefman_e2"]
+    },
+    {
+      "id": "typhur-dome-2",
+      "brand": "Typhur", "brand_slug": "typhur",
+      "route_slug": "dome-2",
+      "model_spec": "",
+      "names": { "it": "Typhur Dome 2", "en": "Typhur Dome 2", "es": "Typhur Dome 2", "fr": "Typhur Dome 2" },
+      "specs": {},
+      "manual": { "url": "https://images.thdstatic.com/catalog/pdfImages/33/3348b75890a941aa85c2ae3d80a18632.pdf", "host": "retailer", "language": "en", "pdf_page": 17, "printed_page": 14, "file": "typhur_dome_2.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["typhur_e11", "typhur_e1", "typhur_e2", "typhur_e3", "typhur_e4", "typhur_e12", "typhur_e16"]
+    },
+    {
+      "id": "instant-140-3006-01",
+      "brand": "Instant", "brand_slug": "instant",
+      "route_slug": "vortex-plus-6qt",
+      "model_spec": "140-3006-01",
+      "names": { "it": "Vortex Plus 6 QT (USA)", "en": "Vortex Plus 6 QT (US)", "es": "Vortex Plus 6 QT (EE. UU.)", "fr": "Vortex Plus 6 QT (USA)" },
+      "specs": { "capacity_liters": 5.7, "wattage": 1700 },
+      "manual": { "url": "https://p.widencdn.net/3oixts/140-3006-01_IB_VortexPlusAF_6Qt_SS_US_Manual_R10-FINAL-05-21-2024_LoRes.pdf", "host": "official", "language": "en", "pdf_page": 22, "printed_page": 20, "file": "instant_140_3006_01.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["instant_us_e1", "instant_us_e2"]
+    },
+    {
+      "id": "cosori-caf-dc121-aeur",
+      "brand": "Cosori", "brand_slug": "cosori",
+      "route_slug": "turbo-tower-caf-dc121-aeur",
+      "model_spec": "CAF-DC121-AEUR",
+      "names": { "it": "Turbo Tower", "en": "Turbo Tower", "es": "Turbo Tower", "fr": "Turbo Tower" },
+      "specs": { "basket_count": 2 },
+      "manual": { "url": "https://www.electrodepot.fr/media/wysiwyg/page/international/notice/pdf/N10020341.pdf", "host": "retailer", "language": "en", "pdf_page": 14, "printed_page": 14, "file": "cosori_caf_dc121.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["cosori_tt_e01", "cosori_tt_e02", "cosori_tt_e03", "cosori_tt_e12", "cosori_tt_e24", "cosori_tt_e25", "cosori_tt_e28", "cosori_tt_e30"]
+    },
+    {
+      "id": "cosori-caf-dc112-aes",
+      "brand": "Cosori", "brand_slug": "cosori",
+      "route_slug": "turbo-tower-pro-caf-dc112-aes",
+      "model_spec": "CAF-DC112-AES",
+      "names": { "it": "Turbo Tower Pro", "en": "Turbo Tower Pro", "es": "Turbo Tower Pro", "fr": "Turbo Tower Pro" },
+      "specs": { "basket_count": 2 },
+      "manual": { "url": "https://m.media-amazon.com/images/I/91UHi6e5-jL.pdf", "host": "retailer", "language": "en", "pdf_page": 13, "printed_page": 13, "file": "cosori_caf_dc112.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["cosori_tt_e01", "cosori_tt_e02", "cosori_tt_e03", "cosori_tt_e12", "cosori_tt_e24", "cosori_tt_e25", "cosori_ttpro_e26", "cosori_ttpro_e27", "cosori_tt_e28", "cosori_tt_e30"]
+    },
+    {
+      "id": "cosori-cp158-af-rxb",
+      "brand": "Cosori", "brand_slug": "cosori",
+      "route_slug": "premium-cp158-af-rxb",
+      "model_spec": "CP158-AF-RXB",
+      "names": { "it": "Premium 5,5 L", "en": "Premium 5.5L", "es": "Premium 5,5 L", "fr": "Premium 5,5 L" },
+      "specs": { "capacity_liters": 5.5, "basket_count": 1 },
+      "manual": { "url": "https://m.media-amazon.com/images/I/A1wQJJsnXDL.pdf", "host": "retailer", "language": "en", "pdf_page": 21, "printed_page": 21, "file": "cosori_cp158_eu.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["cosori_cp158_e1", "cosori_cp158_e2"]
+    },
+    {
+      "id": "xiaomi-maf14",
+      "brand": "Xiaomi", "brand_slug": "xiaomi",
+      "route_slug": "smart-air-fryer-4-5l",
+      "model_spec": "MAF14",
+      "names": { "it": "Xiaomi Smart Air Fryer 4,5 L", "en": "Xiaomi Smart Air Fryer 4.5L", "es": "Xiaomi Smart Air Fryer 4,5 L", "fr": "Xiaomi Smart Air Fryer 4,5 L" },
+      "specs": { "capacity_liters": 4.5, "wattage": 1500, "basket_count": 1 },
+      "manual": { "url": "https://www.mi.com/uk/support/faq/details/KA-227111", "host": "official", "language": "en", "pdf_page": null, "printed_page": null, "file": "xiaomi_ka227111.html", "type": "html" },
+      "photo": { "url": null, "host": null },
+      "codes": ["xiaomi_maf14_e1", "xiaomi_maf14_e2"]
+    },
+    {
+      "id": "xiaomi-maf02",
+      "brand": "Xiaomi", "brand_slug": "xiaomi",
+      "route_slug": "mi-smart-air-fryer-3-5l",
+      "model_spec": "MAF02",
+      "names": { "it": "Xiaomi Mi Smart Air Fryer 3,5 L", "en": "Xiaomi Mi Smart Air Fryer 3.5L", "es": "Xiaomi Mi Smart Air Fryer 3,5 L", "fr": "Xiaomi Mi Smart Air Fryer 3,5 L" },
+      "specs": { "capacity_liters": 3.5, "basket_count": 1 },
+      "manual": { "url": "https://www.mi.com/uk/support/faq/details/KA-125146/", "host": "official", "language": "en", "pdf_page": null, "printed_page": null, "file": "xiaomi_ka125146.html", "type": "html" },
+      "photo": { "url": null, "host": null },
+      "codes": ["xiaomi_maf02_e1", "xiaomi_maf02_e2"]
+    },
+    {
+      "id": "tefal-my741c40",
+      "brand": "Tefal", "brand_slug": "tefal",
+      "route_slug": "multicook-actifry-my741c40",
+      "model_spec": "MY741C40",
+      "names": { "it": "Multicook ActiFry", "en": "Multicook ActiFry", "es": "Multicook ActiFry", "fr": "Multicook ActiFry" },
+      "specs": {},
+      "manual": { "url": "https://dam.groupeseb.com/m/24e7a644c7df704e/original/3206001430-IFU.pdf", "host": "official", "language": "en", "pdf_page": 16, "printed_page": 30, "file": "tefal_my741c40.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["tefal_my741_e1", "tefal_my741_e2", "tefal_my741_e3", "tefal_my741_e4"]
     }
   ],
   "codes": {
@@ -410,6 +531,330 @@
         "en": "On the De'Longhi MultiFry, code E6 appears with 7 sets of beeps and needs a service repair. The manual gives no user checks: contact an authorised De'Longhi service centre.",
         "es": "En la De'Longhi MultiFry, el código E6 aparece con 7 series de pitidos y requiere la intervención del servicio técnico. El manual no prevé comprobaciones del usuario: acude a un servicio técnico autorizado De'Longhi.",
         "fr": "Sur la De'Longhi MultiFry, le code E6 s'affiche avec 7 séries de bips et nécessite l'intervention du service après-vente. Le manuel ne prévoit aucune vérification par l'utilisateur : adressez-vous à un centre de service agréé De'Longhi."
+      }
+    },
+    "tower_e2": {
+      "code": "E2", "display_code": "E2", "aliases": [], "severity": "hardware", "quote": "The sensor has malfunctioned or short circuited.", "quote_extra": "E2",
+      "text": {
+        "it": "Sulla Tower Vortx Vision il codice E2 indica che il sensore si è guastato o è andato in cortocircuito. L'apparecchio esegue in automatico un'autodiagnosi e torna al funzionamento normale; se non succede, stacca subito la spina e contatta l'assistenza clienti Tower.",
+        "en": "On the Tower Vortx Vision, code E2 means the sensor has malfunctioned or short-circuited. The unit runs a self-diagnosis and returns to normal on its own; if it does not, unplug it immediately and contact Tower customer service.",
+        "es": "En la Tower Vortx Vision, el código E2 indica que el sensor ha fallado o ha sufrido un cortocircuito. El aparato realiza un autodiagnóstico y vuelve solo al funcionamiento normal; si no ocurre, desenchúfalo de inmediato y contacta con el servicio de atención al cliente de Tower.",
+        "fr": "Sur la Tower Vortx Vision, le code E2 indique que le capteur est défaillant ou en court-circuit. L'appareil effectue un autodiagnostic et revient seul au fonctionnement normal ; sinon, débranchez-le immédiatement et contactez le service client Tower."
+      }
+    },
+    "tower_e4": {
+      "code": "E4", "display_code": "E4", "aliases": [], "severity": "hardware", "quote": "The sensor has malfunctioned or short circuited.", "quote_extra": "E4",
+      "text": {
+        "it": "Sulla Tower Vortx Vision il codice E4 indica che il sensore si è guastato o è andato in cortocircuito. L'apparecchio esegue in automatico un'autodiagnosi e torna al funzionamento normale; se non succede, stacca subito la spina e contatta l'assistenza clienti Tower.",
+        "en": "On the Tower Vortx Vision, code E4 means the sensor has malfunctioned or short-circuited. The unit runs a self-diagnosis and returns to normal on its own; if it does not, unplug it immediately and contact Tower customer service.",
+        "es": "En la Tower Vortx Vision, el código E4 indica que el sensor ha fallado o ha sufrido un cortocircuito. El aparato realiza un autodiagnóstico y vuelve solo al funcionamiento normal; si no ocurre, desenchúfalo de inmediato y contacta con el servicio de atención al cliente de Tower.",
+        "fr": "Sur la Tower Vortx Vision, le code E4 indique que le capteur est défaillant ou en court-circuit. L'appareil effectue un autodiagnostic et revient seul au fonctionnement normal ; sinon, débranchez-le immédiatement et contactez le service client Tower."
+      }
+    },
+    "gourmia_e01": {
+      "code": "E01", "display_code": "E01", "aliases": ["E1"], "severity": "hardware", "quote": "NTC open circuit", "quote_extra": "E01",
+      "text": {
+        "it": "Sulla friggitrice Gourmia il codice E01 indica che il circuito del sensore di temperatura (NTC) è interrotto. Non si risolve da casa: il manuale indica di contattare l'assistenza clienti Gourmia.",
+        "en": "On the Gourmia air fryer, code E01 means the temperature sensor (NTC) circuit is open. It cannot be fixed at home: the manual says to contact Gourmia customer service.",
+        "es": "En la freidora Gourmia, el código E01 indica que el circuito del sensor de temperatura (NTC) está abierto. No se puede solucionar en casa: el manual indica contactar con el servicio de atención al cliente de Gourmia.",
+        "fr": "Sur la friteuse Gourmia, le code E01 indique que le circuit du capteur de température (CTN) est ouvert. Ce n'est pas réparable à la maison : le manuel indique de contacter le service client Gourmia."
+      }
+    },
+    "gourmia_e02": {
+      "code": "E02", "display_code": "E02", "aliases": ["E2"], "severity": "hardware", "quote": "NTC short circuit", "quote_extra": "E02",
+      "text": {
+        "it": "Sulla friggitrice Gourmia il codice E02 indica un cortocircuito del sensore di temperatura (NTC). Non si risolve da casa: il manuale indica di contattare l'assistenza clienti Gourmia.",
+        "en": "On the Gourmia air fryer, code E02 means the temperature sensor (NTC) is short-circuited. It cannot be fixed at home: the manual says to contact Gourmia customer service.",
+        "es": "En la freidora Gourmia, el código E02 indica un cortocircuito del sensor de temperatura (NTC). No se puede solucionar en casa: el manual indica contactar con el servicio de atención al cliente de Gourmia.",
+        "fr": "Sur la friteuse Gourmia, le code E02 indique un court-circuit du capteur de température (CTN). Ce n'est pas réparable à la maison : le manuel indique de contacter le service client Gourmia."
+      }
+    },
+    "gourmia_e03": {
+      "code": "E03", "display_code": "E03", "aliases": ["E3"], "severity": "hardware", "quote": "NTC temperature over", "quote_extra": "E03",
+      "text": {
+        "it": "Sulla friggitrice Gourmia il codice E03 indica che il sensore di temperatura (NTC) rileva più di 260 °C (500 °F). Non si risolve da casa: il manuale indica di contattare l'assistenza clienti Gourmia.",
+        "en": "On the Gourmia air fryer, code E03 means the temperature sensor (NTC) reads above 260 °C (500 °F). It cannot be fixed at home: the manual says to contact Gourmia customer service.",
+        "es": "En la freidora Gourmia, el código E03 indica que el sensor de temperatura (NTC) detecta más de 260 °C (500 °F). No se puede solucionar en casa: el manual indica contactar con el servicio de atención al cliente de Gourmia.",
+        "fr": "Sur la friteuse Gourmia, le code E03 indique que le capteur de température (CTN) mesure plus de 260 °C (500 °F). Ce n'est pas réparable à la maison : le manuel indique de contacter le service client Gourmia."
+      }
+    },
+    "chefman_e1": {
+      "code": "E1", "display_code": "E1", "aliases": [], "severity": "hardware", "quote": "loose wire contact or a short circuit",
+      "text": {
+        "it": "Sulla Chefman TurboFry Touch il codice E1 (come E2) indica un contatto elettrico allentato o un cortocircuito, e la friggitrice non funziona. Il manuale non prevede un reset: contatta l'assistenza Chefman, che valuta la sostituzione.",
+        "en": "On the Chefman TurboFry Touch, code E1 (like E2) means a loose wire contact or a short circuit, and the air fryer will not work. The manual gives no reset: contact Chefman customer support about a replacement.",
+        "es": "En la Chefman TurboFry Touch, el código E1 (igual que E2) indica un contacto eléctrico suelto o un cortocircuito, y la freidora no funciona. El manual no prevé reinicio: contacta con el servicio de atención de Chefman para la sustitución.",
+        "fr": "Sur la Chefman TurboFry Touch, le code E1 (comme E2) indique un contact électrique desserré ou un court-circuit, et la friteuse ne fonctionne pas. Le manuel ne prévoit pas de réinitialisation : contactez le service client Chefman pour un remplacement."
+      }
+    },
+    "chefman_e2": {
+      "code": "E2", "display_code": "E2", "aliases": [], "severity": "hardware", "quote": "loose wire contact or a short circuit",
+      "text": {
+        "it": "Sulla Chefman TurboFry Touch il codice E2 (come E1) indica un contatto elettrico allentato o un cortocircuito, e la friggitrice non funziona. Il manuale non prevede un reset: contatta l'assistenza Chefman, che valuta la sostituzione.",
+        "en": "On the Chefman TurboFry Touch, code E2 (like E1) means a loose wire contact or a short circuit, and the air fryer will not work. The manual gives no reset: contact Chefman customer support about a replacement.",
+        "es": "En la Chefman TurboFry Touch, el código E2 (igual que E1) indica un contacto eléctrico suelto o un cortocircuito, y la freidora no funciona. El manual no prevé reinicio: contacta con el servicio de atención de Chefman para la sustitución.",
+        "fr": "Sur la Chefman TurboFry Touch, le code E2 (comme E1) indique un contact électrique desserré ou un court-circuit, et la friteuse ne fonctionne pas. Le manuel ne prévoit pas de réinitialisation : contactez le service client Chefman pour un remplacement."
+      }
+    },
+    "typhur_e11": {
+      "code": "E11", "display_code": "E11", "aliases": [], "severity": "cooldown", "quote": "The device is overheating", "quote_extra": "E11",
+      "text": {
+        "it": "Sulla Typhur Dome 2 il codice E11 indica che l'apparecchio si è surriscaldato. Spegnilo, stacca la spina e lascialo raffreddare fino a temperatura ambiente prima di riaccenderlo; se il codice ricompare, contatta l'assistenza Typhur.",
+        "en": "On the Typhur Dome 2, code E11 means the appliance is overheating. Switch it off, unplug it and let it cool to room temperature before switching it back on; if the code comes back, contact Typhur support.",
+        "es": "En la Typhur Dome 2, el código E11 indica que el aparato se ha sobrecalentado. Apágalo, desenchúfalo y déjalo enfriar hasta temperatura ambiente antes de volver a encenderlo; si el código vuelve a aparecer, contacta con el servicio de Typhur.",
+        "fr": "Sur la Typhur Dome 2, le code E11 indique que l'appareil surchauffe. Éteignez-le, débranchez-le et laissez-le refroidir à température ambiante avant de le rallumer ; si le code réapparaît, contactez le service client Typhur."
+      }
+    },
+    "typhur_e1": {
+      "code": "E1", "display_code": "E1", "aliases": [], "severity": "hardware", "quote": "Possible motor, sensor or communication failure", "quote_extra": "E1",
+      "text": {
+        "it": "Sulla Typhur Dome 2 il codice E1 indica un possibile guasto al motore, a un sensore o alla comunicazione interna. Spegni l'apparecchio, scollega l'alimentazione, attendi qualche istante, ricollegalo e riaccendilo; se il codice resta, contatta l'assistenza Typhur.",
+        "en": "On the Typhur Dome 2, code E1 points to a possible motor, sensor or internal communication failure. Switch the appliance off, disconnect the power, wait briefly, reconnect it and switch it back on; if the code persists, contact Typhur support.",
+        "es": "En la Typhur Dome 2, el código E1 indica un posible fallo del motor, de un sensor o de la comunicación interna. Apaga el aparato, desconecta la alimentación, espera unos instantes, vuelve a conectarlo y enciéndelo; si el código persiste, contacta con el servicio de Typhur.",
+        "fr": "Sur la Typhur Dome 2, le code E1 signale une possible panne du moteur, d'un capteur ou de la communication interne. Éteignez l'appareil, coupez l'alimentation, attendez un instant, rebranchez-le et rallumez-le ; si le code persiste, contactez le service client Typhur."
+      }
+    },
+    "typhur_e2": {
+      "code": "E2", "display_code": "E2", "aliases": [], "severity": "hardware", "quote": "Possible motor, sensor or communication failure", "quote_extra": "E2",
+      "text": {
+        "it": "Sulla Typhur Dome 2 il codice E2 indica un possibile guasto al motore, a un sensore o alla comunicazione interna. Spegni l'apparecchio, scollega l'alimentazione, attendi qualche istante, ricollegalo e riaccendilo; se il codice resta, contatta l'assistenza Typhur.",
+        "en": "On the Typhur Dome 2, code E2 points to a possible motor, sensor or internal communication failure. Switch the appliance off, disconnect the power, wait briefly, reconnect it and switch it back on; if the code persists, contact Typhur support.",
+        "es": "En la Typhur Dome 2, el código E2 indica un posible fallo del motor, de un sensor o de la comunicación interna. Apaga el aparato, desconecta la alimentación, espera unos instantes, vuelve a conectarlo y enciéndelo; si el código persiste, contacta con el servicio de Typhur.",
+        "fr": "Sur la Typhur Dome 2, le code E2 signale une possible panne du moteur, d'un capteur ou de la communication interne. Éteignez l'appareil, coupez l'alimentation, attendez un instant, rebranchez-le et rallumez-le ; si le code persiste, contactez le service client Typhur."
+      }
+    },
+    "typhur_e3": {
+      "code": "E3", "display_code": "E3", "aliases": [], "severity": "hardware", "quote": "Possible motor, sensor or communication failure", "quote_extra": "E3",
+      "text": {
+        "it": "Sulla Typhur Dome 2 il codice E3 indica un possibile guasto al motore, a un sensore o alla comunicazione interna. Spegni l'apparecchio, scollega l'alimentazione, attendi qualche istante, ricollegalo e riaccendilo; se il codice resta, contatta l'assistenza Typhur.",
+        "en": "On the Typhur Dome 2, code E3 points to a possible motor, sensor or internal communication failure. Switch the appliance off, disconnect the power, wait briefly, reconnect it and switch it back on; if the code persists, contact Typhur support.",
+        "es": "En la Typhur Dome 2, el código E3 indica un posible fallo del motor, de un sensor o de la comunicación interna. Apaga el aparato, desconecta la alimentación, espera unos instantes, vuelve a conectarlo y enciéndelo; si el código persiste, contacta con el servicio de Typhur.",
+        "fr": "Sur la Typhur Dome 2, le code E3 signale une possible panne du moteur, d'un capteur ou de la communication interne. Éteignez l'appareil, coupez l'alimentation, attendez un instant, rebranchez-le et rallumez-le ; si le code persiste, contactez le service client Typhur."
+      }
+    },
+    "typhur_e4": {
+      "code": "E4", "display_code": "E4", "aliases": [], "severity": "hardware", "quote": "Possible motor, sensor or communication failure", "quote_extra": "E4",
+      "text": {
+        "it": "Sulla Typhur Dome 2 il codice E4 indica un possibile guasto al motore, a un sensore o alla comunicazione interna. Spegni l'apparecchio, scollega l'alimentazione, attendi qualche istante, ricollegalo e riaccendilo; se il codice resta, contatta l'assistenza Typhur.",
+        "en": "On the Typhur Dome 2, code E4 points to a possible motor, sensor or internal communication failure. Switch the appliance off, disconnect the power, wait briefly, reconnect it and switch it back on; if the code persists, contact Typhur support.",
+        "es": "En la Typhur Dome 2, el código E4 indica un posible fallo del motor, de un sensor o de la comunicación interna. Apaga el aparato, desconecta la alimentación, espera unos instantes, vuelve a conectarlo y enciéndelo; si el código persiste, contacta con el servicio de Typhur.",
+        "fr": "Sur la Typhur Dome 2, le code E4 signale une possible panne du moteur, d'un capteur ou de la communication interne. Éteignez l'appareil, coupez l'alimentation, attendez un instant, rebranchez-le et rallumez-le ; si le code persiste, contactez le service client Typhur."
+      }
+    },
+    "typhur_e12": {
+      "code": "E12", "display_code": "E12", "aliases": [], "severity": "hardware", "quote": "Possible motor, sensor or communication failure", "quote_extra": "E12",
+      "text": {
+        "it": "Sulla Typhur Dome 2 il codice E12 indica un possibile guasto al motore, a un sensore o alla comunicazione interna. Spegni l'apparecchio, scollega l'alimentazione, attendi qualche istante, ricollegalo e riaccendilo; se il codice resta, contatta l'assistenza Typhur.",
+        "en": "On the Typhur Dome 2, code E12 points to a possible motor, sensor or internal communication failure. Switch the appliance off, disconnect the power, wait briefly, reconnect it and switch it back on; if the code persists, contact Typhur support.",
+        "es": "En la Typhur Dome 2, el código E12 indica un posible fallo del motor, de un sensor o de la comunicación interna. Apaga el aparato, desconecta la alimentación, espera unos instantes, vuelve a conectarlo y enciéndelo; si el código persiste, contacta con el servicio de Typhur.",
+        "fr": "Sur la Typhur Dome 2, le code E12 signale une possible panne du moteur, d'un capteur ou de la communication interne. Éteignez l'appareil, coupez l'alimentation, attendez un instant, rebranchez-le et rallumez-le ; si le code persiste, contactez le service client Typhur."
+      }
+    },
+    "typhur_e16": {
+      "code": "E16", "display_code": "E16", "aliases": [], "severity": "hardware", "quote": "Possible motor, sensor or communication failure", "quote_extra": "E16",
+      "text": {
+        "it": "Sulla Typhur Dome 2 il codice E16 indica un possibile guasto al motore, a un sensore o alla comunicazione interna. Spegni l'apparecchio, scollega l'alimentazione, attendi qualche istante, ricollegalo e riaccendilo; se il codice resta, contatta l'assistenza Typhur.",
+        "en": "On the Typhur Dome 2, code E16 points to a possible motor, sensor or internal communication failure. Switch the appliance off, disconnect the power, wait briefly, reconnect it and switch it back on; if the code persists, contact Typhur support.",
+        "es": "En la Typhur Dome 2, el código E16 indica un posible fallo del motor, de un sensor o de la comunicación interna. Apaga el aparato, desconecta la alimentación, espera unos instantes, vuelve a conectarlo y enciéndelo; si el código persiste, contacta con el servicio de Typhur.",
+        "fr": "Sur la Typhur Dome 2, le code E16 signale une possible panne du moteur, d'un capteur ou de la communication interne. Éteignez l'appareil, coupez l'alimentation, attendez un instant, rebranchez-le et rallumez-le ; si le code persiste, contactez le service client Typhur."
+      }
+    },
+    "instant_us_e1": {
+      "code": "E1", "display_code": "E1", "aliases": [], "severity": "hardware", "quote": "Open circuit.",
+      "text": {
+        "it": "Sulla Instant Vortex Plus 6 QT il codice E1 indica che il circuito del sensore termico è interrotto. Non è riparabile da soli: contatta l'assistenza clienti Instant.",
+        "en": "On the Instant Vortex Plus 6 QT, code E1 means the thermal sensor circuit is broken. It is not user-repairable: contact Instant customer care.",
+        "es": "En la Instant Vortex Plus 6 QT, el código E1 indica que el circuito del sensor térmico está interrumpido. No se puede reparar por cuenta propia: contacta con la atención al cliente de Instant.",
+        "fr": "Sur l'Instant Vortex Plus 6 QT, le code E1 indique que le circuit du capteur thermique est coupé. Ce n'est pas réparable soi-même : contactez le service client Instant."
+      }
+    },
+    "instant_us_e2": {
+      "code": "E2", "display_code": "E2", "aliases": [], "severity": "hardware", "quote": "Temperature sensor short circuit.",
+      "text": {
+        "it": "Sulla Instant Vortex Plus 6 QT il codice E2 indica un cortocircuito del sensore termico. Non è riparabile da soli: contatta l'assistenza clienti Instant.",
+        "en": "On the Instant Vortex Plus 6 QT, code E2 means the thermal sensor is short-circuited. It is not user-repairable: contact Instant customer care.",
+        "es": "En la Instant Vortex Plus 6 QT, el código E2 indica un cortocircuito del sensor térmico. No se puede reparar por cuenta propia: contacta con la atención al cliente de Instant.",
+        "fr": "Sur l'Instant Vortex Plus 6 QT, le code E2 indique un court-circuit du capteur thermique. Ce n'est pas réparable soi-même : contactez le service client Instant."
+      }
+    },
+    "cosori_tt_e01": {
+      "code": "E01", "display_code": "E01", "aliases": ["E1"], "severity": "hardware", "quote": "open circuit in the upper temperature monitor of Zone 1", "quote_extra": "E01",
+      "text": {
+        "it": "Sulle Cosori Turbo Tower e Turbo Tower Pro il codice E01 indica un circuito aperto nel sensore di temperatura superiore della zona 1. Il manuale non prevede interventi dell'utente: contatta l'assistenza clienti Cosori.",
+        "en": "On the Cosori Turbo Tower and Turbo Tower Pro, code E01 means an open circuit in the upper temperature sensor of zone 1. The manual gives no user fix: contact Cosori customer support.",
+        "es": "En las Cosori Turbo Tower y Turbo Tower Pro, el código E01 indica un circuito abierto en el sensor de temperatura superior de la zona 1. El manual no prevé ninguna intervención del usuario: contacta con el servicio de atención al cliente de Cosori.",
+        "fr": "Sur les Cosori Turbo Tower et Turbo Tower Pro, le code E01 indique un circuit ouvert dans le capteur de température supérieur de la zone 1. Le manuel ne prévoit aucune intervention de l'utilisateur : contactez le service client Cosori."
+      }
+    },
+    "cosori_tt_e02": {
+      "code": "E02", "display_code": "E02", "aliases": ["E2"], "severity": "hardware", "quote": "short circuit in the upper temperature monitor of Zone 1", "quote_extra": "E02",
+      "text": {
+        "it": "Sulle Cosori Turbo Tower e Turbo Tower Pro il codice E02 indica un cortocircuito nel sensore di temperatura superiore della zona 1. Il manuale non prevede interventi dell'utente: contatta l'assistenza clienti Cosori.",
+        "en": "On the Cosori Turbo Tower and Turbo Tower Pro, code E02 means a short circuit in the upper temperature sensor of zone 1. The manual gives no user fix: contact Cosori customer support.",
+        "es": "En las Cosori Turbo Tower y Turbo Tower Pro, el código E02 indica un cortocircuito en el sensor de temperatura superior de la zona 1. El manual no prevé ninguna intervención del usuario: contacta con el servicio de atención al cliente de Cosori.",
+        "fr": "Sur les Cosori Turbo Tower et Turbo Tower Pro, le code E02 indique un court-circuit dans le capteur de température supérieur de la zone 1. Le manuel ne prévoit aucune intervention de l'utilisateur : contactez le service client Cosori."
+      }
+    },
+    "cosori_tt_e03": {
+      "code": "E03", "display_code": "E03", "aliases": ["E3"], "severity": "cooldown", "quote": "Overheat protection", "quote_extra": "E03",
+      "text": {
+        "it": "Sulle Cosori Turbo Tower e Turbo Tower Pro il codice E03 indica che è intervenuta la protezione contro il surriscaldamento della zona 1. Spegni la friggitrice, staccala dalla presa e lasciala raffreddare completamente; se E03 ricompare, contatta l'assistenza clienti Cosori.",
+        "en": "On the Cosori Turbo Tower and Turbo Tower Pro, code E03 means that the overheat protection of zone 1 has been triggered. Switch the fryer off, unplug it and let it cool down completely; if E03 comes back, contact Cosori customer support.",
+        "es": "En las Cosori Turbo Tower y Turbo Tower Pro, el código E03 indica que se ha activado la protección contra el sobrecalentamiento de la zona 1. Apaga la freidora, desenchúfala y déjala enfriar por completo; si E03 vuelve a aparecer, contacta con el servicio de atención al cliente de Cosori.",
+        "fr": "Sur les Cosori Turbo Tower et Turbo Tower Pro, le code E03 indique que la protection contre la surchauffe de la zone 1 s'est déclenchée. Éteignez la friteuse, débranchez-la et laissez-la refroidir complètement ; si E03 réapparaît, contactez le service client Cosori."
+      }
+    },
+    "cosori_tt_e12": {
+      "code": "E12", "display_code": "E12", "aliases": [], "severity": "hardware", "quote": "upper motor", "quote_extra": "E12",
+      "text": {
+        "it": "Sulle Cosori Turbo Tower e Turbo Tower Pro il codice E12 indica un guasto del motore superiore. Il manuale non prevede interventi dell'utente: contatta l'assistenza clienti Cosori.",
+        "en": "On the Cosori Turbo Tower and Turbo Tower Pro, code E12 means a fault in the upper motor. The manual gives no user fix: contact Cosori customer support.",
+        "es": "En las Cosori Turbo Tower y Turbo Tower Pro, el código E12 indica una avería del motor superior. El manual no prevé ninguna intervención del usuario: contacta con el servicio de atención al cliente de Cosori.",
+        "fr": "Sur les Cosori Turbo Tower et Turbo Tower Pro, le code E12 indique une panne du moteur supérieur. Le manuel ne prévoit aucune intervention de l'utilisateur : contactez le service client Cosori."
+      }
+    },
+    "cosori_tt_e24": {
+      "code": "E24", "display_code": "E24", "aliases": [], "severity": "hardware", "quote": "open circuit in the upper temperature monitor of Zone 2", "quote_extra": "E24",
+      "text": {
+        "it": "Sulle Cosori Turbo Tower e Turbo Tower Pro il codice E24 indica un circuito aperto nel sensore di temperatura superiore della zona 2. Il manuale non prevede interventi dell'utente: contatta l'assistenza clienti Cosori.",
+        "en": "On the Cosori Turbo Tower and Turbo Tower Pro, code E24 means an open circuit in the upper temperature sensor of zone 2. The manual gives no user fix: contact Cosori customer support.",
+        "es": "En las Cosori Turbo Tower y Turbo Tower Pro, el código E24 indica un circuito abierto en el sensor de temperatura superior de la zona 2. El manual no prevé ninguna intervención del usuario: contacta con el servicio de atención al cliente de Cosori.",
+        "fr": "Sur les Cosori Turbo Tower et Turbo Tower Pro, le code E24 indique un circuit ouvert dans le capteur de température supérieur de la zone 2. Le manuel ne prévoit aucune intervention de l'utilisateur : contactez le service client Cosori."
+      }
+    },
+    "cosori_tt_e25": {
+      "code": "E25", "display_code": "E25", "aliases": [], "severity": "hardware", "quote": "short circuit in the upper temperature monitor of Zone 2", "quote_extra": "E25",
+      "text": {
+        "it": "Sulle Cosori Turbo Tower e Turbo Tower Pro il codice E25 indica un cortocircuito nel sensore di temperatura superiore della zona 2. Il manuale non prevede interventi dell'utente: contatta l'assistenza clienti Cosori.",
+        "en": "On the Cosori Turbo Tower and Turbo Tower Pro, code E25 means a short circuit in the upper temperature sensor of zone 2. The manual gives no user fix: contact Cosori customer support.",
+        "es": "En las Cosori Turbo Tower y Turbo Tower Pro, el código E25 indica un cortocircuito en el sensor de temperatura superior de la zona 2. El manual no prevé ninguna intervención del usuario: contacta con el servicio de atención al cliente de Cosori.",
+        "fr": "Sur les Cosori Turbo Tower et Turbo Tower Pro, le code E25 indique un court-circuit dans le capteur de température supérieur de la zone 2. Le manuel ne prévoit aucune intervention de l'utilisateur : contactez le service client Cosori."
+      }
+    },
+    "cosori_tt_e28": {
+      "code": "E28", "display_code": "E28", "aliases": [], "severity": "cooldown", "quote": "Overheat protection", "quote_extra": "E28",
+      "text": {
+        "it": "Sulle Cosori Turbo Tower e Turbo Tower Pro il codice E28 indica che è intervenuta la protezione contro il surriscaldamento della zona 2. Spegni la friggitrice, staccala dalla presa e lasciala raffreddare completamente; se E28 ricompare, contatta l'assistenza clienti Cosori.",
+        "en": "On the Cosori Turbo Tower and Turbo Tower Pro, code E28 means that the overheat protection of zone 2 has been triggered. Switch the fryer off, unplug it and let it cool down completely; if E28 comes back, contact Cosori customer support.",
+        "es": "En las Cosori Turbo Tower y Turbo Tower Pro, el código E28 indica que se ha activado la protección contra el sobrecalentamiento de la zona 2. Apaga la freidora, desenchúfala y déjala enfriar por completo; si E28 vuelve a aparecer, contacta con el servicio de atención al cliente de Cosori.",
+        "fr": "Sur les Cosori Turbo Tower et Turbo Tower Pro, le code E28 indique que la protection contre la surchauffe de la zone 2 s'est déclenchée. Éteignez la friteuse, débranchez-la et laissez-la refroidir complètement ; si E28 réapparaît, contactez le service client Cosori."
+      }
+    },
+    "cosori_tt_e30": {
+      "code": "E30", "display_code": "E30", "aliases": [], "severity": "hardware", "quote": "lower motor", "quote_extra": "E30",
+      "text": {
+        "it": "Sulle Cosori Turbo Tower e Turbo Tower Pro il codice E30 indica un guasto del motore inferiore. Il manuale non prevede interventi dell'utente: contatta l'assistenza clienti Cosori.",
+        "en": "On the Cosori Turbo Tower and Turbo Tower Pro, code E30 means a fault in the lower motor. The manual gives no user fix: contact Cosori customer support.",
+        "es": "En las Cosori Turbo Tower y Turbo Tower Pro, el código E30 indica una avería del motor inferior. El manual no prevé ninguna intervención del usuario: contacta con el servicio de atención al cliente de Cosori.",
+        "fr": "Sur les Cosori Turbo Tower et Turbo Tower Pro, le code E30 indique une panne du moteur inférieur. Le manuel ne prévoit aucune intervention de l'utilisateur : contactez le service client Cosori."
+      }
+    },
+    "cosori_ttpro_e26": {
+      "code": "E26", "display_code": "E26", "aliases": [], "severity": "hardware", "quote": "open circuit in the lower temperature monitor of Zone 2", "quote_extra": "E26",
+      "text": {
+        "it": "Sulla Cosori Turbo Tower Pro il codice E26 indica un circuito aperto nel sensore di temperatura inferiore della zona 2. Il manuale non prevede interventi dell'utente: contatta l'assistenza clienti Cosori.",
+        "en": "On the Cosori Turbo Tower Pro, code E26 means an open circuit in the lower temperature sensor of zone 2. The manual gives no user fix: contact Cosori customer support.",
+        "es": "En la Cosori Turbo Tower Pro, el código E26 indica un circuito abierto en el sensor de temperatura inferior de la zona 2. El manual no prevé ninguna intervención del usuario: contacta con el servicio de atención al cliente de Cosori.",
+        "fr": "Sur la Cosori Turbo Tower Pro, le code E26 indique un circuit ouvert dans le capteur de température inférieur de la zone 2. Le manuel ne prévoit aucune intervention de l'utilisateur : contactez le service client Cosori."
+      }
+    },
+    "cosori_ttpro_e27": {
+      "code": "E27", "display_code": "E27", "aliases": [], "severity": "hardware", "quote": "short circuit in the lower temperature monitor of Zone 2", "quote_extra": "E27",
+      "text": {
+        "it": "Sulla Cosori Turbo Tower Pro il codice E27 indica un cortocircuito nel sensore di temperatura inferiore della zona 2. Il manuale non prevede interventi dell'utente: contatta l'assistenza clienti Cosori.",
+        "en": "On the Cosori Turbo Tower Pro, code E27 means a short circuit in the lower temperature sensor of zone 2. The manual gives no user fix: contact Cosori customer support.",
+        "es": "En la Cosori Turbo Tower Pro, el código E27 indica un cortocircuito en el sensor de temperatura inferior de la zona 2. El manual no prevé ninguna intervención del usuario: contacta con el servicio de atención al cliente de Cosori.",
+        "fr": "Sur la Cosori Turbo Tower Pro, le code E27 indique un court-circuit dans le capteur de température inférieur de la zone 2. Le manuel ne prévoit aucune intervention de l'utilisateur : contactez le service client Cosori."
+      }
+    },
+    "cosori_cp158_e1": {
+      "code": "E1", "display_code": "E1", "aliases": [], "severity": "hardware", "quote": "There is an open circuit in the temperature monitor", "quote_extra": "E1",
+      "text": {
+        "it": "Sulla Cosori Premium CP158 (versione europea) il codice E1 indica un circuito aperto nel sensore di temperatura. Il manuale non prevede interventi dell'utente: contatta l'assistenza clienti Cosori.",
+        "en": "On the Cosori Premium CP158 (European version), code E1 means an open circuit in the temperature sensor. The manual gives no user fix: contact Cosori customer support.",
+        "es": "En la Cosori Premium CP158 (versión europea), el código E1 indica un circuito abierto en el sensor de temperatura. El manual no prevé ninguna intervención del usuario: contacta con el servicio de atención al cliente de Cosori.",
+        "fr": "Sur la Cosori Premium CP158 (version européenne), le code E1 indique un circuit ouvert dans le capteur de température. Le manuel ne prévoit aucune intervention de l'utilisateur : contactez le service client Cosori."
+      }
+    },
+    "cosori_cp158_e2": {
+      "code": "E2", "display_code": "E2", "aliases": [], "severity": "hardware", "quote": "There is a short circuit in the temperature monitor", "quote_extra": "E2",
+      "text": {
+        "it": "Sulla Cosori Premium CP158 (versione europea) il codice E2 indica un cortocircuito nel sensore di temperatura. Il manuale non prevede interventi dell'utente: contatta l'assistenza clienti Cosori.",
+        "en": "On the Cosori Premium CP158 (European version), code E2 means a short circuit in the temperature sensor. The manual gives no user fix: contact Cosori customer support.",
+        "es": "En la Cosori Premium CP158 (versión europea), el código E2 indica un cortocircuito en el sensor de temperatura. El manual no prevé ninguna intervención del usuario: contacta con el servicio de atención al cliente de Cosori.",
+        "fr": "Sur la Cosori Premium CP158 (version européenne), le code E2 indique un court-circuit dans le capteur de température. Le manuel ne prévoit aucune intervention de l'utilisateur : contactez le service client Cosori."
+      }
+    },
+    "xiaomi_maf14_e1": {
+      "code": "E1", "display_code": "E1", "aliases": [], "severity": "hardware", "quote": "the sensor has a broken circuit", "quote_extra": "If the display shows E1",
+      "text": {
+        "it": "Sulla Xiaomi Smart Air Fryer 4,5 L il codice E1 indica che il sensore ha un circuito interrotto. Xiaomi indica di contattare l'assistenza post-vendita per un controllo.",
+        "en": "On the Xiaomi Smart Air Fryer 4.5L, code E1 means the sensor has a broken circuit. Xiaomi advises contacting after-sales service for an inspection.",
+        "es": "En la Xiaomi Smart Air Fryer 4,5 L, el código E1 indica que el sensor tiene un circuito interrumpido. Xiaomi indica contactar con el servicio posventa para una revisión.",
+        "fr": "Sur la Xiaomi Smart Air Fryer 4,5 L, le code E1 indique que le capteur a un circuit interrompu. Xiaomi conseille de contacter le service après-vente pour un contrôle."
+      }
+    },
+    "xiaomi_maf14_e2": {
+      "code": "E2", "display_code": "E2", "aliases": [], "severity": "hardware", "quote": "the sensor has a short circuit", "quote_extra": "If the display shows E2",
+      "text": {
+        "it": "Sulla Xiaomi Smart Air Fryer 4,5 L il codice E2 indica che il sensore è in cortocircuito. Xiaomi indica di contattare l'assistenza post-vendita per un controllo.",
+        "en": "On the Xiaomi Smart Air Fryer 4.5L, code E2 means the sensor has a short circuit. Xiaomi advises contacting after-sales service for an inspection.",
+        "es": "En la Xiaomi Smart Air Fryer 4,5 L, el código E2 indica que el sensor está en cortocircuito. Xiaomi indica contactar con el servicio posventa para una revisión.",
+        "fr": "Sur la Xiaomi Smart Air Fryer 4,5 L, le code E2 indique que le capteur est en court-circuit. Xiaomi conseille de contacter le service après-vente pour un contrôle."
+      }
+    },
+    "xiaomi_maf02_e1": {
+      "code": "E1", "display_code": "E1", "aliases": [], "severity": "hardware", "quote": "it indicates an issue with the temperature sensor or the heating element", "quote_extra": "error code E1 or E2",
+      "text": {
+        "it": "Sulla Xiaomi Mi Smart Air Fryer 3,5 L il codice E1 indica un problema al sensore di temperatura o all'elemento riscaldante. Stacca la spina, controlla che prese d'aria e resistenza non siano ostruite, attendi qualche minuto e riaccendi. Se E1 resta, non usare la friggitrice e contatta l'assistenza Xiaomi.",
+        "en": "On the Xiaomi Mi Smart Air Fryer 3.5L, code E1 indicates a problem with the temperature sensor or the heating element. Unplug it, check that the air vents and heating element are not blocked, wait a few minutes and switch it back on. If E1 persists, stop using the fryer and contact Xiaomi support.",
+        "es": "En la Xiaomi Mi Smart Air Fryer 3,5 L, el código E1 indica un problema en el sensor de temperatura o en el elemento calefactor. Desenchúfala, comprueba que las salidas de aire y la resistencia no estén obstruidas, espera unos minutos y vuelve a encenderla. Si E1 persiste, deja de usar la freidora y contacta con el servicio de Xiaomi.",
+        "fr": "Sur la Xiaomi Mi Smart Air Fryer 3,5 L, le code E1 indique un problème au niveau du capteur de température ou de l'élément chauffant. Débranchez-la, vérifiez que les sorties d'air et la résistance ne sont pas obstruées, attendez quelques minutes et rallumez-la. Si E1 persiste, cessez d'utiliser la friteuse et contactez le service Xiaomi."
+      }
+    },
+    "xiaomi_maf02_e2": {
+      "code": "E2", "display_code": "E2", "aliases": [], "severity": "hardware", "quote": "it indicates an issue with the temperature sensor or the heating element", "quote_extra": "error code E1 or E2",
+      "text": {
+        "it": "Sulla Xiaomi Mi Smart Air Fryer 3,5 L il codice E2 indica un problema al sensore di temperatura o all'elemento riscaldante. Stacca la spina, controlla che prese d'aria e resistenza non siano ostruite, attendi qualche minuto e riaccendi. Se E2 resta, non usare la friggitrice e contatta l'assistenza Xiaomi.",
+        "en": "On the Xiaomi Mi Smart Air Fryer 3.5L, code E2 indicates a problem with the temperature sensor or the heating element. Unplug it, check that the air vents and heating element are not blocked, wait a few minutes and switch it back on. If E2 persists, stop using the fryer and contact Xiaomi support.",
+        "es": "En la Xiaomi Mi Smart Air Fryer 3,5 L, el código E2 indica un problema en el sensor de temperatura o en el elemento calefactor. Desenchúfala, comprueba que las salidas de aire y la resistencia no estén obstruidas, espera unos minutos y vuelve a encenderla. Si E2 persiste, deja de usar la freidora y contacta con el servicio de Xiaomi.",
+        "fr": "Sur la Xiaomi Mi Smart Air Fryer 3,5 L, le code E2 indique un problème au niveau du capteur de température ou de l'élément chauffant. Débranchez-la, vérifiez que les sorties d'air et la résistance ne sont pas obstruées, attendez quelques minutes et rallumez-la. Si E2 persiste, cessez d'utiliser la friteuse et contactez le service Xiaomi."
+      }
+    },
+    "tefal_my741_e1": {
+      "code": "E1", "display_code": "E1", "aliases": [], "severity": "hardware", "quote": "Top sensor has a short circuit", "quote_extra": "authorised service centre",
+      "text": {
+        "it": "Sulla Tefal Multicook ActiFry il codice E1 indica un cortocircuito del sensore di temperatura superiore. Tefal indica di rivolgersi a un centro assistenza autorizzato.",
+        "en": "On the Tefal Multicook ActiFry, code E1 means a short circuit in the top temperature sensor. Tefal advises contacting an authorised service centre.",
+        "es": "En la Tefal Multicook ActiFry, el código E1 indica un cortocircuito del sensor de temperatura superior. Tefal indica acudir a un servicio técnico autorizado.",
+        "fr": "Sur la Tefal Multicook ActiFry, le code E1 indique un court-circuit du capteur de température supérieur. Tefal conseille de s'adresser à un centre de service agréé."
+      }
+    },
+    "tefal_my741_e2": {
+      "code": "E2", "display_code": "E2", "aliases": [], "severity": "hardware", "quote": "Top sensor has an open circuit", "quote_extra": "authorised service centre",
+      "text": {
+        "it": "Sulla Tefal Multicook ActiFry il codice E2 indica un circuito aperto del sensore di temperatura superiore. Tefal indica di rivolgersi a un centro assistenza autorizzato.",
+        "en": "On the Tefal Multicook ActiFry, code E2 means a open circuit in the top temperature sensor. Tefal advises contacting an authorised service centre.",
+        "es": "En la Tefal Multicook ActiFry, el código E2 indica un circuito abierto del sensor de temperatura superior. Tefal indica acudir a un servicio técnico autorizado.",
+        "fr": "Sur la Tefal Multicook ActiFry, le code E2 indique un circuit ouvert du capteur de température supérieur. Tefal conseille de s'adresser à un centre de service agréé."
+      }
+    },
+    "tefal_my741_e3": {
+      "code": "E3", "display_code": "E3", "aliases": [], "severity": "hardware", "quote": "Bottom sensor has a short circuit", "quote_extra": "authorised service centre",
+      "text": {
+        "it": "Sulla Tefal Multicook ActiFry il codice E3 indica un cortocircuito del sensore di temperatura inferiore. Tefal indica di rivolgersi a un centro assistenza autorizzato.",
+        "en": "On the Tefal Multicook ActiFry, code E3 means a short circuit in the bottom temperature sensor. Tefal advises contacting an authorised service centre.",
+        "es": "En la Tefal Multicook ActiFry, el código E3 indica un cortocircuito del sensor de temperatura inferior. Tefal indica acudir a un servicio técnico autorizado.",
+        "fr": "Sur la Tefal Multicook ActiFry, le code E3 indique un court-circuit du capteur de température inférieur. Tefal conseille de s'adresser à un centre de service agréé."
+      }
+    },
+    "tefal_my741_e4": {
+      "code": "E4", "display_code": "E4", "aliases": [], "severity": "hardware", "quote": "Bottom sensor has an open circuit", "quote_extra": "authorised service centre",
+      "text": {
+        "it": "Sulla Tefal Multicook ActiFry il codice E4 indica un circuito aperto del sensore di temperatura inferiore. Tefal indica di rivolgersi a un centro assistenza autorizzato.",
+        "en": "On the Tefal Multicook ActiFry, code E4 means a open circuit in the bottom temperature sensor. Tefal advises contacting an authorised service centre.",
+        "es": "En la Tefal Multicook ActiFry, el código E4 indica un circuito abierto del sensor de temperatura inferior. Tefal indica acudir a un servicio técnico autorizado.",
+        "fr": "Sur la Tefal Multicook ActiFry, le code E4 indique un circuit ouvert du capteur de température inférieur. Tefal conseille de s'adresser à un centre de service agréé."
       }
     }
   }
