@@ -363,6 +363,17 @@
       "manual": { "url": "https://cosori.com/cdn/shop/files/CPDV_2308_CAF-R901-AUS_M1_print_en_V7.pdf", "host": "official", "language": "en", "pdf_page": 19, "printed_page": 19, "file": "cosori_caf_r901_aus.pdf" },
       "photo": { "url": null, "host": null },
       "codes": ["cosori_r901_e1", "cosori_r901_e2", "cosori_r901_e3", "cosori_r901_e4", "cosori_r901_e21", "cosori_r901_e22"]
+    },
+    {
+      "id": "cosori-caf-tf901-kus",
+      "brand": "Cosori", "brand_slug": "cosori",
+      "route_slug": "twinfry-9-quart-double-air-fryer",
+      "model_spec": "CAF-TF901-KUS",
+      "names": { "it": "Twinfry 9.0-Quart Air Fryer", "en": "Twinfry 9.0-Quart Air Fryer", "es": "Twinfry 9.0-Quart Air Fryer", "fr": "Twinfry 9.0-Quart Air Fryer" },
+      "specs": { "capacity_liters": 8.6, "wattage": 1750 },
+      "manual": { "url": "https://cosori.com/cdn/shop/files/6100000107_Air_Fryer_Manual_US_A1-260528.pdf", "host": "official", "language": "en", "pdf_page": 21, "printed_page": 21, "file": "cosori_caf_tf901_kus.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["cosori_tf901_e1", "cosori_tf901_e2", "cosori_tf901_e3", "cosori_tf901_e21", "cosori_tf901_e22", "cosori_tf901_e24", "cosori_tf901_e25", "cosori_tf901_e26", "cosori_tf901_e27", "cosori_tf901_e28"]
     }
   ],
   "codes": {
@@ -998,6 +1009,96 @@
         "en": "There is a short circuit in the temperature sensor of the right basket. Contact Customer Service.",
         "es": "Hay un cortocircuito en el sensor de temperatura de la cesta derecha. Contacta al Servicio de Atención al Cliente.",
         "fr": "Il y a un court-circuit dans le capteur de température du panier droit. Contactez le Service Après-Vente."
+      }
+    },
+    "cosori_tf901_e1": {
+      "code": "E1", "display_code": "E1", "aliases": [], "severity": "hardware", "quote": "open circuit in the upper temperature monitor of ZONE 1", "quote_extra": "Customer Support",
+      "text": {
+        "it": "C'è un circuito aperto nel sensore di temperatura superiore della zona 1. Contatta l'Assistenza Clienti.",
+        "en": "There is an open circuit in the upper temperature sensor of zone 1. Contact Customer Service.",
+        "es": "Hay un circuito abierto en el sensor de temperatura superior de la zona 1. Contacta al Servicio de Atención al Cliente.",
+        "fr": "Il y a un circuit ouvert dans le capteur de température supérieur de la zone 1. Contactez le Service Après-Vente."
+      }
+    },
+    "cosori_tf901_e2": {
+      "code": "E2", "display_code": "E2", "aliases": [], "severity": "hardware", "quote": "short circuit in the upper temperature monitor of ZONE 1", "quote_extra": "Customer Support",
+      "text": {
+        "it": "C'è un cortocircuito nel sensore di temperatura superiore della zona 1. Contatta l'Assistenza Clienti.",
+        "en": "There is a short circuit in the upper temperature sensor of zone 1. Contact Customer Service.",
+        "es": "Hay un cortocircuito en el sensor de temperatura superior de la zona 1. Contacta al Servicio de Atención al Cliente.",
+        "fr": "Il y a un court-circuit dans le capteur de température supérieur de la zone 1. Contactez le Service Après-Vente."
+      }
+    },
+    "cosori_tf901_e3": {
+      "code": "E3", "display_code": "E3", "aliases": [], "severity": "cooldown", "quote": "ZONE 1 overheat protection has activated", "quote_extra": "Customer Support",
+      "text": {
+        "it": "Si è attivata la protezione contro il surriscaldamento della zona 1 della friggitrice ad aria. Spegni e scollega la friggitrice dalla corrente e lasciala raffreddare completamente. Se il display continua a mostrare \"E3\", contatta l'Assistenza Clienti.",
+        "en": "The air fryer's overheat protection in zone 1 has been activated. Turn off and unplug the air fryer and let it cool down completely. If the display still shows \"E3\", contact Customer Service.",
+        "es": "Se ha activado la protección contra el sobrecalentamiento de la zona 1 de la freidora de aire. Apaga y desconecta la freidora de la corriente y déjala enfriar completamente. Si el display sigue mostrando \"E3\", contacta al Servicio de Atención al Cliente.",
+        "fr": "La protection contre la surchauffe de la zone 1 de la friteuse à air s'est activée. Éteignez et débranchez la friteuse et laissez-la refroidir complètement. Si l'écran continue d'afficher \"E3\", contactez le Service Après-Vente."
+      }
+    },
+    "cosori_tf901_e21": {
+      "code": "E21", "display_code": "E21", "aliases": [], "severity": "hardware", "quote": "open circuit in the lower temperature monitor of ZONE 1", "quote_extra": "Customer Support",
+      "text": {
+        "it": "C'è un circuito aperto nel sensore di temperatura inferiore della zona 1. Contatta l'Assistenza Clienti.",
+        "en": "There is an open circuit in the lower temperature sensor of zone 1. Contact Customer Service.",
+        "es": "Hay un circuito abierto en el sensor de temperatura inferior de la zona 1. Contacta al Servicio de Atención al Cliente.",
+        "fr": "Il y a un circuit ouvert dans le capteur de température inférieur de la zone 1. Contactez le Service Après-Vente."
+      }
+    },
+    "cosori_tf901_e22": {
+      "code": "E22", "display_code": "E22", "aliases": [], "severity": "hardware", "quote": "short circuit in the lower temperature monitor of ZONE 1", "quote_extra": "Customer Support",
+      "text": {
+        "it": "C'è un cortocircuito nel sensore di temperatura inferiore della zona 1. Contatta l'Assistenza Clienti.",
+        "en": "There is a short circuit in the lower temperature sensor of zone 1. Contact Customer Service.",
+        "es": "Hay un cortocircuito en el sensor de temperatura inferior de la zona 1. Contacta al Servicio de Atención al Cliente.",
+        "fr": "Il y a un court-circuit dans le capteur de température inférieur de la zone 1. Contactez le Service Après-Vente."
+      }
+    },
+    "cosori_tf901_e24": {
+      "code": "E24", "display_code": "E24", "aliases": [], "severity": "hardware", "quote": "open circuit in the upper temperature monitor of ZONE 2", "quote_extra": "Customer Support",
+      "text": {
+        "it": "C'è un circuito aperto nel sensore di temperatura superiore della zona 2. Contatta l'Assistenza Clienti.",
+        "en": "There is an open circuit in the upper temperature sensor of zone 2. Contact Customer Service.",
+        "es": "Hay un circuito abierto en el sensor de temperatura superior de la zona 2. Contacta al Servicio de Atención al Cliente.",
+        "fr": "Il y a un circuit ouvert dans le capteur de température supérieur de la zone 2. Contactez le Service Après-Vente."
+      }
+    },
+    "cosori_tf901_e25": {
+      "code": "E25", "display_code": "E25", "aliases": [], "severity": "hardware", "quote": "short circuit in the upper temperature monitor of ZONE 2", "quote_extra": "Customer Support",
+      "text": {
+        "it": "C'è un cortocircuito nel sensore di temperatura superiore della zona 2. Contatta l'Assistenza Clienti.",
+        "en": "There is a short circuit in the upper temperature sensor of zone 2. Contact Customer Service.",
+        "es": "Hay un cortocircuito en el sensor de temperatura superior de la zona 2. Contacta al Servicio de Atención al Cliente.",
+        "fr": "Il y a un court-circuit dans le capteur de température supérieur de la zone 2. Contactez le Service Après-Vente."
+      }
+    },
+    "cosori_tf901_e26": {
+      "code": "E26", "display_code": "E26", "aliases": [], "severity": "hardware", "quote": "open circuit in the lower temperature monitor of ZONE 2", "quote_extra": "Customer Support",
+      "text": {
+        "it": "C'è un circuito aperto nel sensore di temperatura inferiore della zona 2. Contatta l'Assistenza Clienti.",
+        "en": "There is an open circuit in the lower temperature sensor of zone 2. Contact Customer Service.",
+        "es": "Hay un circuito abierto en el sensor de temperatura inferior de la zona 2. Contacta al Servicio de Atención al Cliente.",
+        "fr": "Il y a un circuit ouvert dans le capteur de température inférieur de la zone 2. Contactez le Service Après-Vente."
+      }
+    },
+    "cosori_tf901_e27": {
+      "code": "E27", "display_code": "E27", "aliases": [], "severity": "hardware", "quote": "short circuit in the lower temperature monitor of ZONE 2", "quote_extra": "Customer Support",
+      "text": {
+        "it": "C'è un cortocircuito nel sensore di temperatura inferiore della zona 2. Contatta l'Assistenza Clienti.",
+        "en": "There is a short circuit in the lower temperature sensor of zone 2. Contact Customer Service.",
+        "es": "Hay un cortocircuito en el sensor de temperatura inferior de la zona 2. Contacta al Servicio de Atención al Cliente.",
+        "fr": "Il y a un court-circuit dans le capteur de température inférieur de la zone 2. Contactez le Service Après-Vente."
+      }
+    },
+    "cosori_tf901_e28": {
+      "code": "E28", "display_code": "E28", "aliases": [], "severity": "cooldown", "quote": "ZONE 2 overheat protection has activated", "quote_extra": "Customer Support",
+      "text": {
+        "it": "Si è attivata la protezione contro il surriscaldamento della zona 2 della friggitrice ad aria. Spegni e scollega la friggitrice dalla corrente e lasciala raffreddare completamente. Se il display continua a mostrare \"E28\", contatta l'Assistenza Clienti.",
+        "en": "The air fryer's overheat protection in zone 2 has been activated. Turn off and unplug the air fryer and let it cool down completely. If the display still shows \"E28\", contact Customer Service.",
+        "es": "Se ha activado la protección contra el sobrecalentamiento de la zona 2 de la freidora de aire. Apaga y desconecta la freidora de la corriente y déjala enfriar completamente. Si el display sigue mostrando \"E28\", contacta al Servicio de Atención al Cliente.",
+        "fr": "La protection contre la surchauffe de la zone 2 de la friteuse à air s'est activée. Éteignez et débranchez la friteuse et laissez-la refroidir complètement. Si l'écran continue d'afficher \"E28\", contactez le Service Après-Vente."
       }
     }
   }
