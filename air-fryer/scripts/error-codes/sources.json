@@ -662,10 +662,10 @@
     "instant_us_e1": {
       "code": "E1", "display_code": "E1", "aliases": [], "severity": "hardware", "quote": "Open circuit.",
       "text": {
-        "it": "Sulla Instant Vortex Plus 6 QT il codice E1 indica che il circuito del sensore termico è interrotto. Non è riparabile da soli: contatta l'assistenza clienti Instant.",
-        "en": "On the Instant Vortex Plus 6 QT, code E1 means the thermal sensor circuit is broken. It is not user-repairable: contact Instant customer care.",
-        "es": "En la Instant Vortex Plus 6 QT, el código E1 indica que el circuito del sensor térmico está interrumpido. No se puede reparar por cuenta propia: contacta con la atención al cliente de Instant.",
-        "fr": "Sur l'Instant Vortex Plus 6 QT, le code E1 indique que le circuit du capteur thermique est coupé. Ce n'est pas réparable soi-même : contactez le service client Instant."
+        "it": "Sulla Instant Vortex Plus 6 QT il codice E1 indica un circuito aperto. Non è riparabile da soli: contatta l'assistenza clienti Instant.",
+        "en": "On the Instant Vortex Plus 6 QT, code E1 means an open circuit. It is not user-repairable: contact Instant customer care.",
+        "es": "En la Instant Vortex Plus 6 QT, el código E1 indica un circuito abierto. No se puede reparar por cuenta propia: contacta con la atención al cliente de Instant.",
+        "fr": "Sur l'Instant Vortex Plus 6 QT, le code E1 indique un circuit ouvert. Ce n'est pas réparable soi-même : contactez le service client Instant."
       }
     },
     "instant_us_e2": {
