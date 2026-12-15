@@ -341,6 +341,28 @@
       "manual": { "url": "https://cosori.com/cdn/shop/files/TurboBlaze_Manual_US.pdf", "host": "official", "language": "en", "pdf_page": 18, "printed_page": 18, "file": "cosori_turboblaze_us.pdf" },
       "photo": { "url": null, "host": null },
       "codes": ["cosori_dc601_e01", "cosori_dc601_e02", "cosori_dc601_e04", "cosori_dc601_e21", "cosori_dc601_e22"]
+    },
+    {
+      "id": "cosori-caf-r901-aus-9-0-quart-dual-basket-air-fryer",
+      "brand": "Cosori", "brand_slug": "cosori",
+      "route_slug": "9-0-quart-dual-basket-air-fryer",
+      "model_spec": "CAF-R901-AUS",
+      "names": { "it": "Dual Basket 9.0-Quart Air Fryer", "en": "Dual Basket 9.0-Quart Air Fryer", "es": "Dual Basket 9.0-Quart Air Fryer", "fr": "Dual Basket 9.0-Quart Air Fryer" },
+      "specs": { "capacity_liters": 8.5, "wattage": 1750, "basket_count": 2 },
+      "manual": { "url": "https://cosori.com/cdn/shop/files/CPDV_2308_CAF-R901-AUS_M1_print_en_V7.pdf", "host": "official", "language": "en", "pdf_page": 19, "printed_page": 19, "file": "cosori_caf_r901_aus.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["cosori_r901_e1", "cosori_r901_e2", "cosori_r901_e3", "cosori_r901_e4", "cosori_r901_e21", "cosori_r901_e22"]
+    },
+    {
+      "id": "cosori-caf-r901-aus-9-quart-double-air-fryer",
+      "brand": "Cosori", "brand_slug": "cosori",
+      "route_slug": "9-quart-double-air-fryer",
+      "model_spec": "CAF-R901-AUS",
+      "names": { "it": "Dual Basket 9.0-Quart Air Fryer", "en": "Dual Basket 9.0-Quart Air Fryer", "es": "Dual Basket 9.0-Quart Air Fryer", "fr": "Dual Basket 9.0-Quart Air Fryer" },
+      "specs": { "capacity_liters": 8.5, "wattage": 1750, "basket_count": 2 },
+      "manual": { "url": "https://cosori.com/cdn/shop/files/CPDV_2308_CAF-R901-AUS_M1_print_en_V7.pdf", "host": "official", "language": "en", "pdf_page": 19, "printed_page": 19, "file": "cosori_caf_r901_aus.pdf" },
+      "photo": { "url": null, "host": null },
+      "codes": ["cosori_r901_e1", "cosori_r901_e2", "cosori_r901_e3", "cosori_r901_e4", "cosori_r901_e21", "cosori_r901_e22"]
     }
   ],
   "codes": {
@@ -922,6 +944,60 @@
         "en": "There is a short circuit in the temperature sensor. Contact Customer Service.",
         "es": "Hay un cortocircuito en el sensor de temperatura. Contacta al Servicio de Atención al Cliente.",
         "fr": "Il y a un court-circuit dans le capteur de température. Contactez le Service Après-Vente."
+      }
+    },
+    "cosori_r901_e1": {
+      "code": "E1", "display_code": "E1", "aliases": [], "severity": "hardware", "quote": "There is an open circuit in the temperature monitor of the left basket", "quote_extra": "Customer Support",
+      "text": {
+        "it": "C'è un circuito aperto nel sensore di temperatura del cestello sinistro. Contatta l'Assistenza Clienti.",
+        "en": "There is an open circuit in the temperature sensor of the left basket. Contact Customer Service.",
+        "es": "Hay un circuito abierto en el sensor de temperatura de la cesta izquierda. Contacta al Servicio de Atención al Cliente.",
+        "fr": "Il y a un circuit ouvert dans le capteur de température du panier gauche. Contactez le Service Après-Vente."
+      }
+    },
+    "cosori_r901_e2": {
+      "code": "E2", "display_code": "E2", "aliases": [], "severity": "hardware", "quote": "There is a short circuit in the temperature monitor of the left basket", "quote_extra": "Customer Support",
+      "text": {
+        "it": "C'è un cortocircuito nel sensore di temperatura del cestello sinistro. Contatta l'Assistenza Clienti.",
+        "en": "There is a short circuit in the temperature sensor of the left basket. Contact Customer Service.",
+        "es": "Hay un cortocircuito en el sensor de temperatura de la cesta izquierda. Contacta al Servicio de Atención al Cliente.",
+        "fr": "Il y a un court-circuit dans le capteur de température du panier gauche. Contactez le Service Après-Vente."
+      }
+    },
+    "cosori_r901_e3": {
+      "code": "E3", "display_code": "E3", "aliases": [], "severity": "cooldown", "quote": "overheat protection has activated", "quote_extra": "Customer Support",
+      "text": {
+        "it": "Si è attivata la protezione contro il surriscaldamento della friggitrice ad aria. Spegni e scollega la friggitrice dalla corrente e lasciala raffreddare completamente. Se il display continua a mostrare \"E3\", contatta l'Assistenza Clienti.",
+        "en": "The air fryer's overheat protection has been activated. Turn off and unplug the air fryer and let it cool down completely. If the display still shows \"E3\", contact Customer Service.",
+        "es": "Se ha activado la protección contra el sobrecalentamiento de la freidora de aire. Apaga y desconecta la freidora de la corriente y déjala enfriar completamente. Si el display sigue mostrando \"E3\", contacta al Servicio de Atención al Cliente.",
+        "fr": "La protection contre la surchauffe de la friteuse à air s'est activée. Éteignez et débranchez la friteuse et laissez-la refroidir complètement. Si l'écran continue d'afficher \"E3\", contactez le Service Après-Vente."
+      }
+    },
+    "cosori_r901_e4": {
+      "code": "E4", "display_code": "E4", "aliases": [], "severity": "power", "quote": "The air fryer has been plugged into a 220–240V outlet", "quote_extra": "Customer Support",
+      "text": {
+        "it": "La friggitrice ad aria è stata collegata a una presa da 220–240V. Spegni e scollega la friggitrice dalla corrente. Usa la friggitrice ad aria solo con prese da 120V, 60Hz.",
+        "en": "The air fryer has been plugged into a 220–240V outlet. Turn off and unplug the air fryer. Use the air fryer only with 120V, 60Hz outlets.",
+        "es": "La freidora de aire ha sido conectada a una toma de 220–240V. Apaga y desconecta la freidora de la corriente. Usa la freidora de aire solo con tomas de 120V, 60Hz.",
+        "fr": "La friteuse à air a été branchée sur une prise de 220–240V. Éteignez et débranchez la friteuse. Utilisez la friteuse à air uniquement avec des prises de 120V, 60Hz."
+      }
+    },
+    "cosori_r901_e21": {
+      "code": "E21", "display_code": "E21", "aliases": [], "severity": "hardware", "quote": "There is an open circuit in the temperature monitor of the right basket", "quote_extra": "Customer Support",
+      "text": {
+        "it": "C'è un circuito aperto nel sensore di temperatura del cestello destro. Contatta l'Assistenza Clienti.",
+        "en": "There is an open circuit in the temperature sensor of the right basket. Contact Customer Service.",
+        "es": "Hay un circuito abierto en el sensor de temperatura de la cesta derecha. Contacta al Servicio de Atención al Cliente.",
+        "fr": "Il y a un circuit ouvert dans le capteur de température du panier droit. Contactez le Service Après-Vente."
+      }
+    },
+    "cosori_r901_e22": {
+      "code": "E22", "display_code": "E22", "aliases": [], "severity": "hardware", "quote": "There is a short circuit in the temperature monitor of the right basket", "quote_extra": "Customer Support",
+      "text": {
+        "it": "C'è un cortocircuito nel sensore di temperatura del cestello destro. Contatta l'Assistenza Clienti.",
+        "en": "There is a short circuit in the temperature sensor of the right basket. Contact Customer Service.",
+        "es": "Hay un cortocircuito en el sensor de temperatura de la cesta derecha. Contacta al Servicio de Atención al Cliente.",
+        "fr": "Il y a un court-circuit dans le capteur de température du panier droit. Contactez le Service Après-Vente."
       }
     }
   }
