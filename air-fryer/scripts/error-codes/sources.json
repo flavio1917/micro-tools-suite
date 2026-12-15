@@ -325,7 +325,7 @@
       "brand": "Cosori", "brand_slug": "cosori",
       "route_slug": "turboblaze-6-0-quart-smart-air-fryer",
       "model_spec": "CAF-DC601-KUS",
-      "names": { "it": "TurboBlaze 6.0-Quart Smart Air Fryer", "en": "TurboBlaze 6.0-Quart Smart Air Fryer", "es": "TurboBlaze 6.0-Quart Smart Air Fryer", "fr": "TurboBlaze 6.0-Quart Smart Air Fryer" },
+      "names": { "it": "TurboBlaze 6.0-Quart Air Fryer", "en": "TurboBlaze 6.0-Quart Air Fryer", "es": "TurboBlaze 6.0-Quart Air Fryer", "fr": "TurboBlaze 6.0-Quart Air Fryer" },
       "specs": { "capacity_liters": 5.7, "wattage": 1725, "basket_count": 1 },
       "manual": { "url": "https://cosori.com/cdn/shop/files/TurboBlaze_Manual_US.pdf", "host": "official", "language": "en", "pdf_page": 18, "printed_page": 18, "file": "cosori_turboblaze_us.pdf" },
       "photo": { "url": null, "host": null },

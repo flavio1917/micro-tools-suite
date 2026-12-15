@@ -1471,7 +1471,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "cosori-caf-dc601-kus-turboblaze-6-0-quart-smart-air-fryer",
@@ -1479,10 +1479,10 @@
     "brand_slug": "cosori",
     "brand": "Cosori",
     "model_names": {
-      "it": "TurboBlaze 6.0-Quart Smart Air Fryer",
-      "en": "TurboBlaze 6.0-Quart Smart Air Fryer",
-      "es": "TurboBlaze 6.0-Quart Smart Air Fryer",
-      "fr": "TurboBlaze 6.0-Quart Smart Air Fryer"
+      "it": "TurboBlaze 6.0-Quart Air Fryer",
+      "en": "TurboBlaze 6.0-Quart Air Fryer",
+      "es": "TurboBlaze 6.0-Quart Air Fryer",
+      "fr": "TurboBlaze 6.0-Quart Air Fryer"
     },
     "model_spec": "CAF-DC601-KUS",
     "specs": {
@@ -1710,7 +1710,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "cosori-caf-tf901-kus",
@@ -3315,7 +3315,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "instant-afb6112ss",
@@ -3427,7 +3427,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "instant-daf8132ss",
@@ -3540,7 +3540,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "instant-afb9002bk",
@@ -3653,7 +3653,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "instant-afb6002bk",
@@ -3765,7 +3765,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "instant-afb6132bk",
@@ -3877,7 +3877,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "tefal-ah950",
@@ -4132,7 +4132,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "cecotec-03300",
@@ -4243,7 +4243,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "cecotec-109328",
@@ -4355,7 +4355,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "cecotec-03491",
@@ -4466,7 +4466,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "xiaomi-maf10",
@@ -4578,7 +4578,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "ninja-af100eu",
@@ -4647,7 +4647,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "ninja-af160eu",
@@ -4716,7 +4716,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "ninja-af400eu",
@@ -4786,7 +4786,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "ninja-sl400eu",
@@ -4856,7 +4856,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "ninja-af500eu",
@@ -4925,7 +4925,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "delonghi-fh1394",
@@ -5120,7 +5120,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "ninja-fn101",
@@ -5229,7 +5229,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "tower-t17177",
@@ -5342,7 +5342,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "gourmia-gaf818",
@@ -5501,7 +5501,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "chefman-rj38-sqpf-5t",
@@ -5612,7 +5612,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "typhur-dome-2",
@@ -5931,7 +5931,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "instant-140-3006-01",
@@ -6043,7 +6043,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "cosori-caf-dc121-aeur",
@@ -6412,7 +6412,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "cosori-caf-dc112-aes",
@@ -6865,7 +6865,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "cosori-cp158-af-rxb",
@@ -6977,7 +6977,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "xiaomi-maf14",
@@ -7090,7 +7090,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "xiaomi-maf02",
@@ -7202,7 +7202,7 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   },
   {
     "canonical_slug": "tefal-my741c40",
@@ -7395,6 +7395,6 @@
         }
       }
     ],
-    "updated_at": "2026-12-15T14:26:52.095593+00:00"
+    "updated_at": "2026-12-15T14:27:14.457169+00:00"
   }
 ]
