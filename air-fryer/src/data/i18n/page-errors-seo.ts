@@ -24,8 +24,6 @@ export interface PageErrorsSeoData {
   brandCodeFaqQ?: string;
   brandCodeFaqA?: string;
   brandAndMore?: string;
-  // Suggerimento sul codice esatto mostrato accanto alla marca (es. E03 nella sezione E3).
-  codeOnDisplayTitle?: string;
   brandSeeTable?: string;
   jumpLabel?: string;
   codeSummaryH2?: string;
@@ -82,7 +80,6 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     brandCodeFaqQ: "Cosa significa l'errore {code} sulla friggitrice ad aria {brand}?",
     brandCodeFaqA: "{meaning} Il codice {code} è documentato su: {models}.",
     brandAndMore: "e altri",
-    codeOnDisplayTitle: "Codice mostrato sul display:",
     brandSeeTable: "Per gli altri modelli vedi la tabella.",
     jumpLabel: "Vai a:",
     codeSummaryH2: "Cosa significano E1, E2, E3 ed E4, marca per marca",
@@ -188,7 +185,6 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     brandCodeFaqQ: "What does error {code} mean on a {brand} air fryer?",
     brandCodeFaqA: "{meaning} Code {code} is documented on: {models}.",
     brandAndMore: "and more",
-    codeOnDisplayTitle: "Code shown on the display:",
     brandSeeTable: "For other models, see the table.",
     jumpLabel: "Jump to:",
     codeSummaryH2: "What E1, E2, E3 and E4 mean, brand by brand",
@@ -294,7 +290,6 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     brandCodeFaqQ: "¿Qué significa el error {code} en la freidora de aire {brand}?",
     brandCodeFaqA: "{meaning} El código {code} está documentado en: {models}.",
     brandAndMore: "y otros",
-    codeOnDisplayTitle: "Código que aparece en la pantalla:",
     brandSeeTable: "Para los demás modelos, consulta la tabla.",
     jumpLabel: "Ir a:",
     codeSummaryH2: "Qué significan E1, E2, E3 y E4, marca por marca",
@@ -400,7 +395,6 @@ export const pageErrorsSeoTranslations: Record<string, PageErrorsSeoData> = {
     brandCodeFaqQ: "Que signifie l'erreur {code} sur une friteuse à air {brand} ?",
     brandCodeFaqA: "{meaning} Le code {code} est documenté sur : {models}.",
     brandAndMore: "et autres",
-    codeOnDisplayTitle: "Code affiché à l'écran :",
     brandSeeTable: "Pour les autres modèles, consultez le tableau.",
     jumpLabel: "Aller à :",
     codeSummaryH2: "Que signifient E1, E2, E3 et E4, marque par marque",
