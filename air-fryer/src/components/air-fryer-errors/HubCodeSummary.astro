@@ -124,7 +124,7 @@ const summary = ['E1', 'E2', 'E3', 'E4']
                 <tr class="bg-white dark:bg-slate-900/40">
                   <td class="px-4 py-3 whitespace-nowrap">
                     <a href={`${hubUrl}${row.brand}/#${toSafeAnchorId('code', row.code)}`} class="font-bold text-orange-600 dark:text-orange-400 hover:underline">{brandDisplayName(row.brand)}</a>
-                    {row.code.toUpperCase() !== group && <span class="ml-1 font-mono text-xs text-slate-500 dark:text-slate-400">{row.code}</span>}
+                    {row.code.toUpperCase() !== group && <>{' '}<span class="ml-1 inline-block rounded border border-slate-200 bg-slate-50 px-1.5 py-0.5 font-mono text-xs text-slate-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300" title={`${seoData.codeOnDisplayTitle || ''} ${row.code}`.trim()}>{row.code}</span></>}
                   </td>
                   <td class="px-4 py-3 text-slate-700 dark:text-slate-300 min-w-[13rem]">{row.meaning}</td>
                   <td class="px-4 py-3 text-slate-500 dark:text-slate-400 min-w-[12rem]">{listModels(row.models)}</td>
