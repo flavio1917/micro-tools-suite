@@ -1,0 +1,315 @@
+---
+import AmazonAffiliate from '../ads/AmazonAffiliate.astro';
+import RelatedTools from '../RelatedTools.astro';
+import MainLayout from '../../layouts/MainLayout.astro';
+import { pageErrorsSeoTranslations } from '../../data/i18n/page-errors-seo';
+import { getAirFryerErrorHubUrl } from '../../lib/air-fryer-error-routes';
+import { homeUrl, toolsHubUrl } from '../../lib/site-urls';
+import AirFryerModelCard from './AirFryerModelCard.astro';
+import { airFryerModels } from '../../lib/air-fryer-db';
+import { toSafeAnchorId } from '../../lib/air-fryer-anchor';
+import { brandResetAnswers } from '../../data/i18n/brand-error-faqs';
+import { brandDisplayName } from '../../lib/brand-display';
+import { variantLines } from '../../data/air-fryer-variants';
+
+const { actualLang, brand, models } = Astro.props;
+const lang = actualLang as 'it' | 'en' | 'es' | 'fr';
+
+const seoData = pageErrorsSeoTranslations[lang] || pageErrorsSeoTranslations['it'];
+
+const brandName = brandDisplayName(brand);
+
+// ---- Tabella dei codici del marchio, ricavata dai modelli documentati ----
+// Testi dal database: si tiene solo la prima frase (alcuni manuali Philips
+// contengono pezzi di altre sezioni incollati dopo la spiegazione).
+// Una frase finisce con . ! ? seguiti da uno spazio: «6.5L» non spezza la frase.
+const SENTENCE = /(?:[^.!?]|[.!?](?=[^\s.!?]))+[.!?]+(?=\s|$)/g;
+const firstSentences = (text: string, max = 170) => {
+  const one = (text || '').replace(/\s*\n\s*/g, ' ').replace(/\s+/g, ' ').trim();
+  const parts = one.match(SENTENCE) || [one];
+  let out = '';
+  for (const part of parts) {
+    const next = `${out} ${part.trim()}`.trim();
+    if (next.length > max) break;
+    out = next;
+  }
+  return out || one.slice(0, max);
+};
+const codeNum = (c: string) => Number((c.match(/\d+/) || ['999'])[0]);
+const byCode = (a: string, b: string) => codeNum(a) - codeNum(b) || a.length - b.length || a.localeCompare(b);
+// Codici che compaiono sul display (E1, E02, LID, "Er. 3"...), non le voci-sintomo (SYMPTOM-FAN...).
+// display_code può contenerne più di uno separati da "/" (Tefal: "Er. 1 / Er. 2"): ogni parte è un codice.
+const CODE_PART = /^[A-Z]{1,3}(?:\.\s?)?\d{0,3}$/i;
+const displayCodesOf = (c: any): string[] => {
+  const parts = String(c.display_code || c.code || '').split('/').map((p) => p.trim()).filter(Boolean);
+  return parts.length > 0 && parts.every((p) => CODE_PART.test(p)) ? parts : [];
+};
+const firstSentence = (text: string) => {
+  const one = (text || '').replace(/\s+/g, ' ').trim();
+  return (one.match(SENTENCE) || [one])[0] || '';
+};
+// Chiave del significato: prima frase, minuscola, spazi compressi, senza punteggiatura finale.
+// Lo stesso codice con significati diversi (es. Cosori E3 su cestello singolo e doppio) dà righe separate.
+const meaningKey = (text: string) => firstSentence(text).toLowerCase().trim().replace(/[\s.!?;:,]+$/, '');
+type CodeRow = { code: string; meaning: string; clean: boolean; severity: string; models: string[] };
+const codeMap = new Map<string, CodeRow>();
+for (const m of models as any[]) {
+  const modelName = `${m.model_names?.[lang] || m.model_names?.en || m.model_spec}${m.model_spec ? ` (${m.model_spec})` : ''}`;
+  for (const c of m.error_codes || []) {
+    for (const code of displayCodesOf(c)) {
+      const loc = c.localized?.[lang] || c.localized?.en || {};
+      const raw = loc.diagnosis || '';
+      const key = `${code}|${meaningKey(raw)}`;
+      const row = codeMap.get(key) || { code, meaning: '', clean: false, severity: loc.severity_label || '', models: [] };
+      const clean = !raw.includes('\n');
+      // A parità di significato preferiamo la spiegazione senza testo incollato, poi la più corta.
+      if (!row.meaning || (clean && !row.clean) || (clean === row.clean && firstSentences(raw).length < row.meaning.length)) {
+        row.meaning = firstSentences(raw);
+        row.clean = clean;
+        row.severity = loc.severity_label || row.severity;
+      }
+      if (!row.models.includes(modelName)) row.models.push(modelName);
+      codeMap.set(key, row);
+    }
+  }
+}
+// Problemi senza codice sul display (es. Xiaomi: "la ventola non gira"), con causa e soluzione.
+const symptomRows: { problem: string; solution: string }[] = [];
+for (const m of models as any[]) {
+  for (const c of m.error_codes || []) {
+    if (displayCodesOf(c).length > 0) continue;
+    const loc = c.localized?.[lang] || c.localized?.en || {};
+    const problem = (loc.user_symptom || '').trim();
+    const solution = firstSentences(loc.diagnosis || '', 220);
+    if (problem && solution && !symptomRows.some((r) => r.problem === problem)) symptomRows.push({ problem, solution });
+  }
+}
+// Una riga per codice + significato: ordine per codice, poi per numero di modelli decrescente.
+const codeRows = [...codeMap.values()].filter((r) => r.meaning).sort((a, b) => byCode(a.code, b.code) || b.models.length - a.models.length);
+const rowsByCode = new Map<string, CodeRow[]>();
+for (const row of codeRows) rowsByCode.set(row.code, [...(rowsByCode.get(row.code) || []), row]);
+// I codici più diffusi contano i codici distinti, non le righe.
+const modelCount = (code: string) => new Set(rowsByCode.get(code)!.flatMap((r) => r.models)).size;
+// Nel title e nelle FAQ i codici principali vanno per famiglia (lettere, poi numero): «E1, E2, Er. 1», non «E1, Er. 1, E2».
+const codeFamily = (c: string) => c.replace(/[^a-z]/gi, '').toUpperCase();
+const byFamily = (a: string, b: string) => codeFamily(a).localeCompare(codeFamily(b)) || byCode(a, b);
+const topCodes = [...rowsByCode.keys()].sort((a, b) => modelCount(b) - modelCount(a) || byCode(a, b)).slice(0, 4).sort(byFamily);
+
+// Titolo e description con i codici reali, entro 60 e 160 caratteri.
+const fill = (tpl: string, n: number) => tpl.replace(/{brand}/g, brandName).replace('{codes}', topCodes.slice(0, n).join(', '));
+const fitTo = (tpl: string, max: number) => {
+  for (let n = topCodes.length; n >= 1; n--) {
+    const text = fill(tpl, n);
+    if (text.replace(/ \| Crispissimo$/, '').length <= max) return text;
+  }
+  return fill(tpl, 1);
+};
+const h1 = (seoData.brandH1 || "").replace('{brand}', brandName);
+const intro = (seoData.brandIntro || "").replace('{brand}', brandName);
+// Senza codici in tabella i template darebbero «:  e soluzioni»: si usano H1 e introduzione.
+const truncateAt = (text: string, max: number) => {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max - 1);
+  return `${cut.slice(0, cut.lastIndexOf(' ') > 0 ? cut.lastIndexOf(' ') : cut.length).replace(/[\s,;:.]+$/, '')}…`;
+};
+// Se nessun codice principale contiene cifre (es. Ninja «E») il template a elenco si legge male:
+// title sul primo codice. La description resta quella del template a elenco.
+const noDigitCodes = topCodes.length > 0 && topCodes.every((code) => !/\d/.test(code));
+const metaTitle = noDigitCodes && seoData.brandMetaTitleNoDigits
+  ? seoData.brandMetaTitleNoDigits.replace(/{brand}/g, brandName).replace('{code}', topCodes[0])
+  : topCodes.length > 0 ? fitTo(seoData.brandMetaTitle || "", 60) : `${h1} | Crispissimo`;
+const metaDescription = topCodes.length > 0 ? fitTo(seoData.brandMetaDescription || "", 160) : truncateAt(intro, 160);
+const listModels = (names: string[]) => names.length > 3 ? `${names.slice(0, 3).join(', ')} ${seoData.brandAndMore || ''}`.trim() : names.join(', ');
+// Una sola domanda per codice. Se il codice ha più significati la risposta li elenca
+// («{significato A} ({modelli A}). {significato B} ({modelli B}).»), al massimo 3, poi rimanda alla tabella.
+const MAX_FAQ_MEANINGS = 3;
+const codeFaqs = topCodes.map((code) => {
+  const rows = rowsByCode.get(code)!;
+  const answer = rows.length === 1
+    ? (seoData.brandCodeFaqA || '').replace('{meaning}', rows[0].meaning).replace(/{code}/g, code).replace('{models}', listModels(rows[0].models))
+    : [
+        ...rows.slice(0, MAX_FAQ_MEANINGS).map((r) => `${firstSentence(r.meaning).replace(/[\s.!?;:,]+$/, '')} (${listModels(r.models)}).`),
+        ...(rows.length > MAX_FAQ_MEANINGS ? [seoData.brandSeeTable || ''] : []),
+      ].join(' ').trim();
+  return {
+    question: (seoData.brandCodeFaqQ || '').replace('{code}', code).replace(/{brand}/g, brandName),
+    answer,
+  };
+}).filter((f) => f.question && f.answer);
+
+const hubUrl = getAirFryerErrorHubUrl(lang);
+
+// Generate alternate URLs
+const tools = { id: 'errori', it: 'codici-errore-friggitrice-ad-aria', en: 'air-fryer-error-codes', es: 'codigos-error-freidora-aire', fr: 'codes-erreur-friteuse-air' };
+const alternateUrls = {
+  it: `https://www.crispissimo.com/strumenti/codici-errore-friggitrice-ad-aria/${brand}/`,
+  en: `https://www.crispissimo.com/en/tools/air-fryer-error-codes/${brand}/`,
+  es: `https://www.crispissimo.com/es/herramientas/codigos-error-freidora-aire/${brand}/`,
+  fr: `https://www.crispissimo.com/fr/outils/codes-erreur-friteuse-air/${brand}/`,
+  "x-default": `https://www.crispissimo.com/strumenti/codici-errore-friggitrice-ad-aria/${brand}/`
+};
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": seoData.breadcrumbHome, "item": homeUrl(lang) },
+    { "@type": "ListItem", "position": 2, "name": seoData.breadcrumbTools, "item": toolsHubUrl(lang) },
+    { "@type": "ListItem", "position": 3, "name": seoData.breadcrumbCurrent, "item": `https://www.crispissimo.com${hubUrl}` },
+    { "@type": "ListItem", "position": 4, "name": brandName, "item": alternateUrls[lang] }
+  ]
+};
+
+// La prima voce del template è la domanda generica su E1: serve solo se la marca ha E1
+// in tabella e non c'è già la domanda per codice su E1 (altrimenti sarebbe un doppione).
+const GENERIC_E1_FAQ_INDEX = 0;
+// La seconda voce del template è «Come posso resettare…»: ha l'ancora #reset (link dall'hub).
+const RESET_FAQ_INDEX = 1;
+// Risposta al reset scritta per la marca (dai suoi manuali), se esiste per questa lingua.
+const brandResetAnswer = brandResetAnswers[brand]?.[lang];
+const showGenericE1Faq = rowsByCode.has('E1') && !topCodes.includes('E1');
+const brandFaqs: { question: string; answer: string; id?: string }[] = [...codeFaqs, ...(seoData.brandFaqsTemplate || [])
+  .map((faq, i) => ({
+    question: faq.question.replace(/{brand}/g, brandName),
+    answer: i === RESET_FAQ_INDEX && brandResetAnswer ? brandResetAnswer : faq.answer.replace(/{brand}/g, brandName),
+    id: i === RESET_FAQ_INDEX ? 'reset' : undefined,
+    index: i,
+  }))
+  .filter((faq) => faq.index !== GENERIC_E1_FAQ_INDEX || showGenericE1Faq)
+  .map(({ index, ...faq }) => faq)];
+
+const faqSchema = brandFaqs.length > 0 ? {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": brandFaqs.map(faq => ({
+    "@type": "Question",
+    "name": faq.question,
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": faq.answer
+    }
+  }))
+} : null;
+---
+
+<MainLayout title={metaTitle} description={metaDescription} lang={lang} alternateUrls={alternateUrls}>
+  <section class="max-w-4xl mx-auto py-12 md:py-16 px-4">
+    <div class="mb-8 flex justify-start">
+      <a href={hubUrl} class="inline-flex items-center justify-center px-5 py-2.5 bg-white dark:bg-slate-800/90 backdrop-blur-md text-slate-700 dark:text-white border border-slate-200 dark:border-slate-600/50 shadow-xl rounded-full hover:bg-slate-50 dark:hover:bg-slate-700 transition-all z-10 group">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-slate-400 group-hover:-translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+        </svg>
+        <span class="font-medium text-sm">{seoData.breadcrumbCurrent}</span>
+      </a>
+    </div>
+
+    <header class="mb-12">
+      <h1 class="text-3xl md:text-5xl font-black mb-6 text-slate-900 dark:text-white tracking-tight">
+        {h1}
+      </h1>
+      <p class="text-lg md:text-xl text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl">
+        {intro}
+      </p>
+    </header>
+
+    {codeRows.length > 0 && (
+      <section class="mt-10">
+        <h2 id="codici" class="tool-subtitle mb-4 scroll-mt-24">{(seoData.brandCodesH2 || '').replace('{brand}', brandName)}</h2>
+        <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-700">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-slate-50 dark:bg-slate-800/60 text-slate-700 dark:text-slate-200">
+              <tr>
+                <th class="px-4 py-3 font-bold">{seoData.brandColCode}</th>
+                <th class="px-4 py-3 font-bold">{seoData.brandColMeaning}</th>
+                <th class="px-4 py-3 font-bold hidden md:table-cell">{seoData.brandColModels}</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
+              {codeRows.map((row) => (
+                <tr id={rowsByCode.get(row.code)![0] === row ? toSafeAnchorId('code', row.code) : undefined} class="bg-white dark:bg-slate-900/40 scroll-mt-24">
+                  <td class="px-4 py-3 font-mono font-bold text-orange-600 dark:text-orange-400 whitespace-nowrap">{row.code}</td>
+                  <td class="px-4 py-3 text-slate-700 dark:text-slate-300">{row.meaning}</td>
+                  <td class="px-4 py-3 text-slate-500 dark:text-slate-400 hidden md:table-cell">{listModels(row.models)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+
+    {symptomRows.length > 0 && (
+      <section class="mt-10">
+        <h2 id="problemi" class="tool-subtitle mb-4 scroll-mt-24">{(seoData.brandSymptomsH2 || '').replace('{brand}', brandName)}</h2>
+        <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-700">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-slate-50 dark:bg-slate-800/60 text-slate-700 dark:text-slate-200">
+              <tr><th class="px-4 py-3 font-bold">{seoData.brandColProblem}</th><th class="px-4 py-3 font-bold">{seoData.brandColSolution}</th></tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
+              {symptomRows.map((row) => (
+                <tr class="bg-white dark:bg-slate-900/40">
+                  <td class="px-4 py-3 font-semibold text-slate-800 dark:text-slate-200">{row.problem}</td>
+                  <td class="px-4 py-3 text-slate-700 dark:text-slate-300">{row.solution}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+
+    <div class="space-y-6 mt-12">
+      {models.map((model: any) => {
+        const modelUrl = `${hubUrl}${brand}/${model.route_slug}/`;
+        const v1Model = airFryerModels.find(m => m.id === model.canonical_slug);
+        
+        if (!v1Model) return null;
+
+        const card = (
+          <AirFryerModelCard 
+            model={v1Model} 
+            lang={lang} 
+            linkUrl={modelUrl}
+          />
+        );
+        // Varianti con gli stessi codici (air-fryer-variants.ts): riga sotto la scheda del modello.
+        const lines = variantLines(model.canonical_slug, lang);
+        if (!lines.length) return card;
+        return (
+          <div>
+            {card}
+            {lines.map((line) => (
+              <p class="-mt-4 px-2 text-sm text-slate-600 dark:text-slate-400">{line.before}<a href={line.url} target="_blank" rel="noopener noreferrer" class="font-semibold text-orange-600 dark:text-orange-400 underline hover:no-underline">{line.manual}</a>{line.after}</p>
+            ))}
+          </div>
+        );
+      })}
+    </div>
+
+    {brandFaqs.length > 0 && (
+      <section class="mt-16 bg-slate-50 dark:bg-slate-800/30 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-700/50 relative overflow-hidden">
+        <h2 id="faq" class="tool-subtitle mb-6 border-b border-slate-200 dark:border-slate-700 pb-4 scroll-mt-24">FAQ {brandName}</h2>
+        <div class="space-y-4 relative z-10">
+          {brandFaqs.map((faq) => (
+            <details id={faq.id} class="group tool-faq-item scroll-mt-24 [&_summary::-webkit-details-marker]:hidden bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 rounded-xl p-4 sm:p-5 shadow-sm">
+              <summary class="flex justify-between items-center font-bold cursor-pointer list-none text-slate-800 dark:text-slate-100 pr-4">
+                {faq.question}
+                <span class="transition group-open:rotate-180">
+                  <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                </span>
+              </summary>
+              <p class="tool-text mt-4 text-base border-t border-slate-200 dark:border-slate-800 pt-4">{faq.answer}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <AmazonAffiliate lang={lang} product="top3" brand={brandName} />
+    <RelatedTools lang={lang} current="codici" />
+  </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
+</MainLayout>

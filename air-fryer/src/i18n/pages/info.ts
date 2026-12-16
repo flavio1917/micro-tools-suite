@@ -1,0 +1,81 @@
+export const infoBackBtnLabel = {
+  it: "Vai alle ricette",
+  en: "Go to Recipes",
+  es: "Ir a las recetas",
+  fr: "Voir les recettes"
+} as const;
+
+export const infoContent = {
+  it: {
+    pageTitle: "Chi Siamo e Contatti | Crispissimo",
+    metaDescription: "Chi c'è dietro Crispissimo: Flavio Refrigeri, ingegnere informatico appassionato di friggitrice ad aria. Come nascono ricette e strumenti, e i contatti.",
+    h1: "Informazioni sul Progetto",
+    backBtn: "Vai alle ricette",
+    p1: "<strong>Crispissimo</strong> (già Convertitore Friggitrice) nasce dall'esigenza di rendere la cucina con la friggitrice ad aria semplice, veloce e accessibile a tutti.",
+    p2: "Oltre al convertitore, mettiamo a disposizione un ricettario con <strong>{recipes}</strong> con tempi e temperature pensati per la friggitrice ad aria.",
+    recipesOver: "oltre {n} ricette",
+    recipesExact: "{n} ricette",
+    authorTitle: "L'Autore & Creatore",
+    authorText: "Ciao, sono Flavio Refrigeri. Nella vita sono un Ingegnere Informatico, ma la mia vera passione è la cucina fatta come si deve. Ho preso la precisione che uso nel mio lavoro e l'ho portata in cucina, creando un algoritmo che calcola come il calore si muove dentro una friggitrice ad aria.",
+    techTitle: "Tecnologia e Immagini",
+    techText: "Per offrirti la migliore esperienza visiva, utilizziamo l'intelligenza artificiale per generare rappresentazioni realistiche dei piatti.<br><br><strong>Nota bene:</strong> Mentre le immagini sono generate, tutte le istruzioni e temperature sono frutto di test reali.",
+    transparencyTitle: "Trasparenza e Sostenibilità",
+    transparencyText: "Per mantenere il sito gratuito e senza pubblicità invasiva, partecipiamo al programma di affiliazione Amazon. Selezioniamo solo accessori che riteniamo realmente utili.",
+    contactTitle: "Contatti",
+    contactText: "Hai suggerimenti o vuoi collaborare? Puoi scriverci a:"
+  },
+  en: {
+    pageTitle: "About Us & Contact | Crispissimo",
+    metaDescription: "Who is behind Crispissimo: Flavio Refrigeri, a software engineer passionate about air fryer cooking. How our recipes and tools are made, and how to reach us.",
+    h1: "About the Project",
+    backBtn: "Go to Recipes",
+    p1: "<strong>Crispissimo</strong> (formerly Convertitore Friggitrice) was born from the need to make air frying simple, fast, and accessible.",
+    p2: "Besides the converter, we offer a cookbook with <strong>{recipes}</strong> with times and temperatures designed for the air fryer.",
+    recipesOver: "over {n} recipes",
+    recipesExact: "{n} recipes",
+    authorTitle: "The Author & Creator",
+    authorText: "Hi, I'm Flavio Refrigeri. By day, I'm a Software Engineer, but my true passion is proper cooking.",
+    techTitle: "Technology and Images",
+    techText: "We use AI to generate realistic representations of the dishes.<br><br><strong>Please note:</strong> While images are AI-generated, instructions are from real culinary tests.",
+    transparencyTitle: "Transparency",
+    transparencyText: "To keep the site free, we participate in the Amazon affiliate program.",
+    contactTitle: "Contact Us",
+    contactText: "Have suggestions or want to collaborate? Write to us at:"
+  },
+  es: {
+    pageTitle: "Quiénes Somos y Contacto | Crispissimo",
+    metaDescription: "Quién está detrás de Crispissimo: Flavio Refrigeri, ingeniero informático apasionado por la freidora de aire. Cómo nacen recetas y herramientas, y contacto.",
+    h1: "Sobre el Proyecto",
+    backBtn: "Ir a las recetas",
+    p1: "<strong>Crispissimo</strong> (antes Convertitore Friggitrice) nace de la necesidad de hacer que cocinar con freidora de aire sea simple.",
+    p2: "Además del convertidor, ofrecemos un recetario con <strong>{recipes}</strong> con tiempos y temperaturas pensados para la freidora de aire.",
+    recipesOver: "más de {n} recetas",
+    recipesExact: "{n} recetas",
+    authorTitle: "El Autor y Creador",
+    authorText: "Hola, soy Flavio Refrigeri. Soy Ingeniero Informático, pero mi verdadera pasión es la buena cocina.",
+    techTitle: "Tecnología e Imágenes",
+    techText: "Utilizamos inteligencia artificial para generar representaciones realistas.<br><br><strong>Nota:</strong> Aunque las imágenes son generadas, las instrucciones son reales.",
+    transparencyTitle: "Transparencia",
+    transparencyText: "Para mantener el sitio gratuito, participamos en el programa de afiliados de Amazon.",
+    contactTitle: "Contacto",
+    contactText: "¿Tienes sugerencias? Escríbenos a:"
+  },
+  fr: {
+    pageTitle: "À Propos et Contact | Crispissimo",
+    metaDescription: "Qui est derrière Crispissimo : Flavio Refrigeri, ingénieur informaticien passionné de friteuse à air. Comment naissent recettes et outils, et le contact.",
+    h1: "À Propos du Projet",
+    backBtn: "Voir les recettes",
+    p1: "<strong>Crispissimo</strong> (anciennement Convertitore Friggitrice) est né du besoin de rendre la cuisine simple et rapide.",
+    p2: "En plus du convertisseur, nous proposons un livre de recettes avec <strong>{recipes}</strong>, avec des temps et températures pensés pour la friteuse à air.",
+    recipesOver: "plus de {n} recettes",
+    recipesExact: "{n} recettes",
+    authorTitle: "L'Auteur & Créateur",
+    authorText: "Bonjour, je suis Flavio Refrigeri. Dans la vie, je suis Ingénieur Informatique, mais ma véritable passion est la cuisine.",
+    techTitle: "Technologie et Images",
+    techText: "Nous utilisons l'IA pour générer des images réalistes.<br><br><strong>À noter :</strong> Bien que les images soient générées, les instructions sont réelles.",
+    transparencyTitle: "Transparence",
+    transparencyText: "Pour garder le site gratuit, nous participons au programme d'affiliation Amazon.",
+    contactTitle: "Contactez-nous",
+    contactText: "Vous avez des suggestions ? Écrivez-nous à :"
+  }
+} as const;

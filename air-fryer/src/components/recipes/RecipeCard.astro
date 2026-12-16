@@ -1,5 +1,7 @@
 ---
+import recipesIt from '../../data/recipes-it.json';
 import recipesEn from '../../data/recipes-en.json';
+import { authLabels, badgeLabels } from '../../i18n/components/recipe-card';
 
 export interface Props {
   recipe: any;
@@ -8,23 +10,18 @@ export interface Props {
 
 const { recipe, lang = "it" } = Astro.props;
 
-// Logica per l'immagine
 const baseImageName = recipe.image || recipe.slug;
 const imagePath = `/images/recipes/${baseImageName}.webp`;
 
-// Preparazione stringa ingredienti per la barra di ricerca
 const ingredientsString = recipe.ingredients && Array.isArray(recipe.ingredients) 
   ? recipe.ingredients.join(' ').toLowerCase() 
   : '';
 
-// Generazione dinamica del link
-const recipeUrl = `/${lang}/recipes/${recipe.slug}`;
-
-// Unità di misura dinamiche
+// L'italiano è la lingua predefinita senza prefisso: le ricette IT stanno su /recipes/<slug>
+const recipeUrl = lang === "it" ? `/recipes/${recipe.slug}` : `/${lang}/recipes/${recipe.slug}`;
 const tempSymbol = lang === "en" ? "°F" : "°C";
 const timeSymbol = lang === "en" ? " min" : "'";
 
-// LOGICA CROSS-REFERENCE: Se "isItalian" manca nel JSON corrente, lo cerca nel file Inglese
 let isAuth = recipe.isItalian === true || recipe.isItalian === "true";
 if (recipe.isItalian === undefined) {
   const enRecipe = recipesEn.find((r: any) => (r.image || r.slug) === baseImageName);
@@ -33,56 +30,95 @@ if (recipe.isItalian === undefined) {
   }
 }
 
-const authLabels = {
-  it: "Autentica",
-  en: "Authentic",
-  es: "Auténtica",
-  fr: "Authentique"
-};
 const authLabel = authLabels[lang as keyof typeof authLabels] || authLabels.it;
+
+// LOGICA CTR HACKING E FALLBACK MULTILINGUA
+let baseNutrition = recipe.nutrition || null;
+
+// Fallback: se manca la nutrizione e non siamo in IT, la cerchiamo nel DB italiano
+if (!baseNutrition && lang !== 'it') {
+  const fallbackRecipe = recipesIt.find((r: any) => (r.image || r.slug) === baseImageName);
+  if (fallbackRecipe && fallbackRecipe.nutrition) {
+    baseNutrition = fallbackRecipe.nutrition;
+  }
+}
+
+const hasNutrition = !!baseNutrition;
+const kcalValue = hasNutrition ? baseNutrition.kcal : 9999;
+const proValue = hasNutrition ? baseNutrition.proteins_g : 0;
+
+const isHighProtein = proValue >= 15;
+const isLowCal = kcalValue > 0 && kcalValue <= 350;
+
+const bl = badgeLabels[lang as keyof typeof badgeLabels] || badgeLabels.it;
 ---
 
 <a 
   href={recipeUrl} 
-  class="recipe-card group relative block overflow-hidden rounded-2xl bg-slate-900 border border-slate-700 hover:border-blue-500 transition-all duration-300 hover:shadow-2xl hover:shadow-blue-900/20"
+  class="recipe-card group relative flex flex-col h-full overflow-hidden rounded-2xl bg-white border border-orange-100 shadow-sm hover:border-orange-300 hover:shadow-xl hover:shadow-orange-900/10 dark:block dark:h-auto dark:bg-slate-900 dark:border-slate-700 dark:shadow-none dark:hover:border-blue-500 dark:hover:shadow-2xl dark:hover:shadow-blue-900/20 transition-all duration-300"
   data-title={recipe?.title?.toLowerCase() || ''}
   data-ingredients={ingredientsString}
+  data-kcal={kcalValue} 
 >
   
-  <div class="aspect-w-16 aspect-h-10 w-full overflow-hidden bg-slate-800 relative h-56">
+  <div class="aspect-w-16 aspect-h-10 w-full overflow-hidden bg-orange-100 dark:bg-slate-800 relative h-48 dark:h-56 shrink-0">
     <img 
       src={imagePath} 
       alt={recipe.title}
       class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
       onerror="this.style.opacity='0';" 
     />
-    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/80 via-40% to-transparent to-60% transition-opacity duration-300"></div>
+    <div class="absolute inset-0 hidden dark:block bg-gradient-to-t from-[#0B1120] via-[#0B1120]/70 via-40% to-transparent to-60% transition-opacity duration-300"></div>
+    <div class="absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-black/25 to-transparent dark:hidden"></div>
   </div>
 
-  {isAuth && (
-    <div class="absolute top-3 right-3 z-30">
-      <div class="flex items-center gap-1.5 px-2.5 py-1 bg-gradient-to-r from-amber-600 via-yellow-500 to-amber-600 border border-yellow-300/80 text-black text-[10px] font-black uppercase tracking-widest rounded-full shadow-[0_4px_15px_rgba(0,0,0,0.6)]">
-        <img src="https://flagcdn.com/it.svg" alt="Italia" class="w-4 h-auto rounded-[2px] shadow-sm border border-black/20" />
-        <span class="drop-shadow-sm">{authLabel}</span>
-      </div>
-    </div>
-  )}
-
-  <div class="absolute inset-0 flex flex-col justify-end p-5 z-20 pointer-events-none">
+  <div class="absolute top-3 left-0 w-full px-3 flex justify-between items-start z-30 pointer-events-none">
     
-    <div class="mb-3">
-      <h3 class="text-xl font-bold text-white leading-tight group-hover:text-blue-300 transition-colors line-clamp-2 drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+    <div class="flex flex-col gap-1.5">
+      {hasNutrition && isHighProtein && (
+        <div class="inline-flex items-center justify-center gap-1 px-2 py-1 bg-emerald-500/95 backdrop-blur-md border border-emerald-400 rounded-md shadow-lg">
+          <span class="leading-none text-[10px] drop-shadow-sm">💪</span>
+          <span class="text-white text-[9px] font-extrabold font-sans uppercase tracking-wide leading-none pt-[1px] whitespace-nowrap">
+            {proValue}g {bl.pro}
+          </span>
+        </div>
+      )}
+      {hasNutrition && isLowCal && !isHighProtein && (
+        <div class="inline-flex items-center justify-center gap-1 px-2 py-1 bg-amber-500/95 backdrop-blur-md border border-amber-400 rounded-md shadow-lg">
+          <span class="leading-none text-[10px] drop-shadow-sm">🥗</span>
+          <span class="text-black text-[9px] font-extrabold font-sans uppercase tracking-wide leading-none pt-[1px] whitespace-nowrap">
+            {bl.light} {kcalValue} {bl.kcal}
+          </span>
+        </div>
+      )}
+    </div>
+
+    {isAuth && (
+      <div class="inline-flex items-center justify-center gap-1.5 px-2 py-1 bg-gradient-to-r from-amber-600 via-yellow-500 to-amber-600 border border-yellow-300/80 rounded-full shadow-[0_4px_15px_rgba(0,0,0,0.6)] ml-2 shrink-0">
+        <img src="https://flagcdn.com/it.svg" alt="Italia" class="w-3.5 h-auto rounded-[1px] shadow-sm border border-black/20 shrink-0" />
+        <span class="text-black text-[9px] font-extrabold font-sans uppercase tracking-wide leading-none pt-[1px] drop-shadow-sm whitespace-nowrap">
+          {authLabel}
+        </span>
+      </div>
+    )}
+  </div>
+
+  <div class="relative flex flex-1 flex-col justify-between p-4 dark:absolute dark:inset-0 dark:justify-end dark:p-5 z-20 pointer-events-none">
+    <div class="mb-3 dark:min-h-0">
+      <h3 class="text-lg dark:text-xl font-bold text-slate-900 dark:text-white leading-tight group-hover:text-orange-600 dark:group-hover:text-blue-300 transition-colors line-clamp-2 dark:drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
         {recipe.title}
       </h3>
     </div>
 
-    <div class="flex items-center gap-2 text-sm text-slate-200 mt-1">
-      <span class="flex items-center gap-1.5 bg-black/70 px-2.5 py-1.5 rounded-lg backdrop-blur-md border border-white/10 shadow-lg font-medium pointer-events-auto">
-        🔥 <span class="text-orange-300 font-bold">{recipe.temp}{tempSymbol}</span>
-      </span>
-      <span class="flex items-center gap-1.5 bg-black/70 px-2.5 py-1.5 rounded-lg backdrop-blur-md border border-white/10 shadow-lg font-medium pointer-events-auto">
-        ⏱️ <span class="text-blue-300 font-bold">{recipe.time}{timeSymbol}</span>
-      </span>
+    <div class="flex flex-wrap items-center gap-2 text-sm text-slate-700 dark:text-slate-200 mt-1">
+      <div class="inline-flex items-center justify-center gap-1.5 bg-orange-50 dark:bg-black/70 px-2.5 py-1.5 rounded-lg dark:backdrop-blur-md border border-orange-100 dark:border-white/10 dark:shadow-lg pointer-events-auto">
+        <span class="leading-none text-[11px] drop-shadow-sm">🔥</span>
+        <span class="text-orange-700 dark:text-orange-300 font-bold font-sans leading-none pt-[1px] whitespace-nowrap">{recipe.temp}{tempSymbol}</span>
+      </div>
+      <div class="inline-flex items-center justify-center gap-1.5 bg-orange-50 dark:bg-black/70 px-2.5 py-1.5 rounded-lg dark:backdrop-blur-md border border-orange-100 dark:border-white/10 dark:shadow-lg pointer-events-auto">
+        <span class="leading-none text-[11px] drop-shadow-sm">⏱️</span>
+        <span class="text-blue-700 dark:text-blue-300 font-bold font-sans leading-none pt-[1px] whitespace-nowrap">{recipe.time}{timeSymbol}</span>
+      </div>
     </div>
   </div>
 </a>

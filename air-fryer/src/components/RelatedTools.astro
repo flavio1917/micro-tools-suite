@@ -1,0 +1,66 @@
+---
+// Link agli strumenti collegati, nella lingua della pagina.
+// I testi e gli indirizzi vengono dall'hub (src/i18n/hub.ts), così restano
+// coerenti con la pagina Strumenti in tutte le lingue.
+import { hubToolsData } from '../i18n/hub';
+
+export interface Props {
+  lang: string;
+  current: ToolId;
+}
+type ToolId = 'primo' | 'materiali' | 'codici' | 'pulizia' | 'fumo' | 'surgelati' | 'riscaldare' | 'nonscalda' | 'nonsiaccende' | 'ventola' | 'reset' | 'calorie' | 'consumi' | 'convertitore';
+
+const { lang, current } = Astro.props;
+const L = (['it', 'en', 'es', 'fr'].includes(lang) ? lang : 'it') as 'it' | 'en' | 'es' | 'fr';
+
+// Stesso ordine delle voci in hubToolsData (guide poi calcolatori).
+const ORDER: ToolId[] = ['primo', 'materiali', 'codici', 'pulizia', 'fumo', 'surgelati', 'riscaldare', 'nonscalda', 'nonsiaccende', 'ventola', 'reset', 'calorie', 'consumi'];
+const RELATED: Record<ToolId, ToolId[]> = {
+  primo: ['materiali', 'fumo', 'surgelati', 'convertitore'],
+  materiali: ['primo', 'pulizia', 'fumo', 'riscaldare'],
+  codici: ['reset', 'nonscalda', 'nonsiaccende', 'ventola'],
+  pulizia: ['fumo', 'materiali', 'nonscalda', 'ventola'],
+  fumo: ['primo', 'pulizia', 'materiali', 'codici'],
+  surgelati: ['convertitore', 'riscaldare', 'materiali', 'calorie'],
+  riscaldare: ['surgelati', 'materiali', 'convertitore', 'fumo'],
+  nonscalda: ['codici', 'reset', 'ventola', 'nonsiaccende'],
+  nonsiaccende: ['codici', 'reset', 'nonscalda', 'ventola'],
+  ventola: ['codici', 'nonscalda', 'pulizia', 'reset'],
+  reset: ['codici', 'nonsiaccende', 'nonscalda', 'ventola'],
+  calorie: ['consumi', 'surgelati', 'riscaldare', 'convertitore'],
+  consumi: ['calorie', 'convertitore', 'surgelati', 'riscaldare'],
+  convertitore: ['surgelati', 'riscaldare', 'materiali', 'calorie'],
+};
+const HUB = { it: '/strumenti', en: '/en/tools', es: '/es/herramientas', fr: '/fr/outils' }[L];
+const CONVERTER = {
+  it: { href: '/convertitore', title: 'Convertitore forno → friggitrice ad aria', desc: 'Trasforma tempi e gradi del forno in quelli giusti per la friggitrice ad aria.' },
+  en: { href: '/en/converter', title: 'Oven to air fryer converter', desc: 'Turn oven times and temperatures into the right air fryer settings.' },
+  es: { href: '/es/convertidor', title: 'Conversor de horno a freidora de aire', desc: 'Convierte los tiempos y grados del horno en los adecuados para la freidora de aire.' },
+  fr: { href: '/fr/convertisseur', title: 'Convertisseur four → friteuse à air', desc: 'Transformez les temps et températures du four en réglages pour la friteuse à air.' },
+}[L];
+const TITLE = { it: 'Strumenti correlati', en: 'Related tools', es: 'Herramientas relacionadas', fr: 'Outils associés' }[L];
+
+const data = [...hubToolsData[L].guides, ...hubToolsData[L].calculators];
+const items = RELATED[current].map((id) => {
+  if (id === 'convertitore') return { emoji: '🔁', ...CONVERTER };
+  const tool = data[ORDER.indexOf(id)];
+  return { emoji: tool.emoji, href: `${HUB}/${tool.link}/`, title: tool.title, desc: tool.desc };
+});
+---
+
+<section class="mt-16 pt-8 border-t border-slate-200 dark:border-slate-800">
+  <h2 class="text-xl font-bold mb-4 text-slate-800 dark:text-white">{TITLE}</h2>
+  <ul class="grid sm:grid-cols-2 gap-3">
+    {items.map((it) => (
+      <li>
+        <a href={it.href} class="flex gap-3 items-start p-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/60 hover:border-orange-400 transition-colors">
+          <span class="text-2xl" aria-hidden="true">{it.emoji}</span>
+          <span>
+            <span class="block font-bold text-slate-800 dark:text-white">{it.title}</span>
+            <span class="block text-sm text-slate-600 dark:text-slate-400">{it.desc}</span>
+          </span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</section>
