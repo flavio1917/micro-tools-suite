@@ -7,4 +7,4 @@ import type { ErrorLang } from '../../lib/error-code-text';
 const { lang, date } = Astro.props as { lang: ErrorLang; date?: string | null };
 const text = date ? new Intl.DateTimeFormat(lang === 'en' ? 'en-US' : lang, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${date}T00:00:00Z`)) : '';
 ---
-{date && <p class="text-sm text-slate-500 dark:text-slate-400">{errorsHubText[lang].updatedOn} <time datetime={date}>{text}</time></p>}
+{date && <p class="text-sm text-slate-500 dark:text-slate-400">{`${errorsHubText[lang].updatedOn} `}<time datetime={date}>{text}</time></p>}

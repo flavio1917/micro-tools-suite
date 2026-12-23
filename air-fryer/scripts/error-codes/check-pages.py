@@ -5,7 +5,7 @@ Uso (dalla cartella air-fryer):
 
 Per lingua conta, nell'hub, nelle pagine di marca, nelle pagine modello e nei file JSON del filtro:
 etichette doppie («Gravità: Gravità»), valori inglesi nei testi IT/ES/FR, campi incollati
-(«MediaAnalisi:»), «di La friggitrice», «conservato» riferito alla friggitrice, tag HTML scritti come
+(«MediaAnalisi:», «il<time>23»), «di La friggitrice», «conservato» riferito alla friggitrice, tag HTML scritti come
 testo, segnaposto rimasti ({brand}, undefined) e paragrafi oltre 120 caratteri ripetuti nella stessa vista.
 Per l'hub controlla anche l'indice: ogni voce porta a un id unico su un <h2> visibile. Conta le parole
 visibili, quelle nascoste e quelle nei <details> chiusi.
@@ -38,6 +38,11 @@ DEFECTS = {
 }
 
 
+# Testo attaccato a un tag dentro la frase: «Aggiornato il<time>23 dicembre».
+TAG = r'(?:time|a|strong|em|b|code|span)'
+GLUED = re.compile(rf'[\w:,.;)»]<{TAG}\b[^>]*>[\w«(][^<]{{0,30}}|[\w:]</{TAG}>[\w(«][^<]{{0,30}}')
+
+
 class Page(HTMLParser):
     """Testo a paragrafi, id con il loro tag, link interni e conteggio delle parole per visibilità."""
 
@@ -47,6 +52,9 @@ class Page(HTMLParser):
         self.words = {'visibili': 0, 'nascoste': 0, 'chiuse': 0}
         self.feed(source)
         self.text = ''.join(self.parts)
+        main = re.search(r'<main\b.*?</main>', source, re.S)
+        body = re.sub(r'<(script|style|svg)\b.*?</\1>', '', main.group(0) if main else source, flags=re.S)
+        self.glued = [re.sub(r'<(/?\w+)[^>]*>', r'<\1>', m.group(0)) for m in GLUED.finditer(body)]
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -87,8 +95,10 @@ class Page(HTMLParser):
         self.words['chiuse' if mode == 'details' else mode] += len(re.findall(r'\w+', data))
 
 
-def defects(text, lang):
+def defects(page, lang):
+    text = page.text
     found = {k: [m.group(0) for m in re.finditer(r, text)] for k, r in DEFECTS.items() if not (lang == 'en' and k.startswith('valore'))}
+    found['campo incollato'] += page.glued
     seen, repeated = set(), []
     for par in text.split('\n'):
         par = re.sub(r'\s+', ' ', par).strip()
@@ -118,23 +128,23 @@ def main():
 
     for lang, hub in HUBS.items():
         views = {
-            'hub': [page(f'{root}/{hub}/index.html').text],
-            'marche': [page(p).text for p in sorted(glob.glob(f'{root}/{hub}/*/index.html'))],
+            'hub': [page(f'{root}/{hub}/index.html')],
+            'marche': [page(p) for p in sorted(glob.glob(f'{root}/{hub}/*/index.html'))],
             'filtro': [],
-            'modelli': [page(p).text for p in sorted(glob.glob(f'{root}/{hub}/*/*/index.html'))],
+            'modelli': [page(p) for p in sorted(glob.glob(f'{root}/{hub}/*/*/index.html'))],
         }
         for p in sorted(glob.glob(f'{root}/data/error-codes/{lang}/*.json')):
             data = json.loads(read(p))
-            views['filtro'] += [Page(x).text for x in (data['overview'], *data['models'].values())]
-        for name, texts in views.items():
+            views['filtro'] += [Page(x) for x in (data['overview'], *data['models'].values())]
+        for name, pages in views.items():
             total = {}
-            for t in texts:
-                for k, v in defects(t, lang).items():
+            for p in pages:
+                for k, v in defects(p, lang).items():
                     total.setdefault(k, []).extend(v)
             counts = {k: len(v) for k, v in total.items()}
             if name != 'modelli':
                 failed |= any(counts.values())
-            print(f'{lang} {name:<8}{len(texts):>3}  ' + ' | '.join(f'{k} {n}' for k, n in counts.items()))
+            print(f'{lang} {name:<8}{len(pages):>3}  ' + ' | '.join(f'{k} {n}' for k, n in counts.items()))
             if verbose:
                 for k, v in total.items():
                     for x in sorted(set(v))[:6]:
