@@ -1,5 +1,5 @@
 {
-  "_info": "Registro delle fonti dei codici errore. Ogni modello: manuale ufficiale (URL), pagina del PDF con la tabella, frase originale (quote) di ogni codice come compare nel manuale, testi nelle 4 lingue. verify.py controlla che ogni quote sia presente nella pagina indicata; import.py scrive i modelli verificati in src/data/air-fryer-db.json.",
+  "_info": "Registro delle fonti dei codici errore. Ogni modello: manuale ufficiale (URL), pagina del PDF con la tabella, frase originale (quote) di ogni codice come compare nel manuale, testi nelle 4 lingue. verify.py controlla che ogni quote sia presente nella pagina indicata; import.py scrive i modelli verificati in src/data/air-fryer-db.json. manual_refs: modelli importati dai file errori-*.xlsx, agganciati al loro manuale ufficiale (pagina stampata e frase per lingua; «printed_as» se il manuale stampa un intervallo di codici; «text» solo dove la spiegazione era incompleta). display_messages: scritte del display che non sono codici errore, con la frase del manuale; import.py le scrive in src/data/error-display-messages.json.",
   "models": [
     {
       "id": "instant-afb6112ss",
@@ -74,7 +74,7 @@
       "model_spec": "03300",
       "names": { "it": "Cecofry Rain", "en": "Cecofry Rain", "es": "Cecofry Rain", "fr": "Cecofry Rain" },
       "specs": { "wattage": 1550 },
-      "manual": { "url": "https://www.mediaexpert.pl/products/files/67/6712838/instrukcja-obslugi-CECOTEC-CECOTEC-CECOFRY-RAIN.pdf", "host": "retailer", "language": "es", "pdf_page": 22, "printed_page": 22, "file": "cecotec_rain.pdf" },
+      "manual": { "url": "https://www.mediaexpert.pl/products/files/67/6712838/instrukcja-obslugi-CECOTEC-CECOTEC-CECOFRY-RAIN.pdf", "host": "retailer", "language": "es", "pdf_page": 22, "printed_page": 43, "file": "cecotec_rain.pdf" },
       "photo": { "url": "manual-cover", "host": "official" },
       "codes": ["cecotec_rain_e1", "cecotec_rain_e2"]
     },
@@ -250,7 +250,7 @@
       "model_spec": "140-3006-01",
       "names": { "it": "Vortex Plus 6 QT (USA)", "en": "Vortex Plus 6 QT (US)", "es": "Vortex Plus 6 QT (EE. UU.)", "fr": "Vortex Plus 6 QT (USA)" },
       "specs": { "capacity_liters": 5.7, "wattage": 1700 },
-      "manual": { "url": "https://p.widencdn.net/3oixts/140-3006-01_IB_VortexPlusAF_6Qt_SS_US_Manual_R10-FINAL-05-21-2024_LoRes.pdf", "host": "official", "language": "en", "pdf_page": 22, "printed_page": 20, "file": "instant_140_3006_01.pdf" },
+      "manual": { "url": "https://p.widencdn.net/3oixts/140-3006-01_IB_VortexPlusAF_6Qt_SS_US_Manual_R10-FINAL-05-21-2024_LoRes.pdf", "pdf_url": "https://embed.widencdn.net/pdf/download/worldkitchen/h3ykivbmnv/140-3006-01_IB_VortexPlusAF_6Qt_SS_US_Manual_R10-FINAL-05-21-2024_LoRes.pdf?u=twfrp7", "host": "official", "language": "en", "pdf_page": 22, "printed_page": 20, "file": "instant_140_3006_01.pdf" },
       "photo": { "url": null, "host": null },
       "codes": ["instant_us_e1", "instant_us_e2"]
     },
@@ -1101,5 +1101,159 @@
         "fr": "La protection contre la surchauffe de la zone 2 de la friteuse à air s'est activée. Éteignez et débranchez la friteuse et laissez-la refroidir complètement. Si l'écran continue d'afficher \"E28\", contactez le Service Après-Vente."
       }
     }
+  },
+  "manual_refs": [
+    {
+      "id": "philips-na15x",
+      "manual": {"url": "https://dam.versuni.com/m/3f2e9e26d726cd9a/original/Kitchen-Appliances_2024_NA150_NA154_User-Manual_global.pdf", "file": "philips_na15x.pdf", "host": "official"},
+      "entries": [
+        {
+          "codes": ["E1"],
+          "pages": {"it": 284, "en": 31, "es": 189, "fr": 221},
+          "quotes": {"it": "visualizzata la scritta \"E1\"", "en": "The screen on the Airfryer shows \"E1\"", "es": "La pantalla de la Airfryer muestra \"E1\"", "fr": "L'écran de l'Airfryer indique « E1 »"},
+          "quotes_extra": {"it": "Il dispositivo è rotto/difettato", "en": "The device is broken / has defects", "es": "El dispositivo está roto o defectuoso", "fr": "L'appareil est cassé ou défectueux"},
+          "text": {
+            "it": "La friggitrice ad aria potrebbe essere stata conservata in un luogo troppo freddo. Il dispositivo è troppo freddo. Lasciarlo a temperatura ambiente per almeno 60 minuti. Il manuale indica anche una seconda causa: il dispositivo è guasto o difettoso. Se il problema persiste, chiamare l'assistenza telefonica Philips o rivolgersi al centro assistenza clienti del proprio paese.",
+            "en": "The air fryer may have been stored in a place that was too cold. The device is too cold. Leave it at room temperature for at least 60 minutes. The manual also gives a second cause: the device is broken or defective. If the problem persists, call the Philips telephone support service or go to the customer service center in your country.",
+            "es": "La freidora de aire podría haber sido almacenada en un lugar demasiado frío. El dispositivo está demasiado frío. Déjelo a temperatura ambiente durante al menos 60 minutos. El manual indica también una segunda causa: el dispositivo está roto o defectuoso. Si el problema persiste, llame al servicio de asistencia telefónica de Philips o diríjase al centro de atención al cliente de su país.",
+            "fr": "La friteuse à air a peut-être été stockée dans un endroit trop froid. L'appareil est trop froid. Laissez-le atteindre la température ambiante pendant au moins 60 minutes. Le manuel indique aussi une seconde cause : l'appareil est cassé ou défectueux. Si le problème persiste, appelez le service d'assistance téléphonique Philips ou adressez-vous au centre de service clientèle de votre pays."
+          }
+        },
+        {
+          "codes": ["E2"],
+          "pages": {"it": 284, "en": 32, "es": 189, "fr": 221},
+          "quotes": {"it": "Il divisorio non è installato", "en": "The divider is not assembled", "es": "El separador no está montado", "fr": "Le séparateur n'est pas installé"}
+        },
+        {
+          "codes": ["E4", "E12"],
+          "printed_as": "E4–E12",
+          "pages": {"it": 284, "en": 32, "es": 190, "fr": 221},
+          "quotes": {"it": "\"E4–E12\"", "en": "\"E4–E12\"", "es": "\"E4–E12\"", "fr": "« E4–E12 »"}
+        }
+      ]
+    },
+    {
+      "id": "philips-na220-na221",
+      "manual": {"url": "https://dam.versuni.com/m/3db27ada215fb56f/original/KA_2024_NA220_NA221_User-Manual_EU.pdf", "file": "philips_na220_na221.pdf", "host": "official"},
+      "entries": [
+        {
+          "codes": ["E1"],
+          "pages": {"it": 140, "en": 17, "es": 93, "fr": 109},
+          "quotes": {"it": "visualizzata la scritta \"E1\"", "en": "The screen on the Airfryer shows \"E1\"", "es": "La pantalla de la Airfryer muestra \"E1\"", "fr": "L'écran de l'Airfryer indique « E1 »"}
+        },
+        {
+          "codes": ["E4", "E6", "E9", "E12"],
+          "pages": {"it": 140, "en": 17, "es": 93, "fr": 109},
+          "quotes": {"it": "\"E4\", \"E6\", \"E9\", \"E12\"", "en": "\"E4\", \"E6\", \"E9\", \"E12\"", "es": "\"E4\", \"E6\", \"E9\", \"E12\"", "fr": "« E4 », « E6 », « E9 » ou « E12 »"}
+        }
+      ]
+    },
+    {
+      "id": "philips-na351",
+      "manual": {"url": "https://dam.versuni.com/m/7cc8a0013290bc56/original/KA_2025_NA35x_User-Manual_EU.pdf", "file": "philips_na35x.pdf", "host": "official"},
+      "entries": [
+        {
+          "codes": ["E1"],
+          "pages": {"it": 239, "en": 28, "es": 158, "fr": 186},
+          "quotes": {"it": "visualizzata la scritta \"E1\"", "en": "The screen on the Airfryer shows \"E1\"", "es": "La pantalla de la Airfryer muestra \"E1\"", "fr": "L'écran de l'Airfryer indique « E1 »"},
+          "quotes_extra": {"it": "Il dispositivo è rotto/difettato", "en": "The device is broken / has defects", "es": "El dispositivo está roto o defectuoso", "fr": "L'appareil est cassé ou défectueux"},
+          "text": {
+            "it": "La friggitrice ad aria potrebbe essere stata conservata in un luogo troppo freddo. Se il dispositivo è stato conservato in un ambiente a bassa temperatura, lasciarlo riscaldare a temperatura ambiente per almeno 15 minuti prima di ricollegarlo. Il manuale indica anche una seconda causa: il dispositivo è guasto o difettoso. Se sullo schermo viene ancora visualizzata la scritta \"E1\", chiamare l'assistenza telefonica Philips o rivolgersi al centro assistenza clienti del proprio paese.",
+            "en": "The air fryer may have been stored in a place that was too cold. If the device has been stored in a low-temperature environment, let it warm up to room temperature for at least 15 minutes before plugging it back in. The manual also gives a second cause: the device is broken or defective. If \"E1\" continues to appear on the screen, call the Philips telephone support service or go to the customer service center in your country.",
+            "es": "La freidora de aire podría haber sido almacenada en un lugar demasiado frío. Si el dispositivo ha sido almacenado en un entorno de baja temperatura, déjelo calentar a temperatura ambiente durante al menos 15 minutos antes de volver a conectarlo. El manual indica también una segunda causa: el dispositivo está roto o defectuoso. Si en la pantalla sigue apareciendo el texto \"E1\", llame al servicio de asistencia telefónica de Philips o diríjase al centro de atención al cliente de su país.",
+            "fr": "La friteuse à air a peut-être été stockée dans un endroit trop froid. Si l'appareil a été stocké dans un environnement à basse température, laissez-le se réchauffer à température ambiante pendant au moins 15 minutes avant de le rebrancher. Le manuel indique aussi une seconde cause : l'appareil est cassé ou défectueux. Si \"E1\" continue de s'afficher à l'écran, appelez le service d'assistance téléphonique Philips ou adressez-vous au centre de service clientèle de votre pays."
+          }
+        },
+        {
+          "codes": ["E4", "E12"],
+          "printed_as": "E4–E12",
+          "pages": {"it": 239, "en": 28, "es": 159, "fr": 186},
+          "quotes": {"it": "\"E4–E12\"", "en": "\"E4–E12\"", "es": "\"E4–E12\"", "fr": "« E4–E12 »"}
+        }
+      ]
+    },
+    {
+      "id": "cosori-caf-se601s-cus",
+      "manual": {"url": "https://cosori.com/cdn/shop/files/CPDV_2412_CAF-SE601S-CUS_M1__Shake_Reminder__us_Preview_v7.pdf?v=13131671475985602899", "file": "cosori_caf_se601s.pdf", "host": "official"},
+      "entries": [
+        {
+          "codes": ["E1"],
+          "pages": {"en": 19},
+          "pdf_page": 10,
+          "quotes": {"en": "Display shows Error Code “E01”"}
+        },
+        {
+          "codes": ["E2"],
+          "pages": {"en": 19},
+          "pdf_page": 10,
+          "quotes": {"en": "Display shows Error Code “E02”"}
+        },
+        {
+          "codes": ["E3"],
+          "pages": {"en": 19},
+          "pdf_page": 10,
+          "quotes": {"en": "Display shows Error Code “E03”"}
+        },
+        {
+          "codes": ["E4"],
+          "pages": {"en": 19},
+          "pdf_page": 10,
+          "quotes": {"en": "Display shows Error Code “E04”"}
+        },
+        {
+          "codes": ["E12"],
+          "pages": {"en": 19},
+          "pdf_page": 10,
+          "quotes": {"en": "The DC motor has failed"}
+        }
+      ]
+    }
+  ],
+  "display_messages": {
+    "texts": {
+      "add_food": {"it": "Il preriscaldamento è finito: togli il cestello, metti il cibo e reinseriscilo per far partire la cottura.", "en": "Preheating is finished: take out the basket, add the food and put it back to start cooking.", "es": "El precalentamiento ha terminado: saca la cesta, añade la comida y vuelve a colocarla para empezar la cocción.", "fr": "Le préchauffage est terminé : sortez le panier, ajoutez les aliments et remettez-le pour lancer la cuisson."},
+      "ready": {"it": "Il preriscaldamento è finito: aggiungi il cibo nei cestelli e scegli il programma.", "en": "Preheating is finished: add the food to the baskets and choose a program.", "es": "El precalentamiento ha terminado: añade la comida a las cestas y elige el programa.", "fr": "Le préchauffage est terminé : ajoutez les aliments dans les paniers et choisissez le programme."},
+      "turn_food": {"it": "Promemoria a metà cottura: gira o scuoti il cibo, poi reinserisci il cestello.", "en": "Reminder partway through cooking: turn or shake the food, then put the basket back.", "es": "Aviso a mitad de la cocción: da la vuelta o agita la comida y vuelve a colocar la cesta.", "fr": "Rappel en cours de cuisson : retournez ou secouez les aliments, puis remettez le panier."},
+      "hold": {"it": "La zona con il tempo più breve è in attesa: parte da sola quando alle due zone resta lo stesso tempo.", "en": "The zone with the shorter time is waiting: it starts by itself so that both zones finish together.", "es": "La zona con menos tiempo está en espera: arranca sola para que las dos terminen a la vez.", "fr": "La zone au temps le plus court est en attente : elle démarre toute seule pour que les deux zones finissent ensemble."},
+      "end": {"it": "La cottura è terminata.", "en": "Cooking is finished.", "es": "La cocción ha terminado.", "fr": "La cuisson est terminée."},
+      "off": {"it": "La cottura è terminata e l’apparecchio va in standby.", "en": "Cooking is finished and the appliance goes to standby.", "es": "La cocción ha terminado y el aparato pasa a reposo.", "fr": "La cuisson est terminée et l’appareil passe en veille."},
+      "cool": {"it": "La cottura è terminata: la scritta resta per 60 secondi.", "en": "Cooking is finished: the message stays on for 60 seconds.", "es": "La cocción ha terminado: el mensaje permanece 60 segundos.", "fr": "La cuisson est terminée : le message reste affiché 60 secondes."},
+      "open": {"it": "Hai tolto un cestello durante la cottura, che si interrompe: reinseriscilo per continuare.", "en": "A basket was taken out during cooking, which stops: put it back to continue.", "es": "Has sacado una cesta durante la cocción, que se detiene: vuelve a colocarla para continuar.", "fr": "Un panier a été retiré pendant la cuisson, qui s’arrête : remettez-le pour continuer."},
+      "pot": {"it": "Hai tolto un cestello durante la cottura: la friggitrice è in pausa e riparte quando lo reinserisci.", "en": "A basket was taken out during cooking: the air fryer is paused and resumes when you put it back.", "es": "Has sacado una cesta durante la cocción: la freidora está en pausa y sigue cuando la vuelves a colocar.", "fr": "Un panier a été retiré pendant la cuisson : la friteuse est en pause et reprend quand vous le remettez."},
+      "dashes": {"it": "Il cestello non è inserito a fondo e la cottura non parte: spingilo finché è ben agganciato.", "en": "The basket is not fully inserted and cooking will not start: push it in until it is secure.", "es": "La cesta no está bien introducida y la cocción no empieza: empújala hasta que quede bien encajada.", "fr": "Le panier n’est pas bien inséré et la cuisson ne démarre pas : poussez-le jusqu’à ce qu’il soit bien en place."}
+    },
+    "items": [
+      {"model_id": "cecotec-109328", "display": "OPEN", "group": "basket", "text": "open", "pdf_page": 11, "printed_page": 21, "quote": "if you remove one of the baskets, the panel of both the upper and lower baskets will show “OPEN”"},
+      {"model_id": "cecotec-03491", "display": "OPEN", "group": "basket", "text": "open", "pdf_page": 46, "printed_page": 44, "quote": "if you remove the basket drawer, “OPEN” will appear on the display and cooking will stop"},
+      {"model_id": "tower-t17177", "display": "Pot", "group": "basket", "text": "pot", "pdf_page": 11, "quote": "‘Pot’ to indicate the cooking process has been paused"},
+      {"model_id": "typhur-dome-2", "display": "---", "group": "basket", "text": "dashes", "pdf_page": 10, "printed_page": 7, "quote": "If this happens, the temperature and time display will show \"---\" and \"--\", respectively"},
+      {"model_id": "cosori-caf-r901-aus-9-0-quart-dual-basket-air-fryer", "display": "Add Food", "group": "status", "text": "add_food", "pdf_page": 13, "quote": "the air fryer will beep 3 times and show “Add Food” when preheating is finished"},
+      {"model_id": "cecotec-109328", "display": "Add Food", "group": "status", "text": "add_food", "pdf_page": 11, "printed_page": 20, "quote": "then display the message “Add Food” on the screen"},
+      {"model_id": "cecotec-03300", "display": "Add Food", "group": "status", "text": "add_food", "pdf_page": 25, "printed_page": 49, "quote": "the display will show “Add Food”"},
+      {"model_id": "gourmia-gaf818", "display": "Add Food", "group": "status", "text": "add_food", "pdf_page": 12, "quote": "air fryer will beep and display will show Add Food"},
+      {"model_id": "instant-afb6002bk", "display": "Add Food", "group": "status", "text": "add_food", "pdf_page": 16, "printed_page": 14, "quote": "When the cooker passes the preheating phase, the display shows Add Food"},
+      {"model_id": "cosori-cp158-af-rxb", "display": "READY", "group": "status", "text": "ready", "pdf_page": 14, "quote": "When your air fryer displays “READY”, add food to the baskets"},
+      {"model_id": "gourmia-gaf818", "display": "Turn Food", "group": "status", "text": "turn_food", "pdf_page": 13, "quote": "fryer will beep and display will show Turn Food"},
+      {"model_id": "instant-afb6002bk", "display": "Turn Food", "group": "status", "text": "turn_food", "pdf_page": 16, "printed_page": 14, "quote": "Part way through the cooking cycle the display shows Turn Food"},
+      {"model_id": "cosori-caf-r901-aus-9-0-quart-dual-basket-air-fryer", "display": "Hold", "group": "status", "text": "hold", "pdf_page": 15, "quote": "time will show “Hold”"},
+      {"model_id": "cosori-caf-tf901-kus", "display": "Hold", "group": "status", "text": "hold", "pdf_page": 15, "quote": "The other zone will display “Hold”"},
+      {"model_id": "cosori-caf-dc121-aeur", "display": "Hold", "group": "status", "text": "hold", "pdf_page": 10, "quote": "The display for the basket with the shorter cooking time will show “Hold”"},
+      {"model_id": "cosori-caf-dc112-aes", "display": "Hold", "group": "status", "text": "hold", "pdf_page": 9, "quote": "for the basket with the shorter cooking time will show “Hold”"},
+      {"model_id": "cecotec-109328", "display": "Hold", "group": "status", "text": "hold", "pdf_page": 12, "printed_page": 22, "quote": "The other zone will show the message “HOLD” on the display"},
+      {"model_id": "cecotec-03491", "display": "Hold", "group": "status", "text": "hold", "pdf_page": 47, "printed_page": 45, "quote": "“HOLD” will appear on the display of the other side"},
+      {"model_id": "ninja-af400eu", "display": "Hold", "group": "status", "text": "hold", "pdf_page": 5, "printed_page": 7, "quote": "The other zone will display Hold"},
+      {"model_id": "ninja-af500eu", "display": "Hold", "group": "status", "text": "hold", "pdf_page": 7, "printed_page": 11, "quote": "The other Zone will display Hold"},
+      {"model_id": "tower-t17177", "display": "Hold", "group": "status", "text": "hold", "pdf_page": 14, "quote": "the other will remain in standby mode with the corresponding display showing ‘Hold’"},
+      {"model_id": "cosori-caf-r901-aus-9-0-quart-dual-basket-air-fryer", "display": "End", "group": "status", "text": "end", "pdf_page": 13, "quote": "The display will show “End”"},
+      {"model_id": "cosori-caf-tf901-kus", "display": "End", "group": "status", "text": "end", "pdf_page": 15, "quote": "The display will show “End”"},
+      {"model_id": "cosori-caf-dc121-aeur", "display": "End", "group": "status", "text": "end", "pdf_page": 8, "quote": "The display will show “End”"},
+      {"model_id": "cosori-caf-dc112-aes", "display": "End", "group": "status", "text": "end", "pdf_page": 8, "quote": "The display will show “End”"},
+      {"model_id": "cecotec-03300", "display": "End", "group": "status", "text": "end", "pdf_page": 25, "printed_page": 49, "quote": "When cooking is complete, the display will show “End”"},
+      {"model_id": "ninja-fn101", "display": "End", "group": "status", "text": "end", "pdf_page": 18, "printed_page": 33, "quote": "the PowerPod will beep and “END” will appear on the display"},
+      {"model_id": "instant-afb6002bk", "display": "End", "group": "status", "text": "end", "pdf_page": 16, "printed_page": 14, "quote": "the appliance beeps, and the display shows End"},
+      {"model_id": "cecotec-109328", "display": "OFF", "group": "status", "text": "off", "pdf_page": 11, "printed_page": 21, "quote": "“OFF” will appear on the display"},
+      {"model_id": "cecotec-03491", "display": "OFF", "group": "status", "text": "off", "pdf_page": 45, "printed_page": 43, "quote": "When the cooking time is over, the word “OFF” will be shown"},
+      {"model_id": "ninja-sl400eu", "display": "COOL", "group": "status", "text": "cool", "pdf_page": 5, "printed_page": 7, "quote": "“COOL” will appear on the display for 60 seconds"}
+    ]
   }
 }

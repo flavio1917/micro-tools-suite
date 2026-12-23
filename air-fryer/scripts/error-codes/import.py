@@ -5,14 +5,21 @@ che hanno superato verify.py. I modelli già presenti con lo stesso canonical_sl
 Foto: scripts/error-codes/photos/<id>.webp (600x600, sfondo bianco) -> public/images/air-fryers/<brand>/<id>.webp
 image_path resta vuoto se la foto non c'è né in photos/ né già in public/ (niente immagini rotte).
 Fonti HTML (manual.type = "html"): manual_page è null.
+Un modello già importato e identico a prima conserva le sue date (updated_at, verified_at).
+manual_refs: aggiunge ai modelli dei file errori-*.xlsx il manuale ufficiale e la pagina per lingua.
+display_messages: scrive src/data/error-display-messages.json (scritte del display che non sono codici).
+Alla fine applica le regole di clean_texts.py.
 Uso:  python3 scripts/error-codes/import.py
 """
 import json, os, shutil, sys
 from datetime import datetime, timezone
 
+from clean_texts import clean_db
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 DB = os.path.join(ROOT, 'src', 'data', 'air-fryer-db.json')
+MESSAGES = os.path.join(ROOT, 'src', 'data', 'error-display-messages.json')
 REPORT = os.path.join(ROOT, '.error-codes-cache', 'verify-report.json')
 
 # Classi di gravità già usate nel database (stessi testi nelle 4 lingue).
@@ -23,6 +30,47 @@ SEVERITY = {
     'user_check': ('low', 'green', {'it': ('Controllo Utente', 'Bassa'), 'en': ('User Check', 'Low'), 'es': ('Comprobación del Usuario', 'Baja'), 'fr': ('Vérification Utilisateur', 'Basse')}),
     'cooldown': ('medium', 'yellow', {'it': ('Spegnimento e Raffreddamento', 'Media'), 'en': ('Switch Off and Cool Down', 'Medium'), 'es': ('Apagado y Enfriamiento', 'Media'), 'fr': ('Arrêt et Refroidissement', 'Moyenne')}),
 }
+
+
+def undated(x):
+    """Copia senza date, per capire se un modello è cambiato davvero. Per le fonti HTML (senza pagina)
+    si ignora anche l'impronta: la pagina cambia a ogni scaricamento anche se il testo è lo stesso."""
+    if isinstance(x, dict):
+        skip = {'updated_at', 'verified_at'} | ({'manual_sha256'} if x.get('manual_page', 0) is None else set())
+        return {k: undated(v) for k, v in x.items() if k not in skip}
+    return [undated(v) for v in x] if isinstance(x, list) else x
+
+
+def apply_refs(src: dict, verified: dict, db: list, today: str):
+    """Manuale ufficiale, pagina per lingua e frase sui codici dei modelli importati dagli xlsx."""
+    by_slug = {m['canonical_slug']: m for m in db}
+    for r in src.get('manual_refs', []):
+        if r['id'] not in verified:
+            print(f"manual_refs saltato (non verificato): {r['id']}"); continue
+        for e in r['entries']:
+            for c in by_slug[r['id']]['error_codes']:
+                if c['code'] not in e['codes']:
+                    continue
+                source = {**(c.get('source') or {}), 'manual_url': r['manual']['url'], 'manual_page': e['pages'].get('en'),
+                          'manual_pages': e['pages'], 'manual_sha256': verified[r['id']]['sha256'], 'quote': e['quotes']['en']}
+                if e.get('printed_as'):
+                    source['printed_as'] = e['printed_as']
+                if undated(c.get('source')) != undated(source):
+                    c['source'] = {**source, 'verified_at': today}
+                for lang, text in (e.get('text') or {}).items():
+                    c['localized'][lang]['diagnosis'] = text
+
+
+def write_messages(src: dict, verified: dict):
+    block = src.get('display_messages') or {'items': [], 'texts': {}}
+    manuals = {m['id']: m['manual'] for m in src['models']}
+    out = [{'display': it['display'], 'group': it['group'], 'model_id': it['model_id'], 'meaning': block['texts'][it['text']],
+            'source': {'manual_url': manuals[it['model_id']]['url'], 'manual_page': it.get('printed_page') or it['pdf_page'], 'quote': it['quote']}}
+           for it in block['items'] if f"{it['model_id']}:{it['display']}" in verified]
+    with open(MESSAGES, 'w', encoding='utf-8') as f:
+        json.dump(out, f, ensure_ascii=False, indent=2)
+        f.write('\n')
+    print(f'scritte del display: {len(out)} su {len(block["items"])}')
 
 
 def main():
@@ -62,11 +110,16 @@ def main():
             'image_path': image_path, 'error_codes': codes, 'updated_at': now,
         }
         if m['id'] in by_slug:
-            db[by_slug[m['id']]] = entry
+            if undated(db[by_slug[m['id']]]) != undated(entry):
+                db[by_slug[m['id']]] = entry
         else:
             db.append(entry)
         added.append(m['id'])
-    json.dump(db, open(DB, 'w'), ensure_ascii=False, indent=2)
+    apply_refs(src, verified, db, now[:10])
+    clean_db(db)
+    with open(DB, 'w', encoding='utf-8') as f:
+        json.dump(db, f, ensure_ascii=False, indent=2)
+    write_messages(src, verified)
     print(f'importati {len(added)}: {", ".join(added)}')
     if skipped:
         print(f'saltati (non verificati) {len(skipped)}: {", ".join(skipped)}')
