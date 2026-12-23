@@ -31,6 +31,14 @@ export const faqErrorsTranslations: Record<string, FaqErrorsTranslation> = {
       {
         question: "Perché il display mostra il messaggio 'Pot' o 'Out'?",
         answer: "Questi messaggi indicano che il sensore di sicurezza non rileva la presenza del cestello. Verifica che sia inserito fino in fondo (deve fare un 'clic' metallico). Se il problema persiste, i contatti tra cestello e corpo macchina potrebbero essere sporchi o piegati."
+      },
+      {
+        question: "Un codice errore significa che la friggitrice è rotta?",
+        answer: "Non sempre. Su una Philips, E1 può voler dire solo che l’apparecchio è troppo freddo: basta lasciarlo a temperatura ambiente. Su una Cosori, E3 segnala un surriscaldamento e il manuale chiede di spegnerla e farla raffreddare. Messaggi come LID, Add Food o Hold non sono guasti. Un sensore di temperatura in circuito aperto o in cortocircuito, come E1 ed E2 su Cosori, è invece un guasto vero: serve l’assistenza."
+      },
+      {
+        question: "Perché lo stesso codice ha significati diversi tra marche?",
+        answer: "Perché ogni produttore assegna i codici ai propri controlli, senza una regola comune. E1, per esempio, su una Philips serie 2000 indica che l’apparecchio è troppo freddo, mentre sulla Cosori CP158 segnala un circuito aperto nel sensore di temperatura. Anche E3 cambia: surriscaldamento su Cosori, cortocircuito del sensore inferiore sulla Tefal Multicook ActiFry. Per questo conviene partire dalla marca e dal modello, non dal codice."
       }
     ]
   },
@@ -56,6 +64,14 @@ export const faqErrorsTranslations: Record<string, FaqErrorsTranslation> = {
       {
         question: "Why does the display show the message 'Pot' or 'Out'?",
         answer: "These messages indicate that the safety sensor does not detect the presence of the basket. Check that it is pushed all the way in (it should make a metallic 'click'). If the problem persists, the contacts between the basket and the machine body might be dirty or bent."
+      },
+      {
+        question: "Does an error code mean my air fryer is broken?",
+        answer: "Not always. On a Philips, E1 may simply mean the appliance is too cold: leave it at room temperature. On a Cosori, E3 signals overheating and the manual says to switch it off and let it cool down. Messages such as LID, Add Food or Hold are not faults. An open or short circuit in the temperature sensor, like E1 and E2 on Cosori, is a real fault: you need customer service."
+      },
+      {
+        question: "Why does the same code mean different things on different brands?",
+        answer: "Because each manufacturer assigns codes to its own checks, with no common rule. On a Philips 2000 Series, for example, E1 means the appliance is too cold, while on the Cosori CP158 it signals an open circuit in the temperature sensor. E3 changes too: overheating on Cosori, a short circuit in the lower sensor on the Tefal Multicook ActiFry. That is why you should start from the brand and model, not from the code."
       }
     ]
   },
@@ -81,6 +97,14 @@ export const faqErrorsTranslations: Record<string, FaqErrorsTranslation> = {
       {
         question: "¿Por qué la pantalla muestra el mensaje 'Pot' o 'Out'?",
         answer: "Estos mensajes indican que el sensor de seguridad no detecta la presencia de la cesta. Verifique que esté insertada hasta el fondo (debe hacer un 'clic' metálico). Si el problema persiste, los contactos entre la cesta y el cuerpo de la máquina podrían estar sucios o doblados."
+      },
+      {
+        question: "¿Un código de error significa que la freidora está rota?",
+        answer: "No siempre. En una Philips, E1 puede indicar solo que el aparato está demasiado frío: basta con dejarlo a temperatura ambiente. En una Cosori, E3 señala un sobrecalentamiento y el manual pide apagarla y dejarla enfriar. Mensajes como LID, Add Food o Hold no son averías. En cambio, un sensor de temperatura en circuito abierto o en cortocircuito, como E1 y E2 en Cosori, sí es una avería: hace falta el servicio técnico."
+      },
+      {
+        question: "¿Por qué el mismo código tiene significados distintos según la marca?",
+        answer: "Porque cada fabricante asigna los códigos a sus propios controles, sin una regla común. En una Philips serie 2000, por ejemplo, E1 indica que el aparato está demasiado frío, mientras que en la Cosori CP158 señala un circuito abierto en el sensor de temperatura. E3 también cambia: sobrecalentamiento en Cosori, cortocircuito del sensor inferior en la Tefal Multicook ActiFry. Por eso conviene partir de la marca y el modelo, no del código."
       }
     ]
   },
@@ -106,6 +130,14 @@ export const faqErrorsTranslations: Record<string, FaqErrorsTranslation> = {
       {
         question: "Pourquoi l'écran affiche-t-il le message 'Pot' ou 'Out' ?",
         answer: "Ces messages indiquent que le capteur de sécurité ne détecte pas la présence du panier. Vérifiez qu'il est enfoncé jusqu'au bout (il doit faire un 'clic' métallique). Si le problème persiste, les contacts entre le panier et le corps de la machine pourraient être sales ou tordus."
+      },
+      {
+        question: "Un code d’erreur signifie-t-il que la friteuse est en panne ?",
+        answer: "Pas toujours. Sur une Philips, E1 peut simplement vouloir dire que l’appareil est trop froid : il suffit de le laisser à température ambiante. Sur une Cosori, E3 signale une surchauffe et le manuel demande de la laisser refroidir. Des messages comme LID, Add Food ou Hold ne sont pas des pannes. Un capteur de température en circuit ouvert ou en court-circuit, comme E1 et E2 sur Cosori, est en revanche une vraie panne : contactez le service client."
+      },
+      {
+        question: "Pourquoi un même code a-t-il des significations différentes selon la marque ?",
+        answer: "Parce que chaque fabricant attribue les codes à ses propres contrôles, sans règle commune. Sur une Philips série 2000, par exemple, E1 indique que l’appareil est trop froid, alors que sur la Cosori CP158 il signale un circuit ouvert dans le capteur de température. E3 change aussi : surchauffe sur Cosori, court-circuit du capteur inférieur sur la Tefal Multicook ActiFry. Mieux vaut donc partir de la marque et du modèle, pas du code."
       }
     ]
   }

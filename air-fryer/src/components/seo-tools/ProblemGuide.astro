@@ -6,6 +6,7 @@ import { problemGuidesExtra } from '../../data/i18n/problem-guides-extra';
 import AmazonAffiliate from '../ads/AmazonAffiliate.astro';
 import { getAirFryerErrorBrandUrl } from '../../lib/air-fryer-error-routes';
 import { getErrorBrands } from '../../lib/air-fryer-db';
+import ErrorHubLink from '../air-fryer-errors/ErrorHubLink.astro';
 import { brandSpelling } from '../../lib/brand-display';
 import { homeUrl, toolsHubUrl } from '../../lib/site-urls';
 
@@ -25,6 +26,9 @@ const t = extra ? { ...base, ...extra } : base;
 const affProduct = ({ 'not-heating': 'top3', 'wont-turn-on': 'top3', 'fan-not-working': 'top3', 'smoke-smell': 'liners' } as Record<string, any>)[id] || null;
 
 
+
+// Àncora del link all'hub dei codici errore: una variante diversa per guida (error-hub-links.ts).
+const hubLinkVariant = ({ 'wont-turn-on': 0, 'not-heating': 1, 'reset': 2, 'fan-not-working': 3, 'smoke-smell': 0 } as Record<string, number>)[id] ?? 0;
 
 const hubBaseUrls = {
   it: '/strumenti',
@@ -279,6 +283,7 @@ const alternateUrls = {
           </a>
         ))}
       </div>
+      <div class="mt-6"><ErrorHubLink lang={lang} variant={hubLinkVariant} /></div>
     </section>
   </main>
 

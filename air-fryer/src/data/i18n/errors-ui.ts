@@ -30,7 +30,7 @@ export const errorsUiTranslations = {
     heroTitle: "Database Errori & Reset",
     heroSubtitle: "Display bloccato su E1 o E2? Non buttarla! Scopri il vero significato tecnico dei codici di errore e come ripararli in sicurezza.",
     whyErrorTitle: "🧠 Perché compare l'errore?",
-    whyErrorText: "Le moderne friggitrici ad aria sono dotate di micro-computer integrati che monitorano costantemente il termistore (sensore di calore) e il flusso della ventola. Quando compare un codice di errore, la scheda madre ha interrotto l'alimentazione per prevenire un principio di incendio. Circa il 60% degli errori sono 'falsi positivi' risolvibili con un reset software, mentre il restante 40% richiede la sostituzione di componenti hardware.",
+    whyErrorText: "La friggitrice controlla la temperatura con uno o più sensori. Quando una misura non torna, o quando interviene una protezione, si ferma e mostra un codice. Nei manuali raccolti qui i casi più frequenti sono un sensore di temperatura in circuito aperto o in cortocircuito, il surriscaldamento, un apparecchio troppo freddo e un cestello o un coperchio fuori posto.",
     howToResetTitle: "Come fare l'Hard Reset (Reset di Fabbrica):",
     resetStep1: "Stacca la spina dalla presa elettrica (non spegnere solo dal pulsante).",
     resetStep2: "Estrai il cestello e lascialo fuori per disattivare il micro-switch di sicurezza.",
@@ -179,10 +179,6 @@ export const errorsUiTranslations = {
       docSuggestions: "Suggerimenti dal documento e dalle istruzioni del modello"
     },
     brandOverview: {
-      unlistedTitle: "Il tuo modello {brand} non è ancora nel database",
-      unlistedWarning: "Puoi comunque consultare i messaggi e i problemi comuni documentati per altri modelli {brand}. Non assumere che lo stesso codice abbia identico significato sulla tua variante: verifica sempre il manuale specifico.",
-      searchManual: "Cerca il codice esatto nel manuale del tuo modello",
-      searchManualHint: "Cerca la sigla completa riportata sull'etichetta sotto o dietro l'apparecchio.",
       documentedTitle: "Codici e messaggi documentati per friggitrici {brand}",
       documentedWarning: "Il significato di un codice può cambiare in base al modello. I messaggi qui sotto sono stati trovati nei documenti dei modelli {brand} presenti nel nostro archivio: verifica sempre il manuale della tua variante.",
       modelsTitle: "Modelli {brand}",
@@ -198,7 +194,7 @@ export const errorsUiTranslations = {
     heroTitle: "Error Database & Reset",
     heroSubtitle: "Display stuck on E1 or E2? Don't throw it away! Discover the true technical meaning of error codes and how to fix them safely.",
     whyErrorTitle: "🧠 Why does the error appear?",
-    whyErrorText: "Modern air fryers feature built-in microcomputers that constantly monitor the thermistor (heat sensor) and fan airflow. When an error code appears, the motherboard has cut power to prevent a potential fire. About 60% of errors are 'false positives' solvable with a software reset, while the remaining 40% require hardware replacement.",
+    whyErrorText: "The air fryer checks its temperature with one or more sensors. When a reading does not add up, or a protection kicks in, it stops and shows a code. In the manuals collected here, the most frequent cases are an open or short circuit in the temperature sensor, overheating, an appliance that is too cold, and a basket or lid out of place.",
     howToResetTitle: "How to perform a Hard Reset (Factory Reset):",
     resetStep1: "Unplug from the electrical outlet (do not just turn off the button).",
     resetStep2: "Remove the basket and leave it out to deactivate the safety micro-switch.",
@@ -345,10 +341,6 @@ export const errorsUiTranslations = {
       docSuggestions: "Suggestions from document and model instructions"
     },
     brandOverview: {
-      unlistedTitle: "Your {brand} model is not in our database yet",
-      unlistedWarning: "You can still view messages and common problems documented for other {brand} models. Do not assume the same code has the exact same meaning on your variant: always check your specific manual.",
-      searchManual: "Search for the exact code in your model's manual",
-      searchManualHint: "Look for the full model number on the label under or behind the appliance.",
       documentedTitle: "Documented codes and messages for {brand} air fryers",
       documentedWarning: "The meaning of a code can change depending on the model. The messages below were found in the documents for {brand} models in our archive: always check the manual for your variant.",
       modelsTitle: "{brand} models",
@@ -364,7 +356,7 @@ export const errorsUiTranslations = {
     heroTitle: "Base de Datos de Errores y Reinicio",
     heroSubtitle: "¿Pantalla bloqueada en E1 o E2? ¡No la tires! Descubre el verdadero significado técnico de los códigos de error y cómo solucionarlos de forma segura.",
     whyErrorTitle: "🧠 ¿Por qué aparece el error?",
-    whyErrorText: "Las freidoras de aire modernas cuentan con microordenadores integrados que monitorean constantemente el termistor (sensor de calor) y el flujo del ventilador. Cuando aparece un código de error, la placa base ha cortado la energía para prevenir un incendio. Aproximadamente el 60% son 'falsos positivos' que se resuelven con un reinicio de software, mientras que el 40% requiere reemplazo de hardware.",
+    whyErrorText: "La freidora controla la temperatura con uno o varios sensores. Cuando una medida no cuadra, o cuando se activa una protección, se detiene y muestra un código. En los manuales recogidos aquí, los casos más frecuentes son un sensor de temperatura en circuito abierto o en cortocircuito, el sobrecalentamiento, un aparato demasiado frío y una cesta o una tapa fuera de su sitio.",
     howToResetTitle: "Cómo hacer un Hard Reset (Reinicio de Fábrica):",
     resetStep1: "Desconecta el enchufe de la toma de corriente (no solo apagues el botón).",
     resetStep2: "Saca la cesta y déjala fuera para desactivar el microinterruptor de seguridad.",
@@ -511,10 +503,6 @@ export const errorsUiTranslations = {
       docSuggestions: "Sugerencias del documento e instrucciones del modelo"
     },
     brandOverview: {
-      unlistedTitle: "Tu modelo {brand} aún no está en la base de datos",
-      unlistedWarning: "Aún puedes consultar los mensajes y problemas comunes documentados para otros modelos {brand}. No asumas que el mismo código tiene exactamente el mismo significado en tu variante: verifica siempre tu manual específico.",
-      searchManual: "Busca el código exacto en el manual de tu modelo",
-      searchManualHint: "Busca el número de modelo completo en la etiqueta debajo o detrás del aparato.",
       documentedTitle: "Códigos y mensajes documentados para freidoras {brand}",
       documentedWarning: "El significado de un código puede cambiar según el modelo. Los mensajes a continuación se encontraron en los documentos de los modelos {brand} de nuestro archivo: verifica siempre el manual de tu variante.",
       modelsTitle: "Modelos {brand}",
@@ -530,7 +518,7 @@ export const errorsUiTranslations = {
     heroTitle: "Base de Données des Erreurs et Réinitialisation",
     heroSubtitle: "Écran bloqué sur E1 ou E2 ? Ne la jetez pas ! Découvrez la vraie signification des codes et comment les réparer en toute sécurité.",
     whyErrorTitle: "🧠 Pourquoi l'erreur apparaît-elle ?",
-    whyErrorText: "Les friteuses modernes intègrent des micro-ordinateurs qui surveillent la thermistance et le flux du ventilateur. Lorsqu'un code d'erreur apparaît, la carte mère a coupé l'alimentation pour éviter un incendie. Environ 60% sont de 'faux positifs' résolubles par une réinitialisation logicielle, le reste nécessite un remplacement matériel.",
+    whyErrorText: "La friteuse contrôle la température avec un ou plusieurs capteurs. Quand une mesure est anormale, ou quand une protection se déclenche, elle s’arrête et affiche un code. Dans les manuels réunis ici, les cas les plus fréquents sont un capteur de température en circuit ouvert ou en court-circuit, la surchauffe, un appareil trop froid et un panier ou un couvercle mal placé.",
     howToResetTitle: "Comment faire un Hard Reset (Réinitialisation d'usine) :",
     resetStep1: "Débranchez la fiche de la prise électrique (ne pas juste éteindre le bouton).",
     resetStep2: "Retirez le panier et laissez-le dehors pour désactiver le micro-interrupteur.",
@@ -677,10 +665,6 @@ export const errorsUiTranslations = {
       docSuggestions: "Suggestions du document et des instructions du modèle"
     },
     brandOverview: {
-      unlistedTitle: "Votre modèle {brand} n'est pas encore dans la base de données",
-      unlistedWarning: "Vous pouvez toujours consulter les messages et problèmes courants documentés pour d'autres modèles {brand}. Ne supposez pas que le même code a exactement la même signification sur votre variante : vérifiez toujours votre manuel spécifique.",
-      searchManual: "Recherchez le code exact dans le manuel de votre modèle",
-      searchManualHint: "Recherchez le numéro de modèle complet sur l'étiquette sous ou derrière l'appareil.",
       documentedTitle: "Codes et messages documentés pour friteuses {brand}",
       documentedWarning: "La signification d'un code peut changer selon le modèle. Les messages ci-dessous ont été trouvés dans les documents des modèles {brand} de notre archive : vérifiez toujours le manuel de votre variante.",
       modelsTitle: "Modèles {brand}",

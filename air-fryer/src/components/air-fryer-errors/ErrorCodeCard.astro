@@ -3,13 +3,19 @@ import { getLocalizedErrorContent, getUiTranslation } from '../../lib/air-fryer-
 import { getManualLabel } from '../../lib/air-fryer-manuals';
 import SeverityBadge from './SeverityBadge.astro';
 import { toSafeAnchorId } from '../../lib/air-fryer-anchor';
+import { PAGE_WORD, type ErrorLang } from '../../lib/error-code-text';
 
 export interface Props {
   error: any;
   model?: any;
   lang: string;
-  sourceModelName?: string;
-  sourceModelSpec?: string;
+  /** Vista per marca: tutti i modelli che condividono questo codice e questo significato. */
+  sourceModels?: { name: string; spec?: string }[];
+  /** Vista per marca: codici con la stessa spiegazione, uniti in una scheda («E1 / E2»). */
+  codeLabel?: string;
+  anchorId?: string;
+  /** Spiegazione già mostrata per un altro codice della pagina: qui solo il rimando («Stesso significato di E4.»). */
+  diagnosisOverride?: string;
   modelCanonicalSlug?: string;
   brandDisplayName?: string;
   hideModelInfo?: boolean;
@@ -17,27 +23,24 @@ export interface Props {
   errorIndex?: number;
 }
 
-const { error, model, lang, brandDisplayName, hideModelInfo = false, sourceModelName: overrideModelName, sourceModelSpec: overrideModelSpec, modelCanonicalSlug: overrideSlug, contextPrefix, errorIndex } = Astro.props;
+const { error, model, lang, brandDisplayName, hideModelInfo = false, sourceModels, codeLabel, anchorId, diagnosisOverride, modelCanonicalSlug: overrideSlug, contextPrefix, errorIndex } = Astro.props;
 
 const modelCanonicalSlug = overrideSlug || model?.canonical_slug || model?.id || '';
 const loc = getLocalizedErrorContent(lang, modelCanonicalSlug, error);
 
 const safeCode = (loc.code === 'SYMPTOM-POWER' && errorIndex !== undefined && errorIndex > 0) ? 'SYMPTOM-SCHEDULE' : loc.code;
-const finalAnchorId = toSafeAnchorId(contextPrefix ? `${contextPrefix}-error` : 'error', safeCode);
+const finalAnchorId = anchorId || toSafeAnchorId(contextPrefix ? `${contextPrefix}-error` : 'error', safeCode);
 
-const sourceModelName = overrideModelName || model?.primary_display_name || model?.user_label;
-const sourceModelSpec = overrideModelSpec || model?.model_spec;
-
-const hasModelInfo = sourceModelName || sourceModelSpec;
+const modelList = sourceModels || (model ? [{ name: model.primary_display_name || model.user_label, spec: model.model_spec }] : []);
 
 const rawManualUrl = error.source?.manual_url || error.manual_url;
 // Il database può contenere testo al posto dell'URL (es. titoli copiati da ManualsLib): lo ignoriamo.
 const manualUrl = rawManualUrl && /^https?:\/\//i.test(rawManualUrl) ? rawManualUrl : undefined;
-// Pagina del manuale in cui compare il codice (modelli importati con scripts/error-codes).
-const manualPage = error.source?.manual_page;
-const pageWord = ({ it: 'pag.', en: 'p.', es: 'pág.', fr: 'p.' } as Record<string, string>)[lang as string] || 'pag.';
+// Pagina del manuale in cui compare il codice: quella della lingua del sito, se il manuale la contiene.
+const manualPage = error.source?.manual_pages?.[lang] ?? error.source?.manual_page;
+const pageWord = PAGE_WORD[lang as ErrorLang] || PAGE_WORD.it;
 
-let displayCodeUI = loc.displayCode;
+let displayCodeUI = codeLabel || loc.displayCode;
 if (displayCodeUI && displayCodeUI.endsWith('.')) displayCodeUI = displayCodeUI.slice(0, -1);
 ---
 
@@ -71,26 +74,14 @@ if (displayCodeUI && displayCodeUI.endsWith('.')) displayCodeUI = displayCodeUI.
       <SeverityBadge severityLevel={loc.severity} color={loc.color} severityLabel={loc.severityLabel} lang={lang} />
     </div>
 
-    {hasModelInfo && !hideModelInfo ? (
-      <div class="flex flex-col gap-3 mt-4">
-        {sourceModelName && (
-          <div>
-            <span class="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider">{getUiTranslation(lang, 'Modello')}</span>
-            <ul class="list-disc list-inside text-sm font-medium text-slate-700 dark:text-slate-300 mt-1">
-              <li>{sourceModelName}</li>
-            </ul>
-          </div>
-        )}
-        {sourceModelSpec && (
-          <div>
-            <span class="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider">{getUiTranslation(lang, 'Model Spec')}</span>
-            <ul class="list-disc list-inside text-sm font-medium text-slate-700 dark:text-slate-300 mt-1">
-              {sourceModelSpec.split(/\s*\/\s*/).map(spec => (
-                <li>{spec.trim()}</li>
-              ))}
-            </ul>
-          </div>
-        )}
+    {modelList.length > 0 && !hideModelInfo ? (
+      <div class="mt-4">
+        <span class="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider">{getUiTranslation(lang, 'Modello')}</span>
+        <ul class="list-disc list-inside text-sm font-medium text-slate-700 dark:text-slate-300 mt-1">
+          {modelList.map(({ name, spec }) => (
+            <li>{name}{spec && ` (${spec})`}</li>
+          ))}
+        </ul>
       </div>
     ) : brandDisplayName && !hideModelInfo ? (
       <div class="flex flex-col gap-1 mt-4">
@@ -116,13 +107,13 @@ if (displayCodeUI && displayCodeUI.endsWith('.')) displayCodeUI = displayCodeUI.
           )}
         </h4>
         <p class="text-slate-800 dark:text-slate-200 font-medium text-sm sm:text-base whitespace-pre-line leading-relaxed">
-          {loc.diagnosis}
+          {diagnosisOverride || loc.diagnosis}
         </p>
       </div>
     )}
 
     {/* User Symptom */}
-    {loc.userSymptom && !loc.suppressUserSymptomDetail && !(model?.brand_slug === 'philips' || model?.brand?.toLowerCase() === 'philips') && (
+    {loc.userSymptom && !loc.suppressUserSymptomDetail && (
       <div>
         <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">
           {getUiTranslation(lang, 'Sintomo utente')}

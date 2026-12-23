@@ -25,6 +25,7 @@ export function getManualLabel(url: string, lang: 'it'|'en'|'fr'|'es'): string {
     if (
       hostname.includes('philips.com') ||
       hostname.includes('philips.it') ||
+      hostname.endsWith('versuni.com') || // produttore delle Airfryer Philips: pubblica i manuali di home.id
       hostname.includes('cosori.com') ||
       hostname.includes('xiaomi.com') ||
       hostname.includes('mi.com') ||

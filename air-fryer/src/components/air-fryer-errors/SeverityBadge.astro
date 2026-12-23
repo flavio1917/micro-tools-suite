@@ -29,17 +29,15 @@ if (badgeColor === 'unknown' && severity) {
   }
 }
 
-// Use severityLabel from the database as the display text
-// Fallback to generic labels for legacy/generic guidance usage
-let label = severityLabel || '';
-if (!label) {
-  const defaultLabels: Record<string, string> = {
-    green: getUiTranslation(lang, 'Gravità') + ': ' + 'Low',
-    yellow: getUiTranslation(lang, 'Gravità') + ': ' + 'Medium',
-    red: getUiTranslation(lang, 'Gravità') + ': ' + 'High',
-  };
-  label = defaultLabels[badgeColor] || '';
-}
+// Testo del badge: il valore tradotto del database, oppure quello del colore nella lingua della pagina.
+// La parola «Gravità» si scrive una volta sola, nel markup.
+const LEVELS: Record<string, Record<string, string>> = {
+  it: { green: 'Bassa', yellow: 'Media', red: 'Alta' },
+  en: { green: 'Low', yellow: 'Medium', red: 'High' },
+  es: { green: 'Baja', yellow: 'Media', red: 'Alta' },
+  fr: { green: 'Basse', yellow: 'Moyenne', red: 'Haute' },
+};
+const label = severityLabel || LEVELS[lang]?.[badgeColor] || '';
 
 const styles: Record<string, string> = {
   green: 'bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-300 border-green-200 dark:border-green-800',

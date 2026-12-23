@@ -3,8 +3,10 @@ import AmazonAffiliate from '../ads/AmazonAffiliate.astro';
 import MainLayout from '../../layouts/MainLayout.astro';
 import AirFryerDatabase from '../air-fryer-errors/AirFryerDatabase.astro';
 import HubCodeSummary from '../air-fryer-errors/HubCodeSummary.astro';
-import { airFryerModels, getErrorBrands } from '../../lib/air-fryer-db';
-import { isHiddenFromLists } from '../../data/air-fryer-overrides';
+import HubCodeGroups from '../air-fryer-errors/HubCodeGroups.astro';
+import HubQuickTable from '../air-fryer-errors/HubQuickTable.astro';
+import UpdatedOn from '../air-fryer-errors/UpdatedOn.astro';
+import { getErrorBrands } from '../../lib/air-fryer-db';
 import ErrorFaq from './ErrorFaq.astro';
 import { faqErrorsTranslations } from '../../data/i18n/faq-errors';
 import { pageErrorsSeoTranslations } from '../../data/i18n/page-errors-seo';
@@ -12,8 +14,11 @@ import { getAirFryerErrorHubUrl } from '../../lib/air-fryer-error-routes';
 import { homeUrl, toolsHubUrl } from '../../lib/site-urls';
 import { brandDisplayName } from '../../lib/brand-display';
 
-import { errorsUiTranslations } from '../../data/i18n/errors-ui';
 import { problemGuidesI18n } from '../../data/i18n/problem-guides';
+import { ANCHORS, errorsHubText, type SectionId } from '../../data/i18n/errors-hub';
+import { GROUP_ORDER, groupRows } from '../../data/error-code-groups';
+import { listedModels, topCodesOf, unbroken } from '../../lib/error-code-text';
+import errorCodesDate from '../../data/error-codes-date.json';
 
 // Trova marchi disponibili nel db per SEO pages
 const availableBrands = getErrorBrands();
@@ -26,7 +31,16 @@ const { lang = 'it' } = Astro.props;
 
 
 const seoData = pageErrorsSeoTranslations[lang as string] || pageErrorsSeoTranslations['it'];
-const t = errorsUiTranslations[lang] || errorsUiTranslations['it'];
+const t = errorsHubText[lang];
+const anchors = ANCHORS[lang];
+// Indice della pagina: un gruppo di codici senza righe non ha la sezione, quindi nemmeno la voce.
+const rows = groupRows(lang);
+const toc = (['quick', 'finder', 'e12', 'e34', ...GROUP_ORDER.filter((id) => rows[id].length > 0), 'reset', 'brands', 'faq'] as SectionId[])
+  .map((id) => ({ href: `#${anchors[id]}`, text: t.tocItems[id] }));
+const brandCards = availableBrands.map((b) => {
+  const models = listedModels.filter((m) => m.brand_slug === b);
+  return { brand: b, count: models.length, codes: topCodesOf(models) };
+});
 const hubUrl = getAirFryerErrorHubUrl(lang);
 // Guide ai problemi collegate da «Risorse utili»: il testo del link è l'H1 della guida.
 const guides = problemGuidesI18n[lang] || problemGuidesI18n['it'];
@@ -55,6 +69,17 @@ const breadcrumbSchema = {
     { "@type": "ListItem", "position": 3, "name": seoData.breadcrumbCurrent, "item": alternateUrls[lang as keyof typeof alternateUrls] || alternateUrls.it }
   ]
 };
+
+// Data dell'ultima modifica dei dati dei codici (scripts/error-codes/error-codes-date.py): niente data, niente schema.
+const pageSchema = errorCodesDate.hub ? {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": alternateUrls[lang],
+  "url": alternateUrls[lang],
+  "name": seoData.h1,
+  "inLanguage": lang,
+  "dateModified": errorCodesDate.hub
+} : null;
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -90,28 +115,33 @@ const faqSchema = {
       <p class="tool-text text-lg md:text-xl max-w-3xl mx-auto text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
         {seoData.introParagraph}
       </p>
-      <nav class="flex flex-wrap justify-center items-center gap-x-2 gap-y-1 text-sm md:text-base text-slate-600 dark:text-slate-300">
-        <span class="font-semibold">{seoData.jumpLabel}</span>
-        {['E1', 'E2', 'E3', 'E4'].map((code, i) => (
-          <>{i > 0 && <span aria-hidden="true" class="text-slate-400">·</span>}<a href={`#code-${code.toLowerCase()}`} class="font-mono font-bold text-orange-600 dark:text-orange-400 hover:underline">{code}</a></>
-        ))}
-        <span aria-hidden="true" class="text-slate-400">·</span>
-        <a href="#reset" class="font-bold text-orange-600 dark:text-orange-400 hover:underline">{seoData.jumpReset}</a>
-      </nav>
+      <UpdatedOn lang={lang} date={errorCodesDate.hub} />
     </header>
 
-    <!-- H2 Eyebrow per Mantenere il branding precedente se utile -->
-    <h2 class="sr-only">{t.heroTitle}</h2>
+    {/* data-astro-reload: il salto lo fa il browser. Il filtro aggiunge ?brand= all'URL e senza questo attributo
+        ClientRouter tratterebbe ogni #ancora come una pagina nuova (la riscarica e perde la marca scelta). */}
+    <nav aria-labelledby="toc-title" class="mb-12 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 p-4 sm:p-5">
+      <p id="toc-title" class="mb-3 font-bold text-slate-900 dark:text-white">{t.toc}</p>
+      <ul class="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-2 text-sm md:text-base">
+        {toc.map((item) => (
+          <li><a href={item.href} data-astro-reload class="font-semibold text-orange-600 dark:text-orange-400 hover:underline">{item.text}</a></li>
+        ))}
+      </ul>
+    </nav>
 
-    <!-- NUOVO MOTORE DIAGNOSTICA (DiagnosticSearch via AirFryerDatabase) -->
-    <div class="w-full max-w-4xl mx-auto mb-16">
-      <AirFryerDatabase models={airFryerModels.filter((m) => !isHiddenFromLists(m.id))} lang={lang as 'it'|'en'|'es'|'fr'} />
-    </div>
+    <HubQuickTable lang={lang} />
 
-    <HubCodeSummary lang={lang as 'it'|'en'|'es'|'fr'} />
+    <section aria-labelledby={anchors.finder} class="mb-16">
+      <h2 id={anchors.finder} class="text-2xl font-bold text-slate-900 dark:text-white mb-6 scroll-mt-24">{t.finderH2}</h2>
+      <AirFryerDatabase lang={lang} />
+    </section>
 
-    <section id="reset" aria-labelledby="reset-title" class="mb-16 scroll-mt-24">
-      <h2 id="reset-title" class="text-2xl font-bold text-slate-900 dark:text-white mb-4">{seoData.resetH2}</h2>
+    <HubCodeSummary lang={lang} />
+
+    <HubCodeGroups lang={lang} />
+
+    <section aria-labelledby={anchors.reset} class="mb-16">
+      <h2 id={anchors.reset} class="text-2xl font-bold text-slate-900 dark:text-white mb-4 scroll-mt-24">{seoData.resetH2}</h2>
       <p class="tool-text text-base md:text-lg text-slate-600 dark:text-slate-300 leading-relaxed mb-6">{seoData.resetText}</p>
       <p class="font-semibold text-slate-800 dark:text-slate-200 mb-3">{seoData.resetBrandsLabel}</p>
       <ul class="flex flex-wrap gap-3 mb-6">
@@ -128,17 +158,19 @@ const faqSchema = {
     <AmazonAffiliate lang={lang} product="top3" />
     <ErrorFaq lang={lang as 'it' | 'en' | 'es' | 'fr'} />
 
-    <section aria-labelledby="documented-brands" class="mt-20 pt-10 border-t border-slate-200 dark:border-slate-800 transition-colors">
-      <h2 id="documented-brands" class="text-2xl font-bold text-slate-900 dark:text-white mb-8">
+    <section aria-labelledby={anchors.brands} class="mt-20 pt-10 border-t border-slate-200 dark:border-slate-800 transition-colors">
+      <h2 id={anchors.brands} class="text-2xl font-bold text-slate-900 dark:text-white mb-8 scroll-mt-24">
         {seoData.brandsTitle}
       </h2>
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
-        {availableBrands.map(b => (
-          <a href={`${hubUrl}${b}/`} class="group block p-6 bg-slate-50 dark:bg-slate-900/50 rounded-2xl hover:bg-white dark:hover:bg-slate-800 transition-all duration-300 border border-slate-200 dark:border-slate-700/50 shadow-sm hover:shadow-md">
+        {brandCards.map(({ brand, count, codes }) => (
+          <a href={`${hubUrl}${brand}/`} class="group block p-6 bg-slate-50 dark:bg-slate-900/50 rounded-2xl hover:bg-white dark:hover:bg-slate-800 transition-all duration-300 border border-slate-200 dark:border-slate-700/50 shadow-sm hover:shadow-md">
             <div class="flex items-center justify-between mb-2">
-              <h3 class="text-lg font-semibold text-orange-600 dark:text-orange-400 group-hover:text-orange-700 dark:group-hover:text-orange-300 transition-colors">{brandDisplayName(b)}</h3>
-              <svg class="w-5 h-5 text-slate-400 group-hover:text-orange-500 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+              <h3 class="text-lg font-semibold text-orange-600 dark:text-orange-400 group-hover:text-orange-700 dark:group-hover:text-orange-300 transition-colors">{brandDisplayName(brand)}</h3>
+              <svg class="w-5 h-5 text-slate-400 group-hover:text-orange-500 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
             </div>
+            {codes.length > 0 && <p class="text-sm text-slate-600 dark:text-slate-300">{t.mainCodes}: <span class="font-mono font-bold">{codes.map(unbroken).join(', ')}</span></p>}
+            {count > 0 && <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">{count === 1 ? t.modelOne : t.models.replace('{n}', String(count))}</p>}
           </a>
         ))}
       </div>
@@ -184,5 +216,6 @@ const faqSchema = {
 
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  {pageSchema && <script type="application/ld+json" set:html={JSON.stringify(pageSchema)} />}
 
 </MainLayout>

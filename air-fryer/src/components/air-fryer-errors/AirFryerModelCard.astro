@@ -11,6 +11,9 @@ import { errorsUiTranslations } from '../../data/i18n/errors-ui';
 import { toSafeAnchorId } from '../../lib/air-fryer-anchor';
 import { getLocalizedErrorContent } from '../../lib/air-fryer-error-i18n';
 import { brandSpelling } from '../../lib/brand-display';
+import { withoutCodes } from '../../lib/air-fryer-brand-aggregation';
+import { errorsHubText } from '../../data/i18n/errors-hub';
+import { MAX_REPEATED } from '../../lib/error-code-text';
 
 export interface Props {
   model: AirFryerModel;
@@ -57,13 +60,23 @@ const searchTokens = [
   ...(model.error_codes?.map(ec => ec.code) || [])
 ].filter(Boolean).map(normalizeString).join(' ');
 
+// Codici con la stessa spiegazione lunga: il testo compare una volta sola, poi «Stesso significato di E4.»
+const firstCode = new Map<string, string>();
+const sameAs = (model.error_codes || []).map((ec) => {
+  const { diagnosis, displayCode } = getLocalizedErrorContent(lang, model.id, ec);
+  const key = withoutCodes(diagnosis, [displayCode]);
+  const first = firstCode.get(key);
+  if (!first) firstCode.set(key, displayCode);
+  return first && diagnosis.length > MAX_REPEATED ? errorsHubText[lang].sameAs.replace('{code}', first) : undefined;
+});
+
 const Wrapper = linkUrl ? 'a' : 'details';
 const HeaderWrapper = linkUrl ? 'div' : 'summary';
 ---
 <article id={model.id} class="af-model-card bg-white dark:bg-[#151b2b] rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow mb-6 overflow-hidden" data-brand={model.brand} data-dual={isDual ? 'true' : 'false'} data-codes={model.has_explicit_codes ? 'true' : 'false'} data-search-text={searchTokens} data-message-types={((model.error_codes || []).map(ec => ec.type).filter(Boolean).join(','))}>
   
   <Wrapper href={linkUrl} class={linkUrl ? "group block" : "group"} open={!linkUrl && forceOpen ? true : undefined}>
-    <HeaderWrapper class="p-5 sm:p-6 cursor-pointer outline-none focus-visible:ring-2 focus-visible:ring-blue-500 list-none flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+    <HeaderWrapper class="p-5 sm:p-6 cursor-pointer outline-none focus-visible:ring-2 focus-visible:ring-blue-500 list-none [&::-webkit-details-marker]:hidden flex flex-col sm:flex-row sm:items-center justify-between gap-4">
       
       {/* Left side: Identifiers */}
       <div class="flex-1 flex gap-4 sm:gap-5 items-center">
@@ -202,6 +215,7 @@ const HeaderWrapper = linkUrl ? 'div' : 'summary';
                 lang={lang}
                 contextPrefix={`model-${model.id}`}
                 errorIndex={idx}
+                diagnosisOverride={sameAs[idx]}
               />
             ))}
           </div>
@@ -241,10 +255,3 @@ const HeaderWrapper = linkUrl ? 'div' : 'summary';
     )}
   </Wrapper>
 </article>
-
-<style>
-  /* Remove default details marker in webkit/safari */
-  details > summary::-webkit-details-marker {
-    display: none;
-  }
-</style>

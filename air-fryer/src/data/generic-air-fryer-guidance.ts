@@ -1,7 +1,11 @@
 export interface GenericGuidance {
   commonSymptoms: { symptom: string; advice: string }[];
   generalSafetySteps: string[];
-  genericCodeGuidance: { code: string; meaning: string }[];
+  /** Display spento: titolo e controlli (sostituisce i significati generici di E1–E4, che non avevano fonte). */
+  displayOff: { title: string; meaning: string };
+  /** Rimando alle tabelle per marca della pagina, prima dei link a E1–E2 ed E3–E4. */
+  codesByBrand: string;
+  stopUsage: string[];
   disclaimer: string;
 }
 
@@ -45,31 +49,16 @@ export const genericAirFryerGuidance: Record<'it'|'en'|'fr'|'es', GenericGuidanc
         advice: "Se un errore persiste dopo aver scollegato l'apparecchio per 15-20 minuti, indica solitamente un guasto a un sensore o al circuito. Evita il fai-da-te su componenti elettrici e consulta l'assistenza."
       }
     ],
-    genericCodeGuidance: [
-      {
-        code: "E1 / E01",
-        meaning: "Riparazione Hardware (Frequente su: Cosori, Ninja, Philips). Solitamente indica un guasto al termistore NTC o al sensore di temperatura. Soluzione: scollega la friggitrice, esegui un hard reset lasciandola spenta per 15 minuti. Se il problema persiste all'accensione, è necessaria l'assistenza."
-      },
-      {
-        code: "E2 / E02",
-        meaning: "Riparazione Hardware (Frequente su: Cosori, Ariete, Moulinex). Spesso segnala un cortocircuito del sensore o un surriscaldamento grave. Soluzione: scollega immediatamente dalla corrente, verifica visivamente se le griglie di ventilazione sono libere e attendi il raffreddamento. Se ricompare, richiede riparazione."
-      },
-      {
-        code: "E3 / E03",
-        meaning: "Reset Software (Frequente su: Ninja, Generico, Proscenic). Tipicamente indica l'attivazione della protezione da surriscaldamento o un cestello mal posizionato. Soluzione: verifica l'inserimento del cestello, allontana l'apparecchio di almeno 15cm dal muro, lascialo raffreddare e riprova."
-      },
-      {
-        code: "E4 / E04",
-        meaning: "Reset Software (Frequente su: Ninja, Cosori). Spesso associato a problemi di comunicazione della scheda o anomalia della ventola/voltaggio. Soluzione: scollega l'apparecchio, controlla se la ventola gira o è ostruita. Evita prolunghe o adattatori multipli e collegala a una presa a muro."
-      },
-      {
-        code: "Display Spento / Nessun Segnale",
-        meaning: "Riparazione Hardware (Tutte le marche). Può indicare il micro-interruttore del cestello difettoso o un fusibile termico bruciato. Soluzione: assicurati di sentire il 'clic' del cestello quando viene inserito. Se non si accende in altre prese, contattare l'assistenza."
-      },
-      {
-        code: "Altri Codici (E5, E6, ecc.)",
-        meaning: "Il significato varia per marca e modello; consulta il manuale specifico. Spesso sono legati a sensori o alimentazione."
-      }
+    displayOff: {
+      title: "Display spento",
+      meaning: "Controlla che la spina sia inserita bene, che la presa funzioni con un altro apparecchio e che il cestello sia in posizione. Sulle Ninja lo schermo nero può essere solo lo standby: premi il tasto di accensione. Se non si accende neanche con un’altra presa, contatta l’assistenza."
+    },
+    codesByBrand: "Per E1, E2, E3 ed E4 non esiste un significato valido per tutte le marche. Trovi quello della tua nelle tabelle:",
+    stopUsage: [
+      "Esce fumo nero, o senti odore di bruciato o di plastica fusa: spegni subito e stacca la spina.",
+      "Vedi scintille, oppure il cavo, la spina o un’altra parte sono danneggiati o deformati.",
+      "Il codice ricompare anche dopo che l’apparecchio si è raffreddato ed è stato ricollegato.",
+      "Il manuale indica l’assistenza per quel codice, come succede con quasi tutti i guasti al sensore di temperatura."
     ]
   },
   en: {
@@ -111,31 +100,16 @@ export const genericAirFryerGuidance: Record<'it'|'en'|'fr'|'es', GenericGuidanc
         advice: "If an error persists after unplugging the appliance for 15-20 minutes, it usually indicates a faulty sensor or circuit. Avoid DIY repairs on electrical components and consult support."
       }
     ],
-    genericCodeGuidance: [
-      {
-        code: "E1 / E01",
-        meaning: "Hardware Repair (Frequent on: Cosori, Ninja, Philips). Usually indicates a fault in the NTC thermistor or temperature sensor. Solution: unplug the fryer, perform a hard reset by leaving it off for 15 minutes. If the problem persists upon turning it on, service is required."
-      },
-      {
-        code: "E2 / E02",
-        meaning: "Hardware Repair (Frequent on: Cosori, Ariete, Moulinex). Often signals a sensor short circuit or severe overheating. Solution: unplug immediately from the power source, visually check if the ventilation grilles are clear and wait for it to cool. If it reappears, it requires repair."
-      },
-      {
-        code: "E3 / E03",
-        meaning: "Software Reset (Frequent on: Ninja, Generic, Proscenic). Typically indicates the activation of the overheating protection or a poorly positioned basket. Solution: verify the basket insertion, move the appliance at least 15cm away from the wall, let it cool, and try again."
-      },
-      {
-        code: "E4 / E04",
-        meaning: "Software Reset (Frequent on: Ninja, Cosori). Often associated with board communication problems or fan/voltage anomalies. Solution: unplug the appliance, check if the fan is spinning or obstructed. Avoid extension cords or multi-adapters and connect it to a wall outlet."
-      },
-      {
-        code: "Display Off / No Signal",
-        meaning: "Hardware Repair (All brands). May indicate a defective basket microswitch or a blown thermal fuse. Solution: make sure you hear the basket 'click' when inserted. If it doesn't turn on in other outlets, contact support."
-      },
-      {
-        code: "Other Codes (E5, E6, etc.)",
-        meaning: "The meaning varies by brand and model; consult the specific manual. They are often related to sensors or power supply."
-      }
+    displayOff: {
+      title: "Blank display",
+      meaning: "Check that the plug is firmly in, that the outlet works with another appliance and that the basket is in place. On Ninja models a black screen may simply be standby: press the power button. If it does not turn on from another outlet either, contact customer service."
+    },
+    codesByBrand: "E1, E2, E3 and E4 have no meaning that holds for every brand. Find yours in the tables:",
+    stopUsage: [
+      "Black smoke comes out, or you smell burning or melted plastic: switch it off and unplug it at once.",
+      "You see sparks, or the cord, the plug or any other part is damaged or deformed.",
+      "The code comes back even after the appliance has cooled down and been plugged in again.",
+      "The manual sends you to customer service for that code, as it does for almost every temperature sensor fault."
     ]
   },
   fr: {
@@ -177,31 +151,16 @@ export const genericAirFryerGuidance: Record<'it'|'en'|'fr'|'es', GenericGuidanc
         advice: "Si une erreur persiste après avoir débranché l'appareil pendant 15-20 minutes, cela indique généralement un capteur ou un circuit défectueux. Évitez les réparations de bricolage sur les composants électriques et consultez le support."
       }
     ],
-    genericCodeGuidance: [
-      {
-        code: "E1 / E01",
-        meaning: "Réparation Matérielle (Fréquent sur: Cosori, Ninja, Philips). Indique généralement un défaut de la thermistance NTC ou du capteur de température. Solution : débranchez la friteuse, effectuez une réinitialisation matérielle en la laissant éteinte pendant 15 minutes. Si le problème persiste lors de l'allumage, une réparation est nécessaire."
-      },
-      {
-        code: "E2 / E02",
-        meaning: "Réparation Matérielle (Fréquent sur: Cosori, Ariete, Moulinex). Signale souvent un court-circuit du capteur ou une surchauffe sévère. Solution : débranchez immédiatement de la source d'alimentation, vérifiez visuellement si les grilles de ventilation sont dégagées et attendez qu'elle refroidisse. S'il réapparaît, cela nécessite une réparation."
-      },
-      {
-        code: "E3 / E03",
-        meaning: "Réinitialisation Logicielle (Fréquent sur: Ninja, Générique, Proscenic). Indique généralement l'activation de la protection contre la surchauffe ou un panier mal positionné. Solution : vérifiez l'insertion du panier, éloignez l'appareil d'au moins 15 cm du mur, laissez-le refroidir et réessayez."
-      },
-      {
-        code: "E4 / E04",
-        meaning: "Réinitialisation Logicielle (Fréquent sur: Ninja, Cosori). Souvent associé à des problèmes de communication de la carte ou à des anomalies de ventilateur/tension. Solution : débranchez l'appareil, vérifiez si le ventilateur tourne ou est obstrué. Évitez les rallonges ou les adaptateurs multiples et connectez-le à une prise murale."
-      },
-      {
-        code: "Écran Éteint / Pas de Signal",
-        meaning: "Réparation Matérielle (Toutes les marques). Peut indiquer un micro-interrupteur de panier défectueux ou un fusible thermique grillé. Solution : assurez-vous d'entendre le 'clic' du panier lorsqu'il est inséré. S'il ne s'allume pas sur d'autres prises, contactez le support."
-      },
-      {
-        code: "Autres Codes (E5, E6, etc.)",
-        meaning: "La signification varie selon la marque et le modèle ; consultez le manuel spécifique. Ils sont souvent liés aux capteurs ou à l'alimentation."
-      }
+    displayOff: {
+      title: "Écran éteint",
+      meaning: "Vérifiez que la fiche est bien enfoncée, que la prise fonctionne avec un autre appareil et que le panier est en place. Sur les Ninja, un écran noir peut simplement indiquer la veille : appuyez sur la touche marche. Si l’appareil ne s’allume pas non plus sur une autre prise, contactez le service client."
+    },
+    codesByBrand: "E1, E2, E3 et E4 n’ont pas de signification valable pour toutes les marques. Trouvez la vôtre dans les tableaux :",
+    stopUsage: [
+      "De la fumée noire s’échappe, ou vous sentez une odeur de brûlé ou de plastique fondu : éteignez et débranchez tout de suite.",
+      "Vous voyez des étincelles, ou le câble, la fiche ou une autre pièce est abîmé ou déformé.",
+      "Le code revient même après que l’appareil a refroidi et a été rebranché.",
+      "Le manuel renvoie au service client pour ce code, comme pour presque toutes les pannes du capteur de température."
     ]
   },
   es: {
@@ -243,31 +202,16 @@ export const genericAirFryerGuidance: Record<'it'|'en'|'fr'|'es', GenericGuidanc
         advice: "Si un error persiste después de desenchufar el aparato durante 15-20 minutos, suele indicar un sensor o circuito defectuoso. Evite reparaciones caseras en componentes eléctricos y consulte al soporte."
       }
     ],
-    genericCodeGuidance: [
-      {
-        code: "E1 / E01",
-        meaning: "Reparación de Hardware (Frecuente en: Cosori, Ninja, Philips). Normalmente indica un fallo en el termistor NTC o en el sensor de temperatura. Solución: desenchufe la freidora, realice un reinicio completo dejándola apagada durante 15 minutos. Si el problema persiste al encenderla, se requiere servicio."
-      },
-      {
-        code: "E2 / E02",
-        meaning: "Reparación de Hardware (Frecuente en: Cosori, Ariete, Moulinex). A menudo señala un cortocircuito en el sensor o un sobrecalentamiento grave. Solución: desenchufe inmediatamente de la fuente de alimentación, compruebe visualmente si las rejillas de ventilación están despejadas y espere a que se enfríe. Si reaparece, requiere reparación."
-      },
-      {
-        code: "E3 / E03",
-        meaning: "Reinicio de Software (Frecuente en: Ninja, Genérico, Proscenic). Típicamente indica la activación de la protección contra sobrecalentamiento o una cesta mal posicionada. Solución: verifique la inserción de la cesta, aleje el aparato al menos 15 cm de la pared, déjelo enfriar y vuelva a intentarlo."
-      },
-      {
-        code: "E4 / E04",
-        meaning: "Reinicio de Software (Frecuente en: Ninja, Cosori). A menudo asociado con problemas de comunicación de la placa o anomalías del ventilador/voltaje. Solución: desenchufe el aparato, compruebe si el ventilador gira o está obstruido. Evite alargadores o adaptadores múltiples y conéctelo a un enchufe de pared."
-      },
-      {
-        code: "Pantalla Apagada / Sin Señal",
-        meaning: "Reparación de Hardware (Todas las marcas). Puede indicar un microinterruptor de la cesta defectuoso o un fusible térmico fundido. Solución: asegúrese de escuchar el 'clic' de la cesta cuando se inserta. Si no se enciende en otras tomas, contacte al soporte."
-      },
-      {
-        code: "Otros Códigos (E5, E6, etc.)",
-        meaning: "El significado varía según la marca y el modelo; consulte el manual específico. A menudo están relacionados con los sensores o la fuente de alimentación."
-      }
+    displayOff: {
+      title: "Pantalla apagada",
+      meaning: "Comprueba que el enchufe esté bien metido, que la toma funcione con otro aparato y que la cesta esté en su sitio. En las Ninja, la pantalla negra puede ser solo el modo de espera: pulsa el botón de encendido. Si tampoco se enciende en otra toma, contacta con el servicio técnico."
+    },
+    codesByBrand: "E1, E2, E3 y E4 no tienen un significado válido para todas las marcas. Busca el de la tuya en las tablas:",
+    stopUsage: [
+      "Sale humo negro, o hueles a quemado o a plástico derretido: apágala y desenchúfala enseguida.",
+      "Ves chispas, o el cable, el enchufe u otra pieza están dañados o deformados.",
+      "El código reaparece incluso después de que el aparato se haya enfriado y se haya vuelto a enchufar.",
+      "El manual remite al servicio técnico para ese código, como ocurre con casi todas las averías del sensor de temperatura."
     ]
   }
 };

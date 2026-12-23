@@ -5,6 +5,7 @@ import RelatedTools from '../RelatedTools.astro';
 import MainLayout from '../../layouts/MainLayout.astro';
 import { homeUrl } from '../../lib/site-urls';
 import Disclaimer from '../../components/Disclaimer.astro';
+import ErrorHubLink from '../air-fryer-errors/ErrorHubLink.astro';
 import { puliziaContent, puliziaSeoData } from '../../i18n/pages/tools/pulizia';
 
 export function getStaticPaths() {
@@ -172,6 +173,7 @@ const faqSchema = currentFaqs.length > 0 ? {
 
     <div class="mt-8 border-t border-slate-200 dark:border-slate-800 pt-8 transition-colors">
 
+    <div class="max-w-3xl mx-auto"><ErrorHubLink lang={lang} variant={1} /></div>
     <AmazonAffiliate lang={lang} product={TOOL_PRODUCT.pulizia as ProductId} />
     <RelatedTools lang={lang} current="pulizia" />
 
