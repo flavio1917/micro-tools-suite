@@ -313,7 +313,7 @@ const softwareSchema = {
       if (recipeSection) {
         recipeSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
       } else {
-        window.location.href = '/#ricettario';
+        window.location.href = sysLang === 'it' ? '/#ricettario' : `/${sysLang}/#ricettario`;
       }
     };
 
