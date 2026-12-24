@@ -142,7 +142,7 @@ export const hubToolsData = {
   }
 };
 
-import { getLang } from './ui';
+import { getLang, type ValidLocale } from './ui';
 
 /** Stesso ordine delle voci in hubToolsData (guide, poi calcolatori). */
 const HUB_TOOL_ORDER = [
@@ -158,6 +158,44 @@ export function hubTool(lang: unknown, id: HubToolId) {
   const tool = [...hubToolsData[l].guides, ...hubToolsData[l].calculators][HUB_TOOL_ORDER.indexOf(id)];
   return { ...tool, href: `${HUB_PATHS[l]}/${tool.link}/` };
 }
+
+/**
+ * Sezioni della pagina Strumenti, nell'ordine della pagina. L'id è l'ancora (stabile:
+ * la usa anche il menu). Le sottopagine (cibi da riscaldare, marche dei codici errore)
+ * si aggiungono da sole sotto la loro guida.
+ */
+export const HUB_SECTIONS: { tools: (HubToolId | 'convertitore')[]; id: Record<ValidLocale, string>; title: Record<ValidLocale, string> }[] = [
+  {
+    tools: ['nonscalda', 'nonsiaccende', 'ventola', 'fumo'],
+    id: { it: 'problemi', en: 'problems', es: 'problemas', fr: 'problemes' },
+    title: { it: 'Problemi e guasti', en: 'Problems and faults', es: 'Problemas y averías', fr: 'Problèmes et pannes' },
+  },
+  {
+    tools: ['codici'],
+    id: { it: 'codici-errore', en: 'error-codes', es: 'codigos-error', fr: 'codes-erreur' },
+    title: { it: 'Codici errore', en: 'Error codes', es: 'Códigos de error', fr: "Codes d'erreur" },
+  },
+  {
+    tools: ['pulizia', 'reset'],
+    id: { it: 'pulizia', en: 'cleaning', es: 'limpieza', fr: 'nettoyage' },
+    title: { it: 'Pulizia e manutenzione', en: 'Cleaning and care', es: 'Limpieza y mantenimiento', fr: 'Nettoyage et entretien' },
+  },
+  {
+    tools: ['riscaldare', 'surgelati'],
+    id: { it: 'riscaldare', en: 'reheating', es: 'recalentar', fr: 'rechauffer' },
+    title: { it: 'Riscaldare e surgelati', en: 'Reheating and frozen food', es: 'Recalentar y congelados', fr: 'Réchauffer et surgelés' },
+  },
+  {
+    tools: ['primo', 'materiali'],
+    id: { it: 'primo-utilizzo', en: 'first-use', es: 'primer-uso', fr: 'premiere-utilisation' },
+    title: { it: 'Primo utilizzo e materiali', en: 'First use and materials', es: 'Primer uso y materiales', fr: 'Première utilisation et matériaux' },
+  },
+  {
+    tools: ['convertitore', 'calorie', 'consumi'],
+    id: { it: 'calcolatori', en: 'calculators', es: 'calculadoras', fr: 'calculateurs' },
+    title: { it: 'Calcolatori e convertitore', en: 'Calculators and converter', es: 'Calculadoras y conversor', fr: 'Calculateurs et convertisseur' },
+  },
+];
 
 export function useHubTranslations(lang: unknown) {
   const safeLang = getLang(lang);

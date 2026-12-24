@@ -20,15 +20,16 @@ export const locales = {
 };
 
 export const routeMap = {
-  it: { home: "/", categories: "/#ricettario-container", converter: "/convertitore", tools: "/strumenti" },
-  en: { home: "/en/", categories: "/en/#ricettario-container", converter: "/en/converter", tools: "/en/tools" },
-  es: { home: "/es/", categories: "/es/#ricettario-container", converter: "/es/convertidor", tools: "/es/herramientas" },
-  fr: { home: "/fr/", categories: "/fr/#ricettario-container", converter: "/fr/convertisseur", tools: "/fr/outils" },
+  it: { home: "/", recipes: "/recipes", converter: "/convertitore", tools: "/strumenti" },
+  en: { home: "/en/", recipes: "/en/recipes", converter: "/en/converter", tools: "/en/tools" },
+  es: { home: "/es/", recipes: "/es/recipes", converter: "/es/convertidor", tools: "/es/herramientas" },
+  fr: { home: "/fr/", recipes: "/fr/recipes", converter: "/fr/convertisseur", tools: "/fr/outils" },
 };
 
 export const navLabels = {
   it: {
     brandTagline: "Ricette facili e super croccanti per la friggitrice ad aria.",
+    menuRecipes: "Menu Ricette", menuTools: "Menu Strumenti", allTools: "Tutti gli strumenti",
     recipes: "Ricette", categories: "Categorie", converter: "Convertitore", tools: "Strumenti", themeToggle: "Cambia tema", language: "Lingua",
     footerNote: "Crispissimo è il nuovo nome di Convertitore Friggitrice.",
     disclaimer: "Trasparenza: in qualità di Affiliato Amazon, questo sito può ricevere una commissione dagli acquisti idonei. I risultati del convertitore sono indicativi e vanno sempre verificati in cottura.",
@@ -36,6 +37,7 @@ export const navLabels = {
   },
   en: {
     brandTagline: "Easy and crispy air fryer recipes for everyday cooking.",
+    menuRecipes: "Recipes menu", menuTools: "Tools menu", allTools: "All tools",
     recipes: "Recipes", categories: "Categories", converter: "Converter", tools: "Tools", themeToggle: "Toggle theme", language: "Language",
     footerNote: "Crispissimo is the new name of Convertitore Friggitrice.",
     disclaimer: "Transparency: as an Amazon Associate, this site may earn from qualifying purchases. Converter results are estimates and should always be checked while cooking.",
@@ -43,6 +45,7 @@ export const navLabels = {
   },
   es: {
     brandTagline: "Recetas fáciles y crujientes para freidora de aire cada día.",
+    menuRecipes: "Menú Recetas", menuTools: "Menú Herramientas", allTools: "Todas las herramientas",
     recipes: "Recetas", categories: "Categorías", converter: "Convertidor", tools: "Herramientas", themeToggle: "Cambiar tema", language: "Idioma",
     footerNote: "Crispissimo es el nuevo nombre de Convertitore Friggitrice.",
     disclaimer: "Transparencia: como Afiliado de Amazon, este sitio puede recibir una comisión por compras válidas. Los resultados del convertidor son estimaciones y deben comprobarse durante la cocción.",
@@ -50,6 +53,7 @@ export const navLabels = {
   },
   fr: {
     brandTagline: "Des recettes faciles et croustillantes pour la friteuse à air.",
+    menuRecipes: "Menu Recettes", menuTools: "Menu Outils", allTools: "Tous les outils",
     recipes: "Recettes", categories: "Catégories", converter: "Convertisseur", tools: "Outils", themeToggle: "Changer le thème", language: "Langue",
     footerNote: "Crispissimo est le nouveau nom de Convertitore Friggitrice.",
     disclaimer: "Transparence : en tant que Partenaire Amazon, ce site peut percevoir une commission sur les achats éligibles. Les résultats du convertisseur sont indicatifs et doivent toujours être vérifiés pendant la cuisson.",

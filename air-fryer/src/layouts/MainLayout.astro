@@ -29,6 +29,7 @@ const {
   noindex = false,
 } = Astro.props;
 
+import MainNav from "../components/MainNav.astro";
 import { useTranslations } from "../i18n/ui";
 import { infoPath } from "../lib/site-urls";
 import { hubToolsData } from "../i18n/hub";
@@ -89,23 +90,6 @@ if (finalTitle.length > 60 && finalTitle.endsWith(' | Crispissimo')) {
 
 const ogType = recipeData ? "article" : "website";
 const currentYear = new Date().getFullYear();
-
-// ==========================================
-// LOGICA MENU ATTIVO
-// ==========================================
-const currentPath = new URL(Astro.request.url).pathname;
-
-const isActive = (path: string) => {
-  if (path === navRoutes.home) {
-    return currentPath === navRoutes.home || currentPath === navRoutes.home.replace(/\/$/, "");
-  }
-  const cleanPath = path.split('#')[0];
-  return cleanPath.length > 1 && currentPath.startsWith(cleanPath);
-};
-
-const baseLinkStyle = "text-sm font-semibold transition-all py-1 border-b-2";
-const inactiveStyle = "text-slate-600 border-transparent hover:text-orange-600 dark:text-slate-300 dark:hover:text-orange-400";
-const activeStyle = "text-orange-600 border-orange-600 dark:text-orange-400 dark:border-orange-400";
 ---
 
 <!doctype html>
@@ -183,25 +167,15 @@ const activeStyle = "text-orange-600 border-orange-600 dark:text-orange-400 dark
   <body class="min-h-screen flex flex-col bg-orange-50 text-slate-800 antialiased selection:bg-orange-200 selection:text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-slate-200">
     <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/85">
       <div class="mx-auto max-w-7xl px-4">
-        <div class="flex h-14 md:h-16 items-center justify-between gap-3 md:gap-4">
+        <div class="grid grid-cols-[auto_1fr] grid-rows-[56px_auto] items-center gap-x-3 md:flex md:h-16 md:justify-between md:gap-4">
           
           <a href={navRoutes.home} class="shrink-0 text-xl md:text-2xl font-black tracking-tight text-orange-600 transition-colors hover:text-orange-700 dark:text-orange-400 dark:hover:text-orange-300" style="font-family: 'Montserrat', system-ui, sans-serif;">
             Crispissimo
           </a>
 
-          <nav class="hidden items-center gap-6 md:flex">
-            <a href={navRoutes.home} class={`${baseLinkStyle} ${isActive(navRoutes.home) ? activeStyle : inactiveStyle}`}>
-              {currentLabels.recipes}
-            </a>
-            <a href={navRoutes.converter} class={`${baseLinkStyle} ${isActive(navRoutes.converter) ? activeStyle : inactiveStyle}`}>
-              {currentLabels.converter}
-            </a>
-            <a href={navRoutes.tools} class={`${baseLinkStyle} ${isActive(navRoutes.tools) ? activeStyle : inactiveStyle}`}>
-              {currentLabels.tools}
-            </a>
-          </nav>
+          <MainNav lang={lang} />
 
-          <div class="flex items-center gap-2 sm:gap-3">
+          <div class="flex items-center justify-self-end gap-2 sm:gap-3">
             <div class="flex items-center gap-1.5 rounded-full border border-slate-200 bg-white/80 px-2 py-1 shadow-sm dark:border-slate-700 dark:bg-slate-900/80 sm:gap-2 sm:px-3 sm:py-1.5" aria-label={currentLabels.language}>
               {["it", "en", "es", "fr"].map((l) => {
                 const absoluteUrl = languageSwitcherUrls[l];
@@ -230,18 +204,6 @@ const activeStyle = "text-orange-600 border-orange-600 dark:text-orange-400 dark
             </button>
           </div>
         </div>
-
-        <nav class="flex items-center justify-center gap-6 pb-2 -mt-1 md:hidden overflow-x-auto whitespace-nowrap">
-          <a href={navRoutes.home} class={`${baseLinkStyle} ${isActive(navRoutes.home) ? activeStyle : inactiveStyle}`}>
-            {currentLabels.recipes}
-          </a>
-          <a href={navRoutes.converter} class={`${baseLinkStyle} ${isActive(navRoutes.converter) ? activeStyle : inactiveStyle}`}>
-            {currentLabels.converter}
-          </a>
-          <a href={navRoutes.tools} class={`${baseLinkStyle} ${isActive(navRoutes.tools) ? activeStyle : inactiveStyle}`}>
-            {currentLabels.tools}
-          </a>
-        </nav>
       </div>
     </header>
 
@@ -259,7 +221,7 @@ const activeStyle = "text-orange-600 border-orange-600 dark:text-orange-400 dark
           </div>
 
           <nav class="flex flex-wrap gap-x-5 gap-y-3 text-sm font-semibold">
-            <a href={navRoutes.home} class="text-slate-700 transition-colors hover:text-orange-600 dark:text-slate-200 dark:hover:text-orange-400">{currentLabels.recipes}</a>
+            <a href={navRoutes.recipes} class="text-slate-700 transition-colors hover:text-orange-600 dark:text-slate-200 dark:hover:text-orange-400">{currentLabels.recipes}</a>
             <a href={navRoutes.converter} class="text-slate-700 transition-colors hover:text-orange-600 dark:text-slate-200 dark:hover:text-orange-400">{currentLabels.converter}</a>
             <a href={navRoutes.tools} class="text-slate-700 transition-colors hover:text-orange-600 dark:text-slate-200 dark:hover:text-orange-400">{currentLabels.tools}</a>
             <a href="/privacy/" class="text-slate-700 transition-colors hover:text-orange-600 dark:text-slate-200 dark:hover:text-orange-400">{currentLabels.privacy}</a>
