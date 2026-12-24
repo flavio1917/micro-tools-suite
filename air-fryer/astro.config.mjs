@@ -36,10 +36,12 @@ function isNoindexModelPage(pageUrl) {
   return false;
 }
 
-// Pagine il cui canonical è SENZA slash finale (ricette, hub degli strumenti,
-// convertitori). Tutte le altre pagine hanno il canonical con lo slash finale.
+// Pagine il cui canonical è SENZA slash finale (ricette, indice e categorie delle
+// ricette, hub degli strumenti, convertitori). Tutte le altre pagine hanno il canonical con lo slash finale.
 const CANONICAL_WITHOUT_TRAILING_SLASH = new RegExp(
   '^/(?:(?:en|es|fr)/)?recipes/[^/]+/$' +
+  '|^/(?:(?:en|es|fr)/)?recipes/$' +
+  '|^/(?:(?:es/)?recipes/categoria|en/recipes/category|fr/recipes/categorie)/[^/]+/$' +
   '|^/(?:strumenti|en/tools|es/herramientas|fr/outils)/$' +
   '|^/(?:convertitore|en/converter|es/convertidor|fr/convertisseur)/$'
 );
@@ -50,6 +52,20 @@ const SECTION_TOOLS = {
   en: /^\/en\/(?:tools|converter)(?:\/|$)/,
   es: /^\/es\/(?:herramientas|convertidor)(?:\/|$)/,
   fr: /^\/fr\/(?:outils|convertisseur)(?:\/|$)/,
+};
+
+// Ricette (un solo segmento dopo /recipes/) e, a parte, indice + categorie.
+const SECTION_RECIPES = {
+  it: /^\/recipes\/[^/]+\/?$/,
+  en: /^\/en\/recipes\/[^/]+\/?$/,
+  es: /^\/es\/recipes\/[^/]+\/?$/,
+  fr: /^\/fr\/recipes\/[^/]+\/?$/,
+};
+const SECTION_CATEGORIES = {
+  it: /^\/recipes\/?$|^\/recipes\/categoria\/[^/]+\/?$/,
+  en: /^\/en\/recipes\/?$|^\/en\/recipes\/category\/[^/]+\/?$/,
+  es: /^\/es\/recipes\/?$|^\/es\/recipes\/categoria\/[^/]+\/?$/,
+  fr: /^\/fr\/recipes\/?$|^\/fr\/recipes\/categorie\/[^/]+\/?$/,
 };
 
 export default defineConfig({
@@ -80,10 +96,14 @@ export default defineConfig({
         'tools-en': (item) => (SECTION_TOOLS.en.test(new URL(item.url).pathname) ? item : undefined),
         'tools-es': (item) => (SECTION_TOOLS.es.test(new URL(item.url).pathname) ? item : undefined),
         'tools-fr': (item) => (SECTION_TOOLS.fr.test(new URL(item.url).pathname) ? item : undefined),
-        'recipes-it': (item) => (/^\/recipes\//.test(new URL(item.url).pathname) ? item : undefined),
-        'recipes-en': (item) => (/^\/en\/recipes\//.test(new URL(item.url).pathname) ? item : undefined),
-        'recipes-es': (item) => (/^\/es\/recipes\//.test(new URL(item.url).pathname) ? item : undefined),
-        'recipes-fr': (item) => (/^\/fr\/recipes\//.test(new URL(item.url).pathname) ? item : undefined),
+        'categories-it': (item) => (SECTION_CATEGORIES.it.test(new URL(item.url).pathname) ? item : undefined),
+        'categories-en': (item) => (SECTION_CATEGORIES.en.test(new URL(item.url).pathname) ? item : undefined),
+        'categories-es': (item) => (SECTION_CATEGORIES.es.test(new URL(item.url).pathname) ? item : undefined),
+        'categories-fr': (item) => (SECTION_CATEGORIES.fr.test(new URL(item.url).pathname) ? item : undefined),
+        'recipes-it': (item) => (SECTION_RECIPES.it.test(new URL(item.url).pathname) ? item : undefined),
+        'recipes-en': (item) => (SECTION_RECIPES.en.test(new URL(item.url).pathname) ? item : undefined),
+        'recipes-es': (item) => (SECTION_RECIPES.es.test(new URL(item.url).pathname) ? item : undefined),
+        'recipes-fr': (item) => (SECTION_RECIPES.fr.test(new URL(item.url).pathname) ? item : undefined),
       },
       serialize: (item) => {
         const url = new URL(item.url);

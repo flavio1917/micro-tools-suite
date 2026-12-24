@@ -300,6 +300,96 @@
     { "source": "/fr/strumenti/codici-errore-friggitrice-ad-aria", "destination": "/fr/outils/codes-erreur-friteuse-air/", "permanent": true },
     { "source": "/fr/strumenti/codici-errore-friggitrice-ad-aria/", "destination": "/fr/outils/codes-erreur-friteuse-air/", "permanent": true },
     {
+      "source": "/ricette",
+      "destination": "/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/ricette/",
+      "destination": "/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/it/recipes",
+      "destination": "/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/it/recipes/",
+      "destination": "/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/recipes/",
+      "destination": "/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|es|fr)/recipes/",
+      "destination": "/:lang/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/recipes/categoria",
+      "destination": "/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/recipes/categoria/",
+      "destination": "/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/recipes/categoria/:categoria/",
+      "destination": "/recipes/categoria/:categoria",
+      "permanent": true
+    },
+    {
+      "source": "/en/recipes/category",
+      "destination": "/en/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/en/recipes/category/",
+      "destination": "/en/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/en/recipes/category/:categoria/",
+      "destination": "/en/recipes/category/:categoria",
+      "permanent": true
+    },
+    {
+      "source": "/es/recipes/categoria",
+      "destination": "/es/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/es/recipes/categoria/",
+      "destination": "/es/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/es/recipes/categoria/:categoria/",
+      "destination": "/es/recipes/categoria/:categoria",
+      "permanent": true
+    },
+    {
+      "source": "/fr/recipes/categorie",
+      "destination": "/fr/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/fr/recipes/categorie/",
+      "destination": "/fr/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/fr/recipes/categorie/:categoria/",
+      "destination": "/fr/recipes/categorie/:categoria",
+      "permanent": true
+    },
+    {
       "source": "/ricette/:slug",
       "destination": "/recipes/:slug",
       "permanent": true
@@ -326,22 +416,22 @@
     },
     {
       "source": "/categorie",
-      "destination": "https://www.crispissimo.com/",
+      "destination": "https://www.crispissimo.com/recipes",
       "permanent": true
     },
     {
       "source": "/en/categories",
-      "destination": "https://www.crispissimo.com/en/",
+      "destination": "https://www.crispissimo.com/en/recipes",
       "permanent": true
     },
     {
       "source": "/es/categorias",
-      "destination": "https://www.crispissimo.com/es/",
+      "destination": "https://www.crispissimo.com/es/recipes",
       "permanent": true
     },
     {
       "source": "/fr/categories",
-      "destination": "https://www.crispissimo.com/fr/",
+      "destination": "https://www.crispissimo.com/fr/recipes",
       "permanent": true
     },
     {
