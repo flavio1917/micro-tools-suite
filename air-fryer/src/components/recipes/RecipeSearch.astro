@@ -4,7 +4,7 @@ import recipesEn from '../../data/recipes-en.json';
 import recipesEs from '../../data/recipes-es.json';
 import recipesFr from '../../data/recipes-fr.json';
 import RecipeCard from './RecipeCard.astro';
-import { groupLinks, recipeCategory, recipeCollections } from '../../lib/recipe-categories';
+import { groupLinks, recipeCategory, recipeCollections, recipesIndexPath, toLang } from '../../lib/recipe-categories';
 
 export interface Props { lang?: string; }
 const { lang = "it" } = Astro.props;
@@ -18,14 +18,22 @@ const allRecipes = {
 
 const recipes = allRecipes[lang as keyof typeof allRecipes] || recipesIt;
 
-import { GROUP_EMOJI } from '../../i18n/recipe-categories';
+import { GROUP_EMOJI, INDEX_TEXT } from '../../i18n/recipe-categories';
 import { translations } from '../../i18n/components/recipesearch';
 
 const t = translations[lang as keyof typeof translations] || translations.it;
 
+const ui = INDEX_TEXT[toLang(lang)];
+// Link veri verso le pagine: senza JavaScript, o aprendo in un'altra scheda, si va alla
+// pagina; con JavaScript il clic filtra la griglia sul posto.
 const filters = [
-  { id: 'all', label: t.all },
-  ...groupLinks(lang).map((g) => ({ id: g.id as string, label: `${GROUP_EMOJI[g.id]} ${g.text.short}` })),
+  { id: 'all', href: recipesIndexPath(lang), label: t.all, page: '' },
+  ...groupLinks(lang).map((g) => ({
+    id: g.id as string,
+    href: g.href,
+    label: `${GROUP_EMOJI[g.id]} ${g.text.short}`,
+    page: `${ui.openPage}: ${g.text.name} (${g.count})`,
+  })),
 ];
 const pillActive = 'active bg-orange-600 text-white border-orange-500 shadow-[0_0_15px_rgba(234,88,12,0.4)]';
 const pillInactive = 'bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-700';
@@ -58,9 +66,10 @@ const pillInactive = 'bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate
 
         <div class="flex overflow-x-auto snap-x hide-scrollbar items-center justify-start md:justify-center gap-2 md:gap-3 pb-2 -mx-2 px-2 md:mx-0 md:px-0 md:overflow-x-visible md:flex-wrap" id="filter-pills">
           {filters.map((f) => (
-            <button data-filter={f.id} class={`filter-btn whitespace-nowrap flex-shrink-0 snap-start px-4 py-2 rounded-full text-sm font-bold transition-all hover:scale-105 ${f.id === 'all' ? pillActive : pillInactive}`}>{f.label}</button>
+            <a href={f.href} data-filter={f.id} data-page={f.page} data-astro-prefetch="false" aria-current={f.id === 'all' ? 'true' : undefined} class={`filter-btn whitespace-nowrap flex-shrink-0 snap-start px-4 py-2 rounded-full text-sm font-bold transition-all hover:scale-105 ${f.id === 'all' ? pillActive : pillInactive}`}>{f.label}</a>
           ))}
         </div>
+        <p id="filter-page" class="hidden mt-3 text-sm"><a href={recipesIndexPath(lang)} class="font-bold text-orange-700 dark:text-orange-400 hover:underline underline-offset-2"></a></p>
 
       </div>
     </div>
@@ -103,6 +112,7 @@ const pillInactive = 'bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate
     const grid = container.querySelector('#recipes-grid');
     const noResults = container.querySelector('#no-results');
     const resetBtn = container.querySelector('#reset-search');
+    const pageLine = container.querySelector('#filter-page');
     const wrappers = Array.from(container.querySelectorAll('.recipe-wrapper'));
     
     let currentSearch = "";
@@ -142,7 +152,10 @@ const pillInactive = 'bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate
     const activeLightClasses = ['bg-emerald-500', 'text-white', 'border-emerald-400', 'shadow-[0_0_15px_rgba(16,185,129,0.4)]', 'active'];
 
     filterBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
+      btn.addEventListener('click', (e) => {
+        // Ctrl/Cmd/Maiusc + clic: il link si apre normalmente in un'altra scheda.
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
         const filter = btn.getAttribute('data-filter');
         
         // --- LOGICA TOGGLE ---
@@ -156,7 +169,15 @@ const pillInactive = 'bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate
         filterBtns.forEach(b => {
           b.classList.remove(...activeClasses, ...activeLightClasses);
           b.classList.add(...inactiveClasses);
+          b.removeAttribute('aria-current');
         });
+        btn.setAttribute('aria-current', 'true');
+        if (pageLine) {
+          const pageLink = pageLine.querySelector('a');
+          pageLink.href = btn.getAttribute('href');
+          pageLink.textContent = `${btn.dataset.page} →`;
+          pageLine.classList.toggle('hidden', filter === 'all');
+        }
         
         // Attiva con colore corretto
         btn.classList.remove(...inactiveClasses);
