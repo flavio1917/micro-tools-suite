@@ -1,5 +1,5 @@
 ---
-import { homeUrl } from '../../../lib/site-urls';
+import { homeUrl, SITE_URL } from '../../../lib/site-urls';
 import MainLayout from '../../../layouts/MainLayout.astro';
 import AmazonAffiliate from '../../../components/ads/AmazonAffiliate.astro';
 
@@ -17,13 +17,18 @@ export function getStaticPaths() {
 const lang = Astro.params.lang || 'it';
 const hub = Astro.params.hub;
 
-import { useHubTranslations } from '../../../i18n/hub';
+import { useHubTranslations, hubTool, HUB_SECTIONS, type HubToolId } from '../../../i18n/hub';
+import { useTranslations } from '../../../i18n/ui';
+import { INDEX_TEXT, type Lang } from '../../../i18n/recipe-categories';
+import { REHEAT_FOODS, REHEAT_FOOD_IDS, REHEAT_FOOD_META, reheatFoodPath } from '../../../i18n/pages/tools/reheat-foods';
+import { getErrorBrands } from '../../../lib/air-fryer-db';
+import { getAirFryerErrorBrandUrl } from '../../../lib/air-fryer-error-routes';
+import { brandDisplayName } from '../../../lib/brand-display';
 
 const hubTranslations = useHubTranslations(lang);
 const currentTitle = hubTranslations.title;
 const currentDesc = hubTranslations.description;
 const t = hubTranslations.content;
-const activeData = hubTranslations.toolsData;
 
 // FIX 1: Separazione chiara tra hubPath (relativo) e URL assoluti
 const langPrefix = lang === 'it' ? '' : `/${lang}`;
@@ -37,6 +42,22 @@ const alternateUrls = {
   fr: "https://www.crispissimo.com/fr/outils"
 };
 const currentUrl = alternateUrls[lang as keyof typeof alternateUrls] || alternateUrls.it;
+
+// Sezioni della pagina: ogni guida in una sola sezione. Sotto "Riscaldare" i cibi, sotto
+// "Codici errore" le marche. Le pagine dei singoli modelli si raggiungono dalla marca.
+const L = lang as Lang;
+interface HubLink { emoji?: string; title: string; href: string }
+const subLinks: Partial<Record<HubToolId, HubLink[]>> = {
+  riscaldare: REHEAT_FOOD_IDS.map((id) => ({ emoji: REHEAT_FOOD_META[id].emoji, title: REHEAT_FOODS[L][id].short, href: reheatFoodPath(L, id) })),
+  codici: getErrorBrands().map((b) => ({ title: brandDisplayName(b), href: getAirFryerErrorBrandUrl(L, b) })),
+};
+const converter = { emoji: '🔁', title: INDEX_TEXT[L].converter, desc: INDEX_TEXT[L].converterDesc, href: useTranslations(L).route.converter };
+const sections = HUB_SECTIONS.map((s) => ({
+  id: s.id[L],
+  title: s.title[L],
+  tools: s.tools.map((id) => (id === 'convertitore' ? { ...converter, links: [] as HubLink[] } : { ...hubTool(L, id), links: subLinks[id] ?? [] })),
+}));
+const listedPages: HubLink[] = sections.flatMap((s) => s.tools.flatMap((tool) => [tool, ...tool.links]));
 
 // FIX 3: JSON-LD Arricchito con inLanguage, isPartOf e name in ItemList
 const hubFaqs: { q: string; a: string }[] = (t as any).faqs || [];
@@ -61,11 +82,11 @@ const jsonLd = [
     },
     "mainEntity": {
       "@type": "ItemList",
-      "itemListElement": [...activeData.guides, ...activeData.calculators].map((item, index) => ({
+      "itemListElement": listedPages.map((item, index) => ({
         "@type": "ListItem",
         "position": index + 1,
         "name": item.title,
-        "url": `${currentUrl}/${item.link}/`
+        "url": SITE_URL + item.href
       }))
     }
   },
@@ -101,36 +122,31 @@ const jsonLd = [
       <p class="tool-text text-lg max-w-3xl leading-relaxed">{t.sub}</p>
     </div>
 
-    <div class="mb-12">
-      <h2 class="tool-subtitle mb-6 border-l-4 border-orange-500 pl-3">{t.catGuides}</h2>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-        {activeData.guides.map((card) => (
-          <a href={`${hubPath}/${card.link}/`} class="group tool-card hover:border-orange-400 dark:hover:border-orange-500/50 hover:-translate-y-1 transition-all flex flex-col items-start gap-4 overflow-hidden relative !p-5">
-            <div class="text-3xl flex-shrink-0 group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300 drop-shadow-sm">{card.emoji}</div>
-            <div class="flex-1 relative z-10 w-full mt-1">
-              <h3 class="text-slate-900 dark:text-white font-bold text-lg mb-2 group-hover:text-orange-600 dark:group-hover:text-orange-400 transition-colors">{card.title}</h3>
-              <p class="tool-text text-sm leading-relaxed">{card.desc}</p>
+    {sections.map((section) => (
+      <section aria-labelledby={section.id} class="mb-12">
+        <h2 id={section.id} class="tool-subtitle mb-6 border-l-4 border-orange-500 pl-3 scroll-mt-28">{section.title}</h2>
+        <div class={`grid grid-cols-1 items-start gap-5 ${section.tools.length > 1 ? 'sm:grid-cols-2' : ''} ${section.tools.length === 3 ? 'lg:grid-cols-3' : ''}`}>
+          {section.tools.map((card) => (
+            <div class="tool-card !p-5 hover:border-orange-400 dark:hover:border-orange-500/50">
+              <a href={card.href} class="group flex items-start gap-4">
+                <span class="text-3xl shrink-0" aria-hidden="true">{card.emoji}</span>
+                <div class="min-w-0">
+                  <h3 class="text-slate-900 dark:text-white font-bold text-lg mb-1 group-hover:text-orange-600 dark:group-hover:text-orange-400 transition-colors">{card.title}</h3>
+                  {card.desc && <p class="tool-text text-sm">{card.desc}</p>}
+                </div>
+              </a>
+              {card.links.length > 0 && (
+                <ul class="mt-4 flex flex-wrap gap-2 border-t border-slate-200 dark:border-slate-700 pt-4">
+                  {card.links.map((l) => (
+                    <li><a href={l.href} class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 px-3 py-1.5 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:border-orange-400 hover:text-orange-600 dark:hover:text-orange-400 transition-colors">{l.emoji && <span aria-hidden="true">{l.emoji}</span>}{l.title}</a></li>
+                  ))}
+                </ul>
+              )}
             </div>
-            <span class="text-orange-600 dark:text-orange-400 text-xs font-bold uppercase tracking-wider mt-2 group-hover:translate-x-1 transition-transform">{t.readGuide}</span>
-          </a>
-        ))}
-      </div>
-    </div>
-
-    <div>
-      <h2 class="tool-subtitle mb-6 border-l-4 border-blue-500 pl-3">{t.catCalc}</h2>
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-        {activeData.calculators.map((card) => (
-          <a href={`${hubPath}/${card.link}/`} class="group tool-card hover:border-blue-400 dark:hover:border-blue-500/50 hover:-translate-y-1 transition-all flex flex-row items-center gap-5 overflow-hidden relative !p-6">
-            <div class="text-5xl flex-shrink-0 group-hover:scale-110 transition-transform duration-300 drop-shadow-sm">{card.emoji}</div>
-            <div class="flex-1 relative z-10 w-full">
-              <h3 class="text-slate-900 dark:text-white font-bold text-xl mb-1 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">{card.title}</h3>
-              <p class="tool-text text-sm leading-relaxed">{card.desc}</p>
-            </div>
-          </a>
-        ))}
-      </div>
-    </div>
+          ))}
+        </div>
+      </section>
+    ))}
 
     {hubFaqs.length > 0 && (
       <div class="mt-14 pt-8 border-t border-slate-200 dark:border-slate-800">

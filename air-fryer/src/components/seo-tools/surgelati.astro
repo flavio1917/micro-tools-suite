@@ -6,6 +6,9 @@ import MainLayout from '../../layouts/MainLayout.astro';
 import { homeUrl } from '../../lib/site-urls';
 import Disclaimer from '../../components/Disclaimer.astro';
 import { surgelatiContent } from '../../i18n/pages/tools/surgelati';
+import { INDEX_TEXT } from '../../i18n/recipe-categories';
+import { frozenRecipes, recipePath, toLang } from '../../lib/recipe-categories';
+import { shortRecipeName } from '../../lib/recipe-seo';
 
 export function getStaticPaths() {
   return [
@@ -239,6 +242,19 @@ const frozenRows = t.cats.map((cat: any) => {
           </table>
         </div>
         <p class="tool-text text-xs mt-4 opacity-80">{t.frzNote}</p>
+      </article>
+
+      <article class="tool-card mb-16">
+        <h2 class="tool-subtitle mb-2">{INDEX_TEXT[toLang(lang)].frozenTitle}</h2>
+        <p class="tool-text mb-4">{INDEX_TEXT[toLang(lang)].frozenText}</p>
+        <ul class="divide-y divide-slate-100 dark:divide-slate-700/60">
+          {frozenRecipes(lang).map((r) => (
+            <li class="flex items-baseline justify-between gap-4 py-2.5">
+              <a href={recipePath(lang, r)} class="font-semibold text-cyan-700 dark:text-cyan-400 hover:underline underline-offset-2">{shortRecipeName(r.title)}</a>
+              <span class="tool-text text-sm whitespace-nowrap">{r.temp}{lang === 'en' ? '°F' : '°C'} · {r.time} min</span>
+            </li>
+          ))}
+        </ul>
       </article>
 
       <article class="tool-card mb-16">

@@ -516,6 +516,7 @@ export interface IndexText {
   allRecipes: string;
   openPage: string;
   converter: string;
+  converterDesc: string;
   frozenTitle: string;
   frozenText: string;
 }
@@ -537,6 +538,7 @@ export const INDEX_TEXT: Record<Lang, IndexText> = {
     fastest: 'Le 3 più veloci', fastestNote: 'preparazione e cottura',
     listTitle: 'Le ricette', otherTitle: 'Altre categorie', guidesTitle: 'Guide utili', allRecipes: 'Tutte le ricette',
     openPage: 'Apri la pagina', converter: 'Convertitore forno → friggitrice ad aria',
+    converterDesc: 'Trasforma tempi e gradi del forno in quelli giusti per la friggitrice ad aria.',
     frozenTitle: 'Ricette con prodotti surgelati',
     frozenText: 'Tempi e gradi per i surgelati più comuni: apri la ricetta per i passaggi completi.',
   },
@@ -556,6 +558,7 @@ export const INDEX_TEXT: Record<Lang, IndexText> = {
     fastest: 'The 3 quickest', fastestNote: 'prep and cooking',
     listTitle: 'The recipes', otherTitle: 'Other categories', guidesTitle: 'Useful guides', allRecipes: 'All recipes',
     openPage: 'Open the page', converter: 'Oven to air fryer converter',
+    converterDesc: 'Turn oven times and temperatures into the right air fryer settings.',
     frozenTitle: 'Recipes with frozen products',
     frozenText: 'Times and temperatures for the most common frozen foods: open a recipe for the full method.',
   },
@@ -575,6 +578,7 @@ export const INDEX_TEXT: Record<Lang, IndexText> = {
     fastest: 'Las 3 más rápidas', fastestNote: 'preparación y cocción',
     listTitle: 'Las recetas', otherTitle: 'Otras categorías', guidesTitle: 'Guías útiles', allRecipes: 'Todas las recetas',
     openPage: 'Abrir la página', converter: 'Conversor de horno a freidora de aire',
+    converterDesc: 'Convierte los tiempos y grados del horno en los adecuados para la freidora de aire.',
     frozenTitle: 'Recetas con productos congelados',
     frozenText: 'Tiempos y grados para los congelados más comunes: abre la receta para ver todos los pasos.',
   },
@@ -594,6 +598,7 @@ export const INDEX_TEXT: Record<Lang, IndexText> = {
     fastest: 'Les 3 plus rapides', fastestNote: 'préparation et cuisson',
     listTitle: 'Les recettes', otherTitle: 'Autres catégories', guidesTitle: 'Guides utiles', allRecipes: 'Toutes les recettes',
     openPage: 'Ouvrir la page', converter: 'Convertisseur four → friteuse à air',
+    converterDesc: 'Transformez les temps et températures du four en réglages pour la friteuse à air.',
     frozenTitle: 'Recettes avec des produits surgelés',
     frozenText: 'Temps et températures pour les surgelés les plus courants : ouvrez la recette pour toutes les étapes.',
   },
