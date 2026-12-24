@@ -1,0 +1,81 @@
+---
+// Indice delle ricette: /recipes, /en/recipes, /es/recipes, /fr/recipes (canonical senza slash).
+import MainLayout from '../../../layouts/MainLayout.astro';
+import Breadcrumb from '../../../components/Breadcrumb.astro';
+import { homeUrl, SITE_URL } from '../../../lib/site-urls';
+import { CATEGORY_IDS, COLLECTION_IDS, GROUP_EMOJI, INDEX_TEXT, LANGS, type CollectionId } from '../../../i18n/recipe-categories';
+import { groupLinks, indexableCount, recipesIndexAlternates, recipesIndexPath, toLang } from '../../../lib/recipe-categories';
+
+export function getStaticPaths() {
+  return LANGS.map((l) => ({ params: { lang: l === 'it' ? undefined : l } }));
+}
+
+const lang = toLang(Astro.params.lang);
+const t = INDEX_TEXT[lang];
+const fill = (s: string) => s.replace('{n}', String(indexableCount(lang)));
+const title = `${t.title} | Crispissimo`;
+const description = fill(t.description);
+const url = SITE_URL + recipesIndexPath(lang);
+const categories = groupLinks(lang, CATEGORY_IDS);
+const collections = groupLinks(lang, COLLECTION_IDS);
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": t.h1,
+  "description": description,
+  "url": url,
+  "inLanguage": lang,
+  "isPartOf": { "@id": homeUrl(lang) },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [...categories, ...collections].map((g, i) => ({ "@type": "ListItem", "position": i + 1, "name": g.text.name, "url": SITE_URL + g.href })),
+  },
+};
+---
+
+<MainLayout title={title} description={description} lang={lang} alternateUrls={recipesIndexAlternates()}>
+  <div class="max-w-6xl mx-auto py-2 md:py-6">
+    <Breadcrumb class="mb-5" items={[{ name: t.home, href: homeUrl(lang).replace(SITE_URL, '') }, { name: t.crumb, href: recipesIndexPath(lang) }]} />
+
+    <h1 class="tool-title text-3xl md:text-5xl mb-4">{t.h1}</h1>
+    <div class="max-w-3xl space-y-3 mb-10">
+      {t.intro.map((p) => <p class="tool-text text-base md:text-lg">{fill(p)}</p>)}
+    </div>
+
+    <section aria-labelledby="categorie" class="mb-12">
+      <h2 id="categorie" class="tool-subtitle mb-5">{t.categoriesTitle}</h2>
+      <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        {categories.map((g) => (
+          <li>
+            <a href={g.href} class="group flex items-center gap-4 h-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/60 p-5 shadow-sm hover:border-orange-400 dark:hover:border-orange-500/60 transition-colors">
+              <span class="text-4xl shrink-0" aria-hidden="true">{GROUP_EMOJI[g.id]}</span>
+              <span class="min-w-0">
+                <span class="block font-bold text-lg leading-snug text-slate-900 dark:text-white group-hover:text-orange-600 dark:group-hover:text-orange-400 transition-colors">{g.text.name}</span>
+                <span class="block text-sm text-slate-600 dark:text-slate-400">{t.recipesCount.replace('{n}', String(g.count))}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section aria-labelledby="raccolte">
+      <h2 id="raccolte" class="tool-subtitle mb-5">{t.collectionsTitle}</h2>
+      <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        {collections.map((g) => (
+          <li>
+            <a href={g.href} class="group flex items-center gap-4 h-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/60 p-5 shadow-sm hover:border-emerald-400 dark:hover:border-emerald-500/60 transition-colors">
+              <span class="text-4xl shrink-0" aria-hidden="true">{GROUP_EMOJI[g.id]}</span>
+              <span class="min-w-0">
+                <span class="block font-bold text-lg leading-snug text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">{g.text.name}</span>
+                <span class="block text-sm text-slate-600 dark:text-slate-400">{t.collectionNote[g.id as CollectionId]} · {t.recipesCount.replace('{n}', String(g.count))}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+</MainLayout>
