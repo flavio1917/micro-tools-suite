@@ -144,6 +144,21 @@ export const hubToolsData = {
 
 import { getLang } from './ui';
 
+/** Stesso ordine delle voci in hubToolsData (guide, poi calcolatori). */
+const HUB_TOOL_ORDER = [
+  'primo', 'materiali', 'codici', 'pulizia', 'fumo', 'surgelati', 'riscaldare', 'nonscalda', 'nonsiaccende', 'ventola', 'reset',
+  'calorie', 'consumi',
+] as const;
+export type HubToolId = (typeof HUB_TOOL_ORDER)[number];
+const HUB_PATHS = { it: '/strumenti', en: '/en/tools', es: '/es/herramientas', fr: '/fr/outils' };
+
+/** Una guida o un calcolatore dell'hub, con il suo percorso canonico. */
+export function hubTool(lang: unknown, id: HubToolId) {
+  const l = getLang(lang);
+  const tool = [...hubToolsData[l].guides, ...hubToolsData[l].calculators][HUB_TOOL_ORDER.indexOf(id)];
+  return { ...tool, href: `${HUB_PATHS[l]}/${tool.link}/` };
+}
+
 export function useHubTranslations(lang: unknown) {
   const safeLang = getLang(lang);
   return {
