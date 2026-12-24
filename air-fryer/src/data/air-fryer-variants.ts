@@ -1,7 +1,8 @@
 // Varianti di modello: altri codici modello per cui un manuale riporta gli stessi codici errore
 // del modello già nel database (chiave = canonical_slug). Ogni variante è stata controllata con
 // pdftotext: la pagina indicata contiene tutti gli expected_codes e nessun altro codice del display.
-// NA350, NA352 e NA353 (philips-na351) non ci sono: il manuale ufficiale NA351 non è stato trovato.
+// NA350, NA352 e NA353 (philips-na351) non ci sono ancora: il manuale ufficiale NA35x ora è nel registro
+// (manual_refs in scripts/error-codes/sources.json), ma le varianti vanno prima controllate sulla copertina.
 
 type Lang = 'it' | 'en' | 'es' | 'fr';
 

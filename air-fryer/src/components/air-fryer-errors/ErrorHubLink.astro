@@ -1,0 +1,11 @@
+---
+// Frase con link all'hub dei codici errore (testi in src/data/i18n/error-hub-links.ts).
+// `variant` cambia da pagina a pagina, così le àncore non sono tutte uguali.
+import { errorHubLinks } from '../../data/i18n/error-hub-links';
+import { getAirFryerErrorHubUrl } from '../../lib/air-fryer-error-routes';
+
+const { lang, variant } = Astro.props as { lang: string; variant: number };
+const key = (lang in errorHubLinks ? lang : 'it') as keyof typeof errorHubLinks;
+const [, before, anchor, after] = errorHubLinks[key][variant % errorHubLinks[key].length].match(/^(.*)\[(.+)\](.*)$/)!;
+---
+<p class="text-base text-slate-600 dark:text-slate-300 leading-relaxed">{before}<a href={getAirFryerErrorHubUrl(key)} class="font-semibold text-blue-600 dark:text-blue-400 underline hover:no-underline">{anchor}</a>{after}</p>

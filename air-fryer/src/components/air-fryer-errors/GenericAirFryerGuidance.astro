@@ -3,6 +3,7 @@ import { genericAirFryerGuidance } from '../../data/generic-air-fryer-guidance';
 import ErrorCodeCard from './ErrorCodeCard.astro';
 import { getUiTranslation } from '../../lib/air-fryer-error-i18n';
 import { errorsUiTranslations } from '../../data/i18n/errors-ui';
+import { ANCHORS, errorsHubText } from '../../data/i18n/errors-hub';
 import { uiHeadings } from '../../i18n/components/generic-guidance';
 
 export interface Props {
@@ -22,8 +23,7 @@ const buildResetDiagnosis = (l: 'it' | 'en' | 'fr' | 'es') => {
   return `1. ${gr.step1}\n2. ${gr.step2}\n3. ${gr.step3}\n4. ${gr.step4}\n5. ${gr.step5}\n6. ${gr.step6}\n\n${gr.disclaimer}`;
 };
 
-// Generic codes with explicit severity from the generic guidance.
-// These use the new localized format so ErrorCodeCard can render them.
+// Riavvio sicuro e display spento, nel formato delle schede dei codici.
 const genericCodes = [
   { 
     code: 'RESET-GENERIC', display_code: (t as any).genericReset?.title || 'Riavvio dell\'alimentazione', aliases: [],
@@ -36,61 +36,19 @@ const genericCodes = [
     severity_level: 'low', color: 'blue', source_language: 'it',
     source: {}
   },
-  { 
-    code: 'E1', display_code: 'E1', aliases: [],
-    localized: {
-      it: { diagnosis: activeGuidance.genericCodeGuidance[0].meaning, classification: 'Errore Termico / Sensore' },
-      en: { diagnosis: activeGuidance.genericCodeGuidance[0].meaning, classification: 'Thermal / Sensor Error' },
-      fr: { diagnosis: activeGuidance.genericCodeGuidance[0].meaning, classification: 'Erreur Thermique / Capteur' },
-      es: { diagnosis: activeGuidance.genericCodeGuidance[0].meaning, classification: 'Error Térmico / Sensor' }
-    },
-    severity_level: 'unknown', color: 'yellow', source_language: 'it',
-    source: {}
-  },
-  { 
-    code: 'E2', display_code: 'E2', aliases: [],
-    localized: {
-      it: { diagnosis: activeGuidance.genericCodeGuidance[1].meaning, classification: 'Cortocircuito Sensore' },
-      en: { diagnosis: activeGuidance.genericCodeGuidance[1].meaning, classification: 'Sensor Short Circuit' },
-      fr: { diagnosis: activeGuidance.genericCodeGuidance[1].meaning, classification: 'Court-circuit Capteur' },
-      es: { diagnosis: activeGuidance.genericCodeGuidance[1].meaning, classification: 'Cortocircuito Sensor' }
-    },
-    severity_level: 'unknown', color: 'yellow', source_language: 'it',
-    source: {}
-  },
-  { 
-    code: 'E3', display_code: 'E3', aliases: [],
-    localized: {
-      it: { diagnosis: activeGuidance.genericCodeGuidance[2].meaning, classification: 'Protezione Surriscaldamento' },
-      en: { diagnosis: activeGuidance.genericCodeGuidance[2].meaning, classification: 'Overheating Protection' },
-      fr: { diagnosis: activeGuidance.genericCodeGuidance[2].meaning, classification: 'Protection Surchauffe' },
-      es: { diagnosis: activeGuidance.genericCodeGuidance[2].meaning, classification: 'Protección Sobrecalentamiento' }
-    },
-    severity_level: 'unknown', color: 'yellow', source_language: 'it',
-    source: {}
-  },
-  { 
-    code: 'E4', display_code: 'E4', aliases: [],
-    localized: {
-      it: { diagnosis: activeGuidance.genericCodeGuidance[3].meaning, classification: 'Alimentazione o Malfunzionamento' },
-      en: { diagnosis: activeGuidance.genericCodeGuidance[3].meaning, classification: 'Power or Malfunction' },
-      fr: { diagnosis: activeGuidance.genericCodeGuidance[3].meaning, classification: 'Alimentation ou Dysfonctionnement' },
-      es: { diagnosis: activeGuidance.genericCodeGuidance[3].meaning, classification: 'Alimentación o Mal Funcionamiento' }
-    },
-    severity_level: 'unknown', color: 'yellow', source_language: 'it',
-    source: {}
-  },
-  { 
-    code: 'Display Spento', display_code: 'Display Spento', aliases: [],
-    localized: {
-      it: { diagnosis: activeGuidance.genericCodeGuidance[4].meaning, classification: 'Nessuna Alimentazione' },
-      en: { diagnosis: activeGuidance.genericCodeGuidance[4].meaning, classification: 'No Power' },
-      fr: { diagnosis: activeGuidance.genericCodeGuidance[4].meaning, classification: 'Pas d\'Alimentation' },
-      es: { diagnosis: activeGuidance.genericCodeGuidance[4].meaning, classification: 'Sin Alimentación' }
-    },
+  {
+    code: 'DISPLAY-OFF', display_code: activeGuidance.displayOff.title, aliases: [],
+    localized: { [lang]: { diagnosis: activeGuidance.displayOff.meaning } },
     severity_level: 'unknown', color: 'yellow', source_language: 'it',
     source: {}
   }
+];
+
+// Il significato di E1–E4 cambia da marca a marca: qui solo il rimando alle tabelle con le fonti.
+const hub = errorsHubText[lang];
+const codeLinks = [
+  { href: `#${ANCHORS[lang].e12}`, text: hub.tocItems.e12 },
+  { href: `#${ANCHORS[lang].e34}`, text: hub.tocItems.e34 },
 ];
 ---
 <div class="af-generic-guidance bg-white dark:bg-[#151b2b] rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-4 sm:p-6 lg:p-8 mb-6">
@@ -143,6 +101,10 @@ const genericCodes = [
         {genericCodes.map(err => (
           <ErrorCodeCard error={err} lang={lang} brandDisplayName={getUiTranslation(lang, 'Guida Generica')} />
         ))}
+        <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+          {`${activeGuidance.codesByBrand} `}
+          {codeLinks.map((l, i) => <>{i > 0 && ' · '}<a href={l.href} data-astro-reload class="font-bold text-blue-600 dark:text-blue-400 hover:underline">{l.text}</a></>)}
+        </p>
       </div>
     </details>
 
@@ -182,9 +144,9 @@ const genericCodes = [
       </summary>
       <div class="px-5 pb-5">
         <ul class="space-y-2 text-red-700 dark:text-red-300 font-medium">
-          {activeGuidance.commonSymptoms[3]?.advice && (
-             <li class="flex items-start gap-2"><span class="mt-1 text-red-500">•</span> {activeGuidance.commonSymptoms[3].advice}</li>
-          )}
+          {activeGuidance.stopUsage.map((text) => (
+            <li class="flex items-start gap-2"><span class="text-red-500" aria-hidden="true">•</span> <span>{text}</span></li>
+          ))}
         </ul>
       </div>
     </details>

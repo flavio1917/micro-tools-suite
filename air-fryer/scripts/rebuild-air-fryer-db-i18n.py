@@ -15,12 +15,16 @@ Output:
 import json
 import os
 import re
+import sys
 import unicodedata
 from collections import Counter, OrderedDict
 from datetime import datetime, timezone
 from pathlib import Path
 
 from openpyxl import load_workbook
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "error-codes"))
+from clean_texts import clean_db
 
 # ─── Configuration ───────────────────────────────────────────────────────────
 
@@ -239,7 +243,9 @@ def parse_classification_column(raw_text):
         # Check for severity label
         sev_match = SEVERITY_LABEL_RE.match(line)
         if sev_match:
-            current_severity_label = sev_match.group(1).strip()
+            # Solo la parola della gravità: nei file c'è anche «MediaAnalisi:», incollata alla riga dopo.
+            word = re.match("|".join(sorted(SEVERITY_MAP, key=len, reverse=True)), sev_match.group(1).strip(), re.IGNORECASE)
+            current_severity_label = word.group(0) if word else sev_match.group(1).strip()
             continue
 
         # If we have a current code and no classification yet, this line might be
@@ -634,7 +640,8 @@ def build_database():
         "detail_rows": report_rows,
     }
 
-    # 8. Write outputs
+    # 8. Write outputs (con le correzioni ai testi di scripts/error-codes/clean_texts.py)
+    clean_db(models)
     output_path = Path(OUTPUT_DB)
     report_path = Path(OUTPUT_REPORT)
     output_path.parent.mkdir(parents=True, exist_ok=True)
