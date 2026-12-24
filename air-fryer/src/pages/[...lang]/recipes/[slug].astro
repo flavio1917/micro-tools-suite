@@ -12,8 +12,11 @@ import recipesEn from '../../../data/recipes-en.json';
 import recipesEs from '../../../data/recipes-es.json';
 import recipesFr from '../../../data/recipes-fr.json';
 import fs from 'node:fs';
-import { homeUrl } from '../../../lib/site-urls';
-import { buildRecipeH1 } from '../../../lib/recipe-seo';
+import { homeUrl, SITE_URL } from '../../../lib/site-urls';
+import { buildRecipeH1, shortRecipeName } from '../../../lib/recipe-seo';
+import { groupPath, recipeCategory, recipesIndexPath } from '../../../lib/recipe-categories';
+import { GROUP_TEXT, INDEX_TEXT, type Lang } from '../../../i18n/recipe-categories';
+import Breadcrumb from '../../../components/Breadcrumb.astro';
 import path from 'node:path';
 
 export async function getStaticPaths() {
@@ -113,15 +116,15 @@ const hasNutrition = !!baseNutrition;
 
 // hreflang solo per le lingue in cui la ricetta esiste davvero: se manca una
 // traduzione, getLocalizedUrl() porterebbe alla homepage, che non è un'alternativa.
-const canonicalRecipeUrl = `https://www.crispissimo.com${getLocalizedUrl(lang)}`;
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": homeUrl(lang) },
-    { "@type": "ListItem", "position": 2, "name": recipe.title, "item": canonicalRecipeUrl }
-  ]
-};
+const canonicalRecipePath = getLocalizedUrl(lang);
+const category = recipeCategory(recipe);
+const categoryText = GROUP_TEXT[lang as Lang][category];
+const breadcrumb = [
+  { name: INDEX_TEXT[lang as Lang].home, href: homeUrl(lang).replace(SITE_URL, '') },
+  { name: INDEX_TEXT[lang as Lang].crumb, href: recipesIndexPath(lang) },
+  { name: categoryText.name, href: groupPath(lang, category) },
+  { name: shortRecipeName(recipe.title), href: canonicalRecipePath },
+];
 
 const alternateUrls = Object.fromEntries(
   ['it', 'en', 'es', 'fr']
@@ -137,12 +140,11 @@ const alternateUrls = Object.fromEntries(
   </style>
 
   <SchemaRecipe recipe={{ ...recipe, nutrition: baseNutrition }} lang={lang} />
-  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
 
   <!-- Testata: in modalità scura foto scurita con testo sovrapposto (invariata);
        in modalità chiara foto luminosa che sfuma nella pagina, con titolo,
        descrizione e voto sotto la foto su fondo chiaro. -->
-  <div class="relative w-full overflow-hidden recipe-hero bg-orange-50 dark:bg-slate-900 dark:h-[38vh] dark:min-h-[300px] md:dark:h-[45vh]">
+  <div class="relative w-full overflow-hidden recipe-hero bg-orange-50 dark:bg-slate-900 dark:flex dark:flex-col dark:min-h-[max(300px,38vh)] md:dark:min-h-[max(300px,45vh)]">
     <div class="relative h-[30vh] min-h-[220px] md:h-[40vh] hero-bg-print-hide dark:absolute dark:inset-0 dark:h-auto dark:min-h-0 md:dark:h-auto">
       <img src={imagePath} alt={recipe.alt || recipe.title} fetchpriority="high" decoding="async" class="absolute inset-0 h-full w-full object-cover dark:opacity-80" />
       <div class="absolute inset-0 hidden dark:block bg-gradient-to-t from-slate-950 via-slate-900/60 to-slate-950/40 pointer-events-none"></div>
@@ -168,7 +170,9 @@ const alternateUrls = Object.fromEntries(
       </div>
     </div>
     
-    <div class="recipe-hero-text relative max-w-5xl mx-auto px-4 -mt-6 pb-2 dark:mt-0 dark:h-full flex flex-col justify-end dark:pb-10 md:dark:pb-14 z-20 text-center pointer-events-none">
+    <div class="recipe-hero-text relative max-w-5xl w-full mx-auto px-4 -mt-2 pb-2 dark:mt-0 dark:flex-1 dark:pt-16 md:dark:pt-20 flex flex-col justify-end dark:pb-10 md:dark:pb-14 z-20 text-center pointer-events-none">
+
+      <Breadcrumb items={breadcrumb} class="pointer-events-auto mx-auto mb-2 [&_ol]:justify-center" />
 
       <h1 class="text-2xl md:text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-white mb-2 leading-tight dark:drop-shadow-[0_4px_4px_rgba(0,0,0,0.8)] px-2">
         {buildRecipeH1(recipe, lang)}
@@ -186,14 +190,6 @@ const alternateUrls = Object.fromEntries(
 
   <div id="recipe-content-wrapper" class="max-w-5xl mx-auto px-4 dark:-mt-8 print:mt-0 print:pt-4 relative z-30 pb-28 rounded-t-3xl pt-2">
 
-    <nav aria-label="Breadcrumb" class="hide-on-print mt-4 dark:mt-12 mb-4 text-xs md:text-sm text-slate-500 dark:text-slate-400">
-      <ol class="flex flex-wrap items-center gap-1.5">
-        <li><a href={homeUrl(lang).replace('https://www.crispissimo.com', '')} class="hover:text-orange-600 dark:hover:text-orange-400 transition-colors">Home</a></li>
-        <li aria-hidden="true">/</li>
-        <li aria-current="page" class="text-slate-700 dark:text-slate-300 font-medium">{recipe.title}</li>
-      </ol>
-    </nav>
-    
     <div class="flex flex-wrap justify-center items-center gap-2.5 md:gap-4 mb-8 relative z-30 hide-on-print">
       <button id="btn-jump" aria-label={t.jump} class="flex items-center gap-1.5 px-3.5 py-2 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-600 rounded-full text-[10px] md:text-xs font-bold text-slate-700 dark:text-white transition-all shadow-sm active:scale-95 cursor-pointer focus:outline-none focus:ring-2 focus:ring-orange-500">
         ⬇️ <span class="hidden sm:inline">{t.jump}</span>
@@ -410,6 +406,7 @@ const alternateUrls = Object.fromEntries(
       </div>
 
       <div class="text-center pt-8 border-t border-slate-200 dark:border-slate-800 hide-on-print transition-colors">
+        <a href={groupPath(lang, category)} class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300 dark:border-slate-600 hover:text-orange-600 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-700 transition-all font-medium focus:outline-none focus:ring-2 focus:ring-orange-500 shadow-sm mb-3 md:mb-0 md:mr-3">{categoryText.all} →</a>
         <a href={t.backLink} class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300 dark:border-slate-600 hover:text-orange-600 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-700 transition-all font-medium focus:outline-none focus:ring-2 focus:ring-orange-500 shadow-sm">{t.searchOther}</a>
       </div>
     </div>
