@@ -1,6 +1,7 @@
 [
   {
     "slug": "christmas-sugar-cookies",
+    "category": "dolci",
     "title": "Christmas Sugar Cookies with Icing (Cut-Out Cookies)",
     "emoji": "🍪",
     "temp": 320,
@@ -45,6 +46,7 @@
   },
   {
     "slug": "rosemary-veal-roast",
+    "category": "carne",
     "title": "Rosemary Veal Roast with Pan Gravy (Tender and Pink)",
     "emoji": "🍖",
     "temp": 340,
@@ -90,6 +92,7 @@
   },
   {
     "slug": "stuffed-pork-tenderloin",
+    "category": "carne",
     "title": "Bacon-Wrapped Stuffed Pork Tenderloin with Prunes and Apricots",
     "emoji": "🥓",
     "temp": 375,
@@ -133,6 +136,7 @@
   },
   {
     "slug": "cornish-hens",
+    "category": "pollo",
     "title": "Garlic Butter Lemon Cornish Hens (Crispy Skin, Juicy Meat)",
     "emoji": "🍗",
     "temp": 350,
@@ -177,6 +181,7 @@
   },
   {
     "slug": "ham-croquettes",
+    "category": "antipasti-snack",
     "title": "Spanish Ham Croquettes (Croquetas de Jamón)",
     "emoji": "🧆",
     "temp": 400,
@@ -222,6 +227,7 @@
   },
   {
     "slug": "mini-panettone",
+    "category": "dolci",
     "title": "Homemade Mini Panettone (Same-Day Recipe with Instant Yeast)",
     "emoji": "🍞",
     "temp": 300,
@@ -268,6 +274,7 @@
   },
   {
     "slug": "cotechino-in-puff-pastry",
+    "category": "carne",
     "title": "Cotechino in Puff Pastry (Italian New Year's Sausage Wellington)",
     "emoji": "🥐",
     "temp": 350,
@@ -310,6 +317,7 @@
   },
   {
     "slug": "crispy-tortellini",
+    "category": "antipasti-snack",
     "title": "Crispy Parmesan Tortellini (Holiday Leftovers Appetizer)",
     "emoji": "🥟",
     "temp": 375,
@@ -352,6 +360,7 @@
   },
   {
     "slug": "galette-des-rois",
+    "category": "dolci",
     "title": "Galette des Rois (French King Cake with Almond Cream)",
     "emoji": "👑",
     "temp": 320,
@@ -396,6 +405,7 @@
   },
   {
     "slug": "rosca-de-reyes",
+    "category": "dolci",
     "title": "Rosca de Reyes (Three Kings Bread, Air Fryer Size)",
     "emoji": "🍩",
     "temp": 320,
@@ -441,6 +451,7 @@
   },
   {
     "slug": "stuffed-whole-chicken",
+    "category": "pollo",
     "title": "Christmas Stuffed Whole Chicken (Pork, Apple, Raisin and Walnut Stuffing)",
     "emoji": "🐔",
     "temp": 350,
@@ -486,6 +497,7 @@
   },
   {
     "slug": "orange-garlic-pork-roast",
+    "category": "carne",
     "title": "Christmas Pork Roast with Orange and Garlic (Pierna Navideña)",
     "emoji": "🍖",
     "temp": 350,
@@ -532,6 +544,7 @@
   },
   {
     "slug": "herb-butter-turkey-breast",
+    "category": "pollo",
     "title": "Herb Butter Turkey Breast Roast (Juicy, Never Dry)",
     "emoji": "🦃",
     "temp": 350,
@@ -577,6 +590,7 @@
   },
   {
     "slug": "honey-spiced-duck-breast",
+    "category": "carne",
     "title": "Honey and Spice Glazed Duck Breast (Crispy Skin, Pink Inside)",
     "emoji": "🦆",
     "temp": 400,
@@ -619,6 +633,7 @@
   },
   {
     "slug": "honey-glazed-ham",
+    "category": "carne",
     "title": "Honey Glazed Boneless Ham (Sticky, Caramelized, Easy)",
     "emoji": "🍖",
     "temp": 320,
@@ -661,6 +676,7 @@
   },
   {
     "slug": "prime-rib-roast",
+    "category": "carne",
     "title": "Garlic Herb Prime Rib Roast (Boneless, Perfectly Pink)",
     "emoji": "🥩",
     "temp": 400,
@@ -704,6 +720,7 @@
   },
   {
     "slug": "puff-pastry-christmas-tree",
+    "category": "pane-pizza",
     "title": "Pesto Puff Pastry Christmas Tree (Easy Holiday Appetizer)",
     "emoji": "🎄",
     "temp": 350,
@@ -746,6 +763,7 @@
   },
   {
     "slug": "baked-scallops-on-the-shell",
+    "category": "pesce",
     "title": "Garlic Herb Scallops on the Half Shell (Christmas Eve Appetizer)",
     "emoji": "🐚",
     "temp": 400,
@@ -789,6 +807,7 @@
   },
   {
     "slug": "colombian-bunuelos",
+    "category": "uova-formaggi",
     "title": "Colombian Buñuelos (Cheesy Christmas Fritters, No Deep Frying)",
     "emoji": "🧀",
     "temp": 350,
@@ -833,6 +852,7 @@
   },
   {
     "slug": "struffoli-honey-balls",
+    "category": "dolci",
     "title": "Struffoli (Neapolitan Christmas Honey Balls, No Deep Frying)",
     "emoji": "🍯",
     "temp": 350,
@@ -882,6 +902,7 @@
   },
   {
     "slug": "crispy-salt-cod",
+    "category": "pesce",
     "title": "Crispy Salt Cod (Italian Christmas Eve Fish in 13 Minutes)",
     "emoji": "🐟",
     "temp": 400,
@@ -926,6 +947,7 @@
   },
   {
     "slug": "garlic-shrimp-shell-on",
+    "category": "pesce",
     "title": "Garlic Jumbo Shrimp (Shell-On, Ready in 6 Minutes)",
     "emoji": "🦐",
     "temp": 400,
@@ -969,6 +991,7 @@
   },
   {
     "slug": "boudin-blanc-apples",
+    "category": "carne",
     "title": "Boudin Blanc with Apples (French Christmas White Sausage)",
     "emoji": "🌭",
     "temp": 350,
@@ -1009,6 +1032,7 @@
   },
   {
     "slug": "air-fryer-crispy-calamari-rings",
+    "category": "pesce",
     "title": "Crispy Air-Fried Calamari Rings (No Deep Frying)",
     "emoji": "🦑",
     "temp": 390,
@@ -1046,6 +1070,7 @@
   },
   {
     "slug": "classic-italian-breaded-cutlet-air-fryer",
+    "category": "pollo",
     "title": "Perfect Air Fryer Breaded Cutlet (Fail-Proof Crust)",
     "emoji": "🥩",
     "temp": 375,
@@ -1083,6 +1108,7 @@
   },
   {
     "slug": "air-fryer-stuffed-meatloaf",
+    "category": "carne",
     "title": "Stuffed Meatloaf (Melty Cheese Center)",
     "emoji": "🍖",
     "temp": 355,
@@ -1123,6 +1149,7 @@
   },
   {
     "slug": "abruzzese-lamb-skewers",
+    "category": "carne",
     "seoTitle": "Air Fryer Arrosticini: Cooking Time and Temperature",
     "title": "Air Fryer Arrosticini",
     "emoji": "🍢",
@@ -1159,6 +1186,7 @@
   },
   {
     "slug": "air-fried-giudia-style-artichokes",
+    "category": "verdure",
     "title": "Jewish-Style Artichokes (Extra Crispy Without Deep Frying)",
     "emoji": "🥬",
     "temp": 355,
@@ -1196,6 +1224,7 @@
   },
   {
     "slug": "stuffed-tomatoes-and-bell-peppers",
+    "category": "verdure",
     "title": "Gratinated Stuffed Vegetables (Rice & Meat in 20 Mins)",
     "emoji": "🍅",
     "temp": 355,
@@ -1236,6 +1265,7 @@
   },
   {
     "slug": "roasted-diced-rosemary-potatoes",
+    "category": "patate",
     "title": "Rosemary Diced Potatoes (Golden Without Parboiling)",
     "emoji": "🥔",
     "temp": 385,
@@ -1274,6 +1304,7 @@
   },
   {
     "slug": "savory-ricotta-spinach-tart",
+    "category": "pane-pizza",
     "title": "Ricotta & Spinach Savory Pie (Ultra-Crispy Pastry)",
     "emoji": "🥧",
     "temp": 340,
@@ -1315,6 +1346,7 @@
   },
   {
     "slug": "roasted-chestnuts-air-fryer",
+    "category": "antipasti-snack",
     "title": "Perfect Roasted Chestnuts (Easy to Peel in 15 Mins)",
     "emoji": "🌰",
     "temp": 390,
@@ -1351,6 +1383,7 @@
   },
   {
     "slug": "light-arancini-and-suppli",
+    "category": "antipasti-snack",
     "title": "Frozen or Ready-Made Arancini & Supplì",
     "seoTitle": "Air Fryer Frozen Arancini & Supplì: 15 Min at 390°F",
     "seoH1": "Air Fryer Frozen or Ready-Made Arancini & Supplì (Melty Heart, No Fried Smell)",
@@ -1388,6 +1421,7 @@
   },
   {
     "slug": "potato-croquettes-panzarotti",
+    "category": "patate",
     "title": "Potato Croquettes (Golden Panzarotti, No Falling Apart)",
     "emoji": "🥔",
     "temp": 400,
@@ -1432,6 +1466,7 @@
   },
   {
     "slug": "quick-focaccia-flatbread",
+    "category": "pane-pizza",
     "title": "Quick Focaccia Flatbread (Thin, Salty & Crispy in 12 Mins)",
     "emoji": "🥖",
     "temp": 375,
@@ -1469,6 +1504,7 @@
   },
   {
     "slug": "nutella-jam-puff-pastry-cornetti",
+    "category": "dolci",
     "title": "Filled Puff Pastry Croissants (Hot Breakfast in 10 Mins)",
     "emoji": "🥐",
     "temp": 340,
@@ -1506,6 +1542,7 @@
   {
     "title": "Lighter Eggplant Parmesan (Perfect Gratin in 20 Mins)",
     "slug": "eggplant-parmesan",
+    "category": "verdure",
     "emoji": "🍆",
     "temp": 355,
     "time": "20",
@@ -1544,6 +1581,7 @@
   {
     "title": "Meatballs in Tomato Sauce (Juicy Inside, Lightly Crisp Outside)",
     "slug": "grandmas-meatballs-with-sauce",
+    "category": "carne",
     "emoji": "🍝",
     "temp": 375,
     "time": "15",
@@ -1579,6 +1617,7 @@
   {
     "title": "Sicilian Ragù Arancini (Crispy Golden Crust Without Deep Frying)",
     "slug": "sicilian-ragu-arancini",
+    "category": "antipasti-snack",
     "emoji": "🍙",
     "temp": 400,
     "time": "15",
@@ -1616,6 +1655,7 @@
   {
     "title": "Ascolana Meat-Stuffed Olives (Crispy Appetizer in 10 Mins)",
     "slug": "ascolana-style-olives",
+    "category": "antipasti-snack",
     "emoji": "🫒",
     "temp": 400,
     "time": "10",
@@ -1645,6 +1685,7 @@
   {
     "title": "Ligurian-Style Stuffed Zucchini (Quick Gratin)",
     "slug": "ligurian-stuffed-zucchini",
+    "category": "carne",
     "emoji": "🥒",
     "temp": 355,
     "time": "18",
@@ -1682,6 +1723,7 @@
   {
     "title": "Roman Supplì 'al Telefono'",
     "slug": "roman-suppli-al-telefono",
+    "category": "antipasti-snack",
     "emoji": "🍅",
     "temp": 400,
     "time": "12",
@@ -1715,6 +1757,7 @@
   {
     "title": "Mozzarella in Carrozza (Golden Fried Sandwich)",
     "slug": "fried-mozzarella-sandwich",
+    "category": "uova-formaggi",
     "emoji": "🍞",
     "temp": 375,
     "time": "10",
@@ -1752,6 +1795,7 @@
   {
     "title": "Meat-Stuffed Bell Peppers (Perfectly Cooked in 25 Mins)",
     "slug": "stuffed-bell-peppers",
+    "category": "carne",
     "emoji": "🫑",
     "temp": 356,
     "time": "25",
@@ -1792,6 +1836,7 @@
   {
     "title": "Rustic Sausage and Potatoes with Rosemary (Italian Comfort Food)",
     "slug": "rustic-sausage-and-potatoes",
+    "category": "carne",
     "emoji": "🥔",
     "temp": 375,
     "time": "22",
@@ -1826,6 +1871,7 @@
   {
     "title": "Neapolitan Pasta Omelette (Frittata di Pasta)",
     "slug": "pasta-omelette",
+    "category": "uova-formaggi",
     "emoji": "🍳",
     "isItalian": true,
     "temp": 355,
@@ -1862,6 +1908,7 @@
   {
     "title": "Roman-Style Crispy Artichokes",
     "slug": "crispy-roman-artichokes",
+    "category": "verdure",
     "emoji": "🥬",
     "temp": 355,
     "time": "15",
@@ -1898,6 +1945,7 @@
   {
     "title": "Stuffed Zucchini Blossoms with Anchovies",
     "slug": "air-fryer-stuffed-zucchini-blossoms",
+    "category": "verdure",
     "emoji": "🌼",
     "temp": 375,
     "time": "8",
@@ -1934,6 +1982,7 @@
   {
     "title": "Classic Tomato and Basil Bruschetta",
     "slug": "tomato-and-basil-bruschetta",
+    "category": "pane-pizza",
     "emoji": "🥖",
     "temp": 400,
     "time": "5",
@@ -1969,6 +2018,7 @@
   {
     "title": "Crispy Golden Gnocchi Bites",
     "slug": "air-fryer-gnocchi-appetizer-bites",
+    "category": "antipasti-snack",
     "emoji": "🧀",
     "isItalian": true,
     "temp": 400,
@@ -2004,6 +2054,7 @@
   {
     "title": "Lemon Ricotta Carnival Fritters",
     "slug": "ricotta-castagnole-carnival",
+    "category": "dolci",
     "emoji": "🍩",
     "temp": 355,
     "time": "10",
@@ -2040,6 +2091,7 @@
   {
     "title": "Tomato and Mozzarella Panzerotti",
     "slug": "quick-apulian-panzerotti",
+    "category": "pane-pizza",
     "emoji": "🥟",
     "temp": 400,
     "time": "8",
@@ -2075,6 +2127,7 @@
   {
     "title": "Tall and Soft Rosemary Focaccia",
     "slug": "soft-rosemary-focaccia",
+    "category": "pane-pizza",
     "emoji": "🍞",
     "temp": 340,
     "time": "18",
@@ -2111,6 +2164,7 @@
   {
     "title": "Crispy Calamari and Shrimp Fritto Misto",
     "slug": "air-fryer-calamari-and-shrimp",
+    "category": "pesce",
     "keywords": [
       "Seafood",
       "Appetizer",
@@ -2147,6 +2201,7 @@
   {
     "title": "Traditional Mixed Fried Fish (Paranza)",
     "slug": "air-fryer-mixed-fried-fish",
+    "category": "pesce",
     "keywords": [
       "Seafood",
       "Main Course",
@@ -2182,6 +2237,7 @@
   {
     "title": "Tender Crispy Baby Squid",
     "slug": "crispy-air-fryer-baby-squid",
+    "category": "pesce",
     "keywords": [
       "Seafood",
       "Main Course",
@@ -2216,6 +2272,7 @@
   {
     "title": "Golden Crispy Shrimp",
     "slug": "golden-crispy-shrimp",
+    "category": "pesce",
     "keywords": [
       "Seafood",
       "Appetizer",
@@ -2251,6 +2308,7 @@
   },
   {
     "slug": "frozen-skin-on-fries",
+    "category": "patate",
     "title": "Rustic Skin-on Fries",
     "emoji": "🍟",
     "temp": 400,
@@ -2283,6 +2341,7 @@
   },
   {
     "slug": "homemade-corn-tortilla-chips",
+    "category": "antipasti-snack",
     "title": "Homemade Corn Tortilla Chips (Totopos)",
     "emoji": "🌮",
     "temp": 300,
@@ -2319,6 +2378,7 @@
   },
   {
     "slug": "sweet-potato-fries",
+    "category": "patate",
     "title": "Paprika-Spiced Sweet Potato Fries",
     "emoji": "🍠",
     "temp": 400,
@@ -2359,6 +2419,7 @@
   },
   {
     "slug": "cajun-spiced-french-fries",
+    "category": "patate",
     "title": "Cajun-Spiced Crispy Fries",
     "emoji": "🍟",
     "temp": 385,
@@ -2399,6 +2460,7 @@
   },
   {
     "slug": "homemade-french-fries",
+    "category": "patate",
     "title": "Perfect Homemade Potato Fries",
     "emoji": "🍟",
     "temp": 383,
@@ -2438,6 +2500,7 @@
   },
   {
     "slug": "frozen-crinkle-cut-fries",
+    "category": "patate",
     "title": "Crispy Crinkle Cut Fries",
     "emoji": "🍟",
     "temp": 400,
@@ -2470,6 +2533,7 @@
   },
   {
     "slug": "buttermilk-fried-chicken",
+    "category": "pollo",
     "title": "Southern-Style Buttermilk Fried Chicken",
     "emoji": "🍗",
     "temp": 383,
@@ -2511,6 +2575,7 @@
   },
   {
     "slug": "parmesan-zucchini-fries",
+    "category": "verdure",
     "title": "Parmesan Zucchini Fries (Crispy & Quick Snack)",
     "emoji": "🥒",
     "temp": 375,
@@ -2552,6 +2617,7 @@
   },
   {
     "slug": "garlic-parmesan-chicken-wings",
+    "category": "pollo",
     "title": "Garlic Parmesan Chicken Wings (Extra-Crispy Crust)",
     "emoji": "🍗",
     "temp": 383,
@@ -2591,6 +2657,7 @@
   },
   {
     "slug": "jerk-chicken-wings",
+    "category": "pollo",
     "title": "Jamaican Jerk Chicken Wings (Spicy and Crispy)",
     "emoji": "🍗",
     "temp": 383,
@@ -2637,6 +2704,7 @@
   },
   {
     "slug": "ketchup-mustard-glazed-chicken-wings",
+    "category": "pollo",
     "title": "Ketchup and Mustard Glazed Chicken Wings (18 Mins)",
     "emoji": "🍗",
     "temp": 340,
@@ -2674,6 +2742,7 @@
   },
   {
     "slug": "honey-sriracha-chicken-wings",
+    "category": "pollo",
     "title": "Honey Sriracha Chicken Wings (Sweet, Spicy and Sticky)",
     "emoji": "🍗",
     "temp": 383,
@@ -2716,6 +2785,7 @@
   },
   {
     "slug": "chicken-tikka-drumsticks",
+    "category": "pollo",
     "title": "Tender Chicken Tikka Masala Drumsticks",
     "emoji": "🍗",
     "temp": 355,
@@ -2756,6 +2826,7 @@
   },
   {
     "slug": "cajun-chicken-tenders",
+    "category": "pollo",
     "title": "Cajun Chicken Tenders (Extra Crunch Breading)",
     "emoji": "🌶",
     "temp": 383,
@@ -2798,6 +2869,7 @@
   },
   {
     "slug": "lemon-garlic-chicken-drumsticks",
+    "category": "pollo",
     "title": "Garlic Lemon Chicken Drumsticks (Extra-Crispy Skin)",
     "emoji": "🍗",
     "temp": 383,
@@ -2835,6 +2907,7 @@
   },
   {
     "slug": "mustard-glazed-chicken-thighs",
+    "category": "pollo",
     "title": "Mustard Chicken Thighs (Quick Sweet & Sour Glaze)",
     "emoji": "🍗",
     "temp": 375,
@@ -2872,6 +2945,7 @@
   },
   {
     "slug": "yogurt-rosemary-chicken-thighs",
+    "category": "pollo",
     "title": "Yogurt Marinated Chicken Thighs (Tender and Fragrant)",
     "emoji": "🍗",
     "temp": 385,
@@ -2908,6 +2982,7 @@
   },
   {
     "slug": "pork-katsu",
+    "category": "carne",
     "title": "Crispy Pork Katsu (Japanese Panko Cutlet)",
     "emoji": "🍱",
     "temp": 365,
@@ -2948,6 +3023,7 @@
   },
   {
     "slug": "breaded-eggplant-medallions",
+    "category": "verdure",
     "title": "Eggplant Cutlets (Vegetarian & Crispy in 10 Mins)",
     "emoji": "🍆",
     "temp": 400,
@@ -2987,6 +3063,7 @@
   },
   {
     "slug": "homemade-golden-fish-sticks",
+    "category": "pesce",
     "title": "Homemade Fish Sticks (Kid-Friendly in 8 Mins)",
     "emoji": "🐟",
     "temp": 350,
@@ -3025,6 +3102,7 @@
   },
   {
     "slug": "cereal-crusted-chicken-bites-mustard-sauce",
+    "category": "pollo",
     "title": "Cereal-Crusted Chicken Bites (Maximum Crunch)",
     "emoji": "🍗",
     "temp": 355,
@@ -3066,6 +3144,7 @@
   },
   {
     "slug": "sausage-stuffed-mushrooms",
+    "category": "carne",
     "title": "Sausage-Stuffed Mushrooms (Gratin in 12 Mins)",
     "emoji": "🍄",
     "temp": 320,
@@ -3106,6 +3185,7 @@
   },
   {
     "slug": "chicken-spring-rolls",
+    "category": "antipasti-snack",
     "title": "Chicken & Vegetable Spring Rolls (Crispy, No Deep Fry)",
     "emoji": "🍙",
     "temp": 355,
@@ -3143,6 +3223,7 @@
   },
   {
     "slug": "pigs-in-a-blanket",
+    "category": "antipasti-snack",
     "title": "Pigs in a Blanket (Quick & Crispy in 10 Mins)",
     "emoji": "🌭",
     "isItalian": false,
@@ -3178,6 +3259,7 @@
   },
   {
     "slug": "simple-chicken-breasts",
+    "category": "pollo",
     "title": "Juicy Chicken Breasts (Tender & Moist in 18 Mins)",
     "emoji": "🍗",
     "temp": 375,
@@ -3213,6 +3295,7 @@
   },
   {
     "slug": "cosori-bbq-glazed-chicken-mix",
+    "category": "pollo",
     "title": "BBQ Chicken (Sticky & Caramelized in 22 Mins)",
     "emoji": "🍗",
     "temp": 383,
@@ -3252,6 +3335,7 @@
   },
   {
     "slug": "honey-lemon-chicken-drumsticks",
+    "category": "pollo",
     "title": "Honey Lemon Chicken Legs (Crispy & Sticky)",
     "emoji": "🍋",
     "temp": 375,
@@ -3289,6 +3373,7 @@
   },
   {
     "slug": "five-spice-chicken-thighs",
+    "category": "pollo",
     "title": "Five-Spice Asian Chicken Thighs (Perfect Glaze)",
     "emoji": "🍗",
     "temp": 375,
@@ -3328,6 +3413,7 @@
   },
   {
     "slug": "rustic-herb-roasted-chicken",
+    "category": "pollo",
     "title": "Garlic & Herb Roasted Chicken (Super Crispy Skin)",
     "emoji": "🍗",
     "temp": 385,
@@ -3365,6 +3451,7 @@
   },
   {
     "slug": "whole-garlic-chicken",
+    "category": "pollo",
     "title": "Whole Roasted Chicken (Crispy Outside, Tender Inside in 50 Mins)",
     "emoji": "🍗",
     "temp": 355,
@@ -3402,6 +3489,7 @@
   },
   {
     "slug": "whole-bbq-glazed-chicken",
+    "category": "pollo",
     "title": "Whole BBQ Chicken (American Gourmet Glaze in 50 Mins)",
     "emoji": "🍗",
     "temp": 355,
@@ -3435,6 +3523,7 @@
   },
   {
     "slug": "italian-meatballs",
+    "category": "carne",
     "title": "Parmesan Meatballs (Oil-Free & Super Soft in 10 Mins)",
     "emoji": "🍝",
     "isItalian": true,
@@ -3474,6 +3563,7 @@
   },
   {
     "slug": "chicken-fajita-quesadillas",
+    "category": "pollo",
     "title": "Chicken & Pepper Quesadillas (Crispy & Melty in 15 Mins)",
     "emoji": "🌮",
     "temp": 375,
@@ -3511,6 +3601,7 @@
   },
   {
     "slug": "greek-lamb-shoulder",
+    "category": "carne",
     "title": "Greek Lamb & Potatoes (Authentic Flavor in 45 Mins)",
     "emoji": "🍖",
     "temp": 355,
@@ -3549,6 +3640,7 @@
   },
   {
     "slug": "yogurt-marinated-chicken-skewers",
+    "category": "pollo",
     "title": "Yogurt Chicken Skewers (Incredibly Tender in 12 Mins)",
     "emoji": "🍢",
     "temp": 385,
@@ -3588,6 +3680,7 @@
   },
   {
     "slug": "stuffed-pizza-roll",
+    "category": "pane-pizza",
     "title": "Stuffed Stromboli (Crispy & Melty Pizza Roll in 20 Mins)",
     "emoji": "🌯",
     "temp": 350,
@@ -3627,6 +3720,7 @@
   },
   {
     "slug": "golden-pork-tenderloin-roast",
+    "category": "carne",
     "title": "Roasted Pork Tenderloin (Golden Crust & Pink Heart in 25 Mins)",
     "emoji": "🍖",
     "temp": 375,
@@ -3662,6 +3756,7 @@
   },
   {
     "slug": "balsamic-mustard-steak",
+    "category": "carne",
     "title": "Balsamic Beef Steak (Gourmet Cooking in 7 Mins)",
     "emoji": "🥩",
     "temp": 400,
@@ -3699,6 +3794,7 @@
   },
   {
     "slug": "santa-maria-ribeye-steak",
+    "category": "carne",
     "title": "Herb Beef Ribeye (Charcoal Flavor in 7 Mins)",
     "emoji": "🥩",
     "temp": 400,
@@ -3737,6 +3833,7 @@
   },
   {
     "slug": "new-york-strip-steak-chimichurri",
+    "category": "carne",
     "title": "New York Strip with Chimichurri (Quick Recipe in 7 Mins)",
     "emoji": "🥩",
     "temp": 400,
@@ -3782,6 +3879,7 @@
   },
   {
     "slug": "bone-in-pork-chops",
+    "category": "carne",
     "title": "Bone-in Pork Chops (Juicy & Golden in 14 Mins)",
     "emoji": "🍖",
     "temp": 375,
@@ -3817,6 +3915,7 @@
   },
   {
     "slug": "sweet-and-spicy-north-carolina-pork-chops",
+    "category": "carne",
     "title": "BBQ Pork Chops (Caramelized US Style in 11 Mins)",
     "emoji": "🍖",
     "temp": 400,
@@ -3856,6 +3955,7 @@
   },
   {
     "slug": "cheeseburger-sliders",
+    "category": "carne",
     "title": "Mini Cheeseburgers (Juicy Sliders in 9 Mins)",
     "emoji": "🍔",
     "temp": 400,
@@ -3900,6 +4000,7 @@
   },
   {
     "slug": "citrus-scented-lamb-chops",
+    "category": "carne",
     "title": "Lemon Lamb Chops (Pink Center & Crispy Crust)",
     "emoji": "🍖",
     "temp": 400,
@@ -3935,6 +4036,7 @@
   },
   {
     "slug": "beef-empanadas",
+    "category": "antipasti-snack",
     "title": "Beef Empanadas (Flaky Turnovers Without Deep Frying)",
     "emoji": "🥟",
     "temp": 400,
@@ -3971,6 +4073,7 @@
   },
   {
     "slug": "pork-tenderloin-with-vegetables",
+    "category": "carne",
     "title": "Pork Tenderloin & Vegetables (One-Pan Meal in 35 Mins)",
     "emoji": "🥓",
     "temp": 375,
@@ -4012,6 +4115,7 @@
   },
   {
     "slug": "costolette-agnello",
+    "category": "carne",
     "title": "Lamb Chops (Super Tender in 10 Minutes)",
     "emoji": "🍖",
     "temp": 390,
@@ -4047,6 +4151,7 @@
   },
   {
     "slug": "mini-torta-pasqualina",
+    "category": "pane-pizza",
     "title": "Mini Easter Pies (Savory Tartlets Ready in 15 Mins)",
     "emoji": "🥧",
     "temp": 350,
@@ -4081,6 +4186,7 @@
   },
   {
     "slug": "casatiello-napoletano",
+    "category": "pane-pizza",
     "title": "Neapolitan Casatiello (Soft & Fast in 35 Minutes)",
     "emoji": "🧀",
     "temp": 320,
@@ -4116,6 +4222,7 @@
   },
   {
     "slug": "mini-pastiera-napoletana",
+    "category": "dolci",
     "title": "Mini Neapolitan Pastiera (Easter Dessert in 20 Mins)",
     "emoji": "🥧",
     "temp": 340,
@@ -4151,6 +4258,7 @@
   },
   {
     "slug": "classic-hamburger",
+    "category": "carne",
     "title": "Perfect Hamburger (Juicy & Golden in 8 Minutes)",
     "emoji": "🍔",
     "temp": 375,
@@ -4185,6 +4293,7 @@
   },
   {
     "slug": "deluxe-hamburger",
+    "category": "carne",
     "title": "Deluxe Toasted Beef Burgers",
     "emoji": "🍔",
     "temp": 400,
@@ -4223,6 +4332,7 @@
   },
   {
     "slug": "asian-turkey-burgers",
+    "category": "pollo",
     "title": "Asian-Style Ginger Turkey Burgers",
     "emoji": "🍔",
     "temp": 400,
@@ -4262,6 +4372,7 @@
   },
   {
     "slug": "new-york-style-hot-dog",
+    "category": "carne",
     "title": "New York-Style Loaded Hot Dogs",
     "emoji": "🌭",
     "temp": 338,
@@ -4299,6 +4410,7 @@
   },
   {
     "slug": "pork-and-prosciutto-rolls",
+    "category": "carne",
     "title": "Prosciutto-Wrapped Pork Roulade",
     "emoji": "🥓",
     "isItalian": true,
@@ -4336,6 +4448,7 @@
   },
   {
     "slug": "bacon-wrapped-stuffed-jalapenos",
+    "category": "antipasti-snack",
     "title": "Bacon-Wrapped Stuffed Jalapeño Poppers",
     "emoji": "🌶",
     "temp": 320,
@@ -4373,6 +4486,7 @@
   },
   {
     "slug": "beef-coriander-kofta",
+    "category": "carne",
     "title": "Middle Eastern Beef Kofta Skewers",
     "emoji": "🍢",
     "temp": 355,
@@ -4410,6 +4524,7 @@
   },
   {
     "slug": "mediterranean-lamb-meatballs",
+    "category": "carne",
     "title": "Minted Mediterranean Lamb Meatballs",
     "emoji": "🧆",
     "temp": 400,
@@ -4447,6 +4562,7 @@
   },
   {
     "slug": "japanese-glazed-meatballs",
+    "category": "carne",
     "title": "Soy-Miso Glazed Japanese Meatballs",
     "emoji": "🍡",
     "temp": 390,
@@ -4486,6 +4602,7 @@
   },
   {
     "slug": "air-fried-whole-sausages",
+    "category": "carne",
     "title": "Perfectly Roasted Whole Sausages",
     "emoji": "🌭",
     "temp": 400,
@@ -4516,6 +4633,7 @@
   },
   {
     "slug": "mustard-sausage-spiral",
+    "category": "carne",
     "title": "Honey-Mustard Sausage Spiral",
     "emoji": "🌭",
     "temp": 400,
@@ -4552,6 +4670,7 @@
   },
   {
     "slug": "steak-horseradish-sandwich",
+    "category": "carne",
     "title": "Steak & Horseradish Toasted Sandwich",
     "emoji": "🥩",
     "temp": 400,
@@ -4593,6 +4712,7 @@
   },
   {
     "slug": "shawarma-lamb-skewers",
+    "category": "carne",
     "title": "Shawarma-Spiced Lamb Skewers",
     "emoji": "🍢",
     "temp": 400,
@@ -4633,6 +4753,7 @@
   },
   {
     "slug": "teriyaki-pork-skewers",
+    "category": "carne",
     "title": "Sticky Teriyaki Pork Skewers",
     "emoji": "🍢",
     "temp": 400,
@@ -4673,6 +4794,7 @@
   },
   {
     "slug": "korean-beef-skewers",
+    "category": "carne",
     "title": "Korean-Style Gochujang Beef Skewers",
     "emoji": "🍢",
     "temp": 400,
@@ -4711,6 +4833,7 @@
   },
   {
     "slug": "beef-cheese-skewers",
+    "category": "carne",
     "title": "Cheese-Stuffed Beef Roulades",
     "emoji": "🍢",
     "temp": 350,
@@ -4746,6 +4869,7 @@
   },
   {
     "slug": "scotch-eggs",
+    "category": "uova-formaggi",
     "title": "Lighter Scotch Eggs (Extra Crispy & Protein-Packed)",
     "emoji": "🥚",
     "temp": 350,
@@ -4786,6 +4910,7 @@
   },
   {
     "slug": "soft-coconut-macaroons",
+    "category": "dolci",
     "title": "Coconut Macaroons (Quick Treats in 15 Minutes)",
     "emoji": "🥥",
     "temp": 300,
@@ -4821,6 +4946,7 @@
   },
   {
     "slug": "golden-avocado-wedges",
+    "category": "antipasti-snack",
     "title": "Avocado Fries (Crispy & Creamy Sticks in 11 Mins)",
     "emoji": "🥑",
     "temp": 400,
@@ -4860,6 +4986,7 @@
   },
   {
     "slug": "french-toast-sticks",
+    "category": "dolci",
     "title": "French Toast Sticks (Delicious Breakfast in 10 Mins)",
     "emoji": "🍞",
     "temp": 350,
@@ -4899,6 +5026,7 @@
   },
   {
     "slug": "frozen-fish-sticks",
+    "category": "pesce",
     "title": "Frozen Fish Sticks (Super Crunch in 8 Minutes)",
     "emoji": "🐟",
     "temp": 400,
@@ -4931,6 +5059,7 @@
   },
   {
     "slug": "blooming-onion",
+    "category": "verdure",
     "title": "Blooming Onion (Spectacular Air-Fried Onion Flower)",
     "emoji": "🧅",
     "temp": 400,
@@ -4971,6 +5100,7 @@
   },
   {
     "slug": "simple-salmon-fillets",
+    "category": "pesce",
     "title": "Simple Salmon Fillets (Crispy Skin & Moist Heart)",
     "emoji": "🐟",
     "temp": 400,
@@ -5006,6 +5136,7 @@
   },
   {
     "slug": "air-fryer-breaded-cod",
+    "category": "pesce",
     "title": "Lighter Fish & Chips (Super Crispy Air-Fried Cod)",
     "emoji": "🐟",
     "temp": 355,
@@ -5046,6 +5177,7 @@
   },
   {
     "slug": "strawberry-scones",
+    "category": "dolci",
     "title": "Strawberry Scones (Soft, Fragrant & Quick)",
     "emoji": "🍓",
     "temp": 350,
@@ -5084,6 +5216,7 @@
   },
   {
     "slug": "blueberry-ginger-scones",
+    "category": "dolci",
     "title": "Blueberry & Ginger Scones (Gourmet Treats in 12 Mins)",
     "emoji": "🫐",
     "temp": 350,
@@ -5126,6 +5259,7 @@
   },
   {
     "slug": "bacon-wrapped-shrimp",
+    "category": "pesce",
     "title": "Bacon-Wrapped Shrimp (The Ultimate Surf & Turf)",
     "emoji": "🍤",
     "temp": 320,
@@ -5169,6 +5303,7 @@
   },
   {
     "slug": "coconut-crusted-shrimp",
+    "category": "pesce",
     "title": "Coconut Shrimp (Extra Crispy Tropical Breading)",
     "emoji": "🥥",
     "temp": 350,
@@ -5209,6 +5344,7 @@
   },
   {
     "slug": "crispy-curry-shrimp",
+    "category": "pesce",
     "title": "Curry Shrimp (Golden Double Breading in 10 Mins)",
     "emoji": "🦐",
     "temp": 338,
@@ -5246,6 +5382,7 @@
   },
   {
     "slug": "spiced-curry-coconut-cod",
+    "category": "pesce",
     "title": "Coconut Curry Cod (Exotic Meal in 10 Minutes)",
     "emoji": "🥘",
     "temp": 400,
@@ -5282,6 +5419,7 @@
   },
   {
     "slug": "panko-crusted-cod",
+    "category": "pesce",
     "title": "Panko-Crusted Cod (Refined and Super Crispy)",
     "emoji": "🐟",
     "temp": 340,
@@ -5319,6 +5457,7 @@
   },
   {
     "slug": "mini-apple-pies",
+    "category": "dolci",
     "title": "Mini Apple Pies (Warm Heart in 10 Minutes)",
     "emoji": "🥧",
     "temp": 350,
@@ -5359,6 +5498,7 @@
   },
   {
     "slug": "fried-mozzarella-bites",
+    "category": "uova-formaggi",
     "title": "Mozzarella Bites (Air-Fried Melty Cubes)",
     "emoji": "🧀",
     "temp": 350,
@@ -5400,6 +5540,7 @@
   },
   {
     "slug": "coffee-cocoa-streusel-muffins",
+    "category": "dolci",
     "title": "Mocha Streusel Muffins (Soft Morning Awakening)",
     "emoji": "☕",
     "temp": 300,
@@ -5441,6 +5582,7 @@
   },
   {
     "slug": "chocolate-chip-muffins",
+    "category": "dolci",
     "title": "Chocolate Chip Muffins (Perfect Dome)",
     "emoji": "🧁",
     "temp": 340,
@@ -5479,6 +5621,7 @@
   },
   {
     "slug": "grilled-sea-bream-with-olives",
+    "category": "pesce",
     "title": "Grilled Sea Bream (Smoke-Free Light Fish at Home)",
     "emoji": "🐟",
     "temp": 400,
@@ -5518,6 +5661,7 @@
   },
   {
     "slug": "cajun-catfish",
+    "category": "pesce",
     "title": "Cajun Spiced Fish (Crispy in 7 Minutes)",
     "emoji": "🐟",
     "temp": 350,
@@ -5558,6 +5702,7 @@
   },
   {
     "slug": "breakfast-pizza-egg-ham",
+    "category": "pane-pizza",
     "title": "Breakfast Pizza (Runny Yolk Egg in 8 Mins)",
     "emoji": "🍕",
     "temp": 350,
@@ -5596,6 +5741,7 @@
   },
   {
     "slug": "lemon-butter-salmon",
+    "category": "pesce",
     "title": "Lemon Butter Salmon (Refined in 8 Minutes)",
     "emoji": "🐟",
     "temp": 350,
@@ -5633,6 +5779,7 @@
   },
   {
     "slug": "summer-salmon-crispy-salad",
+    "category": "pesce",
     "title": "Fresh Summer Salmon (Fit Meal in 9 Minutes)",
     "emoji": "🐟",
     "temp": 400,
@@ -5673,6 +5820,7 @@
   },
   {
     "slug": "teriyaki-glazed-salmon",
+    "category": "pesce",
     "title": "Orange Teriyaki Salmon (Oriental Glaze in 8 Minutes)",
     "emoji": "🍣",
     "temp": 350,
@@ -5711,6 +5859,7 @@
   },
   {
     "slug": "breakfast-muffin-sandwich",
+    "category": "uova-formaggi",
     "title": "English Muffin Sandwich (Quick American Breakfast)",
     "emoji": "🥪",
     "temp": 320,
@@ -5749,6 +5898,7 @@
   },
   {
     "slug": "apple-puff-pastries",
+    "category": "dolci",
     "title": "Crispy Apple Puff Pastry Tarts",
     "emoji": "🥧",
     "temp": 355,
@@ -5788,6 +5938,7 @@
   },
   {
     "slug": "air-fried-pickles",
+    "category": "antipasti-snack",
     "title": "Zesty Fried Dill Pickles",
     "emoji": "🥒",
     "temp": 356,
@@ -5826,6 +5977,7 @@
   },
   {
     "slug": "dark-chocolate-souffle",
+    "category": "dolci",
     "title": "Decadent Dark Chocolate Soufflé",
     "emoji": "🍫",
     "temp": 330,
@@ -5867,6 +6019,7 @@
   },
   {
     "slug": "grilled-fish-tacos",
+    "category": "pesce",
     "title": "Zesty Cornmeal Fish Tacos",
     "emoji": "🌮",
     "temp": 350,
@@ -5906,6 +6059,7 @@
   },
   {
     "slug": "stuffed-french-toast",
+    "category": "dolci",
     "title": "Cream Cheese Stuffed Brioche",
     "emoji": "🍞",
     "temp": 350,
@@ -5946,6 +6100,7 @@
   },
   {
     "slug": "soft-lemon-loaf-cake",
+    "category": "dolci",
     "title": "Zesty Glazed Lemon Loaf",
     "emoji": "🍋",
     "temp": 320,
@@ -5986,6 +6141,7 @@
   },
   {
     "slug": "frozen-fish-cakes",
+    "category": "pesce",
     "title": "Crispy Golden Fish Cakes",
     "emoji": "🐟",
     "temp": 400,
@@ -6017,6 +6173,7 @@
   },
   {
     "slug": "eggs-in-cocotte-with-bacon",
+    "category": "uova-formaggi",
     "title": "Creamy Baked Eggs with Bacon & Spinach",
     "emoji": "🍳",
     "temp": 350,
@@ -6056,6 +6213,7 @@
   },
   {
     "slug": "cheddar-biscuits",
+    "category": "pane-pizza",
     "title": "Flaky Cheddar Cheese Biscuits",
     "emoji": "🧀",
     "temp": 350,
@@ -6098,6 +6256,7 @@
   },
   {
     "slug": "quick-mini-pizzas",
+    "category": "pane-pizza",
     "title": "English Muffin Mini Pizzas",
     "emoji": "🍕",
     "temp": 338,
@@ -6133,6 +6292,7 @@
   },
   {
     "slug": "fluffy-cranberry-muffins",
+    "category": "dolci",
     "title": "Zesty Cranberry & Orange Muffins",
     "emoji": "🍒",
     "temp": 300,
@@ -6174,6 +6334,7 @@
   },
   {
     "slug": "cheesy-corn-muffins",
+    "category": "pane-pizza",
     "title": "Savory Cheese and Corn Muffins (Melty Heart in 15 Mins)",
     "emoji": "🧁",
     "temp": 320,
@@ -6218,6 +6379,7 @@
   },
   {
     "slug": "lemon-blueberry-coconut-muffins",
+    "category": "dolci",
     "title": "Coconut and Blueberry Muffins (Light & Fluffy in 15 Mins)",
     "emoji": "🧁",
     "temp": 300,
@@ -6259,6 +6421,7 @@
   },
   {
     "slug": "banana-walnut-mini-loaf",
+    "category": "dolci",
     "title": "Mini Walnut Banana Bread (The Quick Loaf)",
     "emoji": "🍞",
     "temp": 300,
@@ -6300,6 +6463,7 @@
   },
   {
     "slug": "simple-roasted-asparagus",
+    "category": "verdure",
     "title": "Roasted Asparagus (Perfect Side Dish in 6 Minutes)",
     "emoji": "🥗",
     "temp": 400,
@@ -6338,6 +6502,7 @@
   },
   {
     "slug": "prosciutto-wrapped-asparagus",
+    "category": "verdure",
     "title": "Prosciutto-Wrapped Asparagus (Gourmet Appetizer in 10 Mins)",
     "emoji": "🥦",
     "temp": 300,
@@ -6376,6 +6541,7 @@
   },
   {
     "slug": "vegetarian-bagels",
+    "category": "pane-pizza",
     "title": "Veggie Bagel (Easy Grilled Vegetables in 17 Mins)",
     "emoji": "🥯",
     "temp": 400,
@@ -6417,6 +6583,7 @@
   },
   {
     "slug": "cauliflower-ranch-bites",
+    "category": "verdure",
     "title": "Cauliflower Wings (Spicy Cauliflower Bites)",
     "emoji": "🥦",
     "temp": 340,
@@ -6463,6 +6630,7 @@
   },
   {
     "slug": "roasted-garlic-broccoli",
+    "category": "verdure",
     "title": "Garlic Broccoli (Golden)",
     "emoji": "🥦",
     "temp": 300,
@@ -6500,6 +6668,7 @@
   },
   {
     "slug": "honey-soy-glazed-carrots",
+    "category": "verdure",
     "title": "Honey Soy Glazed Carrots (Sweet & Sour)",
     "emoji": "🥕",
     "temp": 400,
@@ -6534,6 +6703,7 @@
   },
   {
     "slug": "honey-roasted-carrots",
+    "category": "verdure",
     "title": "Honey Thyme Roasted Carrots (Caramelized & Fragrant)",
     "emoji": "🥕",
     "temp": 400,
@@ -6569,6 +6739,7 @@
   },
   {
     "slug": "turmeric-cauliflower",
+    "category": "verdure",
     "title": "Turmeric Cauliflower (Spiced, Golden)",
     "emoji": "🥦",
     "temp": 300,
@@ -6606,6 +6777,7 @@
   },
   {
     "slug": "roasted-cauliflower-tahini-sauce",
+    "category": "verdure",
     "title": "Roasted Cauliflower & Tahini (Middle Eastern Flavor)",
     "emoji": "🥦",
     "temp": 356,
@@ -6641,6 +6813,7 @@
   },
   {
     "slug": "crispy-potato-chips",
+    "category": "patate",
     "title": "Crispy Potato Chips (Light and Crunchy in 23 Mins)",
     "emoji": "🥔",
     "temp": 330,
@@ -6680,6 +6853,7 @@
   },
   {
     "slug": "roasted-mushrooms",
+    "category": "verdure",
     "title": "Roasted Mushrooms (Firm and Flavorful in 10 Mins)",
     "emoji": "🍄",
     "temp": 400,
@@ -6718,6 +6892,7 @@
   },
   {
     "slug": "simple-roasted-eggplant",
+    "category": "verdure",
     "title": "Roasted Eggplant (Spiced & Light in 10 Minutes)",
     "emoji": "🍆",
     "temp": 400,
@@ -6755,6 +6930,7 @@
   },
   {
     "slug": "grilled-eggplant-pesto",
+    "category": "verdure",
     "title": "Pesto Grilled Eggplant (Soft & Fragrant in 27 Mins)",
     "emoji": "🍆",
     "temp": 338,
@@ -6789,6 +6965,7 @@
   },
   {
     "slug": "stuffed-eggplant-mozzarella",
+    "category": "verdure",
     "title": "Parmesan Stuffed Eggplant (Cheesy & Melty in 30 Mins)",
     "emoji": "🍆",
     "temp": 375,
@@ -6828,6 +7005,7 @@
   },
   {
     "slug": "frozen-potato-wedges",
+    "category": "patate",
     "title": "Frozen Potato Wedges (Soft Heart in 20 Minutes)",
     "emoji": "🥔",
     "temp": 375,
@@ -6860,6 +7038,7 @@
   },
   {
     "slug": "rustic-spiced-potato-wedges",
+    "category": "patate",
     "title": "Parmesan Potato Wedges (Rustic Wedges in 20 Mins)",
     "emoji": "🥔",
     "temp": 385,
@@ -6897,6 +7076,7 @@
   },
   {
     "slug": "whole-baked-potatoes",
+    "category": "patate",
     "title": "Whole Baked Potatoes (Soft & Rustic in 35 Minutes)",
     "emoji": "🥔",
     "temp": 400,
@@ -6930,6 +7110,7 @@
   },
   {
     "slug": "roasted-potatoes-spicy-mayo",
+    "category": "patate",
     "title": "Roasted Baby Potatoes (With Spicy Mayo in 30 Mins)",
     "emoji": "🥔",
     "temp": 355,
@@ -6971,6 +7152,7 @@
   },
   {
     "slug": "homemade-hash-browns",
+    "category": "patate",
     "title": "Homemade Crispy Hash Browns",
     "emoji": "🥔",
     "temp": 375,
@@ -7008,6 +7190,7 @@
   },
   {
     "slug": "hasselback-potatoes",
+    "category": "patate",
     "title": "Hasselback Potatoes (Accordion-Style, Spectacular in 40 Mins)",
     "emoji": "🥔",
     "temp": 350,
@@ -7045,6 +7228,7 @@
   },
   {
     "slug": "roasted-baby-potatoes",
+    "category": "patate",
     "title": "Herb Baby Potatoes (Quick Rustic Snack in 20 Mins)",
     "emoji": "🥔",
     "temp": 383,
@@ -7084,6 +7268,7 @@
   },
   {
     "slug": "whole-roasted-bell-peppers",
+    "category": "verdure",
     "title": "Roasted Peppers (Super Easy to Peel in 26 Mins)",
     "emoji": "🫑",
     "temp": 400,
@@ -7118,6 +7303,7 @@
   },
   {
     "slug": "air-fried-onion-rings",
+    "category": "verdure",
     "title": "Onion Rings (Super Crispy Air-Fried Snack in 20 Mins)",
     "emoji": "🧅",
     "temp": 375,
@@ -7157,6 +7343,7 @@
   },
   {
     "slug": "bbq-candied-bacon",
+    "category": "carne",
     "title": "Candied Bacon (BBQ Crunch in 8 Minutes)",
     "emoji": "🥓",
     "temp": 320,
@@ -7194,6 +7381,7 @@
   },
   {
     "slug": "sweet-mustard-crusted-steaks",
+    "category": "carne",
     "title": "Mustard-Crusted Steak (Juicy & Caramelized in 10 Mins)",
     "emoji": "🥩",
     "temp": 400,
@@ -7228,6 +7416,7 @@
   },
   {
     "slug": "brussels-sprouts-with-pancetta",
+    "category": "verdure",
     "title": "Brussels Sprouts & Bacon (Flavorful & Crispy in 9 Mins)",
     "emoji": "🥬",
     "temp": 400,
@@ -7268,6 +7457,7 @@
   },
   {
     "slug": "crispy-kale-chips",
+    "category": "verdure",
     "title": "Kale Chips (Light & Fit Snack in 8 Minutes)",
     "emoji": "🥬",
     "temp": 300,
@@ -7304,6 +7494,7 @@
   },
   {
     "slug": "apple-chips",
+    "category": "dolci",
     "title": "Apple Chips (Natural & Crispy Homemade Snack)",
     "emoji": "🍎",
     "temp": 175,
@@ -7337,6 +7528,7 @@
   },
   {
     "slug": "rustic-pear-tart",
+    "category": "dolci",
     "title": "Rustic Pear Galette (Quick Tart in 45 Minutes)",
     "emoji": "🍐",
     "temp": 320,
@@ -7379,6 +7571,7 @@
   },
   {
     "slug": "roasted-green-beans",
+    "category": "verdure",
     "title": "Roasted Green Beans (Crispy & Quick in 12 Mins)",
     "emoji": "🥗",
     "temp": 400,
@@ -7413,6 +7606,7 @@
   },
   {
     "slug": "air-fryer-falafel",
+    "category": "verdure",
     "title": "Chickpea Falafel (Crispy & Light Meatballs in 15 Mins)",
     "emoji": "🧆",
     "isItalian": false,
@@ -7452,6 +7646,7 @@
   },
   {
     "slug": "greek-style-fries",
+    "category": "patate",
     "title": "Greek-Style Fries (Feta & Oregano in 25 Minutes)",
     "emoji": "🍟",
     "temp": 383,
@@ -7494,6 +7689,7 @@
   },
   {
     "slug": "frozen-curly-fries",
+    "category": "patate",
     "title": "Curly Fries (Extra Crispy Spirals in 18 Mins)",
     "emoji": "🍟",
     "temp": 400,
@@ -7527,6 +7723,7 @@
   },
   {
     "slug": "crispy-vegetable-samosas",
+    "category": "antipasti-snack",
     "title": "Veggie & Feta Samosas (Crispy Pockets in 15 Mins)",
     "emoji": "🥟",
     "temp": 340,
@@ -7565,6 +7762,7 @@
   },
   {
     "slug": "banana-mascarpone-cake",
+    "category": "dolci",
     "title": "Banana Mascarpone Cake (Soft & Moist in 35 Mins)",
     "emoji": "🍰",
     "temp": 320,
@@ -7602,6 +7800,7 @@
   },
   {
     "slug": "breaded-mushrooms",
+    "category": "verdure",
     "title": "Frozen Breaded Mushrooms (Golden Appetizer in 15 Mins)",
     "emoji": "🍄",
     "temp": 375,
@@ -7635,6 +7834,7 @@
   },
   {
     "slug": "air-fryer-grilled-cheese",
+    "category": "uova-formaggi",
     "title": "Grilled Cheese Sandwich (The Melty Classic in 8 Mins)",
     "emoji": "🥪",
     "temp": 320,
@@ -7670,6 +7870,7 @@
   },
   {
     "slug": "cajun-style-shrimp",
+    "category": "pesce",
     "title": "Cajun Shrimp (Spicy & Juicy in 5 Minutes)",
     "emoji": "🦐",
     "temp": 375,
@@ -7708,6 +7909,7 @@
   },
   {
     "slug": "roasted-buttered-corn",
+    "category": "verdure",
     "title": "Buttered Corn on the Cob (Sweet & Salty Roast in 10 Mins)",
     "emoji": "🌽",
     "temp": 400,
@@ -7741,6 +7943,7 @@
   },
   {
     "slug": "mini-pepperoni-pizzas",
+    "category": "pane-pizza",
     "title": "Mini Pepperoni Pizza (Pizzeria Crunch in 10 Mins)",
     "emoji": "🍕",
     "temp": 320,
@@ -7778,6 +7981,7 @@
   },
   {
     "slug": "garlic-parmesan-baguette",
+    "category": "pane-pizza",
     "title": "Garlic Bread (Golden Parmesan & Garlic Bread in 8 Mins)",
     "emoji": "🥖",
     "temp": 320,
@@ -7815,6 +8019,7 @@
   },
   {
     "slug": "ninja-air-fryer-corn-on-the-cob",
+    "category": "verdure",
     "title": "Golden Air-Fried Corn on the Cob",
     "emoji": "🌽",
     "temp": 400,
@@ -7847,6 +8052,7 @@
   },
   {
     "slug": "mexican-style-puff-pastry-bites",
+    "category": "pane-pizza",
     "title": "Mexican Mini Pizzas (Beans, Corn & Cheese in 10 Mins)",
     "emoji": "🍕",
     "temp": 320,
@@ -7883,6 +8089,7 @@
   },
   {
     "slug": "chickpea-spinach-burgers",
+    "category": "verdure",
     "title": "Chickpea & Spinach Veggie Burger (Light & Golden in 14 Mins)",
     "emoji": "🍔",
     "temp": 355,
@@ -7921,6 +8128,7 @@
   },
   {
     "slug": "zucchini-ricotta-boats",
+    "category": "verdure",
     "title": "Ricotta Stuffed Zucchini Boats (Perfect Gratin in 16 Mins)",
     "emoji": "🥒",
     "temp": 350,
@@ -7958,6 +8166,7 @@
   },
   {
     "slug": "gratinated-bell-pepper-strips-with-capers",
+    "category": "verdure",
     "title": "Capers Gratinated Peppers (Flavorful in 14 Minutes)",
     "emoji": "🫑",
     "temp": 365,
@@ -7995,6 +8204,7 @@
   },
   {
     "slug": "parmesan-crusted-asparagus",
+    "category": "verdure",
     "title": "Parmesan Asparagus (Irresistible Crunch in 8 Minutes)",
     "emoji": "🥗",
     "temp": 375,
@@ -8031,6 +8241,7 @@
   },
   {
     "slug": "roasted-fennel-wedges-lemon",
+    "category": "verdure",
     "title": "Lemon Roasted Fennel Wedges (Delicate & Light in 15 Mins)",
     "emoji": "🥗",
     "temp": 355,
@@ -8068,6 +8279,7 @@
   },
   {
     "slug": "sweet-and-sour-red-onions",
+    "category": "verdure",
     "title": "Caramelized Red Onions (The Perfect Sweet & Sour in 16 Mins)",
     "emoji": "🧅",
     "temp": 340,
@@ -8104,6 +8316,7 @@
   },
   {
     "slug": "balsamic-glazed-brussels-sprouts",
+    "category": "verdure",
     "title": "Balsamic Glazed Brussels Sprouts (Sweet, Sour & Crispy in 12 Mins)",
     "emoji": "🥬",
     "temp": 375,
@@ -8141,6 +8354,7 @@
   },
   {
     "slug": "oregano-confit-cherry-tomatoes",
+    "category": "verdure",
     "title": "Confit Cherry Tomatoes (Flavor Candies in the Air Fryer)",
     "emoji": "🍅",
     "temp": 285,
@@ -8178,6 +8392,7 @@
   },
   {
     "slug": "fluffy-seasonal-frittata",
+    "category": "uova-formaggi",
     "title": "Fluffy Veggie Frittata (Light & Stress-Free in 15 Mins)",
     "emoji": "🍳",
     "temp": 320,
@@ -8215,6 +8430,7 @@
   },
   {
     "slug": "halloumi-vegetable-skewers",
+    "category": "uova-formaggi",
     "title": "Halloumi Skewers (The Cheese That Doesn't Melt)",
     "emoji": "🍢",
     "temp": 375,
@@ -8252,6 +8468,7 @@
   },
   {
     "slug": "cheesy-potato-cake",
+    "category": "patate",
     "title": "Potato and Provola Bake (Smoky Stringy Heart)",
     "emoji": "🥧",
     "temp": 340,
@@ -8288,6 +8505,7 @@
   },
   {
     "slug": "spicy-crispy-edamame",
+    "category": "antipasti-snack",
     "title": "Toasted Edamame (Sesame Protein Snack in 10 Mins)",
     "emoji": "🫛",
     "temp": 375,
@@ -8325,6 +8543,7 @@
   },
   {
     "slug": "paprika-roasted-chickpeas",
+    "category": "antipasti-snack",
     "title": "Crispy Paprika Chickpeas (The Addictive Snack)",
     "emoji": "🥣",
     "temp": 400,
@@ -8362,6 +8581,7 @@
   },
   {
     "slug": "zucchini-parmesan-chips",
+    "category": "verdure",
     "title": "Parmesan Zucchini Chips (Crispy in 18 Minutes)",
     "emoji": "🥒",
     "temp": 320,

@@ -44,6 +44,11 @@ function splitTitle(title: string): { name: string; hook: string } {
   return m ? { name: m[1].trim(), hook: m[2].trim() } : { name: title.trim(), hook: '' };
 }
 
+/** Nome breve del piatto per i breadcrumb: il titolo senza le frasi tra parentesi. */
+export function shortRecipeName(title: string): string {
+  return title.replace(/\s*\([^()]*\)/g, '').replace(/\s+/g, ' ').trim() || title;
+}
+
 export function buildRecipeSeoTitle(recipe: any, lang: string): string {
   if (recipe.seoTitle) return recipe.seoTitle;
   const k = KEYWORD[(lang as Lang)] || KEYWORD.it;

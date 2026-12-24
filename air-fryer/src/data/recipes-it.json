@@ -1,6 +1,7 @@
 [
   {
     "slug": "biscotti-natale-glassati",
+    "category": "dolci",
     "title": "Biscotti di Natale Glassati (Sugar Cookies di Pasta Frolla)",
     "emoji": "🍪",
     "temp": 160,
@@ -51,6 +52,7 @@
   },
   {
     "slug": "arrosto-vitello-rosmarino",
+    "category": "carne",
     "title": "Arrosto di Vitello al Rosmarino con il Suo Sugo (Tenero e Rosato)",
     "emoji": "🍖",
     "temp": 170,
@@ -102,6 +104,7 @@
   },
   {
     "slug": "filetto-maiale-ripieno-prugne",
+    "category": "carne",
     "title": "Filetto di Maiale Ripieno di Prugne e Albicocche Avvolto nella Pancetta",
     "emoji": "🥓",
     "temp": 190,
@@ -151,6 +154,7 @@
   },
   {
     "slug": "galletti-arrosto-limone-aglio",
+    "category": "pollo",
     "title": "Galletti Arrosto al Burro, Aglio e Limone (Cornish Hens)",
     "emoji": "🍗",
     "temp": 180,
@@ -201,6 +205,7 @@
   },
   {
     "slug": "crocchette-prosciutto-crudo",
+    "category": "antipasti-snack",
     "title": "Crocchette di Prosciutto Crudo alla Spagnola (Croquetas de Jamón)",
     "emoji": "🧆",
     "temp": 200,
@@ -252,6 +257,7 @@
   },
   {
     "slug": "mini-panettone",
+    "category": "dolci",
     "title": "Mini Panettone Fatti in Casa (Con Lievito di Birra, Pronti in Giornata)",
     "emoji": "🍞",
     "temp": 150,
@@ -304,6 +310,7 @@
   },
   {
     "slug": "cotechino-in-crosta",
+    "category": "carne",
     "title": "Cotechino in Crosta di Sfoglia con Spinaci (Secondo di Capodanno)",
     "emoji": "🥐",
     "temp": 180,
@@ -352,6 +359,7 @@
   },
   {
     "slug": "tortellini-croccanti",
+    "category": "antipasti-snack",
     "title": "Tortellini Croccanti al Parmigiano (Riciclo delle Feste)",
     "emoji": "🥟",
     "temp": 190,
@@ -400,6 +408,7 @@
   },
   {
     "slug": "galette-des-rois",
+    "category": "dolci",
     "title": "Galette des Rois (Torta Francese dell'Epifania con Crema di Mandorle)",
     "emoji": "👑",
     "temp": 160,
@@ -450,6 +459,7 @@
   },
   {
     "slug": "roscon-de-reyes",
+    "category": "dolci",
     "title": "Roscón de Reyes (Ciambella Spagnola dell'Epifania)",
     "emoji": "🍩",
     "temp": 160,
@@ -501,6 +511,7 @@
   },
   {
     "slug": "pollo-ripieno-natale",
+    "category": "pollo",
     "title": "Pollo Ripieno di Natale con Carne, Mela, Uvetta e Noci",
     "emoji": "🐔",
     "temp": 180,
@@ -552,6 +563,7 @@
   },
   {
     "slug": "cosciotto-maiale-arancia",
+    "category": "carne",
     "title": "Cosciotto di Maiale all'Arancia (Arrosto di Natale Latino)",
     "emoji": "🍖",
     "temp": 180,
@@ -604,6 +616,7 @@
   },
   {
     "slug": "arrosto-fesa-tacchino",
+    "category": "pollo",
     "title": "Arrosto di Fesa di Tacchino al Burro alle Erbe (Succoso, Non Asciutto)",
     "emoji": "🦃",
     "temp": 180,
@@ -655,6 +668,7 @@
   },
   {
     "slug": "petto-anatra-miele-spezie",
+    "category": "carne",
     "title": "Petto d'Anatra al Miele e Spezie di Natale (Magret Rosato)",
     "emoji": "🦆",
     "temp": 200,
@@ -704,6 +718,7 @@
   },
   {
     "slug": "prosciutto-cotto-glassato-miele",
+    "category": "carne",
     "title": "Prosciutto Cotto Glassato al Miele (Christmas Ham all'Americana)",
     "emoji": "🍖",
     "temp": 160,
@@ -752,6 +767,7 @@
   },
   {
     "slug": "prime-rib-costata-arrosto",
+    "category": "carne",
     "title": "Prime Rib: Arrosto di Costata di Manzo con Burro all'Aglio ed Erbe",
     "emoji": "🥩",
     "temp": 200,
@@ -802,6 +818,7 @@
   },
   {
     "slug": "alberello-pasta-sfoglia-pesto",
+    "category": "pane-pizza",
     "title": "Alberello di Pasta Sfoglia al Pesto e Parmigiano (Antipasto di Natale)",
     "emoji": "🎄",
     "temp": 180,
@@ -850,6 +867,7 @@
   },
   {
     "slug": "capesante-gratinate",
+    "category": "pesce",
     "title": "Capesante Gratinate nel Guscio (Antipasto della Vigilia)",
     "emoji": "🐚",
     "temp": 200,
@@ -900,6 +918,7 @@
   },
   {
     "slug": "bunuelos-colombiani",
+    "category": "uova-formaggi",
     "title": "Buñuelos Colombiani al Formaggio (Il Dolce-Salato di Natale)",
     "emoji": "🧀",
     "temp": 180,
@@ -951,6 +970,7 @@
   },
   {
     "slug": "struffoli",
+    "category": "dolci",
     "title": "Struffoli Napoletani (Senza Frittura, con Miele e Diavolilli)",
     "emoji": "🍯",
     "temp": 180,
@@ -1007,6 +1027,7 @@
   },
   {
     "slug": "baccala-croccante",
+    "category": "pesce",
     "title": "Baccalà Croccante (Panato, Pronto in 13 Minuti)",
     "emoji": "🐟",
     "temp": 200,
@@ -1058,6 +1079,7 @@
   },
   {
     "slug": "gamberoni-aglio-prezzemolo",
+    "category": "pesce",
     "title": "Gamberoni Aglio e Prezzemolo (Pronti in 6 Minuti)",
     "emoji": "🦐",
     "temp": 200,
@@ -1107,6 +1129,7 @@
   },
   {
     "slug": "boudin-blanc-mele",
+    "category": "carne",
     "title": "Boudin Blanc con Mele (La Salsiccia Bianca del Natale Francese)",
     "emoji": "🌭",
     "temp": 180,
@@ -1153,6 +1176,7 @@
   },
   {
     "slug": "anelli-calamari-fritti",
+    "category": "pesce",
     "title": "Anelli di Calamari Fritti (Croccanti Senza Olio Profondo)",
     "emoji": "🦑",
     "temp": 200,
@@ -1202,6 +1226,7 @@
   },
   {
     "slug": "cotoletta-fettina-panata",
+    "category": "pollo",
     "title": "Cotoletta Perfetta in Friggitrice ad Aria (Crosta Infallibile)",
     "emoji": "🥩",
     "temp": 190,
@@ -1249,6 +1274,7 @@
   },
   {
     "slug": "polpettone-ripieno-aria",
+    "category": "carne",
     "title": "Polpettone Ripieno (Cuore Filante in Friggitrice ad Aria)",
     "emoji": "🍖",
     "temp": 180,
@@ -1300,6 +1326,7 @@
   },
   {
     "slug": "arrosticini-abruzzesi",
+    "category": "carne",
     "seoTitle": "Arrosticini in Friggitrice ad Aria: 8 Minuti a 200°C",
     "title": "Arrosticini in Friggitrice ad Aria",
     "alt": "Arrosticini abruzzesi cotti in friggitrice ad aria",
@@ -1349,6 +1376,7 @@
   },
   {
     "slug": "carciofi-alla-giudia-aria",
+    "category": "verdure",
     "title": "Carciofi alla Giudia (Extra Croccanti Senza Fritto)",
     "emoji": "🥬",
     "temp": 180,
@@ -1396,6 +1424,7 @@
   },
   {
     "slug": "verdure-ripiene-riso-carne",
+    "category": "verdure",
     "title": "Verdure Ripiene Gratinate (Riso e Carne in 20 Minuti)",
     "emoji": "🍅",
     "temp": 180,
@@ -1447,6 +1476,7 @@
   },
   {
     "slug": "patate-forno-cubetti-rosmarino",
+    "category": "patate",
     "title": "Patate a Cubetti al Rosmarino (Dorate Senza Pre-Bollitura)",
     "emoji": "🥔",
     "temp": 195,
@@ -1495,6 +1525,7 @@
   },
   {
     "slug": "torta-salata-ricotta-spinaci",
+    "category": "pane-pizza",
     "title": "Torta Salata Ricotta e Spinaci (Sfoglia Iper-Croccante)",
     "emoji": "🥧",
     "temp": 170,
@@ -1546,6 +1577,7 @@
   },
   {
     "slug": "caldarroste-friggitrice-aria",
+    "category": "antipasti-snack",
     "title": "Caldarroste Perfette (Facili da Sbucciare in 15 Minuti)",
     "emoji": "🌰",
     "temp": 200,
@@ -1591,6 +1623,7 @@
   },
   {
     "slug": "arancini-suppli-aria",
+    "category": "antipasti-snack",
     "title": "Arancini e Supplì Surgelati o Già Pronti",
     "seoTitle": "Arancini e Supplì Surgelati in Friggitrice ad Aria: 15 Min",
     "seoH1": "Arancini e Supplì Surgelati o Già Pronti in friggitrice ad aria (Cuore Filante Senza Odore di Fritto)",
@@ -1639,6 +1672,7 @@
   },
   {
     "slug": "crocchette-patate-panzarotti",
+    "category": "patate",
     "title": "Crocchette di Patate (Panzarotti Dorati e Non Spappolati)",
     "emoji": "🥔",
     "temp": 200,
@@ -1694,6 +1728,7 @@
   },
   {
     "slug": "focaccia-schiacciatina-veloce",
+    "category": "pane-pizza",
     "title": "Focaccia Schiacciatina (Bassa, Salata e Croccante in 12 Minuti)",
     "emoji": "🥖",
     "temp": 190,
@@ -1742,6 +1777,7 @@
   },
   {
     "slug": "cornetti-sfoglia-ripieni",
+    "category": "dolci",
     "title": "Cornetti Ripieni di Sfoglia (Colazione Calda in 10 Minuti)",
     "emoji": "🥐",
     "temp": 170,
@@ -1787,6 +1823,7 @@
   },
   {
     "slug": "parmigiana-di-melanzane",
+    "category": "verdure",
     "title": "Parmigiana di Melanzane Light (Gratinatura Perfetta in 20 Min)",
     "emoji": "🍆",
     "temp": 180,
@@ -1835,6 +1872,7 @@
   },
   {
     "slug": "polpette-della-nonna-sugo",
+    "category": "carne",
     "title": "Polpette al Sugo (Sigillate ad Aria per Massima Morbidezza)",
     "emoji": "🍝",
     "temp": 190,
@@ -1880,6 +1918,7 @@
   },
   {
     "slug": "arancini-siciliani-ragu",
+    "category": "antipasti-snack",
     "title": "Arancini Siciliani al Ragù (Doratura Croccante Senza Olio Profondo)",
     "emoji": "🍙",
     "temp": 200,
@@ -1927,6 +1966,7 @@
   },
   {
     "slug": "olive-ascolana",
+    "category": "antipasti-snack",
     "title": "Olive all'Ascolana (Aperitivo Croccante in 10 Minuti)",
     "emoji": "🫒",
     "temp": 200,
@@ -1966,6 +2006,7 @@
   },
   {
     "slug": "zucchine-ripiene-ligure",
+    "category": "carne",
     "title": "Zucchine Ripiene alla Ligure (Gratinatura Rapida)",
     "emoji": "🥒",
     "temp": 180,
@@ -2018,6 +2059,7 @@
   },
   {
     "slug": "peperoni-ripieni",
+    "category": "carne",
     "title": "Peperoni Ripieni di Carne (Cotti a Puntino in 25 Minuti)",
     "emoji": "🫑",
     "temp": 180,
@@ -2066,6 +2108,7 @@
   },
   {
     "slug": "salsiccia-e-patate",
+    "category": "carne",
     "title": "Salsiccia e Patate Rustiche al Rosmarino (Sapore di Casa)",
     "seoTitle": "Salsiccia e Patate al Rosmarino in Friggitrice ad Aria",
     "emoji": "🥔",
@@ -2112,6 +2155,7 @@
   },
   {
     "slug": "frittata-di-maccheroni",
+    "category": "uova-formaggi",
     "title": "Frittata di Pasta (Guscio Croccante in Friggitrice ad Aria)",
     "emoji": "🍳",
     "temp": 180,
@@ -2159,6 +2203,7 @@
   {
     "title": "Carciofi Croccanti alla Romana",
     "slug": "carciofi-croccanti",
+    "category": "verdure",
     "emoji": "🥬",
     "temp": 180,
     "time": "15",
@@ -2207,6 +2252,7 @@
   {
     "title": "Fiori di Zucca Ripieni (Croccanti e Filanti)",
     "slug": "fiori-di-zucca-pastella",
+    "category": "verdure",
     "emoji": "🌼",
     "temp": 190,
     "time": "8",
@@ -2253,6 +2299,7 @@
   {
     "title": "Bruschette in Friggitrice ad Aria (Pronte in 5 Minuti)",
     "slug": "bruschette-pomodoro-basilico",
+    "category": "pane-pizza",
     "emoji": "🥖",
     "temp": 200,
     "time": "5",
@@ -2300,6 +2347,7 @@
   {
     "title": "Gnocchi Croccanti in Friggitrice ad Aria (Snack Veloce)",
     "slug": "gnocchi-fritti-aperitivo",
+    "category": "antipasti-snack",
     "emoji": "🧀",
     "temp": 200,
     "time": "12",
@@ -2343,6 +2391,7 @@
   {
     "title": "Castagnole alla Ricotta (Soffici e Senza Olio)",
     "slug": "castagnole-ricotta",
+    "category": "dolci",
     "emoji": "🍩",
     "temp": 180,
     "time": "10",
@@ -2392,6 +2441,7 @@
   {
     "title": "Panzerotti Pugliesi in Friggitrice ad Aria (Pronti Subito)",
     "slug": "panzerotti-pugliesi-rapidi",
+    "category": "pane-pizza",
     "emoji": "🥟",
     "temp": 200,
     "time": "8",
@@ -2438,6 +2488,7 @@
   {
     "title": "Focaccia al Rosmarino (Alta e Soffice)",
     "slug": "focaccia-morbida-rosmarino",
+    "category": "pane-pizza",
     "emoji": "🍞",
     "temp": 170,
     "time": "18",
@@ -2484,6 +2535,7 @@
   {
     "title": "Frittura di Calamari e Gamberi (Croccantezza Totale)",
     "slug": "frittura-calamari-e-gamberi",
+    "category": "pesce",
     "keywords": [
       "Pesce",
       "Secondo",
@@ -2530,6 +2582,7 @@
   {
     "title": "Frittura di Paranza in Friggitrice ad Aria (Leggera e Senza Odori)",
     "slug": "frittura-di-paranza",
+    "category": "pesce",
     "keywords": [
       "Pesce",
       "Antipasto",
@@ -2578,6 +2631,7 @@
   {
     "title": "Calamaretti Spillo (Croccanti in 8 Minuti)",
     "slug": "calamaretti-fritti-croccanti",
+    "category": "pesce",
     "keywords": [
       "Pesce",
       "Antipasto",
@@ -2623,6 +2677,7 @@
   },
   {
     "slug": "gamberi-dorati-fritti",
+    "category": "pesce",
     "title": "Gamberi in Friggitrice ad Aria (Panatura di Semola Croccante)",
     "emoji": "🦐",
     "temp": 200,
@@ -2669,6 +2724,7 @@
   },
   {
     "slug": "patatine-buccia-surgelate",
+    "category": "patate",
     "title": "Patate Fritte Surgelate (Rustiche e Croccanti)",
     "emoji": "🍟",
     "temp": 200,
@@ -2713,6 +2769,7 @@
   },
   {
     "slug": "patatine-tortilla",
+    "category": "antipasti-snack",
     "title": "Chips di Tortilla (Snack Veloce Senza Grassi)",
     "emoji": "🌮",
     "temp": 150,
@@ -2760,6 +2817,7 @@
   },
   {
     "slug": "patatine-dolci-fritte",
+    "category": "patate",
     "title": "Patate Dolci in Friggitrice ad Aria (Stick Croccanti alla Paprika)",
     "emoji": "🍠",
     "temp": 200,
@@ -2812,6 +2870,7 @@
   },
   {
     "slug": "patatine-fritte-cajun",
+    "category": "patate",
     "title": "Patatine Cajun (Super Croccanti e Speziate)",
     "emoji": "🍟",
     "temp": 195,
@@ -2862,6 +2921,7 @@
   },
   {
     "slug": "patatine-fritte-fatte-in-casa",
+    "category": "patate",
     "title": "Patatine Fritte in Friggitrice ad Aria (Il Segreto per Farle Croccanti)",
     "emoji": "🍟",
     "temp": 195,
@@ -2910,6 +2970,7 @@
   },
   {
     "slug": "patatine-ondulate-surgelate",
+    "category": "patate",
     "title": "Patate Ondulate Surgelate (Doratura Uniforme)",
     "emoji": "🍟",
     "temp": 200,
@@ -2951,6 +3012,7 @@
   },
   {
     "slug": "pollo-fritto-latticello",
+    "category": "pollo",
     "title": "Pollo al Latticello (Super Croccante senza Olio!)",
     "emoji": "🍗",
     "temp": 195,
@@ -3004,6 +3066,7 @@
   },
   {
     "slug": "zucchine-fritte",
+    "category": "verdure",
     "title": "Stick di Zucchine al Parmigiano (Croccanti e Veloci)",
     "emoji": "🥒",
     "temp": 190,
@@ -3057,6 +3120,7 @@
   },
   {
     "slug": "ali-pollo-aglio-parmigiano",
+    "category": "pollo",
     "title": "Ali di Pollo Aglio e Parmigiano (Crosticina Estrema)",
     "emoji": "🍗",
     "temp": 195,
@@ -3107,6 +3171,7 @@
   },
   {
     "slug": "ali-pollo-jerk",
+    "category": "pollo",
     "title": "Ali di Pollo Jerk (Speziate e Sgrassate ad Aria)",
     "emoji": "🍗",
     "temp": 195,
@@ -3162,6 +3227,7 @@
   },
   {
     "slug": "ali-pollo-ketchup-senape",
+    "category": "pollo",
     "title": "Ali di Pollo Glassate (Ketchup e Senape in 18 Minuti)",
     "emoji": "🍗",
     "temp": 170,
@@ -3209,6 +3275,7 @@
   },
   {
     "slug": "ali-miele-sriracha",
+    "category": "pollo",
     "title": "Ali di Pollo Miele e Sriracha (Agrodolce Piccante)",
     "emoji": "🍗",
     "temp": 195,
@@ -3258,6 +3325,7 @@
   },
   {
     "slug": "bacchette-pollo-tikka",
+    "category": "pollo",
     "title": "Fusi di Pollo Tikka Masala (Morbidi e Speziati)",
     "emoji": "🍗",
     "temp": 180,
@@ -3307,6 +3375,7 @@
   },
   {
     "slug": "cajun-di-pollo",
+    "category": "pollo",
     "title": "Filetti di Pollo Cajun (Panatura Extra Crunch)",
     "emoji": "🌶",
     "temp": 195,
@@ -3360,6 +3429,7 @@
   },
   {
     "slug": "cosce-pollo-aglio-limone",
+    "category": "pollo",
     "title": "Cosce di Pollo Aglio e Limone (Pelle Croccantissima)",
     "emoji": "🍗",
     "temp": 195,
@@ -3409,6 +3479,7 @@
   },
   {
     "slug": "cosce-pollo-senape",
+    "category": "pollo",
     "title": "Cosce di Pollo alla Senape (Glassa Agrodolce Veloce)",
     "emoji": "🍗",
     "temp": 190,
@@ -3457,6 +3528,7 @@
   },
   {
     "slug": "cosce-pollo-yogurt-rosmarino",
+    "category": "pollo",
     "title": "Cosce di Pollo allo Yogurt (Morbide e Profumate)",
     "emoji": "🍗",
     "temp": 195,
@@ -3506,6 +3578,7 @@
   },
   {
     "slug": "maiale-katsu",
+    "category": "carne",
     "title": "Maiale Katsu (La Cotoletta Giapponese Croccantissima)",
     "emoji": "🍱",
     "temp": 185,
@@ -3555,6 +3628,7 @@
   },
   {
     "slug": "cotoletta-melanzane",
+    "category": "verdure",
     "title": "Cotolette di Melanzana (Vegetariane e Croccanti in 10 Min)",
     "emoji": "🍆",
     "temp": 200,
@@ -3606,6 +3680,7 @@
   },
   {
     "slug": "crocchette-pesce-fritte",
+    "category": "pesce",
     "title": "Bastoncini di Pesce Fatti in Casa (Per Bambini in 8 Min)",
     "emoji": "🐟",
     "temp": 180,
@@ -3653,6 +3728,7 @@
   },
   {
     "slug": "crocchette-pollo-salsa-senape",
+    "category": "pollo",
     "title": "Bocconcini di Pollo ai Cereali (Massima Croccantezza)",
     "emoji": "🍗",
     "temp": 180,
@@ -3702,6 +3778,7 @@
   },
   {
     "slug": "funghi-ripieni-salsiccia",
+    "category": "carne",
     "title": "Funghi Ripieni alla Salsiccia (Gratinati in 12 Minuti)",
     "emoji": "🍄",
     "temp": 160,
@@ -3751,6 +3828,7 @@
   },
   {
     "slug": "involtini-primavera-pollo",
+    "category": "antipasti-snack",
     "title": "Involtini Pollo e Verdure (Sfoglia Croccante Senza Fritto)",
     "emoji": "🍙",
     "temp": 180,
@@ -3798,6 +3876,7 @@
   },
   {
     "slug": "maiali-in-coperta",
+    "category": "antipasti-snack",
     "title": "Rustici ai Wurstel (Pigs in a Blanket in 10 Minuti)",
     "emoji": "🌭",
     "temp": 200,
@@ -3846,6 +3925,7 @@
   },
   {
     "slug": "petti-pollo-semplici",
+    "category": "pollo",
     "title": "Petti di Pollo (Teneri e Succosi in 18 Minuti)",
     "emoji": "🍗",
     "temp": 190,
@@ -3891,6 +3971,7 @@
   },
   {
     "slug": "pollo-barbecue",
+    "category": "pollo",
     "title": "Pollo Barbecue (Laccato e Caramellato in 22 Minuti)",
     "emoji": "🍗",
     "temp": 195,
@@ -3939,6 +4020,7 @@
   },
   {
     "slug": "pollo-limone-miele",
+    "category": "pollo",
     "title": "Fusi di Pollo Miele e Limone (Pelle Croccante)",
     "emoji": "🍋",
     "temp": 190,
@@ -3986,6 +4068,7 @@
   },
   {
     "slug": "pollo-cinque-spezie",
+    "category": "pollo",
     "title": "Sovracosce Orientali alle Cinque Spezie (Laccatura Perfetta)",
     "seoTitle": "Sovracosce alle Cinque Spezie in Friggitrice ad Aria",
     "emoji": "🍗",
@@ -4035,6 +4118,7 @@
   },
   {
     "slug": "cheeseburger-sliders",
+    "category": "carne",
     "title": "Mini Cheeseburger (Slider Succosi in 9 Minuti)",
     "emoji": "🍔",
     "temp": 200,
@@ -4086,6 +4170,7 @@
   },
   {
     "slug": "costolette-agnello-limone",
+    "category": "carne",
     "title": "Costolette di Agnello al Limone (Cottura Rosata e Croccante)",
     "emoji": "🍖",
     "temp": 200,
@@ -4133,6 +4218,7 @@
   },
   {
     "slug": "empanadas-di-manzo",
+    "category": "antipasti-snack",
     "title": "Empanadas di Manzo (Fagottini Friabili Senza Fritto)",
     "emoji": "🥟",
     "temp": 200,
@@ -4180,6 +4266,7 @@
   },
   {
     "slug": "uovo-allo-scotch",
+    "category": "uova-formaggi",
     "title": "Scotch Eggs Leggere (Uova alla Scozzese Croccantissime)",
     "emoji": "🥚",
     "temp": 175,
@@ -4232,6 +4319,7 @@
   },
   {
     "slug": "cipolla-fiorita",
+    "category": "verdure",
     "title": "Blooming Onion (La Cipolla a Fiore Spettacolare)",
     "emoji": "🧅",
     "temp": 200,
@@ -4286,6 +4374,7 @@
   },
   {
     "slug": "filetti-salmone-semplici",
+    "category": "pesce",
     "title": "Filetti di Salmone (Pelle Croccante e Cuore Umido)",
     "emoji": "🐟",
     "temp": 200,
@@ -4331,6 +4420,7 @@
   },
   {
     "slug": "fish-and-chips",
+    "category": "pesce",
     "title": "Fish & Chips Leggero (Merluzzo Croccantissimo)",
     "emoji": "🐟",
     "temp": 180,
@@ -4379,6 +4469,7 @@
   },
   {
     "slug": "focaccine-alla-fragola",
+    "category": "dolci",
     "title": "Scones alle Fragole (Soffici, Fragranti e Veloci)",
     "emoji": "🍓",
     "temp": 175,
@@ -4427,6 +4518,7 @@
   },
   {
     "slug": "focaccine-mirtilli-zenzero",
+    "category": "dolci",
     "title": "Scones Mirtilli e Zenzero (Dolcetti Gourmet in 12 Min)",
     "emoji": "🫐",
     "temp": 175,
@@ -4480,6 +4572,7 @@
   },
   {
     "slug": "gamberetti-bacon",
+    "category": "pesce",
     "title": "Gamberi al Bacon (L'Aperitivo Surf & Turf Definitivo)",
     "emoji": "🍤",
     "temp": 160,
@@ -4528,6 +4621,7 @@
   },
   {
     "slug": "gamberi-al-cocco",
+    "category": "pesce",
     "title": "Gamberi al Cocco (Panatura Tropicale Extra Croccante)",
     "emoji": "🥥",
     "temp": 175,
@@ -4578,6 +4672,7 @@
   },
   {
     "slug": "gamberi-croccanti-curry",
+    "category": "pesce",
     "title": "Gamberi al Curry (Doppia Panatura Dorata in 10 Min)",
     "emoji": "🦐",
     "temp": 170,
@@ -4625,6 +4720,7 @@
   },
   {
     "slug": "merluzzo-al-curry",
+    "category": "pesce",
     "title": "Merluzzo Curry e Cocco (Pasto Esotico in 10 Minuti)",
     "emoji": "🥘",
     "temp": 200,
@@ -4672,6 +4768,7 @@
   },
   {
     "slug": "merluzzo-crosta-panko",
+    "category": "pesce",
     "title": "Merluzzo in Crosta di Panko (Raffinato e Croccante)",
     "emoji": "🐟",
     "temp": 170,
@@ -4721,6 +4818,7 @@
   },
   {
     "slug": "mini-torta-mele",
+    "category": "dolci",
     "title": "Tortine di Mele Monoporzione (Cuore Caldo in 10 Minuti)",
     "emoji": "🥧",
     "temp": 175,
@@ -4771,6 +4869,7 @@
   },
   {
     "slug": "morsi-mozzarella-fritti",
+    "category": "uova-formaggi",
     "title": "Mozzarella Bites (Cubetti Filanti ad Aria)",
     "emoji": "🧀",
     "temp": 175,
@@ -4822,6 +4921,7 @@
   },
   {
     "slug": "muffin-caffe-streusel",
+    "category": "dolci",
     "title": "Muffin al Caffè e Cacao (Soffice Risveglio)",
     "emoji": "☕",
     "temp": 150,
@@ -4874,6 +4974,7 @@
   },
   {
     "slug": "muffin-gocce-cioccolato",
+    "category": "dolci",
     "title": "Muffin con Gocce di Cioccolato (Cupola Perfetta)",
     "emoji": "🧁",
     "temp": 170,
@@ -4922,6 +5023,7 @@
   },
   {
     "slug": "orata-griglia-pomodori",
+    "category": "pesce",
     "title": "Orata alla Griglia (Pesce Light Senza Fumo in Casa)",
     "emoji": "🐟",
     "temp": 200,
@@ -4975,6 +5077,7 @@
   },
   {
     "slug": "pesce-gatto-cajun",
+    "category": "pesce",
     "title": "Pesce Speziato Cajun (Croccante in 7 Minuti)",
     "emoji": "🐟",
     "temp": 175,
@@ -5026,6 +5129,7 @@
   },
   {
     "slug": "pizza-da-colazione",
+    "category": "pane-pizza",
     "title": "Breakfast Pizza (Uovo dal Tuorlo Fondente in 8 Min)",
     "emoji": "🍕",
     "temp": 175,
@@ -5075,6 +5179,7 @@
   },
   {
     "slug": "salmone-burro-limone",
+    "category": "pesce",
     "title": "Salmone Burro e Limone (Pronto in 8 Minuti)",
     "emoji": "🐟",
     "temp": 175,
@@ -5127,6 +5232,7 @@
   },
   {
     "slug": "salmone-pomodoro-cetriolo",
+    "category": "pesce",
     "title": "Salmone Freschezza (Piatto Fit in 9 Minuti)",
     "emoji": "🐟",
     "temp": 200,
@@ -5180,6 +5286,7 @@
   },
   {
     "slug": "salmone-glassato-teriyaki",
+    "category": "pesce",
     "title": "Salmone Teriyaki all'Arancia (Laccatura Orientale in 8 Minuti)",
     "emoji": "🍣",
     "temp": 175,
@@ -5227,6 +5334,7 @@
   },
   {
     "slug": "sandwich-muffin-colazione",
+    "category": "uova-formaggi",
     "title": "English Muffin Sandwich (Colazione Americana Veloce)",
     "emoji": "🥪",
     "temp": 160,
@@ -5281,6 +5389,7 @@
   },
   {
     "slug": "muffin-formaggio-mais",
+    "category": "pane-pizza",
     "title": "Muffin Salati Formaggio e Mais (Cuore Filante in 15 Min)",
     "emoji": "🧁",
     "temp": 160,
@@ -5330,6 +5439,7 @@
   },
   {
     "slug": "muffin-limone-mirtilli",
+    "category": "dolci",
     "title": "Muffin Cocco e Mirtilli (Leggeri e Soffici in 15 Minuti)",
     "emoji": "🧁",
     "temp": 150,
@@ -5378,6 +5488,7 @@
   },
   {
     "slug": "pane-banana-noci",
+    "category": "dolci",
     "title": "Mini Banana Bread alle Noci (Il Plumcake Veloce)",
     "emoji": "🍞",
     "temp": 150,
@@ -5424,6 +5535,7 @@
   },
   {
     "slug": "asparagi-arrostiti-semplici",
+    "category": "verdure",
     "title": "Asparagi Arrostiti (Contorno Perfetto in 6 Minuti)",
     "emoji": "🥗",
     "temp": 200,
@@ -5468,6 +5580,7 @@
   },
   {
     "slug": "asparagi-avvolti-prosciutto",
+    "category": "verdure",
     "title": "Asparagi al Crudo (Antipasto Gourmet in 10 Minuti)",
     "emoji": "🥦",
     "temp": 150,
@@ -5515,6 +5628,7 @@
   },
   {
     "slug": "bagel-vegetariani",
+    "category": "pane-pizza",
     "title": "Bagel Veggie (Verdure Grigliate Facili in 17 Minuti)",
     "emoji": "🥯",
     "temp": 200,
@@ -5563,6 +5677,7 @@
   },
   {
     "slug": "bocconcini-cavolfiore-salsa-ranch",
+    "category": "verdure",
     "title": "Cauliflower Wings (Ali di Cavolfiore Piccanti)",
     "emoji": "🥦",
     "temp": 170,
@@ -5614,6 +5729,7 @@
   },
   {
     "slug": "broccoli-arrosto-aglio",
+    "category": "verdure",
     "title": "Broccoli all'Aglio (Dorati)",
     "emoji": "🥦",
     "temp": 150,
@@ -5660,6 +5776,7 @@
   },
   {
     "slug": "carote-soia-miele",
+    "category": "verdure",
     "title": "Carote Laccate Soia e Miele (Agrodolci e Veloci)",
     "emoji": "🥕",
     "temp": 200,
@@ -5704,6 +5821,7 @@
   },
   {
     "slug": "carote-arrosto-miele",
+    "category": "verdure",
     "title": "Carote al Miele e Timo (Caramellate e Profumate)",
     "emoji": "🥕",
     "temp": 200,
@@ -5750,6 +5868,7 @@
   },
   {
     "slug": "cavolfiore-curcuma",
+    "category": "verdure",
     "title": "Cavolfiore alla Curcuma (Speziato, Dorato)",
     "emoji": "🥦",
     "temp": 150,
@@ -5789,6 +5908,7 @@
   },
   {
     "slug": "pollo-arrosto-aglio-erbe",
+    "category": "pollo",
     "title": "Pollo Arrosto Aglio ed Erbe (Pelle Super Croccante)",
     "emoji": "🍗",
     "temp": 195,
@@ -5837,6 +5957,7 @@
   },
   {
     "slug": "pollo-intero-aglio",
+    "category": "pollo",
     "title": "Pollo Intero Arrosto (Croccante Fuori, Morbido Dentro in 50 Min)",
     "emoji": "🍗",
     "temp": 180,
@@ -5886,6 +6007,7 @@
   },
   {
     "slug": "pollo-intero-barbecue",
+    "category": "pollo",
     "title": "Pollo Intero BBQ (Laccatura Americana Gourmet in 50 Min)",
     "emoji": "🍗",
     "temp": 180,
@@ -5930,6 +6052,7 @@
   },
   {
     "slug": "polpette-italiane",
+    "category": "carne",
     "title": "Polpette al Parmigiano (Senza Olio e Morbidissime in 10 Min)",
     "emoji": "🍝",
     "temp": 195,
@@ -5980,6 +6103,7 @@
   },
   {
     "slug": "quesadillas-fajita-pollo",
+    "category": "pollo",
     "title": "Quesadillas Pollo e Peperoni (Croccanti e Filanti in 15 Min)",
     "emoji": "🌮",
     "temp": 190,
@@ -6032,6 +6156,7 @@
   },
   {
     "slug": "spalla-agnello-greca",
+    "category": "carne",
     "title": "Agnello e Patate alla Greca (Gusto Autentico in 45 Min)",
     "emoji": "🍖",
     "temp": 180,
@@ -6083,6 +6208,7 @@
   },
   {
     "slug": "spiedini-pollo-yogurt",
+    "category": "pollo",
     "title": "Spiedini di Pollo allo Yogurt (Tenerissimi in 12 Min)",
     "emoji": "🍢",
     "temp": 195,
@@ -6134,6 +6260,7 @@
   },
   {
     "slug": "stromboli",
+    "category": "pane-pizza",
     "title": "Stromboli Farcito (Rotolo Pizza Croccante e Filante in 20 Min)",
     "emoji": "🌯",
     "temp": 175,
@@ -6188,6 +6315,7 @@
   },
   {
     "slug": "arrosto-filetto-maiale",
+    "category": "carne",
     "title": "Filetto di Maiale Arrosto (Crosticina d'Oro e Cuore Rosa in 25 Min)",
     "emoji": "🍖",
     "temp": 190,
@@ -6232,6 +6360,7 @@
   },
   {
     "slug": "bistecca-mostarda-balsamica",
+    "category": "carne",
     "title": "Bistecca Manzo e Balsamico (Cottura Gourmet in 7 Min)",
     "emoji": "🥩",
     "temp": 200,
@@ -6281,6 +6410,7 @@
   },
   {
     "slug": "bistecca-costata-santa-maria",
+    "category": "carne",
     "title": "Costata di Manzo alle Erbe (Gusto Brace in 7 Min)",
     "emoji": "🥩",
     "temp": 200,
@@ -6328,6 +6458,7 @@
   },
   {
     "slug": "bistecca-new-york-chimichurri",
+    "category": "carne",
     "title": "Controfiletto al Chimichurri (Ricetta Veloce in 7 Min)",
     "emoji": "🥩",
     "temp": 200,
@@ -6378,6 +6509,7 @@
   },
   {
     "slug": "braciole-maiale-osso",
+    "category": "carne",
     "title": "Braciole di Maiale con Osso (Succose e Dorate in 14 Min)",
     "emoji": "🍖",
     "temp": 190,
@@ -6423,6 +6555,7 @@
   },
   {
     "slug": "braciole-maiale-north-carolina",
+    "category": "carne",
     "title": "Braciole di Maiale BBQ (Caramellate Stile USA in 11 Min)",
     "emoji": "🍖",
     "temp": 200,
@@ -6472,6 +6605,7 @@
   },
   {
     "slug": "frittelle-di-patate-hash-brown",
+    "category": "patate",
     "title": "Hash Browns (Frittelle di Patate Fatte in Casa in 15 Min)",
     "emoji": "🥔",
     "temp": 190,
@@ -6515,6 +6649,7 @@
   },
   {
     "slug": "patate-hasselback",
+    "category": "patate",
     "title": "Patate Hasselback (A Fisarmonica, Scenografiche in 40 Min)",
     "emoji": "🥔",
     "temp": 175,
@@ -6562,6 +6697,7 @@
   },
   {
     "slug": "patate-novelle-arrosto",
+    "category": "patate",
     "title": "Patate Novelle alle Erbe (Snack Rustico Veloce in 20 Min)",
     "emoji": "🥔",
     "temp": 195,
@@ -6610,6 +6746,7 @@
   },
   {
     "slug": "peperoni-arrostiti-interi",
+    "category": "verdure",
     "title": "Peperoni Arrostiti (Facilissimi da Pelare in 26 Min)",
     "emoji": "🫑",
     "temp": 200,
@@ -6653,6 +6790,7 @@
   },
   {
     "slug": "anelli-cipolla",
+    "category": "verdure",
     "title": "Onion Rings (Anelli di Cipolla Super Croccanti in 20 Min)",
     "emoji": "🧅",
     "temp": 190,
@@ -6702,6 +6840,7 @@
   },
   {
     "slug": "bbq-bacon",
+    "category": "carne",
     "title": "Bacon Caramellato (Croccantezza BBQ in 8 Minuti)",
     "emoji": "🥓",
     "temp": 160,
@@ -6752,6 +6891,7 @@
   },
   {
     "slug": "bistecche-costata-senape",
+    "category": "carne",
     "title": "Bistecca in Crosta di Senape (Succosa e Caramellata in 10 Min)",
     "emoji": "🥩",
     "temp": 200,
@@ -6797,6 +6937,7 @@
   },
   {
     "slug": "cavoletti-bruxelles-pancetta",
+    "category": "verdure",
     "title": "Cavoletti e Bacon (Saporiti e Croccanti in 9 Minuti)",
     "emoji": "🥬",
     "temp": 200,
@@ -6846,6 +6987,7 @@
   },
   {
     "slug": "chips-cavolo-nero",
+    "category": "verdure",
     "title": "Kale Chips (Le Chips di Cavolo Nero Leggere e Fit in 8 Min)",
     "emoji": "🥬",
     "temp": 150,
@@ -6891,6 +7033,7 @@
   },
   {
     "slug": "chips-di-mela",
+    "category": "dolci",
     "title": "Chips di Mela (Snack Naturale e Croccante Fatto in Casa)",
     "emoji": "🍎",
     "temp": 80,
@@ -6933,6 +7076,7 @@
   },
   {
     "slug": "crostata-pere-rustica",
+    "category": "dolci",
     "title": "Galette Rustica alle Pere (Crostata Veloce in 45 Minuti)",
     "emoji": "🍐",
     "temp": 160,
@@ -6982,6 +7126,7 @@
   },
   {
     "slug": "fagiolini-arrosto",
+    "category": "verdure",
     "title": "Fagiolini Arrosto (Croccanti e Veloci in 12 Minuti)",
     "emoji": "🥗",
     "temp": 200,
@@ -7025,6 +7170,7 @@
   },
   {
     "slug": "falafel",
+    "category": "verdure",
     "title": "Falafel di Ceci (Polpette Croccanti e Leggere in 15 Min)",
     "emoji": "🧆",
     "temp": 170,
@@ -7073,6 +7219,7 @@
   },
   {
     "slug": "fritto-greco",
+    "category": "patate",
     "title": "Patatine alla Greca (Feta e Origano in 25 Minuti)",
     "emoji": "🍟",
     "temp": 195,
@@ -7126,6 +7273,7 @@
   },
   {
     "slug": "filetto-maiale-verdure",
+    "category": "carne",
     "title": "Filetto di Maiale e Verdure (Piatto Unico in 35 Minuti)",
     "emoji": "🥓",
     "temp": 190,
@@ -7180,6 +7328,7 @@
   },
   {
     "slug": "costolette-agnello",
+    "category": "carne",
     "title": "Costolette di Agnello (Tenerissime in 10 Minuti)",
     "emoji": "🍖",
     "temp": 200,
@@ -7226,6 +7375,7 @@
   },
   {
     "slug": "mini-torta-pasqualina",
+    "category": "pane-pizza",
     "title": "Mini Torte Pasqualine (Scrigni Salati Pronti in 15 Min)",
     "emoji": "🥧",
     "temp": 180,
@@ -7270,6 +7420,7 @@
   },
   {
     "slug": "casatiello-napoletano",
+    "category": "pane-pizza",
     "title": "Casatiello Napoletano (Soffice e Veloce in 35 Minuti)",
     "emoji": "🧀",
     "temp": 160,
@@ -7317,6 +7468,7 @@
   },
   {
     "slug": "mini-pastiera-napoletana",
+    "category": "dolci",
     "title": "Mini Pastiere Napoletane (Dolce di Pasqua in 20 Minuti)",
     "emoji": "🥧",
     "temp": 170,
@@ -7367,6 +7519,7 @@
   },
   {
     "slug": "hamburger-classico",
+    "category": "carne",
     "title": "Hamburger Perfetto (Succoso e Dorato in 8 Minuti)",
     "emoji": "🍔",
     "temp": 190,
@@ -7412,6 +7565,7 @@
   },
   {
     "slug": "amaretti-al-cocco",
+    "category": "dolci",
     "title": "Pasticcini al Cocco (Dolcetti Veloci in 15 Minuti)",
     "emoji": "🥥",
     "temp": 150,
@@ -7458,6 +7612,7 @@
   },
   {
     "slug": "avocado-fritti",
+    "category": "antipasti-snack",
     "title": "Avocado Stick (Stick Croccanti e Cremosi in 11 Min)",
     "emoji": "🥑",
     "temp": 200,
@@ -7509,6 +7664,7 @@
   },
   {
     "slug": "bastoncini-french-toast",
+    "category": "dolci",
     "title": "French Toast Sticks (Colazione Golosa in 10 Minuti)",
     "emoji": "🍞",
     "temp": 175,
@@ -7559,6 +7715,7 @@
   },
   {
     "slug": "bastoncini-pesce-surgelati",
+    "category": "pesce",
     "title": "Bastoncini di Pesce Surgelati (Super Crunch in 8 Minuti)",
     "emoji": "🐟",
     "temp": 200,
@@ -7600,6 +7757,7 @@
   },
   {
     "slug": "patatine-spirale-surgelate",
+    "category": "patate",
     "title": "Patatine a Spirale (Riccioli Extra Croccanti in 18 Minuti)",
     "emoji": "🍟",
     "temp": 200,
@@ -7640,6 +7798,7 @@
   },
   {
     "slug": "samosa-vegetali",
+    "category": "antipasti-snack",
     "title": "Samosa Verdure e Feta (Scrigni Croccanti in 15 Minuti)",
     "emoji": "🥟",
     "temp": 170,
@@ -7690,6 +7849,7 @@
   },
   {
     "slug": "torta-banana-mascarpone",
+    "category": "dolci",
     "title": "Torta Banana e Mascarpone (Soffice e Umida in 35 Min)",
     "emoji": "🍰",
     "temp": 160,
@@ -7739,6 +7899,7 @@
   },
   {
     "slug": "funghi-panati",
+    "category": "verdure",
     "title": "Funghi Panati Surgelati (Antipasto Dorato in 15 Minuti)",
     "emoji": "🍄",
     "temp": 190,
@@ -7783,6 +7944,7 @@
   },
   {
     "slug": "grilled-cheese",
+    "category": "uova-formaggi",
     "title": "Grilled Cheese Sandwich (Il Classico Filante in 8 Minuti)",
     "emoji": "🥪",
     "temp": 160,
@@ -7832,6 +7994,7 @@
   },
   {
     "slug": "gamberetti-stile-cajun",
+    "category": "pesce",
     "title": "Gamberetti Cajun (Speziati e Succosi in 5 Minuti)",
     "emoji": "🦐",
     "temp": 190,
@@ -7880,6 +8043,7 @@
   },
   {
     "slug": "mais-tostato-burro",
+    "category": "verdure",
     "title": "Pannocchia al Burro (Tostatura Dolce e Salata in 10 Min)",
     "emoji": "🌽",
     "temp": 200,
@@ -7923,6 +8087,7 @@
   },
   {
     "slug": "mini-pizza-pepperoni",
+    "category": "pane-pizza",
     "title": "Mini Pizza Pepperoni (Croccantezza da Pizzeria in 10 Min)",
     "emoji": "🍕",
     "temp": 160,
@@ -7975,6 +8140,7 @@
   },
   {
     "slug": "pane-aglio",
+    "category": "pane-pizza",
     "title": "Garlic Bread (Pane all'Aglio e Parmigiano Dorato in 8 Min)",
     "emoji": "🥖",
     "temp": 160,
@@ -8023,6 +8189,7 @@
   },
   {
     "slug": "pannocchie-mais",
+    "category": "verdure",
     "title": "Pannocchie Arrostite (Il Gusto del Barbecue in 12 Min)",
     "emoji": "🌽",
     "temp": 200,
@@ -8070,6 +8237,7 @@
   },
   {
     "slug": "pizzette-fiestas",
+    "category": "pane-pizza",
     "title": "Pizzette Messicane (Fagioli, Mais e Formaggio in 10 Min)",
     "emoji": "🍕",
     "temp": 160,
@@ -8119,6 +8287,7 @@
   },
   {
     "slug": "burger-ceci-spinaci",
+    "category": "verdure",
     "title": "Veggie Burger Ceci e Spinaci (Leggeri e Dorati in 14 Min)",
     "emoji": "🍔",
     "temp": 180,
@@ -8166,6 +8335,7 @@
   },
   {
     "slug": "barchette-zucchine-ricotta",
+    "category": "verdure",
     "title": "Zucchine Ripiene alla Ricotta (Gratinatura Perfetta in 16 Min)",
     "emoji": "🥒",
     "temp": 175,
@@ -8219,6 +8389,7 @@
   },
   {
     "slug": "peperoni-gratinati-capperi",
+    "category": "verdure",
     "title": "Peperoni Gratinati ai Capperi (Saporiti in 14 Minuti)",
     "emoji": "🫑",
     "temp": 185,
@@ -8268,6 +8439,7 @@
   },
   {
     "slug": "asparagi-gratinati-parmigiano",
+    "category": "verdure",
     "title": "Asparagi al Parmigiano (Crunch Irresistibile in 8 Minuti)",
     "emoji": "🥗",
     "temp": 190,
@@ -8317,6 +8489,7 @@
   },
   {
     "slug": "spicchi-finocchio-limone",
+    "category": "verdure",
     "title": "Finocchi Arrostiti al Limone (Delicati e Light in 15 Min)",
     "emoji": "🥗",
     "temp": 180,
@@ -8365,6 +8538,7 @@
   },
   {
     "slug": "cipolle-rosse-agrodolce",
+    "category": "verdure",
     "title": "Cipolle Rosse Caramellate (L'Agrodolce Perfetto in 16 Min)",
     "emoji": "🧅",
     "temp": 170,
@@ -8411,6 +8585,7 @@
   },
   {
     "slug": "cavoletti-glassati-balsamico",
+    "category": "verdure",
     "title": "Cavoletti al Balsamico (Agrodolce e Croccanti in 12 Min)",
     "emoji": "🥬",
     "temp": 190,
@@ -8456,6 +8631,7 @@
   },
   {
     "slug": "pomodorini-confit-origano",
+    "category": "verdure",
     "title": "Pomodorini Confit (Caramelle di Sapore in Friggitrice ad Aria)",
     "emoji": "🍅",
     "temp": 140,
@@ -8505,6 +8681,7 @@
   },
   {
     "slug": "frittata-verdure-miste",
+    "category": "uova-formaggi",
     "title": "Frittata Soffice di Verdure (Leggera e Senza Stress in 15 Min)",
     "emoji": "🍳",
     "temp": 160,
@@ -8554,6 +8731,7 @@
   },
   {
     "slug": "spiedini-halloumi-verdure",
+    "category": "uova-formaggi",
     "title": "Spiedini di Halloumi (Il Formaggio che non si Scioglie)",
     "emoji": "🍢",
     "temp": 190,
@@ -8603,6 +8781,7 @@
   },
   {
     "slug": "tortino-patate-filante",
+    "category": "patate",
     "title": "Sformato di Patate e Provola (Cuore Filante Affumicato)",
     "emoji": "🥧",
     "temp": 170,
@@ -8653,6 +8832,7 @@
   },
   {
     "slug": "edamame-speziati-croccanti",
+    "category": "antipasti-snack",
     "title": "Edamame Tostati (Snack Proteico al Sesamo in 10 Min)",
     "emoji": "🫛",
     "temp": 190,
@@ -8700,6 +8880,7 @@
   },
   {
     "slug": "ceci-tostati-paprika",
+    "category": "antipasti-snack",
     "title": "Ceci Croccanti alla Paprika (Lo Snack che Crea Dipendenza)",
     "emoji": "🥣",
     "temp": 200,
@@ -8745,6 +8926,7 @@
   },
   {
     "slug": "chips-zucchine-parmigiano",
+    "category": "verdure",
     "title": "Chips di Zucchine e Parmigiano (Croccanti in 18 Minuti)",
     "emoji": "🥒",
     "temp": 160,
@@ -8793,6 +8975,7 @@
   },
   {
     "slug": "cavolfiore-salsa-tahina",
+    "category": "verdure",
     "title": "Cavolfiore Arrosto e Tahina (Gusto Mediorientale)",
     "emoji": "🥦",
     "temp": 180,
@@ -8839,6 +9022,7 @@
   },
   {
     "slug": "chips-patate-croccanti",
+    "category": "patate",
     "title": "Chips di Patate (Croccantissime e Leggere in 23 Min)",
     "emoji": "🥔",
     "temp": 165,
@@ -8885,6 +9069,7 @@
   },
   {
     "slug": "funghi-arrostiti",
+    "category": "verdure",
     "title": "Funghi Arrostiti (Sodi e Saporiti in 10 Minuti)",
     "emoji": "🍄",
     "temp": 200,
@@ -8933,6 +9118,7 @@
   },
   {
     "slug": "melanzane-arrostite-semplici",
+    "category": "verdure",
     "title": "Melanzane Arrostite (Speziate e Leggere in 10 Min)",
     "emoji": "🍆",
     "temp": 200,
@@ -8981,6 +9167,7 @@
   },
   {
     "slug": "melanzane-grigliate-pesto",
+    "category": "verdure",
     "title": "Melanzane al Pesto (Morbide e Profumate in 27 Min)",
     "emoji": "🍆",
     "temp": 170,
@@ -9026,6 +9213,7 @@
   },
   {
     "slug": "melanzane-ripiene-mozzarella",
+    "category": "verdure",
     "title": "Melanzane alla Parmigiana (Farcite e Filanti in 30 Min)",
     "emoji": "🍆",
     "temp": 190,
@@ -9076,6 +9264,7 @@
   },
   {
     "slug": "patate-spicchi-surgelate",
+    "category": "patate",
     "title": "Patate a Spicchi Surgelate (Cuore Soffice in 20 Min)",
     "emoji": "🥔",
     "temp": 190,
@@ -9118,6 +9307,7 @@
   },
   {
     "slug": "patate-a-spicchi",
+    "category": "patate",
     "title": "Patate al Parmigiano (Spicchi Rustici in 20 Minuti)",
     "emoji": "🥔",
     "temp": 195,
@@ -9164,6 +9354,7 @@
   },
   {
     "slug": "patate-al-forno-intere",
+    "category": "patate",
     "title": "Patate Intere con Buccia (Morbide e Rustiche in 35 Min)",
     "emoji": "🥔",
     "temp": 200,
@@ -9207,6 +9398,7 @@
   },
   {
     "slug": "patate-arrosto-maionese-piccante",
+    "category": "patate",
     "title": "Patate Novelle Arrosto (Con Maionese Piccante in 30 Min)",
     "emoji": "🥔",
     "temp": 180,
@@ -9258,6 +9450,7 @@
   {
     "title": "Supplì al Telefono",
     "slug": "roman-suppli-al-telefono",
+    "category": "antipasti-snack",
     "emoji": "🍅",
     "temp": 200,
     "time": "12",
@@ -9303,6 +9496,7 @@
   {
     "title": "Mozzarella in Carrozza",
     "slug": "fried-mozzarella-sandwich",
+    "category": "uova-formaggi",
     "emoji": "🍞",
     "temp": 190,
     "time": "10",
@@ -9348,6 +9542,7 @@
   },
   {
     "slug": "deluxe-hamburger",
+    "category": "carne",
     "title": "Hamburger Deluxe di Manzo Tostati",
     "emoji": "🍔",
     "temp": 200,
@@ -9395,6 +9590,7 @@
   },
   {
     "slug": "asian-turkey-burgers",
+    "category": "pollo",
     "title": "Hamburger di Tacchino allo Zenzero (Stile Asiatico)",
     "emoji": "🍔",
     "temp": 200,
@@ -9443,6 +9639,7 @@
   },
   {
     "slug": "new-york-style-hot-dog",
+    "category": "carne",
     "title": "Hot Dog Newyorkesi Farciti",
     "emoji": "🌭",
     "temp": 170,
@@ -9489,6 +9686,7 @@
   },
   {
     "slug": "pork-and-prosciutto-rolls",
+    "category": "carne",
     "title": "Involtini di Maiale e Prosciutto Crudo",
     "seoTitle": "Involtini di Maiale e Prosciutto in Friggitrice ad Aria",
     "emoji": "🥓",
@@ -9536,6 +9734,7 @@
   },
   {
     "slug": "bacon-wrapped-stuffed-jalapenos",
+    "category": "antipasti-snack",
     "title": "Jalapeños Ripieni Avvolti nel Bacon",
     "emoji": "🌶",
     "temp": 160,
@@ -9585,6 +9784,7 @@
   },
   {
     "slug": "beef-coriander-kofta",
+    "category": "carne",
     "title": "Spiedini di Kofta di Manzo Orientali",
     "emoji": "🍢",
     "temp": 180,
@@ -9631,6 +9831,7 @@
   },
   {
     "slug": "mediterranean-lamb-meatballs",
+    "category": "carne",
     "title": "Polpette di Agnello Mediterranee alla Menta",
     "seoTitle": "Polpette di Agnello alla Menta in Friggitrice ad Aria",
     "emoji": "🧆",
@@ -9678,6 +9879,7 @@
   },
   {
     "slug": "japanese-glazed-meatballs",
+    "category": "carne",
     "title": "Polpette Giapponesi Glassate Soia e Miso",
     "seoTitle": "Polpette Giapponesi Soia e Miso in Friggitrice ad Aria",
     "emoji": "🍡",
@@ -9727,6 +9929,7 @@
   },
   {
     "slug": "air-fried-whole-sausages",
+    "category": "carne",
     "title": "Salsicce Intere Arrostite alla Perfezione",
     "seoTitle": "Salsicce Intere Arrostite in Friggitrice ad Aria",
     "emoji": "🌭",
@@ -9768,6 +9971,7 @@
   },
   {
     "slug": "mustard-sausage-spiral",
+    "category": "carne",
     "title": "Spirale di Salsiccia con Miele e Senape",
     "emoji": "🌭",
     "temp": 200,
@@ -9816,6 +10020,7 @@
   },
   {
     "slug": "steak-horseradish-sandwich",
+    "category": "carne",
     "title": "Sandwich con Bistecca e Rafano",
     "emoji": "🥩",
     "temp": 200,
@@ -9866,6 +10071,7 @@
   },
   {
     "slug": "shawarma-lamb-skewers",
+    "category": "carne",
     "title": "Spiedini di Agnello Speziati allo Shawarma",
     "seoTitle": "Spiedini di Agnello allo Shawarma in Friggitrice ad Aria",
     "emoji": "🍢",
@@ -9917,6 +10123,7 @@
   },
   {
     "slug": "teriyaki-pork-skewers",
+    "category": "carne",
     "title": "Spiedini di Maiale Glassati al Teriyaki",
     "seoTitle": "Spiedini di Maiale al Teriyaki in Friggitrice ad Aria",
     "emoji": "🍢",
@@ -9968,6 +10175,7 @@
   },
   {
     "slug": "korean-beef-skewers",
+    "category": "carne",
     "title": "Spiedini di Manzo Coreani al Gochujang",
     "emoji": "🍢",
     "temp": 200,
@@ -10018,6 +10226,7 @@
   },
   {
     "slug": "beef-cheese-skewers",
+    "category": "carne",
     "title": "Involtini di Manzo Ripieni di Formaggio",
     "seoTitle": "Involtini di Manzo al Formaggio in Friggitrice ad Aria",
     "emoji": "🍢",
@@ -10064,6 +10273,7 @@
   },
   {
     "slug": "apple-puff-pastries",
+    "category": "dolci",
     "title": "Sfogliatine Croccanti alle Mele",
     "emoji": "🥧",
     "temp": 180,
@@ -10112,6 +10322,7 @@
   },
   {
     "slug": "air-fried-pickles",
+    "category": "antipasti-snack",
     "title": "Cetriolini Fritti Speziati",
     "emoji": "🥒",
     "temp": 180,
@@ -10159,6 +10370,7 @@
   },
   {
     "slug": "dark-chocolate-souffle",
+    "category": "dolci",
     "title": "Soufflé al Cioccolato Fondente",
     "emoji": "🍫",
     "temp": 165,
@@ -10213,6 +10425,7 @@
   },
   {
     "slug": "grilled-fish-tacos",
+    "category": "pesce",
     "title": "Tacos di Pesce Croccanti al Mais",
     "emoji": "🌮",
     "temp": 175,
@@ -10261,6 +10474,7 @@
   },
   {
     "slug": "stuffed-french-toast",
+    "category": "dolci",
     "title": "Toast Francese Farcito con Crema al Formaggio",
     "seoTitle": "Toast Francese Farcito al Formaggio in Friggitrice ad Aria",
     "emoji": "🍞",
@@ -10312,6 +10526,7 @@
   },
   {
     "slug": "torta-al-limone",
+    "category": "dolci",
     "title": "Plumcake al Limone (Soffice e Dorato in 30 Minuti)",
     "emoji": "🍋",
     "temp": 160,
@@ -10354,6 +10569,7 @@
   },
   {
     "slug": "uovo-in-vaso-cotto",
+    "category": "uova-formaggi",
     "title": "Uova in Cocotte (Pancetta e Spinaci in Friggitrice ad Aria)",
     "emoji": "🍳",
     "temp": 175,
@@ -10396,6 +10612,7 @@
   },
   {
     "slug": "biscotti-al-cheddar",
+    "category": "pane-pizza",
     "title": "Cheddar Biscuits (Friabili e Salati in Friggitrice ad Aria)",
     "emoji": "🧀",
     "temp": 175,
@@ -10437,6 +10654,7 @@
   },
   {
     "slug": "mini-pizze",
+    "category": "pane-pizza",
     "title": "Muffin Pizza (Pizzette Veloci su Base Muffin Inglese)",
     "emoji": "🍕",
     "temp": 170,
@@ -10474,6 +10692,7 @@
   },
   {
     "slug": "muffin-mirtilli-rossi",
+    "category": "dolci",
     "title": "Muffin Arancia e Mirtilli Rossi (Profumo d'Agrume in Friggitrice ad Aria)",
     "emoji": "🍒",
     "temp": 150,

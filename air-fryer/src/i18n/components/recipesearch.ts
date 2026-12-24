@@ -7,7 +7,7 @@ export const translations = {
     noResultsTitle: "Nessuna ricetta trovata",
     noResultsDesc: "Prova a cercare un titolo diverso o rimuovi i filtri applicati.",
     resetBtn: "Mostra tutte le ricette",
-    all: "🍽️ Tutte", meat: "🥩 Carne", fish: "🐟 Pesce", veg: "🥦 Veg", sweet: "🥧 Dolci", fast: "⏱️ Veloci (≤15m)", light: "🥗 Leggeri (≤300)"
+    all: "🍽️ Tutte"
   },
   en: {
     title: "What do you want to cook today?",
@@ -17,7 +17,7 @@ export const translations = {
     noResultsTitle: "No recipes found",
     noResultsDesc: "Try searching for a different title or clear the filters.",
     resetBtn: "Show all recipes",
-    all: "🍽️ All", meat: "🥩 Meat", fish: "🐟 Fish", veg: "🥦 Veg", sweet: "🥧 Sweets", fast: "⏱️ Fast (≤15m)", light: "🥗 Light (≤300)"
+    all: "🍽️ All"
   },
   es: {
     title: "¿Qué quieres cocinar hoy?",
@@ -27,7 +27,7 @@ export const translations = {
     noResultsTitle: "No se encontraron recetas",
     noResultsDesc: "Prueba a buscar un título diferente o quita los filtros.",
     resetBtn: "Mostrar todas las recetas",
-    all: "🍽️ Todas", meat: "🥩 Carne", fish: "🐟 Pescado", veg: "🥦 Veg", sweet: "🥧 Dulces", fast: "⏱️ Rápidas (≤15m)", light: "🥗 Ligeras (≤300)"
+    all: "🍽️ Todas"
   },
   fr: {
     title: "Que voulez-vous cuisiner aujourd'hui ?",
@@ -37,6 +37,6 @@ export const translations = {
     noResultsTitle: "Aucune recette trouvée",
     noResultsDesc: "Essayez un autre mot-clé ou désactivez les filtres.",
     resetBtn: "Afficher toutes les recettes",
-    all: "🍽️ Toutes", meat: "🥩 Viande", fish: "🐟 Poisson", veg: "🥦 Végé", sweet: "🥧 Desserts", fast: "⏱️ Rapides (≤15m)", light: "🥗 Légères (≤300)"
+    all: "🍽️ Toutes"
   }
 } as const;

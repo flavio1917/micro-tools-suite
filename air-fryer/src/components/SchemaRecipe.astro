@@ -2,6 +2,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { infoUrl } from '../lib/site-urls';
+import { recipeCategory, toLang } from '../lib/recipe-categories';
+import { GROUP_TEXT } from '../i18n/recipe-categories';
 import recipeDates from '../data/recipe-dates.json';
 export interface Props {
   recipe: any;
@@ -98,7 +100,7 @@ const schema = {
   "recipeYield": L.yield(parseInt(recipe.portions, 10) || 2),
   "cookMethod": "Air Frying",
   "recipeCuisine": cuisine,
-  "recipeCategory": recipe.keywords && recipe.keywords.length > 0 ? recipe.keywords[0] : "Main Course",
+  "recipeCategory": GROUP_TEXT[toLang(lang)][recipeCategory(recipe)].name,
   "keywords": recipe.keywords ? recipe.keywords.join(", ") : "friggitrice ad aria, air fryer",
   "recipeIngredient": recipe.ingredients,
   "recipeInstructions": recipe.instructions ? recipe.instructions.map((step: string) => ({

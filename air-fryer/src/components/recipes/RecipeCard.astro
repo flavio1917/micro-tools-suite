@@ -6,9 +6,13 @@ import { authLabels, badgeLabels } from '../../i18n/components/recipe-card';
 export interface Props {
   recipe: any;
   lang?: string;
+  /** Mostra sempre le kcal accanto a gradi e minuti (pagine categoria). */
+  showKcal?: boolean;
+  /** Attributi dell'immagine: dimensioni, loading, fetchpriority. */
+  imgAttrs?: Record<string, string | number>;
 }
 
-const { recipe, lang = "it" } = Astro.props;
+const { recipe, lang = "it", showKcal = false, imgAttrs = {} } = Astro.props;
 
 const baseImageName = recipe.image || recipe.slug;
 const imagePath = `/images/recipes/${baseImageName}.webp`;
@@ -67,6 +71,7 @@ const bl = badgeLabels[lang as keyof typeof badgeLabels] || badgeLabels.it;
       alt={recipe.title}
       class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
       onerror="this.style.opacity='0';" 
+      {...imgAttrs}
     />
     <div class="absolute inset-0 hidden dark:block bg-gradient-to-t from-[#0B1120] via-[#0B1120]/70 via-40% to-transparent to-60% transition-opacity duration-300"></div>
     <div class="absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-black/25 to-transparent dark:hidden"></div>
@@ -119,6 +124,11 @@ const bl = badgeLabels[lang as keyof typeof badgeLabels] || badgeLabels.it;
         <span class="leading-none text-[11px] drop-shadow-sm">⏱️</span>
         <span class="text-blue-700 dark:text-blue-300 font-bold font-sans leading-none pt-[1px] whitespace-nowrap">{recipe.time}{timeSymbol}</span>
       </div>
+      {showKcal && hasNutrition && (
+        <div class="inline-flex items-center justify-center gap-1.5 bg-orange-50 dark:bg-black/70 px-2.5 py-1.5 rounded-lg dark:backdrop-blur-md border border-orange-100 dark:border-white/10 dark:shadow-lg pointer-events-auto">
+          <span class="text-emerald-700 dark:text-emerald-300 font-bold font-sans leading-none pt-[1px] whitespace-nowrap">{kcalValue} kcal</span>
+        </div>
+      )}
     </div>
   </div>
 </a>
