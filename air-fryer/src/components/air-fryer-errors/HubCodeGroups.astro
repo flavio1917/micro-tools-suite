@@ -1,0 +1,69 @@
+---
+// Codici oltre E1–E4 e messaggi del display, un H2 per tipo di problema.
+// Dati da src/data/error-code-groups.ts: marca, modello, manuale e pagina per ogni riga.
+import { ANCHORS, errorsHubText } from '../../data/i18n/errors-hub';
+import { GROUP_ORDER, groupRows } from '../../data/error-code-groups';
+import { pageErrorsSeoTranslations } from '../../data/i18n/page-errors-seo';
+import { getAirFryerErrorHubUrl } from '../../lib/air-fryer-error-routes';
+import { getManualLabel } from '../../lib/air-fryer-manuals';
+import { brandDisplayName } from '../../lib/brand-display';
+import { byFamily, compressCodes, PAGE_WORD, type ErrorLang } from '../../lib/error-code-text';
+
+const { lang } = Astro.props as { lang: ErrorLang };
+const t = errorsHubText[lang];
+const seoData = pageErrorsSeoTranslations[lang];
+const hubUrl = getAirFryerErrorHubUrl(lang);
+const guideUrls = { fan: seoData.linkFanUrl, wontTurnOn: seoData.linkWontTurnOnUrl, reset: seoData.resetGuideUrl };
+
+const rows = groupRows(lang);
+const groups = GROUP_ORDER.filter((id) => rows[id].length > 0).map((id) => {
+  // I messaggi restano nell'ordine del registro (quello delle fasi di cottura), i codici si ordinano.
+  // I trattini («---») vanno in fondo e non entrano nel titolo.
+  const isWord = (code: string) => /[a-z]/i.test(code);
+  const list = id === 'status' ? rows[id] : [...rows[id]].sort((a, b) =>
+    Number(isWord(b.label)) - Number(isWord(a.label)) || byFamily(a.codes[0], b.codes[0]) || a.brands[0].brand.localeCompare(b.brands[0].brand));
+  const codes = list.flatMap((r) => r.codes).filter(isWord);
+  const listed = id === 'status' ? [...new Set(codes)].join(', ') : compressCodes(codes);
+  return { id, list, h2: t.groups[id].h2.replace('{codes}', listed), intro: t.groups[id].intro, guide: t.groups[id].guide };
+});
+---
+{groups.map(({ id, list, h2, intro, guide }) => (
+  <section aria-labelledby={ANCHORS[lang][id]} class="mb-14">
+    <h2 id={ANCHORS[lang][id]} class="text-2xl font-bold text-slate-900 dark:text-white mb-3 scroll-mt-24">{h2}</h2>
+    <p class="tool-text text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-5">{intro}</p>
+    <div class="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-700">
+      <table class="w-full text-left text-sm">
+        <thead class="bg-slate-50 dark:bg-slate-800/60 text-slate-700 dark:text-slate-200 max-sm:sr-only">
+          <tr>
+            <th scope="col" class="px-4 py-3 font-bold">{id === 'status' ? t.colMessage : seoData.brandColCode}</th>
+            <th scope="col" class="px-4 py-3 font-bold">{seoData.brandColMeaning}</th>
+            <th scope="col" class="px-4 py-3 font-bold">{t.colSource}</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
+          {list.map((row) => (
+            <tr class="bg-white dark:bg-slate-900/40 align-top max-sm:block max-sm:px-4 max-sm:py-3">
+              <th scope="row" class="sm:px-4 sm:py-3 max-sm:block font-mono font-bold text-orange-600 dark:text-orange-400 whitespace-nowrap">{row.label}</th>
+              <td class="sm:px-4 sm:py-3 max-sm:block max-sm:mt-1 text-slate-700 dark:text-slate-300 sm:min-w-[13rem]">{row.meaning}</td>
+              <td class="sm:px-4 sm:py-3 max-sm:block max-sm:mt-2 text-slate-600 dark:text-slate-400 sm:min-w-[13rem]">
+                {row.brands.map(({ brand, sources }) => (<div class="mb-2 last:mb-0">
+                <a href={`${hubUrl}${brand}/`} class="font-bold text-orange-600 dark:text-orange-400 hover:underline">{brandDisplayName(brand)}</a>
+                <ul class="mt-1 space-y-1">
+                  {sources.map((s) => (
+                    <li>{s.model}{s.spec && !s.model.includes(s.spec) && ` (${s.spec})`} · <a href={s.url} target="_blank" rel="noopener noreferrer" class="text-blue-600 dark:text-blue-400 underline hover:no-underline">{getManualLabel(s.url, lang)}{s.page && `, ${PAGE_WORD[lang]} ${s.page}`}</a></li>
+                  ))}
+                </ul></div>))}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    {guide && (
+      <a href={guideUrls[guide.key]} class="mt-4 inline-flex items-center gap-2 font-semibold text-blue-600 dark:text-blue-400 hover:underline">
+        {guide.text}
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+      </a>
+    )}
+  </section>
+))}

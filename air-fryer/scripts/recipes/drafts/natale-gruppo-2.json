@@ -1,0 +1,1037 @@
+[
+  {
+    "image": "arrosto-fesa-tacchino",
+    "it": {
+      "slug": "arrosto-fesa-tacchino",
+      "title": "Arrosto di Fesa di Tacchino al Burro alle Erbe (Succoso, Non Asciutto)",
+      "emoji": "🦃",
+      "temp": 180,
+      "time": "50",
+      "prep_time": "15",
+      "portions": "6",
+      "nutrition": {
+        "kcal": 290,
+        "proteins_g": 48,
+        "carbs_g": 1,
+        "sugars_g": 0.5,
+        "fats_g": 10,
+        "saturated_fats_g": 4.5,
+        "salt_g": 1.5
+      },
+      "ingredients": [
+        "1 fesa di tacchino intera da 1,2 kg, legata (chiedi al macellaio un arrosto di petto)",
+        "40 g di burro morbido",
+        "2 spicchi d'aglio tritati finemente",
+        "1 cucchiaio di rosmarino tritato",
+        "6 foglie di salvia tritate",
+        "1 cucchiaino di timo",
+        "1 cucchiaio di olio extravergine d'oliva",
+        "8 g di sale fino (circa 1 cucchiaino e mezzo)",
+        "Pepe nero macinato q.b."
+      ],
+      "description": "La fesa di tacchino è l'arrosto di Natale che entra nel cestello: con il burro alle erbe e il termometro resta succosa e dorata in 50 minuti. Molto più semplice di un tacchino intero, e con meno avanzi.",
+      "instructions": [
+        "Tirare fuori la fesa dal frigo 30 minuti prima e asciugarla bene con carta da cucina. Se non è già legata, legarla con lo spago ogni 3 cm per darle una forma regolare.",
+        "In una ciotola lavorare il burro morbido con aglio, rosmarino, salvia, timo, sale e pepe fino a ottenere una crema.",
+        "Spalmare il burro alle erbe su tutta la superficie della carne, massaggiandolo bene, e completare con un filo d'olio.",
+        "Preriscaldare la friggitrice ad aria a 180°C per 3 minuti, poi adagiare la fesa nel cestello.",
+        "Cuocere a 180°C per 25 minuti, girarla con due pinze e proseguire per altri 20-25 minuti, finché il termometro al cuore segna 72°C.",
+        "Avvolgere la fesa nella carta stagnola e lasciarla riposare 10 minuti: la temperatura sale fino a circa 74°C e i succhi si distribuiscono. Togliere lo spago, affettare sottile e servire con il fondo di cottura."
+      ],
+      "tip": "Il termometro fa la differenza: il petto di tacchino passa da succoso ad asciutto in pochi minuti. Se la superficie si scurisce troppo prima di arrivare a 72°C, coprila con un foglio di stagnola per l'ultimo quarto d'ora. Con 1,2 kg serve un cestello da almeno 5 litri.",
+      "keywords": [
+        "Carne",
+        "Secondo",
+        "Proteico",
+        "Natale",
+        "tacchino",
+        "fesa di tacchino",
+        "arrosto di Natale",
+        "ricette di Natale"
+      ],
+      "seoTitle": "Fesa di Tacchino in Friggitrice ad Aria: Arrosto in 50 Min",
+      "seoDescription": "Arrosto di fesa di tacchino in friggitrice ad aria con burro alle erbe: succoso e dorato in 50 minuti a 180°C. Tempi, temperatura al cuore e consigli."
+    },
+    "en": {
+      "slug": "herb-butter-turkey-breast",
+      "title": "Herb Butter Turkey Breast Roast (Juicy, Never Dry)",
+      "emoji": "🦃",
+      "temp": 350,
+      "time": "50",
+      "prep_time": "15",
+      "portions": "6",
+      "ingredients": [
+        "1 boneless turkey breast roast, about 2.5 lb (1.2 kg), tied",
+        "3 tbsp (40 g) unsalted butter, softened",
+        "2 garlic cloves, finely minced",
+        "1 tbsp chopped fresh rosemary",
+        "6 fresh sage leaves, chopped",
+        "1 tsp dried thyme",
+        "1 tbsp olive oil",
+        "1 1/2 tsp fine salt",
+        "Freshly ground black pepper"
+      ],
+      "description": "A boneless turkey breast is the holiday roast that actually fits in your air fryer. Rubbed with herb butter and cooked to temperature, it comes out golden and juicy in about 50 minutes, with no whole bird to wrestle.",
+      "instructions": [
+        "Take the turkey out of the fridge 30 minutes ahead and pat it dry with paper towels. If it isn't tied, tie it with kitchen twine every inch so it cooks evenly.",
+        "In a bowl, mash the softened butter with the garlic, rosemary, sage, thyme, salt and pepper until creamy.",
+        "Rub the herb butter all over the turkey and drizzle with the olive oil.",
+        "Preheat the air fryer to 350°F (180°C) for 3 minutes, then place the turkey in the basket.",
+        "Air fry at 350°F for 25 minutes, flip it with tongs and cook for another 20-25 minutes, until a thermometer in the thickest part reads 160°F (72°C).",
+        "Tent with foil and rest for 10 minutes: the temperature will climb to 165°F (74°C) and the juices will settle. Remove the twine, slice thinly and serve with the pan juices."
+      ],
+      "tip": "A thermometer is your best friend here: turkey breast goes from juicy to dry in minutes. If the outside browns too fast before reaching 160°F, cover it loosely with foil for the last 15 minutes. A 2.5 lb roast needs a basket of at least 5 quarts.",
+      "keywords": [
+        "Meat",
+        "Main Course",
+        "High-Protein",
+        "Christmas",
+        "Thanksgiving",
+        "turkey breast",
+        "holiday roast",
+        "christmas recipes"
+      ],
+      "seoTitle": "Air Fryer Turkey Breast: Juicy Roast in 50 Minutes",
+      "seoDescription": "Air fryer turkey breast with herb butter: a boneless roast that comes out golden and juicy in 50 minutes at 350°F. Times, internal temperature and tips."
+    },
+    "es": {
+      "slug": "pechuga-de-pavo-navidena",
+      "title": "Pechuga de Pavo Navideña con Mantequilla de Hierbas (Jugosa, Nada Seca)",
+      "emoji": "🦃",
+      "temp": 180,
+      "time": "50",
+      "prep_time": "15",
+      "portions": "6",
+      "ingredients": [
+        "1 pechuga de pavo deshuesada de 1,2 kg, atada (pide al carnicero un redondo de pechuga)",
+        "40 g de mantequilla blanda",
+        "2 dientes de ajo picados finos",
+        "1 cucharada de romero fresco picado",
+        "6 hojas de salvia picadas",
+        "1 cucharadita de tomillo",
+        "1 cucharada de aceite de oliva virgen extra",
+        "8 g de sal fina (1 cucharadita y media)",
+        "Pimienta negra molida al gusto"
+      ],
+      "description": "La pechuga de pavo es el pavo navideño que sí cabe en la cesta: con mantequilla de hierbas y termómetro queda dorada y jugosa en 50 minutos. Mucho más fácil que un pavo entero y sin tantas sobras.",
+      "instructions": [
+        "Sacar la pechuga de la nevera 30 minutos antes y secarla bien con papel de cocina. Si no viene atada, atarla con hilo de cocina cada 3 cm para darle una forma uniforme.",
+        "En un bol, mezclar la mantequilla blanda con el ajo, el romero, la salvia, el tomillo, la sal y la pimienta hasta obtener una crema.",
+        "Untar la mantequilla de hierbas por toda la pechuga, masajeando bien, y terminar con un chorrito de aceite.",
+        "Precalentar la freidora de aire a 180 °C durante 3 minutos y colocar la pechuga en la cesta.",
+        "Cocinar a 180 °C durante 25 minutos, darle la vuelta con unas pinzas y seguir 20-25 minutos más, hasta que el termómetro marque 72 °C en el centro.",
+        "Cubrir con papel de aluminio y dejar reposar 10 minutos: la temperatura sube a unos 74 °C y los jugos se reparten. Quitar el hilo, cortar en lonchas finas y servir con el jugo de la cocción."
+      ],
+      "tip": "El termómetro marca la diferencia: la pechuga de pavo pasa de jugosa a seca en pocos minutos. Si se dora demasiado antes de llegar a 72 °C, cúbrela con papel de aluminio el último cuarto de hora. Para 1,2 kg necesitas una cesta de al menos 5 litros.",
+      "keywords": [
+        "Carne",
+        "Plato principal",
+        "Proteico",
+        "Navidad",
+        "pavo",
+        "pechuga de pavo",
+        "pavo navideño",
+        "recetas navideñas"
+      ],
+      "seoTitle": "Pechuga de Pavo en Freidora de Aire: Jugosa en 50 Min",
+      "seoDescription": "Pavo navideño en freidora de aire: pechuga con mantequilla de hierbas, dorada y jugosa en 50 minutos a 180 °C. Tiempos, temperatura interna y trucos."
+    },
+    "fr": {
+      "slug": "roti-de-dinde",
+      "title": "Rôti de Dinde au Beurre d'Herbes (Moelleux, Jamais Sec)",
+      "emoji": "🦃",
+      "temp": 180,
+      "time": "50",
+      "prep_time": "15",
+      "portions": "6",
+      "ingredients": [
+        "1 rôti de dinde de 1,2 kg, ficelé",
+        "40 g de beurre mou",
+        "2 gousses d'ail finement hachées",
+        "1 cuillère à soupe de romarin frais haché",
+        "6 feuilles de sauge hachées",
+        "1 cuillère à café de thym",
+        "1 cuillère à soupe d'huile d'olive",
+        "8 g de sel fin (1 cuillère à café et demie)",
+        "Poivre noir du moulin"
+      ],
+      "description": "Le rôti de dinde, c'est la dinde de Noël qui tient dans le panier : avec un beurre aux herbes et un thermomètre, il reste doré et moelleux en 50 minutes. Bien plus simple qu'une dinde entière, et moins de restes.",
+      "instructions": [
+        "Sortir le rôti du réfrigérateur 30 minutes avant et bien l'éponger avec du papier absorbant. S'il n'est pas ficelé, le ficeler tous les 3 cm pour une cuisson régulière.",
+        "Dans un bol, travailler le beurre mou avec l'ail, le romarin, la sauge, le thym, le sel et le poivre jusqu'à obtenir une crème.",
+        "Enduire tout le rôti de beurre aux herbes en massant bien, puis arroser d'un filet d'huile.",
+        "Préchauffer l'airfryer à 180 °C pendant 3 minutes, puis déposer le rôti dans le panier.",
+        "Cuire à 180 °C pendant 25 minutes, retourner le rôti avec une pince et poursuivre 20 à 25 minutes, jusqu'à ce que le thermomètre indique 72 °C à cœur.",
+        "Envelopper dans du papier aluminium et laisser reposer 10 minutes : la température monte à environ 74 °C et les jus se répartissent. Retirer la ficelle, trancher finement et servir avec le jus de cuisson."
+      ],
+      "tip": "Le thermomètre fait toute la différence : la dinde passe de moelleuse à sèche en quelques minutes. Si le rôti colore trop avant d'atteindre 72 °C, couvrez-le d'une feuille d'aluminium pour le dernier quart d'heure. Pour 1,2 kg, il faut un panier d'au moins 5 litres.",
+      "keywords": [
+        "Viande",
+        "Plat principal",
+        "Protéiné",
+        "Noël",
+        "dinde",
+        "rôti de dinde",
+        "dinde de Noël",
+        "recettes de Noël"
+      ],
+      "seoTitle": "Rôti de Dinde à l'Airfryer : Moelleux en 50 Min à 180 °C",
+      "seoDescription": "Rôti de dinde à l'airfryer au beurre d'herbes : doré et moelleux en 50 minutes à 180 °C. Temps de cuisson, température à cœur et astuces pour Noël."
+    }
+  },
+  {
+    "image": "petto-anatra-miele-spezie",
+    "it": {
+      "slug": "petto-anatra-miele-spezie",
+      "title": "Petto d'Anatra al Miele e Spezie di Natale (Magret Rosato)",
+      "emoji": "🦆",
+      "temp": 200,
+      "time": "14",
+      "prep_time": "10",
+      "portions": "4",
+      "nutrition": {
+        "kcal": 335,
+        "proteins_g": 34,
+        "carbs_g": 9,
+        "sugars_g": 8.5,
+        "fats_g": 18,
+        "saturated_fats_g": 5.5,
+        "salt_g": 1.0
+      },
+      "ingredients": [
+        "2 petti d'anatra (magret) da circa 350 g l'uno",
+        "2 cucchiai di miele (40 g)",
+        "1 cucchiaio di succo d'arancia",
+        "1/2 cucchiaino di cannella in polvere",
+        "1/2 cucchiaino di zenzero in polvere",
+        "1 pizzico di chiodi di garofano macinati",
+        "Sale grosso e pepe nero q.b."
+      ],
+      "description": "Il petto d'anatra è il secondo delle feste più facile da azzeccare in friggitrice ad aria: pelle croccante, carne rosata e una glassa al miele e spezie che sa di Natale. In tavola in 15 minuti.",
+      "instructions": [
+        "Tirare fuori i petti dal frigo 20 minuti prima e asciugarli. Incidere la pelle a griglia con un coltello affilato, a rombi di 1 cm, senza arrivare alla carne.",
+        "Salare bene la pelle, facendo entrare il sale nei tagli, e pepare il lato della carne.",
+        "In una ciotolina mescolare il miele con il succo d'arancia, la cannella, lo zenzero e i chiodi di garofano.",
+        "Mettere i petti nel cestello con la pelle verso il basso e cuocere a 200°C per 5 minuti, così il grasso inizia a sciogliersi.",
+        "Girarli con la pelle verso l'alto e cuocere ancora 6 minuti. Spennellare la pelle con la glassa al miele e cuocere altri 2-3 minuti, finché è lucida e caramellata e il termometro al cuore segna 55-57°C (rosato).",
+        "Lasciar riposare 5 minuti su un tagliere, poi tagliare a fette spesse in diagonale e servire con il resto della glassa."
+      ],
+      "tip": "Dopo la cottura nel cassetto trovi parecchio grasso d'anatra: lascialo intiepidire, filtralo e conservalo in frigo. È perfetto per arrostire le patate. Se preferisci la carne più cotta, prosegui fino a 63°C al cuore.",
+      "keywords": [
+        "Carne",
+        "Secondo",
+        "Proteico",
+        "Natale",
+        "anatra",
+        "petto d'anatra",
+        "magret",
+        "ricette di Natale"
+      ],
+      "seoTitle": "Petto d'Anatra in Friggitrice ad Aria: Rosato in 14 Min",
+      "seoDescription": "Petto d'anatra in friggitrice ad aria con glassa al miele e spezie: pelle croccante e carne rosata in 14 minuti a 200°C. Un secondo di Natale facile."
+    },
+    "en": {
+      "slug": "honey-spiced-duck-breast",
+      "title": "Honey and Spice Glazed Duck Breast (Crispy Skin, Pink Inside)",
+      "emoji": "🦆",
+      "temp": 400,
+      "time": "14",
+      "prep_time": "10",
+      "portions": "4",
+      "ingredients": [
+        "2 duck breasts (magret), about 12 oz (350 g) each",
+        "2 tbsp honey",
+        "1 tbsp orange juice",
+        "1/2 tsp ground cinnamon",
+        "1/2 tsp ground ginger",
+        "1 pinch ground cloves",
+        "Coarse salt and black pepper"
+      ],
+      "description": "Duck breast is the easiest holiday main to nail in the air fryer: crackling skin, rosy meat and a honey-spice glaze that tastes like Christmas. On the table in 15 minutes.",
+      "instructions": [
+        "Take the duck out of the fridge 20 minutes ahead and pat dry. Score the skin in a 1/2-inch crosshatch with a sharp knife, without cutting into the meat.",
+        "Season the skin generously with salt, working it into the cuts, and pepper the meat side.",
+        "In a small bowl, mix the honey, orange juice, cinnamon, ginger and cloves.",
+        "Place the breasts skin side down in the basket and air fry at 400°F (200°C) for 5 minutes to start rendering the fat.",
+        "Flip them skin side up and cook for 6 more minutes. Brush the skin with the honey glaze and cook another 2-3 minutes, until glossy and caramelized and the thickest part reads 130-135°F (55-57°C) for medium-rare.",
+        "Rest on a cutting board for 5 minutes, then slice thickly on the diagonal and serve with the remaining glaze."
+      ],
+      "tip": "You'll find plenty of duck fat in the drawer after cooking: let it cool, strain it and keep it in the fridge. It makes the best roast potatoes. For more well-done meat, cook to 145°F (63°C).",
+      "keywords": [
+        "Meat",
+        "Main Course",
+        "High-Protein",
+        "Christmas",
+        "duck breast",
+        "magret",
+        "christmas recipes"
+      ],
+      "seoTitle": "Air Fryer Duck Breast: Crispy Skin in 14 Minutes",
+      "seoDescription": "Air fryer duck breast with a honey and spice glaze: crispy skin and pink, juicy meat in 14 minutes at 400°F. An easy and elegant Christmas main."
+    },
+    "es": {
+      "slug": "magret-de-pato-miel-especias",
+      "title": "Magret de Pato con Miel y Especias Navideñas (Piel Crujiente)",
+      "emoji": "🦆",
+      "temp": 200,
+      "time": "14",
+      "prep_time": "10",
+      "portions": "4",
+      "ingredients": [
+        "2 magrets de pato de unos 350 g cada uno",
+        "2 cucharadas de miel (40 g)",
+        "1 cucharada de zumo de naranja",
+        "1/2 cucharadita de canela molida",
+        "1/2 cucharadita de jengibre molido",
+        "1 pizca de clavo molido",
+        "Sal gruesa y pimienta negra"
+      ],
+      "description": "El magret de pato es el plato navideño más fácil de bordar en freidora de aire: piel crujiente, carne rosada y un glaseado de miel y especias que sabe a Navidad. Listo en 15 minutos.",
+      "instructions": [
+        "Sacar los magrets de la nevera 20 minutos antes y secarlos. Hacer cortes en rombo de 1 cm en la piel con un cuchillo afilado, sin llegar a la carne.",
+        "Salar bien la piel, metiendo la sal en los cortes, y poner pimienta en el lado de la carne.",
+        "En un cuenco pequeño, mezclar la miel con el zumo de naranja, la canela, el jengibre y el clavo.",
+        "Colocar los magrets en la cesta con la piel hacia abajo y cocinar a 200 °C durante 5 minutos para que empiece a soltar la grasa.",
+        "Darles la vuelta con la piel hacia arriba y cocinar 6 minutos más. Pintar la piel con el glaseado de miel y cocinar otros 2-3 minutos, hasta que brille y se caramelice y el termómetro marque 55-57 °C en el centro (punto rosado).",
+        "Dejar reposar 5 minutos en una tabla, cortar en lonchas gruesas en diagonal y servir con el resto del glaseado."
+      ],
+      "tip": "Después de la cocción encontrarás bastante grasa de pato en el cajón: déjala templar, cuélala y guárdala en la nevera. Es perfecta para asar patatas. Si prefieres la carne más hecha, sigue hasta 63 °C en el centro.",
+      "keywords": [
+        "Carne",
+        "Plato principal",
+        "Proteico",
+        "Navidad",
+        "pato",
+        "magret de pato",
+        "recetas navideñas"
+      ],
+      "seoTitle": "Magret de Pato en Freidora de Aire: Listo en 14 Minutos",
+      "seoDescription": "Magret de pato en freidora de aire con glaseado de miel y especias: piel crujiente y carne rosada en 14 minutos a 200 °C. Un plato navideño fácil."
+    },
+    "fr": {
+      "slug": "magret-de-canard-miel-epices",
+      "title": "Magret de Canard au Miel et aux Épices de Noël (Peau Croustillante)",
+      "emoji": "🦆",
+      "temp": 200,
+      "time": "14",
+      "prep_time": "10",
+      "portions": "4",
+      "ingredients": [
+        "2 magrets de canard d'environ 350 g chacun",
+        "2 cuillères à soupe de miel (40 g)",
+        "1 cuillère à soupe de jus d'orange",
+        "1/2 cuillère à café de cannelle en poudre",
+        "1/2 cuillère à café de gingembre en poudre",
+        "1 pincée de clou de girofle moulu",
+        "Gros sel et poivre noir"
+      ],
+      "description": "Le magret est le plat de fête le plus simple à réussir à l'airfryer : peau croustillante, chair rosée et un glaçage miel-épices qui sent bon Noël. Prêt en 15 minutes.",
+      "instructions": [
+        "Sortir les magrets du réfrigérateur 20 minutes avant et les éponger. Quadriller la peau en losanges de 1 cm avec un couteau bien aiguisé, sans entailler la chair.",
+        "Saler généreusement la peau en faisant pénétrer le sel dans les entailles, et poivrer le côté chair.",
+        "Dans un petit bol, mélanger le miel, le jus d'orange, la cannelle, le gingembre et le clou de girofle.",
+        "Placer les magrets côté peau dans le panier et cuire à 200 °C pendant 5 minutes pour commencer à faire fondre la graisse.",
+        "Les retourner côté peau vers le haut et cuire encore 6 minutes. Badigeonner la peau de glaçage au miel et poursuivre 2 à 3 minutes, jusqu'à ce qu'elle soit brillante et caramélisée et que le thermomètre indique 55-57 °C à cœur (rosé).",
+        "Laisser reposer 5 minutes sur une planche, puis trancher en biais en tranches épaisses et servir avec le reste du glaçage."
+      ],
+      "tip": "Après la cuisson, vous trouverez beaucoup de graisse de canard dans le bac : laissez-la tiédir, filtrez-la et gardez-la au réfrigérateur. Elle est parfaite pour des pommes de terre sarladaises. Pour une cuisson à point, poursuivez jusqu'à 63 °C à cœur.",
+      "keywords": [
+        "Viande",
+        "Plat principal",
+        "Protéiné",
+        "Noël",
+        "canard",
+        "magret de canard",
+        "recettes de Noël"
+      ],
+      "seoTitle": "Magret de Canard à l'Airfryer : Rosé en 14 Minutes",
+      "seoDescription": "Magret de canard à l'airfryer, glacé au miel et aux épices de Noël : peau croustillante et chair rosée en 14 minutes à 200 °C. Temps de cuisson et astuces."
+    }
+  },
+  {
+    "image": "prosciutto-cotto-glassato-miele",
+    "it": {
+      "slug": "prosciutto-cotto-glassato-miele",
+      "title": "Prosciutto Cotto Glassato al Miele (Christmas Ham all'Americana)",
+      "emoji": "🍖",
+      "temp": 160,
+      "time": "45",
+      "prep_time": "10",
+      "portions": "8",
+      "nutrition": {
+        "kcal": 270,
+        "proteins_g": 28,
+        "carbs_g": 15,
+        "sugars_g": 13.5,
+        "fats_g": 10.5,
+        "saturated_fats_g": 4,
+        "salt_g": 3.4
+      },
+      "ingredients": [
+        "1 trancio di prosciutto cotto senza osso da 1,2 kg (già cotto: chiedilo intero in salumeria)",
+        "4 cucchiai di miele (85 g)",
+        "2 cucchiai di zucchero di canna (25 g)",
+        "1 cucchiaio di senape di Digione",
+        "2 cucchiai di succo d'arancia",
+        "15 g di burro fuso",
+        "1/4 di cucchiaino di chiodi di garofano macinati"
+      ],
+      "description": "Il prosciutto glassato al miele è il re della tavola di Natale americana. Il prosciutto è già cotto: la friggitrice ad aria lo scalda fino al cuore e poi caramella la glassa in superficie, lucida e croccante sui bordi.",
+      "instructions": [
+        "Tirare fuori il prosciutto dal frigo 30 minuti prima. Incidere la superficie a rombi con tagli profondi mezzo centimetro.",
+        "In un pentolino o al microonde scaldare miele, zucchero di canna, senape, succo d'arancia, burro e chiodi di garofano, mescolando finché lo zucchero si scioglie.",
+        "Avvolgere bene il prosciutto nella carta stagnola e metterlo nel cestello.",
+        "Cuocere a 160°C per 35 minuti, finché il termometro al cuore segna circa 50°C.",
+        "Aprire la stagnola, spennellare metà della glassa su tutta la superficie e cuocere a 190°C per 4 minuti. Spennellare il resto della glassa e cuocere altri 4-5 minuti, finché è lucida e caramellata e il cuore arriva a 60°C.",
+        "Lasciar riposare 10 minuti, poi affettare e servire con il fondo di glassa rimasto nella stagnola."
+      ],
+      "tip": "Il prosciutto deve stare ad almeno 2 cm dalla resistenza: con 1,2 kg serve un cestello da 5,5 litri. Se lo zucchero si scurisce troppo in fretta, abbassa a 180°C. Gli avanzi sono ottimi nei panini o a dadini nella pasta al forno.",
+      "keywords": [
+        "Carne",
+        "Secondo",
+        "Proteico",
+        "Natale",
+        "prosciutto cotto",
+        "prosciutto glassato",
+        "ricette di Natale"
+      ],
+      "seoTitle": "Prosciutto Cotto Glassato in Friggitrice ad Aria: 45 Min",
+      "seoDescription": "Prosciutto cotto glassato al miele in friggitrice ad aria: scaldato fino al cuore e caramellato in 45 minuti. Il Christmas ham americano, facile e d'effetto."
+    },
+    "en": {
+      "slug": "honey-glazed-ham",
+      "title": "Honey Glazed Boneless Ham (Sticky, Caramelized, Easy)",
+      "emoji": "🍖",
+      "temp": 320,
+      "time": "45",
+      "prep_time": "10",
+      "portions": "8",
+      "ingredients": [
+        "1 fully cooked boneless ham, about 2.5 lb (1.2 kg)",
+        "1/4 cup (85 g) honey",
+        "2 tbsp brown sugar",
+        "1 tbsp Dijon mustard",
+        "2 tbsp orange juice",
+        "1 tbsp (15 g) butter, melted",
+        "1/4 tsp ground cloves"
+      ],
+      "description": "Honey glazed ham is the star of the Christmas table, and a boneless ham fits right in the air fryer. Since it's already cooked, you simply warm it through, then caramelize the glaze until sticky and glossy.",
+      "instructions": [
+        "Take the ham out of the fridge 30 minutes ahead. Score the surface in a diamond pattern about 1/4 inch deep.",
+        "In a small saucepan or the microwave, warm the honey, brown sugar, mustard, orange juice, butter and cloves, stirring until the sugar dissolves.",
+        "Wrap the ham tightly in aluminum foil and place it in the basket.",
+        "Air fry at 320°F (160°C) for 35 minutes, until the center reads about 120°F (50°C).",
+        "Open the foil, brush half the glaze all over the ham and air fry at 375°F (190°C) for 4 minutes. Brush with the rest of the glaze and cook 4-5 minutes more, until glossy and caramelized and the center reaches 140°F (60°C).",
+        "Rest for 10 minutes, then slice and serve with the glaze left in the foil."
+      ],
+      "tip": "Keep the ham at least 1 inch from the heating element: a 2.5 lb ham needs a 5.5-quart basket or larger. If the sugar darkens too quickly, lower the heat to 350°F. Leftovers are great in sandwiches, omelets and split pea soup.",
+      "keywords": [
+        "Meat",
+        "Main Course",
+        "High-Protein",
+        "Christmas",
+        "Easter",
+        "glazed ham",
+        "christmas recipes"
+      ],
+      "seoTitle": "Air Fryer Honey Glazed Ham: Boneless Ham in 45 Min",
+      "seoDescription": "Air fryer honey glazed ham: a fully cooked boneless ham warmed through and caramelized in 45 minutes. Sticky, glossy and easy for Christmas dinner."
+    },
+    "es": {
+      "slug": "jamon-glaseado-miel",
+      "title": "Jamón Glaseado con Miel (Jamón Navideño Fácil)",
+      "emoji": "🍖",
+      "temp": 160,
+      "time": "45",
+      "prep_time": "10",
+      "portions": "8",
+      "ingredients": [
+        "1 pieza de jamón cocido deshuesado de 1,2 kg (ya cocido: pídelo entero en la charcutería)",
+        "4 cucharadas de miel (85 g)",
+        "2 cucharadas de azúcar moreno (25 g)",
+        "1 cucharada de mostaza de Dijon",
+        "2 cucharadas de zumo de naranja",
+        "15 g de mantequilla derretida",
+        "1/4 de cucharadita de clavo molido"
+      ],
+      "description": "El jamón glaseado con miel es un clásico de la cena de Navidad. Como el jamón ya está cocido, la freidora de aire solo tiene que calentarlo hasta el centro y caramelizar el glaseado hasta que quede brillante.",
+      "instructions": [
+        "Sacar el jamón de la nevera 30 minutos antes. Hacer cortes en rombo de medio centímetro de profundidad en la superficie.",
+        "En un cazo o en el microondas, calentar la miel, el azúcar moreno, la mostaza, el zumo de naranja, la mantequilla y el clavo, removiendo hasta que se disuelva el azúcar.",
+        "Envolver bien el jamón en papel de aluminio y colocarlo en la cesta.",
+        "Cocinar a 160 °C durante 35 minutos, hasta que el centro marque unos 50 °C.",
+        "Abrir el papel, pintar el jamón con la mitad del glaseado y cocinar a 190 °C durante 4 minutos. Pintar con el resto del glaseado y cocinar 4-5 minutos más, hasta que brille y se caramelice y el centro llegue a 60 °C.",
+        "Dejar reposar 10 minutos, cortar en lonchas y servir con el glaseado que quede en el papel."
+      ],
+      "tip": "El jamón debe quedar al menos a 2 cm de la resistencia: para 1,2 kg necesitas una cesta de 5,5 litros. Si el azúcar se oscurece demasiado rápido, baja a 180 °C. Las sobras son perfectas para sándwiches y tortillas.",
+      "keywords": [
+        "Carne",
+        "Plato principal",
+        "Proteico",
+        "Navidad",
+        "jamón",
+        "jamón glaseado",
+        "recetas navideñas"
+      ],
+      "seoTitle": "Jamón Glaseado en Freidora de Aire: Listo en 45 Minutos",
+      "seoDescription": "Jamón glaseado con miel en freidora de aire: jamón cocido calentado hasta el centro y caramelizado en 45 minutos. Un plato navideño fácil y vistoso."
+    },
+    "fr": {
+      "slug": "jambon-glace-miel",
+      "title": "Jambon Glacé au Miel (Jambon de Noël Facile)",
+      "emoji": "🍖",
+      "temp": 160,
+      "time": "45",
+      "prep_time": "10",
+      "portions": "8",
+      "ingredients": [
+        "1 jambon cuit sans os d'environ 1,2 kg (demandez une pièce entière chez le charcutier)",
+        "4 cuillères à soupe de miel (85 g)",
+        "2 cuillères à soupe de sucre roux (25 g)",
+        "1 cuillère à soupe de moutarde de Dijon",
+        "2 cuillères à soupe de jus d'orange",
+        "15 g de beurre fondu",
+        "1/4 de cuillère à café de clou de girofle moulu"
+      ],
+      "description": "Le jambon glacé au miel est la vedette des repas de Noël anglo-saxons et québécois. Le jambon étant déjà cuit, l'airfryer le réchauffe à cœur puis caramélise le glaçage jusqu'à ce qu'il soit brillant.",
+      "instructions": [
+        "Sortir le jambon du réfrigérateur 30 minutes avant. Quadriller la surface en losanges avec des entailles d'un demi-centimètre.",
+        "Dans une petite casserole ou au micro-ondes, chauffer le miel, le sucre roux, la moutarde, le jus d'orange, le beurre et le clou de girofle en remuant jusqu'à ce que le sucre fonde.",
+        "Envelopper le jambon dans du papier aluminium bien fermé et le placer dans le panier.",
+        "Cuire à 160 °C pendant 35 minutes, jusqu'à ce que le thermomètre indique environ 50 °C à cœur.",
+        "Ouvrir l'aluminium, badigeonner le jambon avec la moitié du glaçage et cuire à 190 °C pendant 4 minutes. Badigeonner avec le reste et poursuivre 4 à 5 minutes, jusqu'à ce qu'il soit brillant et caramélisé et atteigne 60 °C à cœur.",
+        "Laisser reposer 10 minutes, puis trancher et servir avec le glaçage resté dans l'aluminium."
+      ],
+      "tip": "Le jambon doit rester à au moins 2 cm de la résistance : pour 1,2 kg, il faut un panier de 5,5 litres. Si le sucre fonce trop vite, baissez à 180 °C. Les restes sont parfaits en sandwich ou dans une quiche.",
+      "keywords": [
+        "Viande",
+        "Plat principal",
+        "Protéiné",
+        "Noël",
+        "jambon",
+        "jambon glacé",
+        "recettes de Noël"
+      ],
+      "seoTitle": "Jambon Glacé au Miel à l'Airfryer : Prêt en 45 Minutes",
+      "seoDescription": "Jambon glacé au miel à l'airfryer : un jambon cuit réchauffé à cœur et caramélisé en 45 minutes. Le jambon de Noël facile, brillant et fondant."
+    }
+  },
+  {
+    "image": "prime-rib-costata-arrosto",
+    "it": {
+      "slug": "prime-rib-costata-arrosto",
+      "title": "Prime Rib: Arrosto di Costata di Manzo con Burro all'Aglio ed Erbe",
+      "emoji": "🥩",
+      "temp": 200,
+      "time": "45",
+      "prep_time": "15",
+      "portions": "6",
+      "nutrition": {
+        "kcal": 560,
+        "proteins_g": 44,
+        "carbs_g": 1,
+        "sugars_g": 0,
+        "fats_g": 42,
+        "saturated_fats_g": 18,
+        "salt_g": 1.9
+      },
+      "ingredients": [
+        "1 arrosto di costata di manzo disossato (prime rib o roast beef di costata) da 1,4 kg, legato",
+        "40 g di burro morbido",
+        "3 spicchi d'aglio tritati",
+        "1 cucchiaio di rosmarino tritato",
+        "1 cucchiaio di timo fresco",
+        "1 cucchiaio di olio extravergine d'oliva",
+        "10 g di sale grosso (2 cucchiaini)",
+        "1 cucchiaino di pepe nero macinato grosso"
+      ],
+      "description": "Il prime rib è l'arrosto di manzo delle feste americane: crosta saporita fuori, interno rosa e succoso. Con un pezzo disossato da 1,4 kg la friggitrice ad aria fa tutto in 45 minuti, con il termometro come unica regola.",
+      "instructions": [
+        "Salare la carne su tutti i lati con il sale grosso. Se hai tempo, lasciarla in frigo scoperta per 12-24 ore: la crosta viene molto più saporita. Tirarla fuori dal frigo 1 ora prima della cottura.",
+        "Lavorare il burro morbido con aglio, rosmarino, timo, pepe e olio, e spalmarlo su tutta la superficie dell'arrosto.",
+        "Preriscaldare la friggitrice ad aria a 200°C per 5 minuti e adagiare la carne nel cestello con il lato grasso verso l'alto.",
+        "Cuocere a 200°C per 15 minuti per formare la crosta.",
+        "Abbassare a 160°C e proseguire per 25-35 minuti, finché il termometro al cuore segna 52°C per una cottura al sangue-media (55°C per media).",
+        "Coprire con la stagnola e lasciar riposare 15-20 minuti: la temperatura sale di 4-5 gradi. Togliere lo spago e tagliare a fette spesse 1,5 cm contro le fibre."
+      ],
+      "tip": "Non tagliare subito l'arrosto: senza riposo i succhi finiscono sul tagliere. Se il tuo pezzo ha l'osso, conta 5-10 minuti in più e verifica che entri nel cestello a 2 cm dalla resistenza. Servilo con salsa al rafano o con il suo fondo di cottura.",
+      "keywords": [
+        "Carne",
+        "Secondo",
+        "Proteico",
+        "Natale",
+        "manzo",
+        "costata",
+        "roast beef",
+        "ricette di Natale"
+      ],
+      "seoTitle": "Prime Rib in Friggitrice ad Aria: Costata Arrosto in 45 Min",
+      "seoDescription": "Prime rib in friggitrice ad aria: arrosto di costata di manzo con crosta all'aglio ed erbe e cuore rosa in 45 minuti. Temperature al cuore e tempi di riposo."
+    },
+    "en": {
+      "slug": "prime-rib-roast",
+      "title": "Garlic Herb Prime Rib Roast (Boneless, Perfectly Pink)",
+      "emoji": "🥩",
+      "temp": 400,
+      "time": "45",
+      "prep_time": "15",
+      "portions": "6",
+      "ingredients": [
+        "1 boneless prime rib roast (ribeye roast), about 3 lb (1.4 kg), tied",
+        "3 tbsp (40 g) butter, softened",
+        "3 garlic cloves, minced",
+        "1 tbsp chopped fresh rosemary",
+        "1 tbsp fresh thyme leaves",
+        "1 tbsp olive oil",
+        "2 tsp kosher salt",
+        "1 tsp coarsely ground black pepper"
+      ],
+      "description": "Prime rib is the ultimate holiday roast: a deeply seasoned crust outside, rosy and juicy inside. A 3 lb boneless roast fits in most air fryers and is ready in about 45 minutes, with a thermometer as your only rule.",
+      "instructions": [
+        "Season the roast on all sides with the kosher salt. If you have time, refrigerate it uncovered for 12-24 hours for a much better crust. Take it out of the fridge 1 hour before cooking.",
+        "Mash the softened butter with the garlic, rosemary, thyme, pepper and olive oil, and spread it all over the roast.",
+        "Preheat the air fryer to 400°F (200°C) for 5 minutes and place the roast in the basket, fat side up.",
+        "Air fry at 400°F for 15 minutes to build the crust.",
+        "Lower the temperature to 325°F (160°C) and cook for 25-35 minutes more, until the center reads 125°F (52°C) for medium-rare (130°F / 55°C for medium).",
+        "Tent with foil and rest for 15-20 minutes: the temperature will rise another 5-10°F. Remove the twine and carve into 1/2-inch slices against the grain."
+      ],
+      "tip": "Don't skip the rest, or the juices will end up on the cutting board. For a bone-in roast, add 5-10 minutes and make sure it fits with 1 inch of clearance from the heating element. Serve with horseradish cream or au jus.",
+      "keywords": [
+        "Meat",
+        "Main Course",
+        "High-Protein",
+        "Christmas",
+        "prime rib",
+        "beef roast",
+        "christmas recipes"
+      ],
+      "seoTitle": "Air Fryer Prime Rib: Boneless Roast in 45 Minutes",
+      "seoDescription": "Air fryer prime rib with garlic herb butter: a boneless ribeye roast with a savory crust and pink center in 45 minutes. Temperatures and resting times."
+    },
+    "es": {
+      "slug": "prime-rib-lomo-alto-asado",
+      "title": "Lomo Alto Asado (Prime Rib) con Mantequilla de Ajo y Hierbas",
+      "emoji": "🥩",
+      "temp": 200,
+      "time": "45",
+      "prep_time": "15",
+      "portions": "6",
+      "ingredients": [
+        "1 pieza de lomo alto de ternera deshuesado (prime rib o rib eye) de 1,4 kg, atada",
+        "40 g de mantequilla blanda",
+        "3 dientes de ajo picados",
+        "1 cucharada de romero fresco picado",
+        "1 cucharada de tomillo fresco",
+        "1 cucharada de aceite de oliva virgen extra",
+        "10 g de sal gruesa (2 cucharaditas)",
+        "1 cucharadita de pimienta negra molida gruesa"
+      ],
+      "description": "El prime rib es el asado de res de las fiestas: costra sabrosa por fuera e interior rosado y jugoso. Con una pieza deshuesada de 1,4 kg, la freidora de aire lo hace todo en 45 minutos, con el termómetro como única regla.",
+      "instructions": [
+        "Salar la carne por todos lados con la sal gruesa. Si tienes tiempo, déjala en la nevera sin tapar 12-24 horas: la costra queda mucho más sabrosa. Sacarla de la nevera 1 hora antes de cocinar.",
+        "Mezclar la mantequilla blanda con el ajo, el romero, el tomillo, la pimienta y el aceite, y untarla por toda la pieza.",
+        "Precalentar la freidora de aire a 200 °C durante 5 minutos y colocar la carne en la cesta con la grasa hacia arriba.",
+        "Cocinar a 200 °C durante 15 minutos para formar la costra.",
+        "Bajar a 160 °C y seguir 25-35 minutos, hasta que el termómetro marque 52 °C en el centro para un punto poco hecho (55 °C para punto medio).",
+        "Cubrir con papel de aluminio y dejar reposar 15-20 minutos: la temperatura sube 4-5 grados. Quitar el hilo y cortar en lonchas de 1,5 cm contra la fibra."
+      ],
+      "tip": "No cortes el asado enseguida: sin reposo, los jugos acaban en la tabla. Si la pieza tiene hueso, cuenta 5-10 minutos más y comprueba que quepa dejando 2 cm hasta la resistencia. Sírvelo con salsa de rábano picante o con su jugo.",
+      "keywords": [
+        "Carne",
+        "Plato principal",
+        "Proteico",
+        "Navidad",
+        "ternera",
+        "lomo alto",
+        "rib eye",
+        "recetas navideñas"
+      ],
+      "seoTitle": "Prime Rib en Freidora de Aire: Lomo Alto Asado en 45 Min",
+      "seoDescription": "Prime rib en freidora de aire: lomo alto con costra de ajo y hierbas y centro rosado en 45 minutos. Temperaturas internas y tiempos de reposo."
+    },
+    "fr": {
+      "slug": "prime-rib-cote-de-boeuf",
+      "title": "Rôti de Côte de Bœuf (Prime Rib) au Beurre d'Ail et aux Herbes",
+      "emoji": "🥩",
+      "temp": 200,
+      "time": "45",
+      "prep_time": "15",
+      "portions": "6",
+      "ingredients": [
+        "1 rôti de côte de bœuf désossé (train de côtes) de 1,4 kg, ficelé",
+        "40 g de beurre mou",
+        "3 gousses d'ail hachées",
+        "1 cuillère à soupe de romarin frais haché",
+        "1 cuillère à soupe de thym frais",
+        "1 cuillère à soupe d'huile d'olive",
+        "10 g de gros sel (2 cuillères à café)",
+        "1 cuillère à café de poivre noir concassé"
+      ],
+      "description": "Le prime rib est le rôti de bœuf des fêtes à l'américaine : une croûte savoureuse, un cœur rosé et juteux. Avec une pièce désossée de 1,4 kg, l'airfryer fait tout en 45 minutes, le thermomètre pour seule règle.",
+      "instructions": [
+        "Saler la viande sur toutes ses faces avec le gros sel. Si vous avez le temps, laissez-la au réfrigérateur à découvert 12 à 24 heures : la croûte sera bien plus savoureuse. La sortir du réfrigérateur 1 heure avant la cuisson.",
+        "Travailler le beurre mou avec l'ail, le romarin, le thym, le poivre et l'huile, puis en enduire tout le rôti.",
+        "Préchauffer l'airfryer à 200 °C pendant 5 minutes et déposer la viande dans le panier, côté gras vers le haut.",
+        "Cuire à 200 °C pendant 15 minutes pour former la croûte.",
+        "Baisser à 160 °C et poursuivre 25 à 35 minutes, jusqu'à ce que le thermomètre indique 52 °C à cœur pour une cuisson saignante (55 °C pour à point).",
+        "Couvrir d'aluminium et laisser reposer 15 à 20 minutes : la température monte encore de 4 à 5 degrés. Retirer la ficelle et trancher en tranches de 1,5 cm dans le sens contraire des fibres."
+      ],
+      "tip": "Ne coupez pas le rôti tout de suite : sans repos, le jus finit sur la planche. Avec l'os, comptez 5 à 10 minutes de plus et vérifiez qu'il tient dans le panier à 2 cm de la résistance. Servez avec une sauce au raifort ou son jus.",
+      "keywords": [
+        "Viande",
+        "Plat principal",
+        "Protéiné",
+        "Noël",
+        "bœuf",
+        "côte de bœuf",
+        "rôti de bœuf",
+        "recettes de Noël"
+      ],
+      "seoTitle": "Côte de Bœuf Rôtie à l'Airfryer (Prime Rib) : 45 Min",
+      "seoDescription": "Prime rib à l'airfryer : rôti de côte de bœuf en croûte d'ail et d'herbes, cœur rosé en 45 minutes. Températures à cœur et temps de repos expliqués."
+    }
+  },
+  {
+    "image": "alberello-pasta-sfoglia-pesto",
+    "it": {
+      "slug": "alberello-pasta-sfoglia-pesto",
+      "title": "Alberello di Pasta Sfoglia al Pesto e Parmigiano (Antipasto di Natale)",
+      "emoji": "🎄",
+      "temp": 180,
+      "time": "13",
+      "prep_time": "20",
+      "portions": "8",
+      "nutrition": {
+        "kcal": 290,
+        "proteins_g": 6,
+        "carbs_g": 21,
+        "sugars_g": 1,
+        "fats_g": 20,
+        "saturated_fats_g": 8,
+        "salt_g": 0.9
+      },
+      "ingredients": [
+        "2 rotoli di pasta sfoglia rettangolare (230 g l'uno)",
+        "4 cucchiai di pesto alla genovese (60 g)",
+        "40 g di Parmigiano Reggiano grattugiato",
+        "1 tuorlo d'uovo",
+        "1 cucchiaio di latte",
+        "1 cucchiaio di pinoli (facoltativo)"
+      ],
+      "description": "L'alberello di pasta sfoglia è l'antipasto di Natale che fa scena e si prepara in 20 minuti. In friggitrice ad aria se ne cuoce uno alla volta: 13 minuti e i rami sono dorati, sfogliati e profumati di pesto.",
+      "instructions": [
+        "Srotolare un rotolo di sfoglia e tagliarlo a metà sul lato corto. Spalmare metà del pesto su una metà, lasciando 1 cm libero sui bordi, e cospargere con metà del parmigiano.",
+        "Coprire con l'altra metà di sfoglia e premere leggermente. Ritagliare un triangolo alto circa 20 cm con la base di 15 cm, più un piccolo rettangolo alla base come tronco: deve entrare nel cestello.",
+        "Con un coltello fare dei tagli orizzontali ogni 1,5 cm su entrambi i lati, lasciando intatta una striscia centrale larga 2 cm. Attorcigliare ogni ramo su sé stesso due volte.",
+        "Sbattere il tuorlo con il latte e spennellare l'alberello. Cospargere con i pinoli. Ripetere con il secondo rotolo e, con i ritagli, formare delle stelline.",
+        "Ritagliare la carta forno della misura del cestello, adagiarvi l'alberello e metterlo nella friggitrice ad aria (mai la carta da sola, senza peso sopra).",
+        "Cuocere a 180°C per 12-14 minuti, finché è gonfio e dorato anche sotto. Ripetere con il secondo alberello e cuocere le stelline per 6-7 minuti. Servire tiepido, staccando i rami con le mani."
+      ],
+      "tip": "Tieni la sfoglia ben fredda di frigo fino al momento di tagliarla: i rami si attorcigliano senza strapparsi. Al posto del pesto puoi usare crema di olive, pomodori secchi tritati o, in versione dolce, crema spalmabile alle nocciole e zucchero alla cannella.",
+      "keywords": [
+        "Lievitati",
+        "Antipasto",
+        "Snack",
+        "Vegetariano",
+        "Natale",
+        "pasta sfoglia",
+        "antipasti di Natale",
+        "ricette di Natale"
+      ],
+      "seoTitle": "Alberello di Pasta Sfoglia in Friggitrice ad Aria: 13 Min",
+      "seoDescription": "Alberello di pasta sfoglia al pesto in friggitrice ad aria: l'antipasto di Natale dorato e sfogliato in 13 minuti a 180°C. Facile, veloce e d'effetto."
+    },
+    "en": {
+      "slug": "puff-pastry-christmas-tree",
+      "title": "Pesto Puff Pastry Christmas Tree (Easy Holiday Appetizer)",
+      "emoji": "🎄",
+      "temp": 350,
+      "time": "13",
+      "prep_time": "20",
+      "portions": "8",
+      "ingredients": [
+        "2 sheets puff pastry (about 8 oz / 230 g each), thawed if frozen",
+        "1/4 cup (60 g) basil pesto",
+        "1/2 cup (40 g) grated Parmesan",
+        "1 egg yolk",
+        "1 tbsp milk",
+        "1 tbsp pine nuts (optional)"
+      ],
+      "description": "A puff pastry Christmas tree is the party appetizer that looks impressive and takes 20 minutes. The air fryer bakes one tree at a time: 13 minutes for golden, flaky, pesto-scented branches.",
+      "instructions": [
+        "Unroll one sheet of puff pastry and cut it in half crosswise. Spread half the pesto over one half, leaving a 1/2-inch border, and sprinkle with half the Parmesan.",
+        "Cover with the other half and press lightly. Cut out a triangle about 8 inches tall with a 6-inch base, plus a small rectangle at the bottom for the trunk: it has to fit in your basket.",
+        "With a knife, make horizontal cuts every 1/2 inch on both sides, leaving a 3/4-inch strip intact down the middle. Twist each branch twice.",
+        "Beat the egg yolk with the milk and brush it over the tree. Sprinkle with the pine nuts. Repeat with the second sheet and cut little stars from the scraps.",
+        "Cut parchment paper to the size of the basket, set the tree on it and place it in the air fryer (never put the parchment in alone, without food on top).",
+        "Air fry at 350°F (180°C) for 12-14 minutes, until puffed and golden underneath too. Repeat with the second tree and bake the stars for 6-7 minutes. Serve warm and pull the branches off by hand."
+      ],
+      "tip": "Keep the puff pastry cold until you cut it so the branches twist without tearing. Instead of pesto, try olive tapenade, chopped sun-dried tomatoes or a sweet version with chocolate hazelnut spread and cinnamon sugar.",
+      "keywords": [
+        "Baked Goods",
+        "Appetizer",
+        "Snack",
+        "Vegetarian",
+        "Christmas",
+        "puff pastry",
+        "christmas appetizers",
+        "christmas recipes"
+      ],
+      "seoTitle": "Air Fryer Puff Pastry Christmas Tree: 13 Min Appetizer",
+      "seoDescription": "Air fryer puff pastry Christmas tree with pesto and Parmesan: a golden, flaky holiday appetizer in 13 minutes at 350°F. Easy, fast and festive."
+    },
+    "es": {
+      "slug": "arbol-de-hojaldre-navideno",
+      "title": "Árbol de Hojaldre Navideño con Pesto y Parmesano (Entrante Fácil)",
+      "emoji": "🎄",
+      "temp": 180,
+      "time": "13",
+      "prep_time": "20",
+      "portions": "8",
+      "ingredients": [
+        "2 láminas de hojaldre rectangulares (230 g cada una)",
+        "4 cucharadas de pesto genovés (60 g)",
+        "40 g de queso parmesano rallado",
+        "1 yema de huevo",
+        "1 cucharada de leche",
+        "1 cucharada de piñones (opcional)"
+      ],
+      "description": "El árbol de hojaldre es el entrante navideño que luce muchísimo y se prepara en 20 minutos. En la freidora de aire se hace uno cada vez: 13 minutos y las ramas quedan doradas, hojaldradas y con aroma a pesto.",
+      "instructions": [
+        "Extender una lámina de hojaldre y cortarla por la mitad por el lado corto. Untar una mitad con la mitad del pesto, dejando 1 cm libre en los bordes, y espolvorear con la mitad del parmesano.",
+        "Cubrir con la otra mitad y presionar ligeramente. Recortar un triángulo de unos 20 cm de alto y 15 cm de base, más un pequeño rectángulo abajo como tronco: tiene que caber en la cesta.",
+        "Con un cuchillo, hacer cortes horizontales cada 1,5 cm a ambos lados, dejando intacta una franja central de 2 cm. Retorcer cada rama dos veces sobre sí misma.",
+        "Batir la yema con la leche y pintar el árbol. Espolvorear con los piñones. Repetir con la segunda lámina y, con los recortes, formar estrellitas.",
+        "Recortar papel de horno del tamaño de la cesta, colocar encima el árbol y meterlo en la freidora de aire (nunca el papel solo, sin peso encima).",
+        "Cocinar a 180 °C durante 12-14 minutos, hasta que esté inflado y dorado también por debajo. Repetir con el segundo árbol y cocinar las estrellitas 6-7 minutos. Servir tibio y arrancar las ramas con las manos."
+      ],
+      "tip": "Mantén el hojaldre bien frío hasta el momento de cortarlo: así las ramas se retuercen sin romperse. En lugar de pesto puedes usar paté de aceitunas, tomates secos picados o una versión dulce con crema de cacao y avellanas.",
+      "keywords": [
+        "Masas",
+        "Entrante",
+        "Aperitivo",
+        "Vegetariano",
+        "Navidad",
+        "hojaldre",
+        "entrantes navideños",
+        "recetas navideñas"
+      ],
+      "seoTitle": "Árbol de Hojaldre en Freidora de Aire: Entrante en 13 Min",
+      "seoDescription": "Árbol de hojaldre navideño con pesto y parmesano en freidora de aire: un entrante dorado y crujiente en 13 minutos a 180 °C. Fácil, rápido y vistoso."
+    },
+    "fr": {
+      "slug": "sapin-feuillete-pesto",
+      "title": "Sapin Feuilleté au Pesto et au Parmesan (Apéritif de Noël)",
+      "emoji": "🎄",
+      "temp": 180,
+      "time": "13",
+      "prep_time": "20",
+      "portions": "8",
+      "ingredients": [
+        "2 pâtes feuilletées rectangulaires (230 g chacune)",
+        "4 cuillères à soupe de pesto (60 g)",
+        "40 g de parmesan râpé",
+        "1 jaune d'œuf",
+        "1 cuillère à soupe de lait",
+        "1 cuillère à soupe de pignons de pin (facultatif)"
+      ],
+      "description": "Le sapin feuilleté, c'est l'apéritif de Noël qui fait son effet et se prépare en 20 minutes. À l'airfryer, on en cuit un à la fois : 13 minutes et les branches sont dorées, feuilletées et parfumées au pesto.",
+      "instructions": [
+        "Dérouler une pâte feuilletée et la couper en deux dans la largeur. Étaler la moitié du pesto sur une moitié en laissant 1 cm libre sur les bords, puis parsemer de la moitié du parmesan.",
+        "Recouvrir avec l'autre moitié et appuyer légèrement. Découper un triangle d'environ 20 cm de haut et 15 cm de base, plus un petit rectangle en bas pour le tronc : il doit tenir dans le panier.",
+        "Au couteau, faire des entailles horizontales tous les 1,5 cm des deux côtés, en laissant intacte une bande centrale de 2 cm. Torsader chaque branche deux fois.",
+        "Battre le jaune d'œuf avec le lait et dorer le sapin au pinceau. Parsemer de pignons. Recommencer avec la deuxième pâte et découper des petites étoiles dans les chutes.",
+        "Découper du papier cuisson à la taille du panier, y déposer le sapin et le placer dans l'airfryer (jamais le papier seul, sans aliment dessus).",
+        "Cuire à 180 °C pendant 12 à 14 minutes, jusqu'à ce qu'il soit gonflé et doré aussi en dessous. Recommencer avec le deuxième sapin et cuire les étoiles 6 à 7 minutes. Servir tiède et détacher les branches à la main."
+      ],
+      "tip": "Gardez la pâte bien froide jusqu'au découpage : les branches se torsadent sans se déchirer. À la place du pesto, essayez la tapenade, les tomates séchées hachées ou une version sucrée à la pâte à tartiner et au sucre à la cannelle.",
+      "keywords": [
+        "Pâtes levées",
+        "Apéritif",
+        "Snack",
+        "Végétarien",
+        "Noël",
+        "pâte feuilletée",
+        "apéritif de Noël",
+        "recettes de Noël"
+      ],
+      "seoTitle": "Sapin Feuilleté à l'Airfryer : Apéritif de Noël en 13 Min",
+      "seoDescription": "Sapin feuilleté au pesto et au parmesan à l'airfryer : un apéritif de Noël doré et croustillant en 13 minutes à 180 °C. Facile, rapide et festif."
+    }
+  },
+  {
+    "image": "capesante-gratinate",
+    "it": {
+      "slug": "capesante-gratinate",
+      "title": "Capesante Gratinate nel Guscio (Antipasto della Vigilia)",
+      "emoji": "🐚",
+      "temp": 200,
+      "time": "7",
+      "prep_time": "15",
+      "portions": "4",
+      "nutrition": {
+        "kcal": 180,
+        "proteins_g": 10.5,
+        "carbs_g": 8,
+        "sugars_g": 0.5,
+        "fats_g": 11,
+        "saturated_fats_g": 3.8,
+        "salt_g": 0.8
+      },
+      "ingredients": [
+        "8 capesante con il guscio (oppure 8 noci di capesante e 8 mezzi gusci puliti)",
+        "30 g di pangrattato",
+        "1 spicchio d'aglio tritato finemente",
+        "2 cucchiai di prezzemolo tritato",
+        "La scorza grattugiata di 1/2 limone non trattato",
+        "20 g di burro fuso",
+        "2 cucchiai di olio extravergine d'oliva",
+        "Sale e pepe q.b."
+      ],
+      "description": "Le capesante gratinate sono l'antipasto elegante della Vigilia e del cenone. In friggitrice ad aria bastano 7 minuti: la panatura all'aglio e prezzemolo diventa croccante e la capasanta resta tenera, senza diventare gommosa.",
+      "instructions": [
+        "Se le capesante sono nel guscio, aprirle con un coltellino, staccare il mollusco ed eliminare la frangia scura e il sacchetto nero, tenendo la noce bianca e il corallo arancione. Sciacquare i gusci concavi.",
+        "Asciugare benissimo le capesante con carta da cucina e rimetterne una in ogni mezzo guscio. Salare e pepare leggermente.",
+        "In una ciotola mescolare pangrattato, aglio, prezzemolo, scorza di limone, burro fuso e un cucchiaio d'olio, fino a ottenere un composto umido e sabbioso.",
+        "Coprire ogni capasanta con un cucchiaino abbondante di panatura, premendo appena, e completare con un filo d'olio.",
+        "Sistemare i gusci nel cestello appoggiandoli su palline di carta stagnola, perché restino dritti.",
+        "Cuocere a 200°C per 6-7 minuti, finché la panatura è dorata e la capasanta è appena opaca al centro. Servire subito con spicchi di limone."
+      ],
+      "tip": "Il segreto è non cuocerle troppo: oltre gli 8 minuti diventano gommose. Se le noci sono piccole (meno di 2 cm di spessore) bastano 5 minuti. Con le capesante surgelate, scongelale in frigo la notte prima e asciugale molto bene.",
+      "keywords": [
+        "Pesce",
+        "Antipasto",
+        "Proteico",
+        "Natale",
+        "capesante",
+        "frutti di mare",
+        "Vigilia di Natale",
+        "ricette di Natale"
+      ],
+      "seoTitle": "Capesante Gratinate in Friggitrice ad Aria: Pronte in 7 Min",
+      "seoDescription": "Capesante gratinate in friggitrice ad aria con aglio, prezzemolo e limone: croccanti fuori e tenere dentro in 7 minuti a 200°C. L'antipasto della Vigilia."
+    },
+    "en": {
+      "slug": "baked-scallops-on-the-shell",
+      "title": "Garlic Herb Scallops on the Half Shell (Christmas Eve Appetizer)",
+      "emoji": "🐚",
+      "temp": 400,
+      "time": "7",
+      "prep_time": "15",
+      "portions": "4",
+      "ingredients": [
+        "8 sea scallops in the shell (or 8 shucked scallops and 8 clean half shells)",
+        "1/3 cup (30 g) breadcrumbs",
+        "1 garlic clove, finely minced",
+        "2 tbsp chopped fresh parsley",
+        "Grated zest of 1/2 lemon",
+        "1 1/2 tbsp (20 g) butter, melted",
+        "2 tbsp olive oil",
+        "Salt and pepper"
+      ],
+      "description": "Scallops on the half shell are an elegant appetizer for Christmas Eve or New Year's. In the air fryer they take just 7 minutes: the garlic-herb topping turns crisp while the scallops stay tender, never rubbery.",
+      "instructions": [
+        "If the scallops are in the shell, pry them open with a small knife, cut out the scallop and remove the dark frill and stomach, keeping the white muscle and the orange roe. Rinse the deep shells.",
+        "Pat the scallops very dry with paper towels and place one in each half shell. Season lightly with salt and pepper.",
+        "In a bowl, mix the breadcrumbs, garlic, parsley, lemon zest, melted butter and 1 tbsp olive oil until the mixture looks like damp sand.",
+        "Top each scallop with a heaped teaspoon of the crumb mixture, pressing lightly, and drizzle with the remaining oil.",
+        "Set the shells in the basket on small balls of crumpled foil so they stay level.",
+        "Air fry at 400°F (200°C) for 6-7 minutes, until the topping is golden and the scallops are just opaque in the center. Serve right away with lemon wedges."
+      ],
+      "tip": "The key is not to overcook them: past 8 minutes they turn rubbery. Small scallops (under 3/4 inch thick) need only 5 minutes. If using frozen scallops, thaw them in the fridge overnight and dry them very well.",
+      "keywords": [
+        "Seafood",
+        "Appetizer",
+        "High-Protein",
+        "Christmas",
+        "scallops",
+        "Feast of the Seven Fishes",
+        "christmas recipes"
+      ],
+      "seoTitle": "Air Fryer Scallops on the Shell: Ready in 7 Minutes",
+      "seoDescription": "Air fryer scallops on the half shell with garlic, parsley and lemon crumbs: crisp on top and tender inside in 7 minutes at 400°F. An elegant holiday starter."
+    },
+    "es": {
+      "slug": "vieiras-gratinadas",
+      "title": "Vieiras Gratinadas en su Concha (Entrante de Nochebuena)",
+      "emoji": "🐚",
+      "temp": 200,
+      "time": "7",
+      "prep_time": "15",
+      "portions": "4",
+      "ingredients": [
+        "8 vieiras con concha (o 8 vieiras limpias y 8 medias conchas)",
+        "30 g de pan rallado",
+        "1 diente de ajo picado fino",
+        "2 cucharadas de perejil picado",
+        "La ralladura de 1/2 limón",
+        "20 g de mantequilla derretida",
+        "2 cucharadas de aceite de oliva virgen extra",
+        "Sal y pimienta"
+      ],
+      "description": "Las vieiras gratinadas son el entrante elegante de Nochebuena y Nochevieja. En la freidora de aire bastan 7 minutos: el gratinado de ajo y perejil queda crujiente y la vieira, tierna y nada gomosa.",
+      "instructions": [
+        "Si las vieiras vienen con concha, abrirlas con un cuchillo pequeño, separar la carne y quitar la parte oscura y la bolsita negra, dejando el músculo blanco y el coral naranja. Enjuagar las conchas hondas.",
+        "Secar muy bien las vieiras con papel de cocina y colocar una en cada media concha. Salpimentar ligeramente.",
+        "En un bol, mezclar el pan rallado, el ajo, el perejil, la ralladura de limón, la mantequilla derretida y una cucharada de aceite, hasta obtener una mezcla húmeda y arenosa.",
+        "Cubrir cada vieira con una cucharadita colmada de la mezcla, presionando un poco, y terminar con un hilo de aceite.",
+        "Colocar las conchas en la cesta sobre bolitas de papel de aluminio para que queden niveladas.",
+        "Cocinar a 200 °C durante 6-7 minutos, hasta que el gratinado esté dorado y la vieira apenas opaca en el centro. Servir enseguida con gajos de limón."
+      ],
+      "tip": "El secreto es no pasarse: más de 8 minutos y se vuelven gomosas. Si son pequeñas (menos de 2 cm de grosor), bastan 5 minutos. Con vieiras congeladas, descongélalas en la nevera la noche anterior y sécalas muy bien.",
+      "keywords": [
+        "Pescado",
+        "Entrante",
+        "Proteico",
+        "Navidad",
+        "vieiras",
+        "marisco",
+        "Nochebuena",
+        "recetas navideñas"
+      ],
+      "seoTitle": "Vieiras Gratinadas en Freidora de Aire: Listas en 7 Min",
+      "seoDescription": "Vieiras gratinadas en freidora de aire con ajo, perejil y limón: crujientes por fuera y tiernas por dentro en 7 minutos a 200 °C. El entrante de Nochebuena."
+    },
+    "fr": {
+      "slug": "coquilles-saint-jacques-gratinees",
+      "title": "Coquilles Saint-Jacques Gratinées à l'Ail et au Persil",
+      "emoji": "🐚",
+      "temp": 200,
+      "time": "7",
+      "prep_time": "15",
+      "portions": "4",
+      "ingredients": [
+        "8 coquilles Saint-Jacques entières (ou 8 noix et 8 coquilles vides nettoyées)",
+        "30 g de chapelure",
+        "1 gousse d'ail finement hachée",
+        "2 cuillères à soupe de persil haché",
+        "Le zeste râpé d'1/2 citron non traité",
+        "20 g de beurre fondu",
+        "2 cuillères à soupe d'huile d'olive",
+        "Sel et poivre"
+      ],
+      "description": "Les Saint-Jacques gratinées sont l'entrée chic du réveillon. À l'airfryer, 7 minutes suffisent : la chapelure à l'ail et au persil devient croustillante et la noix reste fondante, sans devenir caoutchouteuse.",
+      "instructions": [
+        "Si les coquilles sont entières, les ouvrir avec un petit couteau, détacher la noix et retirer la barbe et la poche noire, en gardant la noix blanche et le corail. Rincer les coquilles creuses.",
+        "Bien éponger les noix avec du papier absorbant et en déposer une dans chaque coquille. Saler et poivrer légèrement.",
+        "Dans un bol, mélanger la chapelure, l'ail, le persil, le zeste de citron, le beurre fondu et une cuillère d'huile, jusqu'à obtenir un mélange humide et sableux.",
+        "Recouvrir chaque noix d'une bonne cuillère à café de chapelure en appuyant légèrement, puis arroser d'un filet d'huile.",
+        "Caler les coquilles dans le panier sur de petites boules de papier aluminium pour qu'elles restent bien droites.",
+        "Cuire à 200 °C pendant 6 à 7 minutes, jusqu'à ce que la chapelure soit dorée et la noix tout juste nacrée à cœur. Servir aussitôt avec des quartiers de citron."
+      ],
+      "tip": "Le secret : ne pas trop les cuire, au-delà de 8 minutes elles deviennent caoutchouteuses. Pour de petites noix (moins de 2 cm d'épaisseur), 5 minutes suffisent. Avec des Saint-Jacques surgelées, décongelez-les la veille au réfrigérateur et épongez-les très bien.",
+      "keywords": [
+        "Poisson",
+        "Entrée",
+        "Protéiné",
+        "Noël",
+        "Saint-Jacques",
+        "fruits de mer",
+        "réveillon",
+        "recettes de Noël"
+      ],
+      "seoTitle": "Saint-Jacques à l'Airfryer : Gratinées en 7 Minutes",
+      "seoDescription": "Coquilles Saint-Jacques gratinées à l'airfryer à l'ail et au persil : croustillantes dessus, fondantes dedans en 7 minutes à 200 °C. L'entrée du réveillon."
+    }
+  }
+]

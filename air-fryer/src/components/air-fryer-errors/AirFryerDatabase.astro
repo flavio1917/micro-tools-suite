@@ -1,0 +1,331 @@
+---
+// Filtro per marca e modello dell'hub dei codici errore.
+// Nell'HTML ci sono solo i pulsanti delle marche e la guida generica (vista predefinita): i dettagli
+// di ogni marca stanno in /data/error-codes/<lingua>/<marca>.json e si caricano quando servono.
+import { getBrands, getErrorBrands } from '../../lib/air-fryer-db';
+import DiagnosticDisclaimer from './DiagnosticDisclaimer.astro';
+import GenericAirFryerGuidance from './GenericAirFryerGuidance.astro';
+
+import { errorsUiTranslations } from '../../data/i18n/errors-ui';
+import { errorsHubText } from '../../data/i18n/errors-hub';
+import { getAirFryerErrorHubUrl } from '../../lib/air-fryer-error-routes';
+import { brandDisplayName } from '../../lib/brand-display';
+
+export interface Props {
+  lang: 'it' | 'en' | 'es' | 'fr';
+}
+
+const { lang } = Astro.props;
+const brands = getBrands();
+const t = errorsUiTranslations[lang] || errorsUiTranslations.it;
+const finder = errorsHubText[lang].finder;
+
+---
+<div id="af-database-root" class="af-database-container"
+  data-lang={lang}
+  data-hub-url={getAirFryerErrorHubUrl(lang)}
+  data-brands-with-page={getErrorBrands().join(',')}
+  data-msg-loading={finder.loading}
+  data-msg-load-error={finder.loadError}
+  data-msg-open-brand={finder.openBrandPage}
+  data-msg-model-not-found={t.statusMessages?.modelNotFound}
+  data-msg-brand-selected={t.statusMessages?.brandSelected}
+  data-msg-brand-not-found={t.statusMessages?.brandNotFound}
+  data-msg-generic-guidance={t.statusMessages?.genericGuidance}
+>
+
+  {/* ── BRAND SELECTOR (visible by default, hidden when URL params are active) ── */}
+  <div id="af-brand-selector" class="mb-8">
+    <p class="text-sm font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-4">
+      {(t as any).brandSelector?.heading}
+    </p>
+    <div class="flex flex-wrap gap-3" role="group" aria-label={(t as any).brandSelector?.heading}>
+      {brands.map(brand => (
+        <button
+          type="button"
+          class="af-brand-chip inline-flex items-center gap-2 px-5 py-2.5 rounded-full border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-semibold text-sm hover:border-orange-400 hover:text-orange-600 dark:hover:border-orange-400 dark:hover:text-orange-400 focus:outline-none focus:ring-4 focus:ring-orange-400/30 transition-all"
+          data-brand={brand}
+          aria-pressed="false"
+        >
+          {brandDisplayName(brand)}
+        </button>
+      ))}
+      <button
+        type="button"
+        id="af-chip-other"
+        class="af-brand-chip inline-flex items-center gap-2 px-5 py-2.5 rounded-full border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 font-semibold text-sm hover:border-slate-400 hover:text-slate-700 dark:hover:border-slate-400 dark:hover:text-slate-200 focus:outline-none focus:ring-4 focus:ring-slate-400/30 transition-all"
+        data-brand="other"
+        aria-pressed="true"
+      >
+        <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" /></svg>
+        {(t as any).brandSelector?.other}
+      </button>
+    </div>
+  </div>
+
+  <DiagnosticDisclaimer lang={lang} />
+
+  {/* ── DEFAULT VIEW: Generic Guidance (visible on load) ── */}
+  <div id="af-default-generic" class="mb-6">
+    <p class="text-sm italic text-slate-500 dark:text-slate-400 mb-6 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800/40 rounded-xl px-4 py-3">
+      {(t as any).brandSelector?.genericNote}
+    </p>
+    <GenericAirFryerGuidance lang={lang} />
+  </div>
+
+  {/* Dynamic Status Message (hidden by default, shown by JS when URL params are active) */}
+  <div id="af-status-message" role="status" class="mb-8 text-center p-6 sm:p-8 bg-slate-50 dark:bg-slate-800/30 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm transition-all duration-300 hidden">
+    <p class="text-lg font-medium text-slate-700 dark:text-slate-300" id="af-status-text"></p>
+  </div>
+
+  {/* Marca o modello scelti: l'HTML arriva dal file JSON della marca */}
+  <div id="af-results-container" class="hidden space-y-6"></div>
+</div>
+
+<script>
+  import type { SearchIndexItem } from '../../lib/air-fryer-search-index';
+  import { validateDiagnosticParams } from '../../lib/air-fryer-query-validation';
+  import { toSafeAnchorId } from '../../lib/air-fryer-anchor';
+
+  interface BrandData { index: SearchIndexItem[]; overview: string; models: Record<string, string> }
+
+  // Un file per marca e lingua, scaricato una volta sola per visita.
+  const brandFiles = new Map<string, Promise<BrandData>>();
+  function loadBrand(lang: string, brand: string): Promise<BrandData> {
+    const url = `/data/error-codes/${lang}/${brand}.json`;
+    let file = brandFiles.get(url);
+    if (!file) {
+      file = fetch(url).then((res) => {
+        if (!res.ok) throw new Error(`${url}: ${res.status}`);
+        return res.json() as Promise<BrandData>;
+      });
+      file.catch(() => brandFiles.delete(url)); // alla prossima scelta si riprova
+      brandFiles.set(url, file);
+    }
+    return file;
+  }
+
+  function initAirFryerDatabase() {
+    const container = document.getElementById('af-database-root');
+    if (!container || container.dataset.initialized) return;
+    container.dataset.initialized = 'true';
+
+    // I listener su window valgono finché si resta su questa pagina.
+    const page = new AbortController();
+    document.addEventListener('astro:before-swap', () => page.abort(), { once: true });
+    const { signal } = page;
+
+    const lang = container.dataset.lang || 'it';
+    const statusBox = document.getElementById('af-status-message');
+    const statusText = document.getElementById('af-status-text');
+    const results = document.getElementById('af-results-container');
+    const genericGuide = document.getElementById('af-default-generic');
+    const chips = container.querySelectorAll<HTMLButtonElement>('.af-brand-chip');
+    const brands = [...chips].map((chip) => chip.dataset.brand || '').filter((b) => b && b !== 'other');
+    const brandsWithPage = (container.dataset.brandsWithPage || '').split(',');
+    const chipLabel = (brand: string) => [...chips].find((c) => c.dataset.brand === brand)?.textContent?.trim() || brand;
+
+    /** Mostra una sola vista: messaggio di stato, guida generica e/o risultati. */
+    function show(view: { message?: string; link?: string; generic?: boolean; html?: string }) {
+      statusBox?.classList.toggle('hidden', !view.message);
+      if (statusText) statusText.textContent = view.message || '';
+      if (statusText && view.link) {
+        const link = document.createElement('a');
+        link.href = view.link;
+        link.textContent = container!.dataset.msgOpenBrand || '';
+        link.className = 'mt-3 block font-semibold text-blue-600 dark:text-blue-400 hover:underline';
+        statusText.append(link);
+      }
+      genericGuide?.classList.toggle('hidden', !view.generic);
+      results?.classList.toggle('hidden', !view.html);
+      if (results) results.innerHTML = view.html || '';
+    }
+
+    function syncChipState(activeBrand: string | null) {
+      const active = ['border-orange-400', 'text-orange-600', 'dark:border-orange-400', 'dark:text-orange-400', 'bg-orange-50', 'dark:bg-orange-900/20'];
+      chips.forEach((chip) => {
+        const isActive = chip.dataset.brand === activeBrand;
+        chip.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        active.forEach((cls) => chip.classList.toggle(cls, isActive));
+      });
+    }
+
+    // La vista dipende dai parametri dell'URL: ?brand=, ?model=, ?code=.
+    let applied: string | undefined;
+    let run = 0;
+    async function applyState() {
+      if (!window.location.search) {
+        const url = new URL(window.location.href);
+        url.search = '?brand=other';
+        window.history.replaceState(window.history.state, '', url.toString());
+      }
+      // Un clic su un link dell'indice (#...) fa scattare popstate senza cambiare la scelta.
+      if (window.location.search === applied) return;
+      applied = window.location.search;
+      const current = ++run;
+
+      const params = new URLSearchParams(window.location.search);
+      syncChipState(params.get('brand'));
+
+      // Marca dal parametro, oppure dall'inizio dello slug del modello (?model=cosori-caf-l501-kus).
+      const rawModel = params.get('model') || '';
+      const wanted = brands.find((b) => b === params.get('brand')) || brands.find((b) => rawModel.startsWith(`${b}-`));
+      let data: BrandData | undefined;
+      if (wanted) {
+        show({ message: container!.dataset.msgLoading });
+        try {
+          data = await loadBrand(lang, wanted);
+        } catch {
+          if (current !== run) return;
+          applied = undefined; // un nuovo clic sulla stessa marca riprova
+          show({
+            message: container!.dataset.msgLoadError,
+            link: `${container!.dataset.hubUrl}${brandsWithPage.includes(wanted) ? `${wanted}/` : ''}`,
+          });
+          return;
+        }
+        if (current !== run) return; // nel frattempo l'utente ha scelto un'altra marca
+      }
+
+      const { brand, model, code, symptom } = validateDiagnosticParams(params, data?.index || []);
+      if (model && data) {
+        if (!data.models[model]) {
+          show({ message: container!.dataset.msgModelNotFound, generic: true });
+          return;
+        }
+        show({ html: data.models[model] });
+        const details = results?.querySelector('details');
+        if (details) details.open = true;
+        // Il listener delle statistiche si registra dopo un import: un attimo di margine.
+        setTimeout(() => window.dispatchEvent(new CustomEvent('diagnostic-analytics-update', { detail: { container: results } })), 150);
+        const target = code ? document.getElementById(toSafeAnchorId(`model-${model}-error`, code)) : null;
+        if (target) {
+          const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          target.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'center' });
+          target.classList.add('ring-4', 'ring-blue-500', 'ring-opacity-50');
+          setTimeout(() => target.classList.remove('ring-4', 'ring-blue-500', 'ring-opacity-50'), 2000);
+        }
+      } else if (brand === 'other') {
+        show({ generic: true });
+      } else if (brand && data) {
+        // Nome dal pulsante della marca (brand-display.ts: «De'Longhi»), non dallo slug.
+        show({ message: (container!.dataset.msgBrandSelected || '').replace('{brand}', chipLabel(brand)), html: data.overview });
+      } else if (params.get('brand') && !brand) {
+        show({ message: container!.dataset.msgBrandNotFound, generic: true });
+      } else if (rawModel) {
+        show({ message: container!.dataset.msgModelNotFound, generic: true });
+      } else if (code || symptom) {
+        show({ message: container!.dataset.msgGenericGuidance, generic: true });
+      } else {
+        // Parametri estranei al filtro (per esempio quelli delle campagne): vista predefinita.
+        show({ generic: true });
+      }
+    }
+
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const url = new URL(window.location.href);
+        url.search = `?brand=${chip.dataset.brand}`;
+        url.hash = '';
+        window.history.pushState({}, '', url.toString());
+        applyState();
+      });
+    });
+    window.addEventListener('popstate', () => applyState(), { signal });
+    window.addEventListener('diagnostic-search-update', () => applyState(), { signal });
+
+    applyState();
+
+    // Checklist Logic
+    import('../../lib/air-fryer-local-storage').then(({ getChecklistKey, saveChecklistState, loadChecklistState }) => {
+      const checklists = document.querySelectorAll('.af-checklist');
+      checklists.forEach(list => {
+        const lang = list.getAttribute('data-lang') || 'it';
+        const scope = list.getAttribute('data-scope') || 'univ';
+        const record = list.getAttribute('data-record') || 'unknown';
+        const key = getChecklistKey(lang, scope, record);
+        
+        const checkboxes = list.querySelectorAll<HTMLInputElement>('input[type="checkbox"]');
+        if (checkboxes.length === 0) return;
+        
+        // Load state
+        const saved = loadChecklistState(key);
+        if (saved && saved.length === checkboxes.length) {
+          checkboxes.forEach((cb, i) => {
+            cb.checked = saved[i];
+          });
+        }
+        
+        // Save state on change
+        list.addEventListener('change', () => {
+          const states = Array.from(checkboxes).map(cb => cb.checked);
+          saveChecklistState(key, states);
+        });
+      });
+    });
+    
+
+
+    // M-1 Analytics: error_code_opened, symptom_opened, manual_opened
+    // Guard: track each code/symptom only once per page session to prevent duplicates
+    import('../../lib/analytics').then(({ trackEvent }) => {
+      const firedCodes = new Set<string>();
+      const firedSymptoms = new Set<string>();
+      const pathLang = window.location.pathname.split('/')[1] || 'it';
+
+      // Called by applyState after a model view is made visible
+      function trackVisibleCards(container: Element) {
+        // Error codes
+        container.querySelectorAll<HTMLElement>('[data-analytics-code]').forEach(el => {
+          const code = el.dataset.analyticsCode;
+          if (!code || firedCodes.has(code)) return;
+          firedCodes.add(code);
+          trackEvent('air_fryer_error_code_opened', {
+            lang: pathLang,
+            error_code: code,
+            severity: (el.dataset.analyticsSeverity as any) || undefined,
+            evidence_level: (el.dataset.analyticsEvidence as any) || undefined,
+            brand: el.dataset.analyticsBrand || undefined
+          });
+        });
+
+        // Symptoms
+        container.querySelectorAll<HTMLElement>('[data-analytics-symptom]').forEach(el => {
+          const sym = el.dataset.analyticsSymptom;
+          if (!sym || firedSymptoms.has(sym)) return;
+          firedSymptoms.add(sym);
+          trackEvent('air_fryer_symptom_opened', {
+            lang: pathLang,
+            symptom_key: sym,
+            severity: (el.dataset.analyticsSeverity as any) || undefined,
+            evidence_level: (el.dataset.analyticsEvidence as any) || undefined,
+            brand: el.dataset.analyticsBrand || undefined
+          });
+        });
+      }
+
+      // Listen for state updates to track visible cards
+      window.addEventListener('diagnostic-analytics-update', (e: Event) => {
+        const container = (e as CustomEvent).detail?.container;
+        if (container) trackVisibleCards(container);
+      }, { signal });
+
+      // Manual click delegation — fires only on explicit click, no URL sent
+      document.addEventListener('click', (e: MouseEvent) => {
+        const link = (e.target as Element).closest('[data-analytics-manual]') as HTMLElement | null;
+        if (!link) return;
+        trackEvent('air_fryer_manual_opened', {
+          lang: pathLang,
+          source_type: (link.dataset.analyticsSourceType as any) || 'manual'
+        });
+      }, { signal });
+    });
+  }
+
+  document.addEventListener('astro:page-load', initAirFryerDatabase);
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initAirFryerDatabase);
+  } else {
+    initAirFryerDatabase();
+  }
+</script>

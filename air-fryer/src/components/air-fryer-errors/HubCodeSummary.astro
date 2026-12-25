@@ -1,0 +1,111 @@
+---
+// Hub dei codici errore: cosa significano E1, E2, E3 ed E4 marca per marca, in due sezioni.
+// Stessi modelli e stessa logica delle pagine di marca (BrandIndexPage.astro):
+// una riga per marca + significato, con link al codice esatto nella pagina di marca.
+// Tutto il testo è nell'HTML statico e visibile (niente hidden, sr-only o <details>).
+import { ANCHORS, errorsHubText } from '../../data/i18n/errors-hub';
+import { pageErrorsSeoTranslations } from '../../data/i18n/page-errors-seo';
+import { getAirFryerErrorHubUrl } from '../../lib/air-fryer-error-routes';
+import { toSafeAnchorId } from '../../lib/air-fryer-anchor';
+import { withoutCodes } from '../../lib/air-fryer-brand-aggregation';
+import { brandDisplayName } from '../../lib/brand-display';
+import { byCode, displayCodesOf, firstSentences, listedModels, listModels, MAX_REPEATED, meaningKey, modelLabel, type ErrorLang } from '../../lib/error-code-text';
+
+export interface Props {
+  lang: ErrorLang;
+}
+
+const { lang } = Astro.props;
+const seoData = pageErrorsSeoTranslations[lang] || pageErrorsSeoTranslations['it'];
+const t = errorsHubText[lang];
+const hubUrl = getAirFryerErrorHubUrl(lang);
+
+// Solo E1–E4, anche scritti E01–E04 (display_code o aliases): Er. 1, E021, E12... restano esclusi.
+const SUMMARY_CODE = /^E0?([1-4])$/i;
+type SummaryRow = { brand: string; code: string; meaning: string; models: string[] };
+const groups = new Map<string, Map<string, SummaryRow>>();
+for (const m of listedModels) {
+  for (const c of m.error_codes || []) {
+    const parts = displayCodesOf(c);
+    if (parts.length === 0) continue;
+    // Per ogni codice della riga: il gruppo E1–E4 e il codice esatto della pagina di marca (per l'ancora).
+    const targets: { group: string; code: string }[] = [];
+    for (const p of parts) {
+      const hit = p.match(SUMMARY_CODE);
+      if (hit) targets.push({ group: `E${hit[1]}`, code: p });
+    }
+    if (targets.length === 0) {
+      const alias = (c.aliases || []).map((a: string) => String(a).trim().match(SUMMARY_CODE)).find(Boolean);
+      if (alias) targets.push({ group: `E${alias[1]}`, code: parts[0] });
+    }
+    const raw = c.localized?.[lang]?.diagnosis || '';
+    const meaning = firstSentences(raw);
+    for (const { group, code } of targets) {
+      const rows = groups.get(group) || new Map<string, SummaryRow>();
+      // E1 ed E01 della stessa marca con la stessa spiegazione stanno in una riga.
+      const key = `${m.brand_slug}|${withoutCodes(meaningKey(raw), [code.toLowerCase()])}`;
+      const row = rows.get(key) || { brand: m.brand_slug, code, meaning, models: [] };
+      if (meaning.length < row.meaning.length) row.meaning = meaning;
+      const label = modelLabel(m, lang);
+      if (!row.models.includes(label)) row.models.push(label);
+      rows.set(key, row);
+      groups.set(group, rows);
+    }
+  }
+}
+// Una spiegazione lunga della stessa marca non si ripete da una tabella all'altra: «Stesso significato di E1.»
+const shown = new Map<string, string>();
+const tables = ['E1', 'E2', 'E3', 'E4']
+  .map((group) => ({
+    group,
+    rows: [...(groups.get(group)?.values() || [])]
+      .filter((r) => r.meaning)
+      .sort((a, b) => a.brand.localeCompare(b.brand) || byCode(a.code, b.code) || b.models.length - a.models.length)
+      .map((r) => {
+        const key = `${r.brand}|${withoutCodes(r.meaning, [r.code])}`;
+        const first = r.meaning.length > MAX_REPEATED ? shown.get(key) : undefined;
+        if (first && first !== r.code) return { ...r, meaning: t.sameAs.replace('{code}', first) };
+        shown.set(key, r.code);
+        return r;
+      }),
+  }))
+  .filter((g) => g.rows.length > 0);
+const sections = [
+  { id: ANCHORS[lang].e12, h2: t.e12H2, intro: seoData.codeSummaryIntro, tables: tables.filter((x) => x.group <= 'E2') },
+  { id: ANCHORS[lang].e34, h2: t.e34H2, intro: '', tables: tables.filter((x) => x.group > 'E2') },
+].filter((s) => s.tables.length > 0);
+---
+
+{sections.map((section) => (
+  <section aria-labelledby={section.id} class="mb-14">
+    <h2 id={section.id} class="text-2xl font-bold text-slate-900 dark:text-white mb-4 scroll-mt-24">{section.h2}</h2>
+    {section.intro && <p class="tool-text text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-8">{section.intro}</p>}
+    {section.tables.map(({ group, rows }) => (
+      <div class="mb-10">
+        <h3 id={toSafeAnchorId('code', group)} class="text-xl font-bold text-slate-900 dark:text-white mb-4 scroll-mt-24">{(seoData.codeSummaryH3 || '').replace('{code}', group)}</h3>
+        <div class="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-700">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-slate-50 dark:bg-slate-800/60 text-slate-700 dark:text-slate-200 max-sm:sr-only">
+              <tr>
+                <th scope="col" class="px-4 py-3 font-bold">{seoData.colBrand}</th>
+                <th scope="col" class="px-4 py-3 font-bold">{seoData.brandColMeaning}</th>
+                <th scope="col" class="px-4 py-3 font-bold">{seoData.brandColModels}</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
+              {rows.map((row) => (
+                <tr class="bg-white dark:bg-slate-900/40 align-top max-sm:block max-sm:px-4 max-sm:py-3">
+                  <td class="sm:px-4 sm:py-3 max-sm:block whitespace-nowrap">
+                    <a href={`${hubUrl}${row.brand}/#${toSafeAnchorId('code', row.code)}`} class="font-bold text-orange-600 dark:text-orange-400 hover:underline">{brandDisplayName(row.brand)}</a>
+                  </td>
+                  <td class="sm:px-4 sm:py-3 max-sm:block max-sm:mt-1 text-slate-700 dark:text-slate-300 sm:min-w-[13rem]">{row.meaning}</td>
+                  <td class="sm:px-4 sm:py-3 max-sm:block max-sm:mt-1 text-slate-500 dark:text-slate-400 sm:min-w-[12rem]">{listModels(row.models, seoData.brandAndMore)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    ))}
+  </section>
+))}

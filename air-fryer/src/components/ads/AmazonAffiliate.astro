@@ -1,0 +1,261 @@
+---
+// Riquadro Amazon nella pagina + barra adesiva flottante con lo stesso prodotto.
+// Prodotti, negozi e ID per lingua: src/lib/affiliate.ts.
+import fs from 'node:fs';
+import path from 'node:path';
+import { AFFILIATE_UI, PRODUCTS, TOP3, asLang, productLink, type ProductId } from '../../lib/affiliate';
+
+export interface Props {
+  lang: string;
+  /** Un prodotto (scheda singola) oppure 'top3' (le friggitrici più scelte). */
+  product: ProductId | 'top3';
+  /** Testo dell'etichetta in alto: per le ricette "Consigliato per questa ricetta". */
+  forRecipe?: boolean;
+  /** false = solo barra adesiva, senza riquadro nella pagina (hub, home) */
+  inline?: boolean;
+  /** Marca della pagina (codici errore): aggiunge il pulsante "Friggitrici <marca>". */
+  brand?: string;
+  /** Mostra la barra adesiva in fondo allo schermo (default sì). */
+  sticky?: boolean;
+}
+
+const { lang: rawLang, product, forRecipe = false, brand, sticky = true, inline = true } = Astro.props;
+const lang = asLang(rawLang);
+const ui = AFFILIATE_UI[lang];
+
+const imageFor = (id: ProductId) => {
+  const rel = `/images/affiliate/${id}.webp`;
+  return fs.existsSync(path.join(process.cwd(), 'public', rel)) ? rel : null;
+};
+const item = (id: ProductId, withBrand?: string) => ({
+  id,
+  emoji: PRODUCTS[id].emoji,
+  image: imageFor(id),
+  ...PRODUCTS[id].text[lang],
+  href: productLink(lang, id, withBrand),
+});
+
+const isTop3 = product === 'top3';
+const main = isTop3 ? item('airfryer', brand) : item(product as ProductId);
+const top = isTop3 ? TOP3.map((id) => item(id)) : [];
+const brandHref = brand ? productLink(lang, 'airfryer', brand) : null;
+const rel = 'sponsored nofollow noopener';
+---
+
+{inline && (
+<aside class="aff-box hide-on-print my-10" data-aff-inline aria-label={ui.ad}>
+  {isTop3 ? (
+    <div class="rounded-3xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-5 md:p-6 shadow-sm">
+      <div class="flex items-start justify-between gap-3 mb-1">
+        <p class="font-extrabold text-lg md:text-xl text-slate-900 dark:text-white" style="font-family:'Montserrat',system-ui,sans-serif;">{ui.top3Title}</p>
+        <span class="aff-ad">{ui.ad}</span>
+      </div>
+      <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">{ui.top3Sub}</p>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        {top.map((p, i) => (
+          <a href={p.href} target="_blank" rel={rel} class="group flex sm:flex-col items-center gap-3 sm:text-center rounded-2xl border border-slate-200 dark:border-slate-700 p-3 hover:border-orange-300 dark:hover:border-orange-500/60 transition-colors">
+            <span class="aff-img w-20 h-16 sm:w-full sm:h-28 shrink-0 sm:order-2">
+              {p.image ? <img src={p.image} alt={p.name} loading="lazy" width="320" height="240" /> : <span aria-hidden="true" class="text-4xl">{p.emoji}</span>}
+            </span>
+            <span class="flex flex-col items-start sm:items-center gap-1.5 flex-1 min-w-0 sm:contents">
+              <span class={`aff-badge ${i === 0 ? 'aff-badge-green' : i === 1 ? 'aff-badge-blue' : 'aff-badge-orange'} sm:order-1`}>{i === 0 ? '⭐ ' : ''}{p.benefit}</span>
+              <span class="font-bold text-sm text-slate-900 dark:text-white sm:order-3">{p.name}</span>
+              <span class="aff-btn aff-btn-sm mt-0.5 sm:mt-0 sm:order-4">{ui.top3Cta}</span>
+            </span>
+          </a>
+        ))}
+      </div>
+      {brandHref && (
+        <div class="mt-3 flex flex-wrap gap-2">
+          <a href={main.href} target="_blank" rel={rel} class="aff-chip aff-chip-main">🔥 {PRODUCTS.airfryer.text[lang].name}</a>
+          <a href={brandHref} target="_blank" rel={rel} class="aff-chip">{ui.brandChip(brand!)}</a>
+        </div>
+      )}
+      <p class="aff-disc">{ui.disclosure}</p>
+    </div>
+  ) : (
+    <div class="grid grid-cols-1 sm:grid-cols-[150px_1fr] gap-4 sm:gap-5 rounded-3xl border-2 border-orange-200 dark:border-orange-900/70 bg-white dark:bg-slate-900 p-4 md:p-5 shadow-[0_6px_20px_rgba(234,88,12,0.08)]">
+      <a href={main.href} target="_blank" rel={rel} class="aff-img h-40 sm:h-[150px]" tabindex="-1" aria-hidden="true">
+        {main.image ? <img src={main.image} alt="" loading="lazy" width="320" height="320" /> : <span class="text-6xl">{main.emoji}</span>}
+      </a>
+      <div>
+        <div class="flex items-center justify-between gap-2">
+          <span class="aff-badge aff-badge-orange">{forRecipe ? `${main.emoji} ${ui.forRecipe}` : ui.recommended}</span>
+          <span class="aff-ad">{ui.ad}</span>
+        </div>
+        <p class="font-extrabold text-lg text-slate-900 dark:text-white mt-2 mb-1" style="font-family:'Montserrat',system-ui,sans-serif;">{main.name}</p>
+        <p class="text-sm text-slate-600 dark:text-slate-300 mb-3"><span class="text-green-600 font-black">✓</span> {main.benefit}</p>
+        <a href={main.href} target="_blank" rel={rel} class="aff-btn w-full sm:w-auto">{ui.cta} <small>{main.href.split('/')[2].replace('www.', '')}</small></a>
+        <p class="aff-disc">{ui.disclosure}</p>
+      </div>
+    </div>
+  )}
+</aside>
+)}
+
+{sticky && (
+  <div class="aff-sticky hide-on-print" data-aff-sticky role="complementary" aria-label={ui.ad}>
+    <span class="aff-sticky-ad">{ui.ad}</span>
+    <a href={main.href} target="_blank" rel={rel} class="aff-sticky-link">
+      <span class="aff-sticky-thumb">
+        {main.image ? <img src={main.image} alt="" loading="lazy" width="96" height="96" /> : <span aria-hidden="true" class="text-2xl">{main.emoji}</span>}
+      </span>
+      <span class="min-w-0 flex-1">
+        <span class="aff-sticky-kicker"><span class="aff-dot"></span>{forRecipe ? ui.stickyRecipe : ui.recommended}</span>
+        <span class="aff-sticky-name">{main.name}</span>
+        <span class="aff-sticky-benefit">{main.benefit}</span>
+      </span>
+      <span class="aff-btn aff-btn-sm shrink-0"><span class="aff-cta-long hidden sm:inline">{ui.cta}</span><span class="aff-cta-short sm:hidden">{ui.ctaShort}</span></span>
+    </a>
+    <button type="button" class="aff-sticky-close" data-aff-close aria-label={ui.close}>×</button>
+  </div>
+)}
+
+<style is:global>
+  .aff-ad { font: 800 10px 'Montserrat', system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #64748b; background: #f1f5f9; border: 1px solid #e2e8f0; border-radius: 999px; padding: 3px 8px; white-space: nowrap; }
+  .dark .aff-ad { background: #1e293b; border-color: #334155; color: #94a3b8; }
+  .aff-badge { display: inline-flex; align-items: center; gap: 4px; font: 800 11px 'Montserrat', system-ui, sans-serif; text-transform: uppercase; letter-spacing: .04em; padding: 4px 9px; border-radius: 999px; }
+  .aff-badge-orange { background: #ffedd5; color: #9a3412; } .dark .aff-badge-orange { background: #431407; color: #fdba74; }
+  .aff-badge-green { background: #dcfce7; color: #166534; } .dark .aff-badge-green { background: #052e16; color: #86efac; }
+  .aff-badge-blue { background: #dbeafe; color: #1e40af; } .dark .aff-badge-blue { background: #172554; color: #93c5fd; }
+  .aff-img { position: relative; display: grid; place-items: center; background: #fff; border-radius: 14px; border: 1px solid #f1f5f9; overflow: hidden; }
+  .aff-img img { position: absolute; inset: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; }
+  .dark .aff-img { border-color: #1e293b; }
+  .aff-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: #FFD814; border: 1px solid #FCD200; color: #0f1111; font: 800 14px 'Montserrat', system-ui, sans-serif; padding: 11px 18px; border-radius: 999px; box-shadow: 0 2px 6px rgba(213,169,0,.35); white-space: nowrap; transition: background .2s, transform .2s; }
+  .aff-btn:hover { background: #F7CA00; transform: translateY(-1px); }
+  .aff-btn small { font: 700 11px system-ui, sans-serif; opacity: .75; }
+  .aff-btn-sm { padding: 9px 13px; font-size: 12.5px; }
+  .aff-chip { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 999px; background: #fff; border: 1px solid #fdba74; color: #9a3412; font: 700 13px system-ui, sans-serif; }
+  .dark .aff-chip { background: #1e293b; border-color: #9a3412; color: #fdba74; }
+  .aff-chip-main { background: #ea580c; border-color: #ea580c; color: #fff; }
+  .aff-disc { font-size: 11px; color: #94a3b8; margin-top: 10px; line-height: 1.4; }
+
+  /* Barra adesiva flottante */
+  .aff-sticky { position: fixed; z-index: 60; left: 12px; right: 12px; bottom: calc(14px + env(safe-area-inset-bottom)); max-width: 760px; margin: 0 auto;
+    background: rgba(255,255,255,.9); -webkit-backdrop-filter: blur(14px) saturate(1.4); backdrop-filter: blur(14px) saturate(1.4);
+    border: 1px solid rgba(251,146,60,.35); border-radius: 20px; box-shadow: 0 12px 30px rgba(15,23,42,.18), 0 2px 6px rgba(15,23,42,.08);
+    transform: translateY(140%); opacity: 0; pointer-events: none; transition: transform .35s cubic-bezier(.2,.8,.2,1), opacity .25s; }
+  .dark .aff-sticky { background: rgba(15,23,42,.9); border-color: rgba(251,146,60,.3); box-shadow: 0 12px 30px rgba(0,0,0,.55); }
+  .aff-sticky.aff-show { transform: none; opacity: 1; pointer-events: auto; }
+  .aff-sticky-link { display: flex; align-items: center; gap: 10px; padding: 9px 10px; }
+  .aff-sticky-thumb { width: 46px; height: 46px; flex: none; border-radius: 13px; background: #fff; border: 1px solid #f1f5f9; display: grid; place-items: center; overflow: hidden; }
+  .aff-sticky-thumb img { width: 100%; height: 100%; object-fit: contain; }
+  .aff-sticky-kicker { display: flex; align-items: center; gap: 6px; font: 800 10px 'Montserrat', system-ui, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #c2410c; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dark .aff-sticky-kicker { color: #fdba74; }
+  .aff-dot { width: 6px; height: 6px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 3px rgba(34,197,94,.2); flex: none; }
+  .aff-sticky-name { display: block; font: 800 13.5px/1.2 'Montserrat', system-ui, sans-serif; color: #0f172a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 2px; }
+  .dark .aff-sticky-name { color: #f8fafc; }
+  .aff-sticky-benefit { display: block; font-size: 11.5px; color: #64748b; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dark .aff-sticky-benefit { color: #94a3b8; }
+  .aff-sticky-close { position: absolute; top: -9px; right: -6px; width: 26px; height: 26px; border-radius: 50%; background: #0f172a; color: #fff; font: 700 15px/26px system-ui, sans-serif; text-align: center; box-shadow: 0 2px 6px rgba(0,0,0,.25); cursor: pointer; }
+  .dark .aff-sticky-close { background: #e2e8f0; color: #0f172a; }
+  .aff-sticky-ad { position: absolute; left: 16px; top: -9px; font: 800 9px 'Montserrat', system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; background: #f1f5f9; color: #64748b; border: 1px solid #e2e8f0; border-radius: 999px; padding: 3px 7px; }
+  .dark .aff-sticky-ad { background: #1e293b; color: #94a3b8; border-color: #334155; }
+  @media (min-width: 768px) {
+    .aff-sticky { bottom: calc(22px + env(safe-area-inset-bottom)); }
+    .aff-sticky-link { gap: 16px; padding: 12px 14px; }
+    .aff-sticky-thumb { width: 60px; height: 60px; }
+    .aff-sticky-name { font-size: 16px; }
+    .aff-sticky-benefit { font-size: 13px; }
+  }
+  /* Scheda laterale (computer con spazio libero a destra del contenuto): stessa barra, impaginata in verticale. */
+  .aff-sticky.aff-rail { right: auto; bottom: auto; top: 50%; width: 172px; max-width: none; margin: 0; transform: translate(130%, -50%); }
+  .aff-sticky.aff-rail.aff-show { transform: translateY(-50%); }
+  .aff-rail .aff-sticky-link { flex-direction: column; align-items: stretch; gap: 10px; padding: 18px 12px 12px; text-align: center; }
+  .aff-rail .aff-sticky-thumb { width: 100%; height: 112px; border-radius: 14px; }
+  .aff-rail .aff-sticky-kicker { justify-content: center; white-space: normal; }
+  .aff-rail .aff-sticky-name { white-space: normal; font-size: 14px; line-height: 1.25; }
+  .aff-rail .aff-sticky-benefit { white-space: normal; font-size: 12px; line-height: 1.35; margin-top: 4px; }
+  .aff-rail .aff-btn { width: 100%; padding: 9px 10px; font-size: 13px; }
+  .aff-rail .aff-cta-long { display: none !important; }
+  .aff-rail .aff-cta-short { display: inline !important; }
+  .aff-rail .aff-sticky-ad { left: 12px; }
+  @media (prefers-reduced-motion: reduce) { .aff-sticky { transition: none; } }
+  @media print { .aff-sticky, .aff-box { display: none !important; } }
+</style>
+
+<script is:inline>
+  // Barra adesiva: compare dopo una schermata di scorrimento, sparisce quando il
+  // riquadro Amazon della pagina o il footer sono visibili; chiusa con la X
+  // non torna per 7 giorni. Stesso testo su tutte le pagine: Astro lo esegue
+  // una volta sola e la barra di ogni pagina viene collegata una sola volta.
+  document.addEventListener('astro:page-load', () => {
+    const bar = document.querySelector('[data-aff-sticky]');
+    if (!bar || bar.dataset.bound === 'true') return;
+    bar.dataset.bound = 'true';
+    // Spostata nel body: un antenato con transform/filtri renderebbe "fixed" relativo a lui.
+    document.body.appendChild(bar);
+    const KEY = 'crispissimo-aff-sticky-hidden-until';
+    try { if (Number(localStorage.getItem(KEY) || 0) > Date.now()) { bar.remove(); return; } } catch (e) {}
+    const inline = document.querySelector('[data-aff-inline]');
+    const footer = document.querySelector('footer');
+    let inlineVisible = false;
+    let footerVisible = false;
+    // Computer: se a destra del contenuto c'è spazio per la scheda (172px + margini),
+    // la barra diventa una scheda laterale sempre visibile; altrimenti resta in basso.
+    const RAIL_SPACE = 172 + 16 + 20;
+    let rail = false;
+    let wide = []; // blocchi a tutta larghezza (foto grande in cima alla ricetta): la scheda si nasconde quando ci passa sopra
+    function measureRail() {
+      let right = 0;
+      wide = [];
+      if (window.innerWidth >= 1280) {
+        const main = document.querySelector('main');
+        if (main) for (const el of main.querySelectorAll('*')) {
+          const r = el.getBoundingClientRect();
+          if (r.width <= 0 || r.height <= 0) continue;
+          if (r.width >= window.innerWidth * 0.9) {
+            if (!wide.some((w) => w.contains(el))) wide.push(el);
+            continue;
+          }
+          if (!wide.some((w) => w.contains(el))) right = Math.max(right, r.right);
+        }
+      }
+      rail = window.innerWidth >= 1280 && right > 0 && window.innerWidth - right >= RAIL_SPACE;
+      bar.classList.toggle('aff-rail', rail);
+      // Centrata nello spazio vuoto tra il contenuto e il bordo destro dello schermo.
+      bar.style.left = rail ? `${Math.round(right + (window.innerWidth - right - bar.offsetWidth) / 2)}px` : '';
+    }
+    function wideUnderRail() {
+      const top = window.innerHeight / 2 - 180, bottom = window.innerHeight / 2 + 180;
+      return wide.some((el) => { const r = el.getBoundingClientRect(); return r.bottom > top && r.top < bottom; });
+    }
+    function update() {
+      let show;
+      if (rail) {
+        show = !footerVisible && !wideUnderRail();
+      } else {
+        // Dopo una schermata di scorrimento (pagine corte: prima, altrimenti non comparirebbe mai).
+        const room = document.documentElement.scrollHeight - window.innerHeight;
+        const threshold = Math.min(window.innerHeight, room * 0.4);
+        show = window.scrollY > threshold && !inlineVisible && !footerVisible;
+      }
+      bar.classList.toggle('aff-show', show);
+    }
+    let resizeTimer = 0;
+    function onResize() {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => { measureRail(); update(); }, 200);
+    }
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.target === inline) inlineVisible = e.isIntersecting;
+        if (e.target === footer) footerVisible = e.isIntersecting;
+      });
+      update();
+    });
+    if (inline) io.observe(inline);
+    if (footer) io.observe(footer);
+    const ac = new AbortController();
+    window.addEventListener('scroll', update, { passive: true, signal: ac.signal });
+    window.addEventListener('resize', onResize, { passive: true, signal: ac.signal });
+    document.addEventListener('astro:before-swap', () => { ac.abort(); io.disconnect(); }, { once: true });
+    bar.querySelector('[data-aff-close]').addEventListener('click', () => {
+      bar.classList.remove('aff-show');
+      try { localStorage.setItem(KEY, String(Date.now() + 7 * 24 * 60 * 60 * 1000)); } catch (e) {}
+      setTimeout(() => bar.remove(), 400);
+    });
+    measureRail();
+    update();
+  });
+</script>
