@@ -2602,7 +2602,8 @@
       "Mezclar en un recipiente el almidón de maíz, la mitad del queso Parmesano, el ajo en polvo, la sal y la pimienta.",
       "Añadir las alitas a la mezcla y remover para cubrirlas de forma uniforme.",
       "Precalentar a 195 °C.",
-      "Disponer las alitas en la cesta de cocción, rociar con aceite y cocinar durante 25 minutos, volteándolas a mitad de la cocción.",
+      "Disponer las alitas en la cesta de cocción, rociar con aceite y cocinar durante 25 minutos.",
+      "Voltear las alitas a mitad de la cocción para obtener un dorado uniforme.",
       "Retirar y espolvorear inmediatamente con el queso Parmesano restante."
     ],
     "source": "RicetteFriggitriceAria",
@@ -3713,8 +3714,10 @@
       "Atemperar la masa y extenderla sobre una superficie ligeramente enharinada.",
       "Distribuir sobre la masa las lonchas de jamón cocido, queso provolone, mozzarella y el pimiento rojo, dejando un borde libre de 2 cm.",
       "Enrollar la masa sobre sí misma, comenzando por el lado más largo. Sellar firmemente los bordes para contener el relleno.",
-      "Mezclar el huevo con la leche y pincelar la superficie del rollo. Espolvorear con sal, orégano y ajo en polvo al gusto.",
-      "Precalentar la freidora de aire a 175°C. Colocar el rollo en la cesta y cocinar durante 20 minutos. Girar a mitad de cocción para un dorado uniforme."
+      "Mezclar el huevo con la leche y pincelar la superficie del rollo.",
+      "Espolvorear con sal, orégano y ajo en polvo al gusto.",
+      "Precalentar la freidora de aire a 175°C.",
+      "Colocar el rollo en la cesta y cocinar durante 20 minutos. Girar a mitad de cocción para un dorado uniforme."
     ],
     "source": "Cosori",
     "tip": "Realizar pequeños cortes en la superficie antes de la cocción para permitir la salida del vapor y evitar que la masa se hinche.",
@@ -3833,10 +3836,10 @@
     "description": "Obtén el clásico sabor a brasa californiana directamente en casa sin llenar la cocina de humo. El 'Rub' de hierbas secas forma una costra deliciosa en este chuletón súper proteico en apenas 7 minutos.",
     "instructions": [
       "Mezclar en un recipiente el ajo en polvo, la cebolla en polvo, el orégano, el romero, la salvia y la pimienta de Cayena.",
-      "Pincelar el chuletón con aceite de oliva y recubrirlo uniformemente con la mezcla de especias, presionando para que se adhiera.",
+      "Pincelar el chuletón con aceite de oliva por toda la superficie.",
+      "Recubrirlo uniformemente con la mezcla de especias, presionando para que se adhiera.",
       "Precalentar el dispositivo de cocción a 200°C.",
-      "Colocar el chuletón en la cesta y cocinar durante 7 minutos, volteándolo a mitad del tiempo de cocción.",
-      "Al finalizar la cocción, retirar la carne y dejarla reposar antes de cortarla en rodajas."
+      "Colocar el chuletón en la cesta y cocinar durante 7 minutos, volteándolo a mitad del tiempo de cocción. Al finalizar la cocción, retirar la carne y dejarla reposar antes de cortarla en rodajas."
     ],
     "source": "Cosori",
     "tip": "Dejar reposar la carne durante 10 minutos después de la cocción para una redistribución óptima de los jugos.",
@@ -3999,11 +4002,9 @@
     "instructions": [
       "En un bol, mezclar la carne de ternera picada, la salsa Worcestershire, la mostaza, la cebolla rallada, el huevo, sal y pimienta.",
       "Dividir la mezcla en 4 porciones iguales y formar las hamburguesas. Refrigerar durante 1 hora.",
-      "Pincelar las hamburguesas con aceite de oliva.",
-      "Precalentar el dispositivo de cocción a 200°C.",
+      "Pincelar las hamburguesas con aceite de oliva. Precalentar el dispositivo de cocción a 200°C.",
       "Cocinar durante 9 minutos, volteando a mitad de cocción.",
-      "Añadir una loncha de queso sobre cada hamburguesa durante el último minuto de cocción.",
-      "Montar las hamburguesas en los panecillos y servir."
+      "Añadir una loncha de queso sobre cada hamburguesa durante el último minuto de cocción. Montar las hamburguesas en los panecillos y servir."
     ],
     "source": "Cosori",
     "tip": "Para un sabor más intenso, añadir ajo en polvo o pimentón ahumado a la mezcla de carne. Tostar ligeramente los panecillos antes de montar las hamburguesas.",
@@ -4884,10 +4885,8 @@
       "Cortar cada rebanada de pan en 3 bastones de igual tamaño.",
       "En un recipiente hondo, batir los huevos. Incorporar la leche, el sirope de arce y el extracto de vainilla. Mezclar hasta obtener una preparación homogénea.",
       "En un plato llano, mezclar el azúcar granulado con la canela en polvo.",
-      "Precalentar el dispositivo a 175°C.",
-      "Sumergir cada bastón de pan en la mezcla de huevo, asegurando que quede impregnado, y colocarlo en la cesta.",
-      "Cocinar durante 10 minutos, girando los bastones a mitad de cocción.",
-      "Una vez cocidos, retirar y rebozar inmediatamente en la mezcla de azúcar y canela."
+      "Precalentar el dispositivo a 175°C. Sumergir cada bastón de pan en la mezcla de huevo, asegurando que quede impregnado, y colocarlo en la cesta.",
+      "Cocinar durante 10 minutos, girando los bastones a mitad de cocción. Una vez cocidos, retirar y rebozar inmediatamente en la mezcla de azúcar y canela."
     ],
     "source": "Cosori",
     "tip": "Girar los bastones a mitad de cocción para asegurar una cocción uniforme. Rebozar los bastones en la mezcla de azúcar y canela mientras todavía están calientes para garantizar una mejor adherencia.",
@@ -5487,13 +5486,11 @@
     ],
     "description": "¿Cómo conseguir la famosa 'cúpula' alta y dorada de los muffins de pastelería? El vórtice de aire de la freidora empuja el levado hacia arriba de forma explosiva en 20 minutos.",
     "instructions": [
-      "Precalentar la freidora de aire a 170°C.",
-      "Derretir la mantequilla y dejar que se temple.",
-      "En un recipiente, mezclar la leche con los huevos y la mantequilla derretida.",
+      "Derretir la mantequilla y dejar que se temple. En un recipiente, mezclar la leche con los huevos y la mantequilla derretida.",
       "En otro recipiente, combinar los ingredientes secos: harina, azúcar, levadura y gotas de chocolate.",
       "Verter la mezcla de líquidos sobre los ingredientes secos. Integrar con una espátula realizando pocos movimientos, hasta que la harina esté hidratada.",
       "Distribuir la masa en moldes para muffins, llenándolos hasta tres cuartas partes de su capacidad.",
-      "Hornear durante 20 minutos. Verificar la cocción introduciendo un palillo en el centro; este debe salir limpio."
+      "Colocar los moldes en la freidora de aire precalentada a 170°C y cocinar durante 20 minutos. Verificar la cocción introduciendo un palillo en el centro; este debe salir limpio."
     ],
     "source": "Tefal",
     "tip": "Para obtener una cúpula más alta, refrigerar la masa en los moldes durante 30 minutos antes de hornear.",
@@ -5899,10 +5896,13 @@
     "description": "Alta repostería francesa en minutos. Un postre de textura etérea y centro fundente que impresiona por su volumen y su profundo sabor a cacao.",
     "instructions": [
       "Batir la yema de huevo con el almidón de maíz en un bol.",
-      "Llevar la leche a ebullición con la mayor parte del azúcar. Verter sobre la mezcla de yema y almidón. Devolver la preparación al fuego y cocinar hasta que espese.",
-      "Retirar del fuego y añadir el chocolate picado. Remover hasta su completa disolución.",
-      "Montar las 3 claras a punto de nieve firme. Incorporar las claras a la crema de chocolate tibia con movimientos envolventes.",
-      "Engrasar cuatro moldes individuales con mantequilla y espolvorear con azúcar, eliminando el exceso. Rellenar los moldes hasta 2/3 de su capacidad.",
+      "Llevar la leche a ebullición con la mayor parte del azúcar. Verter sobre la mezcla de yema y almidón, batiendo constantemente.",
+      "Devolver la preparación al fuego y cocinar, removiendo, hasta que espese.",
+      "Retirar del fuego y añadir el chocolate picado. Remover hasta su completa disolución. Dejar templar.",
+      "Montar las 3 claras a punto de nieve firme.",
+      "Incorporar las claras a la crema de chocolate tibia con movimientos envolventes.",
+      "Engrasar cuatro moldes individuales con mantequilla y espolvorear con azúcar, eliminando el exceso.",
+      "Rellenar los moldes hasta 2/3 de su capacidad.",
       "Cocinar a 165°C durante 13 minutos. Servir inmediatamente espolvoreado con azúcar glas."
     ],
     "source": "Cosori",
@@ -5979,9 +5979,11 @@
     "description": "Lleva el brunch a otro nivel. Pan brioche esponjoso relleno de suave queso crema, dorado hasta quedar crujiente por fuera y fundente por dentro.",
     "instructions": [
       "Realizar un corte en el centro de cada rebanada de brioche para crear un bolsillo y rellenar con el queso crema.",
-      "Batir los huevos con la leche, la nata, 40 g de azúcar y 3 g de canela en polvo.",
-      "Precalentar a 175°C. Mezclar en un plato el azúcar y la canela restantes.",
-      "Sumergir cada rebanada rellena en la mezcla de huevo. Colocar en la cesta engrasada y cocinar 10 minutos, volteando a mitad de cocción.",
+      "Batir los huevos con la leche y la nata.",
+      "Añadir 40 g de azúcar y 3 g de canela en polvo a la mezcla de huevo y batir. Mezclar en un plato el azúcar y la canela restantes.",
+      "Precalentar a 175°C.",
+      "Sumergir cada rebanada rellena en la mezcla de huevo. Colocar en la cesta engrasada.",
+      "Cocinar 10 minutos, volteando a mitad de cocción.",
       "Al retirar, rebozar inmediatamente en la mezcla de azúcar y canela. Decorar con pistachos picados y servir."
     ],
     "source": "Cosori",
@@ -6176,8 +6178,7 @@
     "instructions": [
       "Cortar los muffins ingleses por la mitad para obtener cuatro bases.",
       "Tostar las bases de muffin a 170°C durante 3 minutos.",
-      "Retirar las bases y cubrir cada una con salsa de tomate.",
-      "Cortar la mozzarella en tiras y disponerla sobre el tomate. Cortar las aceitunas en rodajas y distribuirlas sobre la mozzarella.",
+      "Retirar las bases y cubrir cada una con salsa de tomate. Cortar la mozzarella en tiras y disponerla sobre el tomate. Cortar las aceitunas en rodajas y distribuirlas sobre la mozzarella.",
       "Colocar las pizzas en el dispositivo y cocinar a 170°C durante 5 minutos, hasta que el queso esté fundido y dorado."
     ],
     "source": "Tefal",
@@ -6221,8 +6222,7 @@
       "Aparte, batir el huevo con el zumo, la ralladura de naranja y el aceite.",
       "Verter la mezcla líquida sobre los ingredientes secos. Integrar con una espátula, sin trabajar la masa en exceso.",
       "Distribuir la masa en 8 moldes para muffins, llenándolos hasta 3/4 de su capacidad.",
-      "Colocar los moldes en el cestillo. Cocinar a 150°C durante 15 minutos.",
-      "Verificar la cocción insertando un palillo en el centro; este debe salir limpio antes de retirar."
+      "Colocar los moldes en el cestillo. Cocinar a 150°C durante 15 minutos. Verificar la cocción insertando un palillo en el centro; este debe salir limpio antes de retirar."
     ],
     "source": "Cosori",
     "tip": "Para un resultado óptimo, utilizar todos los ingredientes a temperatura ambiente.",
@@ -6309,8 +6309,7 @@
       "Aparte, tamizar y combinar la harina, la levadura química, el bicarbonato sódico y la sal. Incorporar los ingredientes secos a la mezcla líquida y remover hasta obtener una masa homogénea.",
       "Añadir los arándanos, previamente enharinados, e integrar con movimientos envolventes.",
       "Distribuir la masa en moldes para muffins.",
-      "Colocar los moldes en el dispositivo de cocción y cocinar a 150°C durante 15 minutos.",
-      "Retirar y dejar enfriar sobre una rejilla antes de servir."
+      "Colocar los moldes en el dispositivo de cocción y cocinar a 150°C durante 15 minutos. Retirar y dejar enfriar sobre una rejilla antes de servir."
     ],
     "source": "Cosori",
     "tip": "Enharinar los arándanos antes de incorporarlos a la masa evita que se depositen en el fondo durante la cocción. Integrarlos con suavidad para no romperlos y teñir la masa.",
@@ -6349,8 +6348,7 @@
     "instructions": [
       "Triturar la pulpa de los plátanos con un tenedor en un bol.",
       "Batir la mantequilla con el azúcar hasta obtener una mezcla cremosa. Incorporar el huevo y continuar batiendo hasta integrar.",
-      "Añadir el puré de plátano a la mezcla. En otro recipiente, mezclar la harina, el bicarbonato de sodio y la sal.",
-      "Incorporar los ingredientes secos a los húmedos y mezclar hasta obtener una masa homogénea.",
+      "Añadir el puré de plátano a la mezcla. En otro recipiente, mezclar la harina, el bicarbonato de sodio y la sal. Incorporar los ingredientes secos a los húmedos y mezclar hasta obtener una masa homogénea.",
       "Agregar las nueces troceadas con una espátula. Verter la masa en un molde para plumcake pequeño, previamente engrasado y enharinado.",
       "Colocar el molde en la cesta. Cocinar a 150°C durante 40 minutos, o hasta que al insertar un palillo en el centro, este salga limpio."
     ],
@@ -6464,13 +6462,11 @@
     ],
     "description": "¡Usa tu freidora de aire como una tostadora potenciada! Asa pimientos y champiñones en minutos, luego tuesta los bagels y rellénalos para un almuerzo vegetariano sano, colorido y sabroso.",
     "instructions": [
-      "Limpiar los pimientos, retirando semillas y filamentos blancos, y cortarlos en tiras gruesas.",
-      "Limpiar los champiñones y cortarlos en láminas o cuartos.",
+      "Limpiar los pimientos, retirando semillas y filamentos blancos, y cortarlos en tiras gruesas. Limpiar los champiñones y cortarlos en láminas o cuartos.",
       "En un bol, mezclar las verduras con el aceite de oliva y el orégano.",
       "Asar las verduras a 200°C durante 12 minutos, removiendo a mitad del tiempo de cocción.",
       "Cortar los bagels por la mitad y tostarlos a 200°C durante los últimos 5 minutos de cocción de las verduras.",
-      "En un recipiente aparte, mezclar el queso crema con la mostaza en grano hasta obtener una crema homogénea.",
-      "Untar la base de cada bagel con la crema de queso, añadir las verduras asadas calientes y cubrir con la otra mitad del pan."
+      "En un recipiente aparte, mezclar el queso crema con la mostaza en grano hasta obtener una crema homogénea. Untar la base de cada bagel con la crema de queso, añadir las verduras asadas calientes y cubrir con la otra mitad del pan."
     ],
     "source": "Tefal",
     "isItalian": false,
@@ -6512,8 +6508,7 @@
       "Disponer el panko en un plato hondo.",
       "Sumergir cada ramillete de coliflor en la masa y, seguidamente, rebozar en el panko, presionando para asegurar una cobertura uniforme.",
       "Disponer los ramilletes en la cesta, separados entre sí. Rociar con aceite. Cocinar a 170°C durante 27 minutos.",
-      "En un bol grande, mezclar la salsa picante con el aceite.",
-      "Finalizada la cocción, transferir los bocados de coliflor calientes al bol con la salsa y mezclar hasta cubrirlos por completo."
+      "En un bol grande, mezclar la salsa picante con el aceite. Finalizada la cocción, transferir los bocados de coliflor calientes al bol con la salsa y mezclar hasta cubrirlos por completo."
     ],
     "source": "Ninja",
     "tip": "Para una cobertura uniforme, mezclar los bocados con la salsa en un bol grande utilizando movimientos envolventes.",
@@ -6549,11 +6544,11 @@
     ],
     "description": "Si odias el olor del brócoli hervido, esta receta te salvará. Cocinado con aire a baja temperatura (150°C) durante 10 minutos, el brócoli se tuesta manteniendo su crujido y sabor intenso.",
     "instructions": [
-      "Mezclar los floretes de brócoli con el aceite de oliva.",
-      "Incorporar el ajo en polvo, la sal y la pimienta. Mezclar hasta cubrir uniformemente los floretes.",
-      "Disponer el brócoli en la cesta y cocinar a 150°C.",
-      "A mitad de cocción, agitar la cesta para garantizar un tostado uniforme.",
-      "Transcurridos los diez minutos, servir inmediatamente."
+      "Separar el brócoli en floretes de tamaño uniforme.",
+      "Mezclar los floretes con el aceite de oliva, el ajo en polvo, la sal y la pimienta hasta cubrirlos uniformemente.",
+      "Disponer el brócoli en la cesta en una sola capa.",
+      "Cocinar a 150°C durante 10 minutos.",
+      "A mitad de cocción, agitar la cesta para garantizar un tostado uniforme. Servir inmediatamente."
     ],
     "source": "Cosori",
     "tip": "Cortar los floretes en tamaños uniformes para garantizar una cocción homogénea.",
@@ -7459,10 +7454,8 @@
       "Mezclar 90 g de harina con la mantequilla fría hasta obtener una consistencia arenosa.",
       "Añadir el agua helada y amasar hasta formar una bola. Envolver en film transparente y refrigerar durante una hora.",
       "En un recipiente, mezclar las láminas de pera con el almidón de maíz y el azúcar moreno.",
-      "Estirar la masa refrigerada sobre una superficie enharinada hasta formar un círculo. Disponer el relleno de pera en el centro, dejando un borde libre.",
-      "Plegar los bordes de la masa sobre el relleno. Pincelar los bordes con huevo batido y espolvorear con azúcar.",
-      "Cocinar a 160 °C durante 45 minutos.",
-      "Decorar con nueces tostadas y miel antes de servir."
+      "Estirar la masa refrigerada sobre una superficie enharinada hasta formar un círculo. Disponer el relleno de pera en el centro, dejando un borde libre. Plegar los bordes de la masa sobre el relleno. Pincelar los bordes con huevo batido y espolvorear con azúcar.",
+      "Cocinar a 160 °C durante 45 minutos. Decorar con nueces tostadas y miel antes de servir."
     ],
     "source": "Cosori",
     "tip": "Para obtener un acabado dorado y crujiente, pincelar los bordes de la masa con huevo batido y espolvorear azúcar moreno antes de la cocción.",
@@ -7802,8 +7795,8 @@
       "Enjuagar las gambas y secarlas completamente con papel absorbente.",
       "En un bol, mezclar las gambas con el aceite de oliva y las especias.",
       "Precalentar a 190°C.",
-      "Disponer las gambas en una sola capa en la cesta. Cocinar durante 5 minutos, agitando la cesta a mitad de cocción para una cocción uniforme.",
-      "Servir inmediatamente, aderezando con zumo de cítricos al gusto."
+      "Disponer las gambas en una sola capa en la cesta. Cocinar durante 5 minutos.",
+      "Agitar la cesta a mitad de cocción para una cocción uniforme. Servir inmediatamente, aderezando con zumo de cítricos al gusto."
     ],
     "source": "Cosori",
     "tip": "Vigilar la cocción para no exceder el tiempo indicado y evitar una textura gomosa. Agitar la cesta a mitad del tiempo es fundamental para una cocción uniforme.",
@@ -8343,8 +8336,7 @@
       "Incorporar las verduras cocidas y escurridas, y mezclar.",
       "Engrasar un molde antiadherente o de silicona con aceite en aerosol.",
       "Verter la mezcla en el molde.",
-      "Cocinar en un dispositivo precalentado a 160°C durante 15 minutos.",
-      "Verificar que el centro esté cuajado y la superficie dorada antes de servir."
+      "Cocinar en un dispositivo precalentado a 160°C durante 15 minutos. Verificar que el centro esté cuajado y la superficie dorada antes de servir."
     ],
     "source": "Ninja",
     "tip": "Asegurar que las verduras estén previamente cocidas y completamente escurridas para evitar un exceso de humedad en el centro de la frittata.",
@@ -8381,8 +8373,7 @@
     ],
     "description": "¿Alguna vez has probado el queso a la parrilla que 'cruje'? El Halloumi en la freidora de aire se vuelve dorado y crujiente por fuera sin derretirse, creando una brocheta vegetariana sabrosísima en solo 12 minutos.",
     "instructions": [
-      "Mezclar en un recipiente los cubos de queso, el calabacín, los tomates cherry y la cebolla.",
-      "Sazonar con aceite de oliva, orégano y pimienta negra. No añadir sal, ya que el queso es salado.",
+      "Mezclar en un recipiente los cubos de queso, el calabacín, los tomates cherry y la cebolla. Sazonar con aceite de oliva, orégano y pimienta negra. No añadir sal, ya que el queso es salado.",
       "Ensartar los ingredientes en las brochetas, alternándolos.",
       "Colocar las brochetas en la cesta precalentada a 190°C.",
       "Cocinar durante 12 minutos. A mitad de cocción, girar las brochetas con unas pinzas.",

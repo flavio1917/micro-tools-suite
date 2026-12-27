@@ -2765,10 +2765,10 @@
     "description": "L’équilibre parfait entre la douceur du miel et le feu de la sriracha. Faites cuire les ailes à la friteuse à air jusqu’à ce qu’elles soient bien croustillantes pendant 25 minutes, puis enrobez-les de sauce chaude.",
     "instructions": [
       "Sécher les ailes de poulet. Les placer dans un sac avec la fécule de maïs, l'ail en poudre, l'oignon en poudre et le paprika. Secouer pour enrober uniformément.",
-      "Préchauffer à 195°C. Disposer les ailes en une seule couche. Vaporiser d'huile.",
-      "Cuire pendant 25-30 minutes, en retournant les ailes à mi-cuisson.",
+      "Préchauffer à 195°C. Disposer les ailes en une seule couche. Vaporiser d'huile. Cuire pendant 25-30 minutes, en retournant les ailes à mi-cuisson.",
       "Pendant ce temps, préparer la sauce. Dans une casserole, mélanger le miel, la sauce Sriracha et le vinaigre de riz. Chauffer à feu doux 2-3 minutes en remuant.",
-      "Retirer les ailes une fois dorées et croustillantes. Les transférer dans un grand saladier, verser la sauce chaude et mélanger pour enrober."
+      "Retirer les ailes une fois dorées et croustillantes et les transférer dans un grand saladier.",
+      "Verser la sauce chaude sur les ailes et mélanger pour bien les enrober."
     ],
     "source": "RicetteFriggitriceAria",
     "tip": "Ne pas cuire les ailes avec la sauce pour éviter que le miel ne brûle. Cuire le poulet et le glacer uniquement à la fin.",
@@ -3216,8 +3216,7 @@
     ],
     "description": "Comme au restaurant chinois mais sans la friture lourde ! Les rouleaux de papier de riz gonflés et rendus friables par l'air chaud en 15 minutes renferment un cœur tendre de légumes et de poulet.",
     "instructions": [
-      "Dans un wok, saisir le poulet à feu vif avec une cuillère d'huile. Ajouter la julienne de légumes, la sauce soja et cuire 5 minutes.",
-      "Retirer du feu, incorporer les vermicelles et laisser refroidir la farce.",
+      "Dans un wok, saisir le poulet à feu vif avec une cuillère d'huile. Ajouter la julienne de légumes, la sauce soja et cuire 5 minutes. Retirer du feu, incorporer les vermicelles et laisser refroidir la farce.",
       "Humidifier une feuille de riz dans de l'eau tiède. La déposer sur un linge propre.",
       "Déposer deux cuillères de farce au centre. Rabattre les bords latéraux vers l'intérieur, puis rouler fermement.",
       "Badigeonner les nems d'huile. Les disposer dans le panier en veillant à les espacer.",
@@ -3751,8 +3750,10 @@
       "Laisser reposer la pâte à température ambiante. L'étaler sur un plan de travail légèrement fariné.",
       "Disposer le jambon, les tranches de fromage et les poivrons de manière homogène sur la moitié de la surface.",
       "Replier la pâte sur la garniture et sceller soigneusement les bords pour empêcher la farce de s'échapper.",
-      "Mélanger l'œuf et le lait. Badigeonner la surface du roulé avec le mélange. Saupoudrer de sel, d'origan et d'ail en poudre.",
-      "Préchauffer l'appareil à 175°C. Placer le roulé dans le panier et cuire pendant 20 minutes. Retourner à mi-cuisson."
+      "Mélanger l'œuf et le lait. Badigeonner la surface du roulé avec le mélange.",
+      "Saupoudrer de sel, d'origan et d'ail en poudre.",
+      "Préchauffer l'appareil à 175°C.",
+      "Placer le roulé dans le panier et cuire pendant 20 minutes. Retourner à mi-cuisson."
     ],
     "source": "Cosori",
     "tip": "Pour permettre à la vapeur de s'échapper, pratiquer de petites incisions sur la surface avant de badigeonner avec l'œuf. Retourner le produit à mi-cuisson pour un dorage uniforme.",
@@ -4151,8 +4152,7 @@
     "instructions": [
       "Préparer la marinade : mélanger une partie de l'huile d'olive, le vinaigre, le miel, l'ail haché, le sel et le poivre.",
       "Enduire les filets de porc de marinade. Couvrir et réfrigérer pendant au moins 2 heures.",
-      "Tailler les légumes en morceaux réguliers. Les assaisonner avec le reste de l'huile d'olive et le basilic.",
-      "Répartir uniformément les légumes dans le panier de cuisson.",
+      "Tailler les légumes en morceaux réguliers. Les assaisonner avec le reste de l'huile d'olive et le basilic. Répartir uniformément les légumes dans le panier de cuisson.",
       "Déposer les filets de porc égouttés sur les légumes.",
       "Cuire à 190°C pendant 35 minutes. À 15 minutes de la fin, retirer la viande, mélanger les légumes, puis replacer la viande et terminer la cuisson."
     ],
@@ -5262,9 +5262,10 @@
     "description": "Vous cherchez un snack épicé et irrésistible ? La double panure à la farine de maïs et au curry rend ces crevettes dorées et hyper-croustillantes à la friteuse à air, avec très peu d'huile.",
     "instructions": [
       "Préparer trois récipients : un avec les œufs battus, un avec la farine de blé mélangée au curry en poudre, et un avec la farine de maïs.",
-      "Passer successivement chaque crevette dans l'œuf battu, puis dans le mélange de farine et curry, et enfin dans la farine de maïs.",
-      "Disposer les crevettes panées dans le panier de cuisson et arroser d'un filet d'huile.",
-      "Cuire à 170°C pendant 10 minutes. Secouer le panier à mi-cuisson pour une cuisson uniforme."
+      "Passer chaque crevette d'abord dans l'œuf battu, puis dans le mélange de farine et curry.",
+      "Tremper à nouveau chaque crevette dans l'œuf, puis l'enrober uniformément de farine de maïs.",
+      "Disposer les crevettes panées en une seule couche dans le panier de cuisson.",
+      "Arroser d'un filet d'huile et cuire à 170°C pendant 10 minutes. Secouer le panier à mi-cuisson pour une cuisson uniforme."
     ],
     "source": "Tefal",
     "tip": "Pour une panure plus croustillante, bien égoutter l'excédent d'œuf de chaque crevette avant de la passer dans les farines.",
@@ -5915,14 +5916,14 @@
     "description": "La haute pâtisserie s'invite dans votre cuisine. Ce soufflé aérien cache un cœur intensément chocolaté. Sa texture légère et sa montée parfaite impressionneront tous vos convives.",
     "instructions": [
       "Dans un bol, fouetter le jaune d'œuf avec la fécule de maïs.",
-      "Dans une casserole, porter le lait à ébullition avec 30 g de sucre.",
-      "Verser le lait chaud sur le mélange jaune d'œuf-fécule, puis remettre sur le feu et cuire jusqu'à épaississement.",
+      "Dans une casserole, porter le lait à ébullition avec 30 g de sucre. Verser le lait chaud sur le mélange jaune d'œuf-fécule en fouettant.",
+      "Remettre sur le feu et cuire jusqu'à épaississement.",
       "Hors du feu, incorporer le chocolat préalablement haché jusqu'à ce qu'il soit fondu. Laisser tiédir.",
       "Monter les blancs en neige ferme en ajoutant les 15 g de sucre restants à la fin.",
       "Incorporer délicatement les blancs en neige à la crème au chocolat tiède.",
-      "Beurrer et sucrer quatre ramequins. Les remplir aux deux tiers avec la préparation.",
-      "Cuire à 165°C pendant 13 minutes.",
-      "Servir immédiatement, saupoudré de sucre glace."
+      "Beurrer et sucrer quatre ramequins.",
+      "Remplir les ramequins aux deux tiers avec la préparation.",
+      "Cuire à 165°C pendant 13 minutes. Servir immédiatement, saupoudré de sucre glace."
     ],
     "source": "Cosori",
     "tip": "Ne pas ouvrir la porte de l'appareil pendant la cuisson pour éviter que les soufflés ne retombent.",
@@ -5963,10 +5964,9 @@
     ],
     "description": "Fraîcheur et peps garantis ! Un poisson enrobé d'épices et de farine de maïs pour un croquant irrésistible, servi dans des tortillas souples avec une touche de lime.",
     "instructions": [
-      "Préchauffer l'appareil à 175°C.",
       "Dans un bol, mélanger la farine de maïs, le cumin, le piment en poudre, l'ail en poudre, le sel et le poivre.",
       "Enrober uniformément les lanières de poisson dans le mélange sec.",
-      "Disposer les lanières en une seule couche dans le panier de cuisson et vaporiser d'huile.",
+      "Préchauffer l'appareil à 175°C. Disposer les lanières en une seule couche dans le panier de cuisson et vaporiser d'huile.",
       "Cuire pendant 7 minutes, en retournant les morceaux à mi-cuisson.",
       "Servir le poisson chaud dans les tortillas, garni de sauce et de quartiers de citron vert."
     ],
@@ -6008,9 +6008,11 @@
     "description": "Le summum de la gourmandise matinale. Une brioche épaisse garnie d'un cœur onctueux au fromage à la crème, dorée à l'extérieur pour un résultat crousti-fondant incomparable.",
     "instructions": [
       "Pratiquer une incision au centre de chaque tranche de pain brioché pour créer une poche. Farcir la poche avec le fromage à la crème.",
-      "Dans un bol, préparer l'appareil en battant les œufs avec le lait, la crème et la moitié du sucre (40 g).",
-      "Préchauffer à 175°C. Dans une assiette creuse, mélanger le sucre restant (40 g) et la cannelle en poudre.",
-      "Imbiber complètement la brioche farcie dans l'appareil. Placer dans le panier de cuisson préalablement huilé. Cuire pendant 10 minutes, en retournant à mi-cuisson.",
+      "Dans un bol, battre les œufs avec le lait et la crème.",
+      "Incorporer la moitié du sucre (40 g) à l'appareil et mélanger. Dans une assiette creuse, mélanger le sucre restant (40 g) et la cannelle en poudre.",
+      "Préchauffer à 175°C.",
+      "Imbiber complètement la brioche farcie dans l'appareil. Placer dans le panier de cuisson préalablement huilé.",
+      "Cuire pendant 10 minutes, en retournant à mi-cuisson.",
       "Dès la sortie, enrober le pain perdu chaud dans le mélange sucre-cannelle. Garnir de pistaches concassées et servir immédiatement avec du sirop d'érable."
     ],
     "source": "Cosori",
@@ -6209,8 +6211,7 @@
     "instructions": [
       "Couper les muffins anglais en deux pour obtenir quatre bases.",
       "Préchauffer l'appareil à 170°C. Griller les bases de muffin pendant 3 minutes.",
-      "Retirer les bases et étaler la sauce tomate sur chacune.",
-      "Couper la mozzarella en lanières et la disposer sur la sauce. Ajouter les olives coupées en rondelles.",
+      "Retirer les bases et étaler la sauce tomate sur chacune. Couper la mozzarella en lanières et la disposer sur la sauce. Ajouter les olives coupées en rondelles.",
       "Cuire à 170°C pendant 5 minutes, jusqu'à ce que le fromage soit fondu et doré."
     ],
     "source": "Tefal",
@@ -6342,12 +6343,10 @@
     "description": "Une douceur accessible à tous : entièrement vegan, sans lactose et hyper moelleux ! Le lait de coco lie la pâte tandis que la friteuse les cuit doucement à 150°C en 15 minutes.",
     "instructions": [
       "Dans un récipient, fouetter le lait de coco, l'huile de coco, le sucre, le zeste et le jus de citron.",
-      "Dans un autre récipient, mélanger la farine, la levure chimique, le bicarbonate de soude et le sel.",
-      "Incorporer les ingrédients secs aux ingrédients liquides et mélanger jusqu'à obtention d'un appareil homogène.",
+      "Dans un autre récipient, mélanger la farine, la levure chimique, le bicarbonate de soude et le sel. Incorporer les ingrédients secs aux ingrédients liquides et mélanger jusqu'à obtention d'un appareil homogène.",
       "Fariner légèrement les myrtilles et les incorporer délicatement à l'appareil.",
       "Répartir l'appareil dans des moules à muffins.",
-      "Cuire à 150°C pendant 15 minutes.",
-      "Laisser tiédir avant de servir."
+      "Cuire à 150°C pendant 15 minutes. Laisser tiédir avant de servir."
     ],
     "source": "Cosori",
     "tip": "Incorporer les myrtilles au dernier moment pour éviter de briser les fruits et de colorer l'appareil.",
@@ -6550,8 +6549,7 @@
       "Verser la chapelure panko dans une assiette creuse.",
       "Tremper chaque bouquet de chou-fleur dans la pâte, puis l'enrober de chapelure panko.",
       "Disposer les bouquets panés dans le panier de cuisson. Vaporiser d'huile et cuire à 170°C pendant 27 minutes.",
-      "Pendant ce temps, mélanger la sauce piquante et l'huile dans un grand bol.",
-      "À la fin de la cuisson, transférer les bouchées de chou-fleur chaudes dans le bol et mélanger pour les enrober de sauce."
+      "Pendant ce temps, mélanger la sauce piquante et l'huile dans un grand bol. À la fin de la cuisson, transférer les bouchées de chou-fleur chaudes dans le bol et mélanger pour les enrober de sauce."
     ],
     "source": "Ninja",
     "tip": "Pour un enrobage uniforme, mélanger les bouchées de chou-fleur dans la sauce immédiatement après la cuisson, lorsqu'elles sont encore très chaudes.",
@@ -6585,11 +6583,11 @@
     ],
     "description": "Si vous détestez l'odeur du brocoli bouilli, cette recette va vous sauver. Cuit à l'air à basse température (150°C) pendant 10 minutes, le brocoli rôtit en gardant son croquant et sa saveur intense.",
     "instructions": [
+      "Détailler le brocoli en fleurettes de taille régulière.",
       "Dans un bol, mélanger les fleurettes de brocoli avec l'huile d'olive, l'ail en poudre, le sel et le poivre.",
-      "Disposer les fleurettes de brocoli en une seule couche.",
+      "Disposer les fleurettes de brocoli en une seule couche dans le panier.",
       "Cuire à 150°C pendant 10 minutes.",
-      "À mi-cuisson, secouer pour favoriser une cuisson uniforme.",
-      "Servir chaud."
+      "À mi-cuisson, secouer le panier pour favoriser une cuisson uniforme. Servir chaud."
     ],
     "source": "Cosori",
     "tip": "Couper les fleurettes de brocoli à une taille uniforme pour garantir une cuisson homogène et éviter que les parties plus petites ne brûlent.",
@@ -6746,8 +6744,7 @@
       "Arroser les fleurettes avec l'huile d'olive, saler et poivrer. Mélanger pour enrober uniformément.",
       "Disposer les fleurettes en une seule couche dans le panier de cuisson.",
       "Cuire à 180°C pendant 15 minutes. À mi-cuisson, secouer le panier pour assurer une cuisson homogène.",
-      "Pendant ce temps, préparer la sauce : dans un bol, fouetter le tahini avec le jus de citron. Incorporer progressivement un peu d'eau froide jusqu'à l'obtention d'une consistance crémeuse. Saler.",
-      "Servir les fleurettes de chou-fleur rôties nappées de sauce au tahini."
+      "Pendant ce temps, préparer la sauce : dans un bol, fouetter le tahini avec le jus de citron. Incorporer progressivement un peu d'eau froide jusqu'à l'obtention d'une consistance crémeuse. Saler. Servir les fleurettes de chou-fleur rôties nappées de sauce au tahini."
     ],
     "source": "Tefal",
     "tip": "Pour une coloration homogène, secouer le panier de cuisson à mi-parcours afin d'éviter que les fleurettes ne brûlent.",
@@ -7860,9 +7857,8 @@
       "Rincer les crevettes sous l'eau froide et les sécher soigneusement avec du papier absorbant.",
       "Dans un bol, assaisonner les crevettes avec l'huile d'olive, le sel, le mélange d'épices Cajun, l'ail en poudre et le thym séché.",
       "Préchauffer l'appareil à 190°C.",
-      "Disposer les crevettes en une seule couche dans le panier.",
-      "Cuire pendant 5 minutes. Secouer le panier à mi-cuisson.",
-      "Retirer les crevettes et servir immédiatement. Arroser de jus de citron ou de lime si désiré."
+      "Disposer les crevettes en une seule couche dans le panier. Cuire pendant 5 minutes.",
+      "Secouer le panier à mi-cuisson. Retirer les crevettes et servir immédiatement. Arroser de jus de citron ou de lime si désiré."
     ],
     "source": "Cosori",
     "tip": "Ne pas prolonger la cuisson pour éviter que les crevettes ne deviennent caoutchouteuses. Secouer le panier à mi-cuisson assure une cuisson uniforme.",
