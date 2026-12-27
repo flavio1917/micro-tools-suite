@@ -1376,8 +1376,7 @@
       "Pratiquer une incision horizontale sur la partie bombée de chaque châtaigne.",
       "Faire tremper les châtaignes dans un récipient d'eau tiède pendant au moins 15 minutes.",
       "Égoutter et sécher les châtaignes.",
-      "Disposer les châtaignes en une seule couche dans le panier de cuisson et saupoudrer de gros sel.",
-      "Cuire à 200°C pendant 15 à 20 minutes. Le temps de cuisson varie selon la taille des châtaignes.",
+      "Disposer les châtaignes en une seule couche dans le panier de cuisson et saupoudrer de gros sel. Cuire à 200°C pendant 15 à 20 minutes. Le temps de cuisson varie selon la taille des châtaignes.",
       "Retirer les châtaignes et les envelopper dans un linge humide. Laisser reposer 5 minutes pour faciliter le décorticage."
     ],
     "source": "Tradition Italienne",
@@ -1466,7 +1465,8 @@
       "Former des cylindres et insérer au centre un bâtonnet de mozzarella.",
       "Passer les croquettes dans l'œuf battu, puis dans la chapelure pour paner uniformément.",
       "Réfrigérer les croquettes pendant 15 minutes pour les raffermir.",
-      "Disposer les croquettes dans le panier de cuisson. Vaporiser d'huile. Cuire à 200°C pendant 12-14 minutes, en retournant à mi-cuisson."
+      "Disposer les croquettes dans le panier de cuisson. Vaporiser d'huile. Cuire à 200°C pendant 12-14 minutes.",
+      "Retourner les croquettes à mi-cuisson pour une dorure uniforme."
     ],
     "source": "Tradition Italienne",
     "isItalian": true,
@@ -1926,8 +1926,7 @@
     "description": "Délicates et élégantes. Ces fleurs sont farcies de mozzarella fondante et d'un soupçon d'anchois salé, puis légèrement panées pour une entrée sophistiquée et croustillante en seulement 8 minutes.",
     "instructions": [
       "Nettoyez les fleurs et retirez le pistil interne sans les abîmer.",
-      "Insérez dans chaque fleur un morceau de mozzarella bien égouttée et un filet d'anchois.",
-      "Fermez l'extrémité de chaque fleur en la torsadant légèrement.",
+      "Insérez dans chaque fleur un morceau de mozzarella bien égouttée et un filet d'anchois. Fermez l'extrémité de chaque fleur en la torsadant légèrement.",
       "Passez les fleurs dans l'œuf battu, puis dans la chapelure.",
       "Vaporisez d'huile et faites cuire à 190°C pendant 8 minutes."
     ],
@@ -2043,7 +2042,7 @@
       "Dans un récipient, mélanger la ricotta, l'œuf, le sucre et le zeste d'agrume.",
       "Ajouter la farine et la levure. Pétrir jusqu'à l'obtention d'une pâte homogène. Si nécessaire, ajouter du lait pour ajuster la consistance.",
       "Former des sphères de la taille d'une noix et vaporiser d'huile.",
-      "Cuire à 180°C pendant 10 minutes. À la sortie du four, enrober immédiatement de sucre."
+      "Cuire à 180°C pendant 10 minutes. À la sortie du panier, enrober immédiatement de sucre."
     ],
     "tip": "La vaporisation d'huile avant cuisson est nécessaire pour permettre au sucre d'adhérer après la cuisson.",
     "isItalian": true,
@@ -2346,8 +2345,9 @@
       "Couper chaque tortilla en 8 triangles.",
       "Dans un récipient, mélanger les triangles avec l'huile et le sel pour les enrober uniformément.",
       "Préchauffer l'appareil à 150°C.",
-      "Disposer les triangles en une seule couche dans le panier et cuire pendant 8 minutes.",
-      "Secouer le panier à mi-cuisson. Servir chaud ou à température ambiante."
+      "Disposer les triangles en une seule couche dans le panier.",
+      "Cuire pendant 8 minutes, en secouant le panier à mi-cuisson.",
+      "Servir chaud ou à température ambiante."
     ],
     "source": "RicetteFriggitriceAria",
     "tip": "Ne pas superposer les triangles dans le panier. Si nécessaire, cuire en plusieurs fois pour un résultat optimal.",
@@ -2594,8 +2594,8 @@
       "Tailler les courgettes en bâtonnets. Retirer la partie centrale si elle contient trop de graines ou d'eau.",
       "Préparer trois récipients. Dans le premier, mélanger la farine, le sel et le poivre. Dans le deuxième, battre les œufs avec le lait. Dans le troisième, mélanger la chapelure et le parmesan.",
       "Passer successivement les bâtonnets de courgette dans la farine en retirant l'excédent, puis dans le mélange d'œufs, et enfin dans le mélange de chapelure et parmesan. Presser pour assurer l'adhérence de la panure.",
-      "Préchauffer le four à 190°C en mode convection.",
-      "Disposer les bâtonnets de courgette en une seule couche sur une plaque de cuisson recouverte de papier sulfurisé. Vaporiser d'huile.",
+      "Préchauffer l'airfryer à 190°C.",
+      "Disposer les bâtonnets de courgette en une seule couche dans le panier de cuisson. Vaporiser d'huile.",
       "Cuire pendant 10-12 minutes. À mi-cuisson, retourner les bâtonnets et vaporiser d'huile la seconde face."
     ],
     "source": "RicetteFriggitriceAria",
@@ -3459,9 +3459,10 @@
     "instructions": [
       "Sécher soigneusement les morceaux de poulet.",
       "Enduire les morceaux de poulet d'huile d'olive de manière homogène.",
-      "Assaisonner toutes les faces avec l'ail en poudre, les herbes, le sel et le poivre. Laisser reposer à température ambiante pendant 30 minutes.",
-      "Disposer les morceaux de poulet dans le panier de cuisson sans les superposer. Régler la température à 195°C.",
-      "Cuire pendant 22-25 minutes. Retourner les morceaux à mi-cuisson."
+      "Assaisonner toutes les faces avec l'ail en poudre, les herbes, le sel et le poivre.",
+      "Laisser reposer à température ambiante pendant 30 minutes.",
+      "Disposer les morceaux de poulet dans le panier de cuisson sans les superposer.",
+      "Régler la température à 195°C. Cuire pendant 22-25 minutes. Retourner les morceaux à mi-cuisson."
     ],
     "source": "Cosori",
     "tip": "Utiliser de l'ail en poudre plutôt que de l'ail frais haché pour éviter qu'il ne brûle et ne devienne amer pendant la cuisson.",
@@ -4226,7 +4227,7 @@
       "3 œufs crus (avec la coquille, pour décorer)",
       "Sel et beaucoup de poivre noir"
     ],
-    "description": "Casatiello napolitano en versión rápida, dorado por fuera y suave por dentro. En la freidora de aire logra una corteza bien cocida y un relleno sabroso sin encender el horno grande. / FR: Casatiello napolitain en version rapide, doré à l’extérieur et moelleux à l’intérieur. La friteuse à air permet d’obtenir une belle croûte et une garniture généreuse sans allumer le grand four.",
+    "description": "Casatiello napolitain en version rapide, doré à l’extérieur et moelleux à l’intérieur. La friteuse à air permet d’obtenir une belle croûte et une garniture généreuse sans allumer le grand four.",
     "instructions": [
       "Dissoudre la levure dans l'eau tiède. Pétrir la farine, l'eau, le saindoux, le sel et le poivre pour obtenir une pâte lisse. Laisser lever 2 heures.",
       "Étaler la pâte en rectangle (en gardant un morceau pour les croix). Répartir les charcuteries et fromages, puis rouler en boudin.",
@@ -4274,7 +4275,7 @@
       "Cuire à 170°C pendant 20 minutes, jusqu'à ce que la pâte soit bien dorée."
     ],
     "source": "Tradizione Italiana",
-    "tip": "Le secret d'une Pastiera parfaite est le repos! Préparez-les la veille: les saveurs de fleur d'oranger et de ricotta vont se mélanger divinament.",
+    "tip": "Le secret d'une Pastiera parfaite est le repos! Préparez-les la veille: les saveurs de fleur d'oranger et de ricotta vont se mélanger divinement.",
     "keywords": [
       "Dessert",
       "Pâques",
@@ -4535,9 +4536,8 @@
       "Dans un bol, mélanger le miel, les deux moutardes, les feuilles de thym, le sel et le poivre.",
       "Enrouler la saucisse sur elle-même pour former une spirale. La transpercer avec deux brochettes en bois croisées pour maintenir sa structure.",
       "Badigeonner la surface de la saucisse avec le glaçage préparé.",
-      "Préchauffer l'appareil de cuisson à 200°C.",
-      "Disposer la spirale de saucisse dans le panier de cuisson et cuire pendant 10 minutes.",
-      "Retourner la spirale à mi-cuisson pour assurer une cuisson uniforme."
+      "Préchauffer l'appareil de cuisson à 200°C. Disposer la spirale de saucisse dans le panier de cuisson.",
+      "Cuire pendant 10 minutes, en retournant la spirale à mi-cuisson pour assurer une cuisson uniforme."
     ],
     "source": "Tefal",
     "tip": "Utiliser deux brochettes croisées pour maintenir la forme en spirale de la saucisse durant la cuisson. Retourner le produit à mi-cuisson.",
@@ -4661,11 +4661,12 @@
     ],
     "description": "Succombez à ces cubes de porc fondants, laqués d'une sauce teriyaki maison. La chaleur tournante caramélise les sucres pour créer un glaçage dense, brillant et profondément savoureux.",
     "instructions": [
-      "Dissoudre la fécule de maïs dans l'eau froide. Verser le mélange dans une casserole avec la sauce soja, le sucre, l'ail et le gingembre. Cuire 5 minutes jusqu'à épaississement de la sauce.",
-      "Enfiler les cubes de porc sur les brochettes en bois. Les immerger dans la sauce tiède et laisser mariner pendant 30 minutes.",
+      "Dissoudre la fécule de maïs dans l'eau froide. Verser le mélange dans une casserole avec la sauce soja, le sucre, l'ail et le gingembre.",
+      "Cuire 5 minutes en remuant, jusqu'à épaississement de la sauce. Laisser tiédir.",
+      "Enfiler les cubes de porc sur les brochettes en bois. Réserver la moitié de la sauce pour le glaçage.",
+      "Enrober les brochettes avec le reste de la sauce et laisser mariner pendant 30 minutes.",
       "Préchauffer l'appareil à 200°C. Disposer les brochettes dans le panier et vaporiser légèrement d'huile.",
-      "Cuire pendant 9 minutes au total.",
-      "Pendant la cuisson, badigeonner les brochettes avec le reste de la sauce toutes les 2 minutes pour former le glaçage."
+      "Cuire pendant 9 minutes au total. Pendant la cuisson, badigeonner les brochettes avec la sauce réservée toutes les 2 minutes pour former le glaçage."
     ],
     "source": "Cosori",
     "tip": "Pour obtenir une couche caramélisée épaisse, badigeonner les brochettes de sauce toutes les 2 minutes durant la cuisson.",
@@ -4741,7 +4742,8 @@
     "description": "Le chouchou des restaurants japonais à la maison ! De fines tranches de bœuf enrobent un cœur de fromage fondant, le tout sublimé par une marinade soja-miel qui caramélise à la cuisson.",
     "instructions": [
       "Retirer la croûte du fromage et le couper en bâtonnets réguliers d'environ 1,5 cm de section.",
-      "Enfiler les bâtonnets de fromage sur des piques en bois. Enrouler chaque bâtonnet avec les tranches de carpaccio de bœuf en serrant fermement.",
+      "Enfiler les bâtonnets de fromage sur des piques en bois.",
+      "Enrouler chaque bâtonnet avec les tranches de carpaccio de bœuf en serrant fermement.",
       "Mélanger la sauce soja et le miel. Utiliser cette marinade pour enrober les brochettes. Laisser mariner au réfrigérateur pendant 1 heure.",
       "Placer les brochettes dans le panier de cuisson.",
       "Cuire à 180°C pendant 6 minutes. Retourner les brochettes à mi-cuisson pour une coloration uniforme."
@@ -5060,7 +5062,7 @@
       "Couper la morue en morceaux de 4 cm d'épaisseur. Éponger avec du papier absorbant pour retirer l'excès d'humidité. Poivrer.",
       "Préparer la sauce : mélanger la mayonnaise avec l'estragon ciselé et du jus de citron.",
       "Préparer trois récipients. Placer la farine dans le premier, les œufs battus dans le second et la chapelure dans le troisième.",
-      "Passer les morceaux de poisson successivement dans la farine, l'œuf battu, puis la chapelure. Disposer les morceaux panés sur une plaque de cuisson. Répartir de petites parcelles de beurre sur chaque morceau.",
+      "Passer les morceaux de poisson successivement dans la farine, l'œuf battu, puis la chapelure. Disposer les morceaux panés dans le panier de cuisson. Répartir de petites parcelles de beurre sur chaque morceau.",
       "Cuire à 180°C pendant 12 minutes. Servir immédiatement avec la sauce."
     ],
     "source": "Tefal",
@@ -6547,7 +6549,7 @@
       "Dans un grand bol, mélanger la farine, la poudre d'oignon, la poudre d'ail, le paprika et le sel. Ajouter progressivement le lait en fouettant pour obtenir une pâte épaisse et homogène.",
       "Verser la chapelure panko dans une assiette creuse.",
       "Tremper chaque bouquet de chou-fleur dans la pâte, puis l'enrober de chapelure panko.",
-      "Disposer les bouquets panés sur une plaque de cuisson. Vaporiser d'huile et cuire à 170°C pendant 27 minutes.",
+      "Disposer les bouquets panés dans le panier de cuisson. Vaporiser d'huile et cuire à 170°C pendant 27 minutes.",
       "Pendant ce temps, mélanger la sauce piquante et l'huile dans un grand bol.",
       "À la fin de la cuisson, transférer les bouchées de chou-fleur chaudes dans le bol et mélanger pour les enrober de sauce."
     ],
@@ -6662,9 +6664,9 @@
     "instructions": [
       "Nettoyer les carottes sans les peler et bien les sécher.",
       "Dans un bol, mélanger les carottes avec le miel, l'huile d'olive et le thym effeuillé.",
-      "Assaisonner de sel et de poivre.",
-      "Disposer les carottes en une seule couche sur une plaque de cuisson.",
-      "Cuire à 200°C pendant 13 minutes. Secouer la plaque à mi-cuisson pour assurer une cuisson uniforme."
+      "Assaisonner de sel et de poivre, puis mélanger pour bien répartir l'assaisonnement.",
+      "Disposer les carottes en une seule couche dans le panier de cuisson.",
+      "Cuire à 200°C pendant 13 minutes. Secouer le panier à mi-cuisson pour assurer une cuisson uniforme."
     ],
     "source": "Cosori",
     "tip": "Pour une caramélisation optimale, s'assurer que les carottes ne se chevauchent pas sur la plaque de cuisson.",
@@ -7013,9 +7015,9 @@
     "description": "Des quartiers de pommes de terre rustiques avec une croûte de Parmesan qui craque ! Découvrez comment la friteuse à air sublime la saveur du fromage et des épices, rendant chaque quartier doré et très savoureux.",
     "instructions": [
       "Lavez les pommes de terre. Conservez la peau et coupez-les en quartiers réguliers.",
-      "Placez les quartiers dans un saladier. Ajoutez l'huile et mélangez pour enrober uniformément.",
-      "Ajoutez l'ail en poudre, l'oignon en poudre, le parmesan, le sel et le poivre. Mélangez de nouveau.",
-      "Disposez les quartiers en une seule couche dans le panier de cuisson. Cuisez à 195°C pendant 20 minutes.",
+      "Placez les quartiers dans un saladier. Ajoutez l'huile et mélangez pour enrober uniformément. Ajoutez l'ail en poudre, l'oignon en poudre, le parmesan, le sel et le poivre. Mélangez de nouveau.",
+      "Disposez les quartiers en une seule couche dans le panier de cuisson.",
+      "Cuisez à 195°C pendant 20 minutes.",
       "À mi-cuisson, secouez le panier pour une dorure uniforme."
     ],
     "source": "Cosori",
@@ -7089,7 +7091,7 @@
     "description": "Petites pommes de terre épicées et croustillantes servies avec une mayonnaise gourmande aux tomates séchées. Un accompagnement original et impressionnant prêt en 30 minutes pour une expérience façon restaurant.",
     "instructions": [
       "Dans un grand saladier, mélanger les pommes de terre avec l'huile d'olive, la moitié de chaque paprika, la moitié de l'ail en poudre et le sel.",
-      "Répartir les pommes de terre sur une plaque de cuisson et cuire à 180°C pendant 30 minutes.",
+      "Répartir les pommes de terre dans le panier de cuisson et cuire à 180°C pendant 30 minutes.",
       "À mi-cuisson, après 15 minutes, mélanger les pommes de terre pour assurer une cuisson uniforme.",
       "Pendant la cuisson, préparer la sauce. Dans un bol, fouetter la mayonnaise, le pesto rosso, le vinaigre de vin, le paprika et l'ail en poudre restants.",
       "Une fois la cuisson terminée, servir les pommes de terre avec la sauce."
@@ -7472,8 +7474,7 @@
       "Laver, peler et évider les pommes.",
       "Couper les pommes en fines tranches de 3 mm d'épaisseur, de préférence à l'aide d'une mandoline.",
       "Tremper immédiatement les tranches dans de l'eau froide additionnée de jus de citron pour éviter l'oxydation.",
-      "Égoutter et sécher soigneusement les tranches.",
-      "Disposer les tranches en une seule couche, sans qu'elles se chevauchent.",
+      "Égoutter et sécher soigneusement les tranches. Disposer les tranches en une seule couche, sans qu'elles se chevauchent.",
       "Cuire à 80°C pendant 4 heures, ou jusqu'à obtention d'une texture croustillante."
     ],
     "source": "Tefal",
@@ -7745,9 +7746,11 @@
     "instructions": [
       "Peler les bananes et écraser la pulpe à la fourchette pour obtenir une purée.",
       "Incorporer la cassonade et l'huile de tournesol. Mélanger avec un fouet.",
-      "Tamiser la farine et l'incorporer progressivement à l'aide d'une spatule. Ajouter les cerneaux de noix concassés.",
+      "Tamiser la farine et l'incorporer progressivement à l'aide d'une spatule.",
+      "Ajouter les cerneaux de noix concassés.",
       "Verser la pâte dans un moule à gâteau de taille appropriée.",
-      "Cuire à 160°C pendant 35 minutes. Retirer et laisser refroidir. Glacer la surface avec le mascarpone préalablement sucré."
+      "Cuire à 160°C pendant 35 minutes.",
+      "Retirer et laisser refroidir. Glacer la surface avec le mascarpone préalablement sucré."
     ],
     "source": "Ninja",
     "tip": "En fin de cuisson, vérifier la cuisson du gâteau en insérant un cure-dent au centre. S'il ressort sec, le gâteau est cuit.",
@@ -7816,8 +7819,9 @@
       "Préchauffer l'appareil à 160°C.",
       "Badigeonner de beurre une face de chaque tranche de pain.",
       "Sur les faces non beurrées, disposer les tranches de fromage. Refermer les sandwichs en pressant légèrement.",
-      "Placer les sandwichs dans l'appareil et lancer la cuisson.",
-      "Cuire pendant 8 minutes, en retournant les sandwichs à mi-cuisson. Une fois la cuisson terminée, couper en diagonale et servir."
+      "Placer les sandwichs dans l'appareil.",
+      "Cuire pendant 8 minutes, en retournant les sandwichs à mi-cuisson.",
+      "Une fois la cuisson terminée, couper en diagonale et servir."
     ],
     "source": "Cosori",
     "tip": "Pour une croûte dorée et croustillante, beurrer uniquement les faces extérieures du pain.",
@@ -7895,8 +7899,8 @@
     "instructions": [
       "Retirer les feuilles et les filaments de l'épi de maïs. Le couper en deux tronçons égaux.",
       "Badigeonner les grains de maïs avec le beurre fondu et saler.",
-      "Placer les épis de maïs dans le panier et cuire à 200°C.",
-      "Après 5 minutes, retourner les épis et poursuivre la cuisson."
+      "Placer les épis de maïs dans le panier.",
+      "Cuire à 200°C pendant 10 minutes, en retournant les épis à mi-cuisson pour une dorure uniforme."
     ],
     "source": "Cosori",
     "tip": "Retourner l'épi de maïs à mi-cuisson pour assurer une dorure uniforme.",
@@ -8134,8 +8138,8 @@
       "Laver et couper les courgettes en deux dans le sens de la longueur. Évider la pulpe centrale.",
       "Hacher la pulpe. Dans un récipient, mélanger la pulpe hachée, la ricotta, le parmesan, l'œuf et la menthe. Saler et poivrer.",
       "Huiler légèrement l'intérieur des courgettes. Garnir avec la préparation.",
-      "Disposer les courgettes en une seule couche dans le panier de cuisson. Cuire à 175°C pendant 16 minutes.",
-      "Retirer lorsque la courgette est tendre et la farce est dorée."
+      "Disposer les courgettes en une seule couche dans le panier de cuisson.",
+      "Cuire à 175°C pendant 16 minutes, jusqu'à ce que la courgette soit tendre et la farce dorée."
     ],
     "source": "Ninja",
     "tip": "Égoutter la ricotta dans une passoire pendant au moins une heure avant son utilisation. Cette étape est essentielle pour éliminer l'excès de lactosérum et garantir la consistance de la farce.",
@@ -8213,7 +8217,7 @@
     "instructions": [
       "Laver les asperges et retirer la partie dure de la base des tiges.",
       "Placer les asperges dans un récipient, ajouter l'huile d'olive et mélanger pour enrober uniformément.",
-      "Disposer les asperges en une seule couche sur une plaque de cuisson. Assaisonner avec du sel et du poivre.",
+      "Disposer les asperges en une seule couche dans le panier de cuisson. Assaisonner avec du sel et du poivre.",
       "Saupoudrer les pointes de parmesan râpé et d'amandes effilées.",
       "Cuire à 190°C pendant 8 minutes, ou jusqu'à ce que le fromage soit doré et fondu."
     ],

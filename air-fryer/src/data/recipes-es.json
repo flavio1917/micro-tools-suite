@@ -1454,7 +1454,8 @@
       "Formar cilindros e insertar en el centro un trozo de mozzarella bien escurrida.",
       "Pasar las croquetas por huevo batido y posteriormente por pan rallado.",
       "Refrigerar las croquetas durante 15 minutos para que se compacten.",
-      "Colocar las croquetas en la cesta, rociar con aceite en aerosol y cocinar a 200°C durante 12-14 minutos, volteándolas a mitad de la cocción."
+      "Colocar las croquetas en la cesta, rociar con aceite en aerosol y cocinar a 200°C durante 12-14 minutos.",
+      "Voltear las croquetas a mitad de la cocción para obtener un dorado uniforme."
     ],
     "source": "Tradición Italiana",
     "tip": "Para evitar que las croquetas se abran durante la cocción, utilizar patatas harinosas con bajo contenido de agua.",
@@ -2391,7 +2392,7 @@
     "instructions": [
       "Corte las patatas en bastones de grosor uniforme. Sumerja en agua fría durante 15-20 minutos para eliminar el exceso de almidón.",
       "Escurra, enjuague y seque completamente las patatas con un paño de cocina.",
-      "Precaliente el horno a 195°C.",
+      "Precaliente la freidora de aire a 195°C.",
       "Aderece las patatas secas con el aceite, asegurando una cobertura uniforme.",
       "Cocine durante 20-25 minutos. Agite a mitad y a los tres cuartos del tiempo de cocción para garantizar una cocción uniforme.",
       "Retire del calor y, mientras estén calientes, espolvoree inmediatamente con la mezcla de especias Cajún. Mezcle para cubrir uniformemente."
@@ -2648,9 +2649,9 @@
       "Seque bien las alitas de pollo con papel absorbente.",
       "En un recipiente, mezcle las especias con el aceite de oliva hasta formar una pasta.",
       "Incorpore las alitas de pollo y mezcle para cubrirlas de manera uniforme con el adobo.",
-      "Precaliente el horno a 195°C en modo convección.",
-      "Coloque las alitas sobre una rejilla o bandeja de horno y cocine por 25 minutos. A mitad de cocción, gire las alitas para un dorado homogéneo.",
-      "Retire del horno y, justo antes de servir, rocíe con el zumo de lima."
+      "Precaliente la freidora de aire a 195°C.",
+      "Coloque las alitas en la cesta en una sola capa y cocine por 25 minutos. A mitad de cocción, gire las alitas para un dorado homogéneo.",
+      "Retire de la cesta y, justo antes de servir, rocíe con el zumo de lima."
     ],
     "source": "RicetteFriggitriceAria",
     "tip": "Para una versión más picante, añada a la marinada medio chile Habanero finamente picado. Utilice guantes para su manipulación.",
@@ -3421,9 +3422,10 @@
     "instructions": [
       "Secar completamente las piezas de pollo con papel absorbente.",
       "Cubrir las piezas de pollo con el aceite de oliva, asegurando una capa uniforme.",
-      "Sazonar el pollo por todos sus lados con el ajo en polvo, las hierbas secas, la sal y la pimienta. Dejar marinar a temperatura ambiente durante 30 minutos.",
-      "Disponer las piezas en el recipiente de cocción sin superponerlas para garantizar una circulación de aire adecuada. Programar a 195°C.",
-      "Cocinar durante 22-25 minutos. A mitad del tiempo de cocción, girar las piezas para obtener un dorado uniforme."
+      "Sazonar el pollo por todos sus lados con el ajo en polvo, las hierbas secas, la sal y la pimienta.",
+      "Dejar marinar a temperatura ambiente durante 30 minutos.",
+      "Disponer las piezas en el recipiente de cocción sin superponerlas para garantizar una circulación de aire adecuada.",
+      "Programar a 195°C. Cocinar durante 22-25 minutos. A mitad del tiempo de cocción, girar las piezas para obtener un dorado uniforme."
     ],
     "source": "Cosori",
     "tip": "Utilizar ajo en polvo en lugar de ajo fresco picado. El ajo fresco tiende a quemarse a altas temperaturas, adquiriendo un sabor amargo.",
@@ -3712,7 +3714,7 @@
       "Distribuir sobre la masa las lonchas de jamón cocido, queso provolone, mozzarella y el pimiento rojo, dejando un borde libre de 2 cm.",
       "Enrollar la masa sobre sí misma, comenzando por el lado más largo. Sellar firmemente los bordes para contener el relleno.",
       "Mezclar el huevo con la leche y pincelar la superficie del rollo. Espolvorear con sal, orégano y ajo en polvo al gusto.",
-      "Precalentar el horno a 175°C. Colocar el rollo en una bandeja de horno y cocinar durante 20 minutos. Girar a mitad de cocción para un dorado uniforme."
+      "Precalentar la freidora de aire a 175°C. Colocar el rollo en la cesta y cocinar durante 20 minutos. Girar a mitad de cocción para un dorado uniforme."
     ],
     "source": "Cosori",
     "tip": "Realizar pequeños cortes en la superficie antes de la cocción para permitir la salida del vapor y evitar que la masa se hinche.",
@@ -3915,8 +3917,7 @@
       "Pincele las chuletas por ambos lados con aceite de oliva.",
       "Sazone con sal y pimienta al gusto.",
       "Disponga las chuletas en el recipiente de cocción, en una sola capa sin superponerlas.",
-      "Cocine a 190°C durante 7-8 minutos.",
-      "Voltee las chuletas y cocine durante 7-9 minutos adicionales, hasta que estén doradas y cocidas por completo."
+      "Cocine a 190°C durante 7-8 minutos. Voltee las chuletas y cocine durante 7-9 minutos adicionales, hasta que estén doradas y cocidas por completo."
     ],
     "source": "Ninja",
     "tip": "Pincelar la carne con aceite favorece la reacción de Maillard, resultando en una superficie más dorada y crujiente.",
@@ -3956,10 +3957,8 @@
       "Mezclar en un recipiente el azúcar moreno, el pimentón, la mostaza en polvo, el ajo en polvo, la cebolla en polvo, sal y pimienta para crear el adobo seco.",
       "Untar las chuletas con el aceite vegetal.",
       "Cubrir uniformemente las chuletas con el adobo seco, presionando para que se adhiera a la superficie.",
-      "Precalentar el aparato a 200°C.",
-      "Colocar las chuletas en el cesto.",
-      "Cocinar durante 11 minutos, volteando las piezas a mitad del tiempo de cocción.",
-      "Retirar del cesto y dejar reposar 2 minutos antes de servir."
+      "Precalentar el aparato a 200°C. Colocar las chuletas en el cesto.",
+      "Cocinar durante 11 minutos, volteando las piezas a mitad del tiempo de cocción. Retirar del cesto y dejar reposar 2 minutos antes de servir."
     ],
     "source": "Cosori",
     "tip": "Asegurar que las chuletas no se superpongan en el cesto para garantizar una cocción uniforme y una superficie crujiente.",
@@ -3999,7 +3998,7 @@
     "description": "¡Mini hamburguesas perfectas para el aperitivo! Sin sartenes humeantes: las hamburguesas de ternera se cocinan jugosas al aire en 9 minutos y el queso se funde a la perfección en la cesta.",
     "instructions": [
       "En un bol, mezclar la carne de ternera picada, la salsa Worcestershire, la mostaza, la cebolla rallada, el huevo, sal y pimienta.",
-      "Dividir la mezcla en 4 porciones iguales y formar las hamburgesas. Refrigerar durante 1 hora.",
+      "Dividir la mezcla en 4 porciones iguales y formar las hamburguesas. Refrigerar durante 1 hora.",
       "Pincelar las hamburguesas con aceite de oliva.",
       "Precalentar el dispositivo de cocción a 200°C.",
       "Cocinar durante 9 minutos, volteando a mitad de cocción.",
@@ -4307,7 +4306,7 @@
     "prep_time": "",
     "portions": "4",
     "ingredients": [
-      "4 hamburgesas de vacuno (150 g/unidad)",
+      "4 hamburguesas de vacuno (150 g/unidad)",
       "20 ml de aceite de oliva virgen extra",
       "Sal y pimienta negra recién molida al gusto"
     ],
@@ -4639,11 +4638,12 @@
     ],
     "description": "Bocados de cerdo bañados en una reducción de teriyaki. La cocción rápida carameliza la salsa, creando una superficie brillante, pegajosa y llena de sabor umami.",
     "instructions": [
-      "Disolver el almidón de maíz en agua fría. Verter la mezcla en un cazo junto con la salsa de soja, el azúcar, el ajo y el jengibre. Cocinar durante 5 minutos hasta que la salsa espese.",
-      "Ensartar los cubos de cerdo en las brochetas de madera. Sumergir en la salsa tibia y marinar durante 30 minutos.",
+      "Disolver el almidón de maíz en agua fría. Verter la mezcla en un cazo junto con la salsa de soja, el azúcar, el ajo y el jengibre.",
+      "Cocinar durante 5 minutos, removiendo, hasta que la salsa espese. Dejar templar.",
+      "Ensartar los cubos de cerdo en las brochetas de madera. Reservar la mitad de la salsa para el glaseado.",
+      "Cubrir las brochetas con la salsa restante y marinar durante 30 minutos.",
       "Precalentar a 200°C. Colocar las brochetas en la cesta y rociar con aceite en aerosol.",
-      "Cocinar durante 9 minutos.",
-      "Pincelar las brochetas con salsa teriyaki adicional cada 2 minutos durante la cocción para formar el glaseado."
+      "Cocinar durante 9 minutos. Durante la cocción, pincelar las brochetas con la salsa teriyaki reservada cada 2 minutos para formar el glaseado."
     ],
     "source": "Cosori",
     "tip": "Pincelar las brochetas con la salsa cada 2 minutos para obtener un glaseado uniforme y caramelizado.",
@@ -4718,7 +4718,8 @@
     "description": "Finas láminas de ternera que abrazan un interior de queso fundido. El glaseado de miel y soja aporta un toque dulce que marida a la perfección con el fundido cremoso.",
     "instructions": [
       "Retirar la corteza del queso y cortar en bastones de 1,5 cm de grosor.",
-      "Insertar los bastones de queso en brochetas de madera. Envolver cada brocheta con las lonchas de carpaccio, presionando firmemente.",
+      "Insertar los bastones de queso en brochetas de madera.",
+      "Envolver cada brocheta con las lonchas de carpaccio, presionando firmemente.",
       "Mezclar la salsa de soja con la miel. Marinar las brochetas en la mezcla resultante en el frigorífico durante 1 hora.",
       "Colocar las brochetas en la cesta precalentada.",
       "Cocinar a 180°C durante 6 minutos. Girar las brochetas a mitad de cocción para asegurar un dorado uniforme y la fusión del queso."
@@ -5159,10 +5160,10 @@
     "description": "¡El aperitivo perfecto! Colas de gambas envueltas en panceta: la freidora de aire desgrasa el bacon dejándolo extracrujiente en 16 minutos, mientras la gamba queda húmeda y dulce en su interior.",
     "instructions": [
       "Sazonar los gambones con la mezcla de ajo en polvo, cebolla en polvo, pimentón y pimienta negra.",
-      "Cortar cada loncha de beicon por la mitad a lo largo. Envolver cada gambón con media loncha de beicon, enrollando en diagonal.",
-      "Fijar el beicon con un palillo de madera para evitar que se desenrolle durante la cocción.",
-      "Colocar los gambones en la cesta y cocinar a 160°C durante 16 minutos.",
-      "Retirar los gambones y colocarlos sobre papel de cocina para absorber el exceso de grasa. Servir inmediatamente."
+      "Cortar cada loncha de beicon por la mitad a lo largo.",
+      "Envolver cada gambón con media loncha de beicon, enrollando en diagonal. Fijar el beicon con un palillo de madera para evitar que se desenrolle durante la cocción.",
+      "Colocar los gambones en la cesta en una sola capa.",
+      "Cocinar a 160°C durante 16 minutos. Retirar los gambones y colocarlos sobre papel de cocina para absorber el exceso de grasa. Servir inmediatamente."
     ],
     "source": "Cosori",
     "tip": "Utilizar un palillo para asegurar el beicon alrededor del gambón y evitar que se abra durante la cocción.",
@@ -5486,7 +5487,7 @@
     ],
     "description": "¿Cómo conseguir la famosa 'cúpula' alta y dorada de los muffins de pastelería? El vórtice de aire de la freidora empuja el levado hacia arriba de forma explosiva en 20 minutos.",
     "instructions": [
-      "Precalentar el horno a 170°C.",
+      "Precalentar la freidora de aire a 170°C.",
       "Derretir la mantequilla y dejar que se temple.",
       "En un recipiente, mezclar la leche con los huevos y la mantequilla derretida.",
       "En otro recipiente, combinar los ingredientes secos: harina, azúcar, levadura y gotas de chocolate.",
@@ -5654,8 +5655,7 @@
     "description": "¿Cena romántica de última hora? Fríe el salmón al aire en 8 minutos para mantenerlo rosado y súper húmedo, luego cúbrelo con esta salsa francesa de mantequilla derretida, ajo y limón.",
     "instructions": [
       "Sazonar los filetes de salmón con sal y pimienta.",
-      "Precalentar el dispositivo de cocción a 175°C.",
-      "Colocar los filetes de salmón en la cesta, previamente rociada con aceite.",
+      "Precalentar el dispositivo de cocción a 175°C. Colocar los filetes de salmón en la cesta, previamente rociada con aceite.",
       "Cocinar durante 8 minutos a 175°C, o hasta que el pescado esté cocido.",
       "Mientras tanto, preparar la salsa: en un cazo, derretir la mantequilla junto con el zumo de limón, el ajo y la salsa Worcestershire a fuego bajo durante 1 minuto.",
       "Retirar el salmón y verter la salsa caliente por encima antes de servir."
@@ -5940,7 +5940,7 @@
       "Mezclar en un bol la harina de maíz, el comino, el chile en polvo, el ajo en polvo, sal y pimienta.",
       "Rebozar las tiras de pescado en la mezcla, asegurando una cobertura uniforme.",
       "Disponer las tiras de pescado en una sola capa sobre una bandeja y rociar con aceite.",
-      "Cocinar en horno precalentado a 175°C durante 7 minutos, volteando el pescado a mitad de cocción.",
+      "Cocinar en la freidora de aire precalentada a 175°C durante 7 minutos, volteando el pescado a mitad de cocción.",
       "Servir el pescado caliente en las tortillas. Aderezar con salsa y zumo de lima."
     ],
     "source": "Cosori",
@@ -6625,8 +6625,8 @@
     "instructions": [
       "Seque bien las zanahorias con papel de cocina.",
       "En un bol, mezcle las zanahorias con la miel, el aceite de oliva y las ramas de tomillo.",
-      "Sazone con sal al gusto.",
-      "Disponga las zanahorias en una sola capa sobre la bandeja de cocción.",
+      "Sazone con sal al gusto y mezcle para distribuir el aderezo de manera uniforme.",
+      "Disponga las zanahorias en una sola capa en la cesta de cocción.",
       "Cocine a 200°C durante 13 minutos. Remueva a mitad de cocción para garantizar una cocción uniforme."
     ],
     "source": "Cosori",
@@ -6963,9 +6963,9 @@
     "description": "¡Gajos de patata rústicos con una costra de Parmesano que cruje! Descubre cómo la freidora de aire realza el sabor del queso y las especias, haciendo que cada gajo quede dorado y sabrosísimo.",
     "instructions": [
       "Lavar las patatas. Sin pelar, cortar en gajos de tamaño uniforme.",
-      "Disponer los gajos en un bol, añadir el aceite y mezclar hasta cubrir completamente.",
-      "Incorporar ajo en polvo, cebolla en polvo, queso Parmesano, sal y pimienta. Mezclar de nuevo.",
-      "Colocar los gajos en la cesta de cocción. Cocinar a 195°C durante 20 minutos.",
+      "Disponer los gajos en un bol, añadir el aceite y mezclar hasta cubrir completamente. Incorporar ajo en polvo, cebolla en polvo, queso Parmesano, sal y pimienta. Mezclar de nuevo.",
+      "Colocar los gajos en la cesta de cocción, preferiblemente en una sola capa.",
+      "Cocinar a 195°C durante 20 minutos.",
       "A mitad de cocción, extraer y agitar la cesta para garantizar una cocción homogénea."
     ],
     "source": "Cosori",
@@ -7038,7 +7038,7 @@
     "description": "Patatitas especiadas y crujientes servidas con una mayonesa gourmet de tomates secos. Una guarnición original y llamativa lista en 30 minutos que transformará tu cena en una experiencia de restaurante.",
     "instructions": [
       "En un bol, mezclar las patatas con el aceite de oliva, la mitad de cada tipo de pimentón, la mitad del ajo en polvo y sal.",
-      "Distribuir las patatas en una sola capa sobre una bandeja de horno. Cocinar a 180°C durante 30 minutos.",
+      "Distribuir las patatas en una sola capa en la cesta. Cocinar a 180°C durante 30 minutos.",
       "A los 15 minutos de cocción, remover las patatas para asegurar una cocción uniforme.",
       "Mientras tanto, preparar la salsa. En un cuenco, mezclar la mayonesa, el pesto de tomates secos, el vinagre de vino tinto, el pimentón restante y el ajo en polvo restante.",
       "Finalizada la cocción, servir las patatas inmediatamente, acompañadas de la salsa."
@@ -7691,9 +7691,11 @@
     "instructions": [
       "Pelar los plátanos y machacar la pulpa con un tenedor hasta obtener un puré grueso.",
       "Incorporar el azúcar moreno y el aceite de girasol. Mezclar con una varilla manual hasta integrar.",
-      "Tamizar la harina e incorporarla gradualmente con una espátula. Añadir las nueces troceadas al final.",
+      "Tamizar la harina e incorporarla gradualmente con una espátula.",
+      "Añadir las nueces troceadas al final.",
       "Verter la mezcla en un molde de dimensiones adecuadas.",
-      "Cocinar a 160°C durante 35 minutos. Extraer, dejar enfriar y cubrir la superficie con el mascarpone."
+      "Cocinar a 160°C durante 35 minutos.",
+      "Extraer, dejar enfriar y cubrir la superficie con el mascarpone."
     ],
     "source": "Ninja",
     "tip": "Verificar la cocción del pastel insertando un palillo en el centro. Si sale limpio, el pastel está listo.",
@@ -7762,7 +7764,8 @@
       "Pincele con mantequilla una cara de cada rebanada de pan.",
       "Disponga el queso sobre la cara sin mantequilla de dos rebanadas. Cubra con las rebanadas restantes, con la cara untada de mantequilla hacia el exterior. Presione ligeramente.",
       "Coloque los sándwiches en la cesta.",
-      "Cocine durante 8 minutos, volteando a los 4 minutos, hasta que estén dorados. Corte en diagonal y sirva inmediatamente."
+      "Cocine durante 8 minutos, volteando a los 4 minutos, hasta que estén dorados.",
+      "Corte en diagonal y sirva inmediatamente."
     ],
     "source": "Cosori",
     "tip": "Aplique la mantequilla únicamente en la cara exterior del pan para obtener una superficie crujiente y dorada.",
@@ -8065,8 +8068,8 @@
       "Lavar los calabacines, cortar por la mitad longitudinalmente y vaciar la pulpa central con un sacabocados.",
       "Picar la pulpa extraída y mezclar en un recipiente con la ricotta, el queso Parmigiano Reggiano, el huevo, la menta, la sal y la pimienta.",
       "Pincelar el interior de los calabacines con aceite de oliva y rellenar con la mezcla preparada.",
-      "Disponer los calabacines en la cesta en una sola capa. Cocinar a 175°C durante 16 minutos.",
-      "Verificar la cocción del calabacín con un tenedor. Retirar cuando el calabacín esté tierno y el relleno se presente dorado."
+      "Disponer los calabacines en la cesta en una sola capa.",
+      "Cocinar a 175°C durante 16 minutos, hasta que el calabacín esté tierno y el relleno dorado."
     ],
     "source": "Ninja",
     "tip": "Escurrir la ricotta en un colador por un mínimo de una hora antes de su uso. Este paso es fundamental para eliminar el exceso de suero y garantizar la consistencia adecuada del relleno.",
