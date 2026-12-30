@@ -3779,7 +3779,7 @@
     "emoji": "🥩",
     "temp": 200,
     "time": "7",
-    "prep_time": "120",
+    "prep_time": "130",
     "portions": "4",
     "isItalian": false,
     "ingredients": [
@@ -4028,7 +4028,7 @@
     "emoji": "🍖",
     "temp": 200,
     "time": "10",
-    "prep_time": "240",
+    "prep_time": "255",
     "portions": "4",
     "ingredients": [
       "12 costillas de cordero",
@@ -4107,7 +4107,7 @@
     "emoji": "🥓",
     "temp": 190,
     "time": "35",
-    "prep_time": "120",
+    "prep_time": "140",
     "portions": "4",
     "isItalian": false,
     "ingredients": [
@@ -4464,7 +4464,7 @@
     "emoji": "🌭",
     "temp": 200,
     "time": "8",
-    "prep_time": "",
+    "prep_time": "0",
     "portions": "4",
     "ingredients": [
       "8 salchichas frescas de cerdo (aprox. 600 g)"
@@ -4908,7 +4908,7 @@
     "emoji": "🐟",
     "temp": 200,
     "time": "8",
-    "prep_time": "",
+    "prep_time": "0",
     "portions": "4",
     "ingredients": [
       "600 g de palitos de pescado empanizados, congelados"
@@ -4942,7 +4942,7 @@
     "emoji": "🧅",
     "temp": 200,
     "time": "25",
-    "prep_time": "120",
+    "prep_time": "135",
     "portions": "4",
     "ingredients": [
       "2 cebollas amarillas grandes",
@@ -6914,7 +6914,7 @@
     "emoji": "🥔",
     "temp": 190,
     "time": "20",
-    "prep_time": "",
+    "prep_time": "0",
     "portions": "4",
     "ingredients": [
       "600 g de gajos de patata rústicos congelados"
@@ -7711,7 +7711,7 @@
     "emoji": "🍄",
     "temp": 190,
     "time": "15",
-    "prep_time": "",
+    "prep_time": "0",
     "portions": "4",
     "isItalian": false,
     "ingredients": [

@@ -1241,7 +1241,7 @@
       "Salt",
       "Fresh basil"
     ],
-    "description": "Gratinated stuffed vegetables in just 20 minutes! Tomatoes and peppers with a fragrant filling and  crust. The super easy one-pan meal that elegantly empties the fridge.",
+    "description": "Gratinated stuffed vegetables in just 20 minutes! Tomatoes and peppers with a fragrant filling and a golden crust. The super easy one-pan meal that elegantly empties the fridge.",
     "instructions": [
       "Cut the tops off the tomatoes and bell peppers. Remove the seeds. Blend the pulp from the tomatoes.",
       "Combine the uncooked rice or ground meat with the blended tomato pulp, olive oil, salt, grated Parmesan cheese, and chopped basil.",
@@ -1622,7 +1622,7 @@
     "temp": 400,
     "time": "15",
     "prep_time": "40",
-    "portions": "4 servings",
+    "portions": "4",
     "ingredients": [
       "1.5 cups cold risotto rice",
       "1 sachet saffron",
@@ -3761,7 +3761,7 @@
     "emoji": "🥩",
     "temp": 400,
     "time": "7",
-    "prep_time": "120",
+    "prep_time": "130",
     "portions": "4",
     "ingredients": [
       "32 oz beef steak (flank or skirt)",
@@ -3999,7 +3999,7 @@
     "emoji": "🍖",
     "temp": 400,
     "time": "10",
-    "prep_time": "240",
+    "prep_time": "255",
     "portions": "4",
     "ingredients": [
       "12 small, trimmed lamb chops",
@@ -4072,7 +4072,7 @@
     "emoji": "🥓",
     "temp": 375,
     "time": "35",
-    "prep_time": "120",
+    "prep_time": "140",
     "portions": "4",
     "ingredients": [
       "2 whole pork tenderloins (approx. 28 oz total)",
@@ -4123,7 +4123,7 @@
       "Fresh rosemary",
       "Salt and pepper"
     ],
-    "description": "A delicacy ready in just 10 minutes. The heat at 400°F melts the fat and creates a rosemary-scented crust around the bone, while the lamb meat stays incredibly juicy and pink.",
+    "description": "A delicacy ready in just 10 minutes. The heat at 390°F melts the fat and creates a rosemary-scented crust around the bone, while the lamb meat stays incredibly juicy and pink.",
     "instructions": [
       "Pat the lamb chops completely dry with paper towels.",
       "Rub the meat with oil spray, minced garlic, chopped rosemary, salt, and pepper.",
@@ -4601,7 +4601,7 @@
     "emoji": "🌭",
     "temp": 400,
     "time": "8",
-    "prep_time": "",
+    "prep_time": "0",
     "portions": "4",
     "ingredients": [
       "8 fresh pork sausages (approx. 21 oz total)"
@@ -5027,7 +5027,7 @@
     "emoji": "🐟",
     "temp": 400,
     "time": "8",
-    "prep_time": "",
+    "prep_time": "0",
     "portions": "4",
     "ingredients": [
       "21 oz frozen breaded fish sticks"
@@ -5060,7 +5060,7 @@
     "emoji": "🧅",
     "temp": 400,
     "time": "25",
-    "prep_time": "120",
+    "prep_time": "135",
     "portions": "4",
     "ingredients": [
       "2 large yellow onions",
@@ -6998,7 +6998,7 @@
     "emoji": "🥔",
     "temp": 375,
     "time": "20",
-    "prep_time": "",
+    "prep_time": "0",
     "portions": "4",
     "ingredients": [
       "21 oz frozen potato wedges"
@@ -7793,7 +7793,7 @@
     "emoji": "🍄",
     "temp": 375,
     "time": "15",
-    "prep_time": "",
+    "prep_time": "0",
     "portions": "4",
     "ingredients": [
       "10.6 oz frozen, pre-breaded whole or quartered mushrooms"

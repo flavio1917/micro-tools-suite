@@ -3813,7 +3813,7 @@
     "emoji": "🥩",
     "temp": 200,
     "time": "7",
-    "prep_time": "120",
+    "prep_time": "130",
     "portions": "4",
     "ingredients": [
       "900 g de bifteck de bœuf (bavette ou flanchet)",
@@ -4053,7 +4053,7 @@
     "emoji": "🍖",
     "temp": 200,
     "time": "10",
-    "prep_time": "240",
+    "prep_time": "255",
     "portions": "4",
     "ingredients": [
       "12 côtes d'agneau, parées",
@@ -4131,7 +4131,7 @@
     "emoji": "🥓",
     "temp": 190,
     "time": "35",
-    "prep_time": "120",
+    "prep_time": "140",
     "portions": "4",
     "ingredients": [
       "Filets de porc : 2 (environ 800 g)",
@@ -4488,7 +4488,7 @@
     "emoji": "🌭",
     "temp": 200,
     "time": "8",
-    "prep_time": "",
+    "prep_time": "0",
     "portions": "4",
     "ingredients": [
       "Saucisses de porc fraîches : 8 unités (environ 600 g)"
@@ -4933,7 +4933,7 @@
     "emoji": "🐟",
     "temp": 200,
     "time": "8",
-    "prep_time": "",
+    "prep_time": "0",
     "portions": "4",
     "ingredients": [
       "600 g de bâtonnets de poisson panés surgelés"
@@ -4966,7 +4966,7 @@
     "emoji": "🧅",
     "temp": 200,
     "time": "25",
-    "prep_time": "120",
+    "prep_time": "135",
     "portions": "4",
     "ingredients": [
       "2 gros oignons jaunes",
@@ -6966,7 +6966,7 @@
     "emoji": "🥔",
     "temp": 190,
     "time": "20",
-    "prep_time": "",
+    "prep_time": "0",
     "portions": "4",
     "ingredients": [
       "600 g de quartiers de pommes de terre rustiques surgelés"
@@ -7769,7 +7769,7 @@
     "emoji": "🍄",
     "temp": 190,
     "time": "15",
-    "prep_time": "",
+    "prep_time": "0",
     "portions": "4",
     "ingredients": [
       "300 g de champignons panés surgelés"
