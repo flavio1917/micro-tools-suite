@@ -285,6 +285,17 @@ for (const file of htmlFiles) {
     if (u.searchParams.get('tag') !== want.tag) addError('link Amazon', `ID "${u.searchParams.get('tag')}" invece di "${want.tag}" (${relPath})`);
     if (!/rel="[^"]*sponsored/.test(m[0])) addError('link Amazon', `manca rel="sponsored" (${relPath})`);
   }
+  // Banner a rotazione: i link dei banner successivi al primo stanno in un JSON, non nei tag <a>.
+  for (const m of html.matchAll(/<script\b[^>]*data-aff-slides[^>]*>([\s\S]*?)<\/script>/g)) {
+    let slides; try { slides = JSON.parse(m[1]); } catch { addError('link Amazon', `banner a rotazione: JSON non valido (${relPath})`); continue; }
+    const want = AMAZON[pageLang];
+    for (const slide of slides) {
+      const u = new URL(slide.href);
+      if (u.hostname !== want.host || u.searchParams.get('tag') !== want.tag) addError('link Amazon', `banner a rotazione: "${slide.href}" non è del negozio ${want.host} (${relPath})`);
+      if (!slide.name || !slide.benefit) addError('link Amazon', `banner a rotazione: testo mancante (${relPath})`);
+    }
+    if (new Set(slides.map((x) => x.href)).size !== slides.length) addError('link Amazon', `banner a rotazione: prodotto ripetuto (${relPath})`);
+  }
 }
 
 // ---- Report -------------------------------------------------------------------------

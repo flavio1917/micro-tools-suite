@@ -25,7 +25,12 @@ export type ProductId =
   | 'oilspray' | 'thermometer' | 'liners' | 'molds' | 'smartplug' | 'skewers' | 'rack';
 
 interface ProductText { name: string; benefit: string; query: string }
-interface Product { emoji: string; text: Record<Lang, ProductText> }
+interface Product {
+  emoji: string;
+  text: Record<Lang, ProductText>;
+  /** Nome da usare fuori dal riquadro delle 3 friggitrici, dove "Doppio cestello" da solo non si capirebbe. */
+  fullName?: Record<Lang, string>;
+}
 
 export const PRODUCTS: Record<ProductId, Product> = {
   airfryer: { emoji: '🍟', text: {
@@ -34,19 +39,19 @@ export const PRODUCTS: Record<ProductId, Product> = {
     es: { name: 'Freidoras de aire en oferta', benefit: 'Los modelos más elegidos hoy en Amazon', query: 'freidora de aire' },
     fr: { name: 'Friteuses à air en promo', benefit: "Les modèles les plus choisis aujourd'hui sur Amazon", query: 'friteuse à air' },
   } },
-  'airfryer-single': { emoji: '🍟', text: {
+  'airfryer-single': { emoji: '🍟', fullName: { it: 'Friggitrice a cestello singolo', en: 'Single basket air fryer', es: 'Freidora de aire de cesta única', fr: 'Friteuse à air à panier unique' }, text: {
     it: { name: 'Cestello singolo 5-7 L', benefit: 'La scelta più diffusa', query: 'friggitrice ad aria 6 litri' },
     en: { name: 'Single basket 5-7 qt', benefit: 'The most popular choice', query: 'air fryer 6 quart' },
     es: { name: 'Cesta única 5-7 L', benefit: 'La opción más elegida', query: 'freidora de aire 6 litros' },
     fr: { name: 'Panier unique 5-7 L', benefit: 'Le choix le plus courant', query: 'friteuse à air 6 litres' },
   } },
-  'airfryer-dual': { emoji: '🍗', text: {
+  'airfryer-dual': { emoji: '🍗', fullName: { it: 'Friggitrice a doppio cestello', en: 'Dual basket air fryer', es: 'Freidora de aire de doble cesta', fr: 'Friteuse à air à double panier' }, text: {
     it: { name: 'Doppio cestello', benefit: 'Due cotture insieme', query: 'friggitrice ad aria doppio cestello' },
     en: { name: 'Dual basket', benefit: 'Cook two foods at once', query: 'dual basket air fryer' },
     es: { name: 'Doble cesta', benefit: 'Dos cocciones a la vez', query: 'freidora de aire doble cesta' },
     fr: { name: 'Double panier', benefit: 'Deux cuissons en même temps', query: 'friteuse à air double panier' },
   } },
-  'airfryer-xxl': { emoji: '👨‍👩‍👧', text: {
+  'airfryer-xxl': { emoji: '👨‍👩‍👧', fullName: { it: 'Friggitrice XXL per la famiglia', en: 'XXL air fryer for families', es: 'Freidora de aire XXL para familias', fr: 'Friteuse à air XXL pour la famille' }, text: {
     it: { name: 'XXL per la famiglia', benefit: '8 litri e oltre', query: 'friggitrice ad aria XXL 8 litri' },
     en: { name: 'XXL for families', benefit: '8 quarts and up', query: 'large air fryer 8 quart' },
     es: { name: 'XXL para familias', benefit: '8 litros o más', query: 'freidora de aire XXL 8 litros' },
@@ -98,20 +103,20 @@ export const PRODUCTS: Record<ProductId, Product> = {
 
 export const AFFILIATE_UI: Record<Lang, {
   forRecipe: string; stickyRecipe: string; recommended: string; cta: string; ctaShort: string; ad: string; disclosure: string;
-  top3Title: string; top3Sub: string; top3Cta: string; brandChip: (b: string) => string; close: string;
+  top3Title: string; top3Sub: string; top3Cta: string; brandChip: (b: string) => string; close: string; pause: string; play: string;
 }> = {
   it: { forRecipe: 'Consigliato per questa ricetta', stickyRecipe: 'Per questa ricetta', recommended: 'Consigliato', cta: 'Vedi prezzo su Amazon', ctaShort: 'Vedi su Amazon', ad: 'Annuncio',
     disclosure: 'In qualità di Affiliato Amazon, Crispissimo riceve un guadagno dagli acquisti idonei, senza costi per te.',
-    top3Title: 'Friggitrice da cambiare? Le più scelte in offerta oggi', top3Sub: 'Se la riparazione costa più di metà del prezzo, conviene valutare un modello nuovo.', top3Cta: 'Vedi offerte', brandChip: (b) => `Friggitrici ${b}`, close: 'Chiudi' },
+    top3Title: 'Friggitrice da cambiare? Le più scelte in offerta oggi', top3Sub: 'Se la riparazione costa più di metà del prezzo, conviene valutare un modello nuovo.', top3Cta: 'Vedi offerte', brandChip: (b) => `Friggitrici ${b}`, close: 'Chiudi', pause: 'Ferma la rotazione', play: 'Riprendi la rotazione' },
   en: { forRecipe: 'Recommended for this recipe', stickyRecipe: 'For this recipe', recommended: 'Recommended', cta: 'Check price on Amazon', ctaShort: 'See on Amazon', ad: 'Ad',
     disclosure: 'As an Amazon Associate, Crispissimo earns from qualifying purchases, at no extra cost to you.',
-    top3Title: 'Time for a new air fryer? Most popular deals today', top3Sub: 'If the repair costs more than half the price, a new model is usually the better deal.', top3Cta: 'See deals', brandChip: (b) => `${b} air fryers`, close: 'Close' },
+    top3Title: 'Time for a new air fryer? Most popular deals today', top3Sub: 'If the repair costs more than half the price, a new model is usually the better deal.', top3Cta: 'See deals', brandChip: (b) => `${b} air fryers`, close: 'Close', pause: 'Pause rotation', play: 'Resume rotation' },
   es: { forRecipe: 'Recomendado para esta receta', stickyRecipe: 'Para esta receta', recommended: 'Recomendado', cta: 'Ver precio en Amazon', ctaShort: 'Ver en Amazon', ad: 'Anuncio',
     disclosure: 'Como Afiliado de Amazon, Crispissimo obtiene ingresos por las compras adscritas que cumplen los requisitos aplicables, sin coste para ti.',
-    top3Title: '¿Toca cambiar de freidora? Las más elegidas en oferta hoy', top3Sub: 'Si la reparación cuesta más de la mitad del precio, conviene valorar un modelo nuevo.', top3Cta: 'Ver ofertas', brandChip: (b) => `Freidoras ${b}`, close: 'Cerrar' },
+    top3Title: '¿Toca cambiar de freidora? Las más elegidas en oferta hoy', top3Sub: 'Si la reparación cuesta más de la mitad del precio, conviene valorar un modelo nuevo.', top3Cta: 'Ver ofertas', brandChip: (b) => `Freidoras ${b}`, close: 'Cerrar', pause: 'Pausar la rotación', play: 'Reanudar la rotación' },
   fr: { forRecipe: 'Recommandé pour cette recette', stickyRecipe: 'Pour cette recette', recommended: 'Recommandé', cta: 'Voir le prix sur Amazon', ctaShort: 'Voir sur Amazon', ad: 'Annonce',
     disclosure: 'En tant que Partenaire Amazon, Crispissimo réalise un bénéfice sur les achats remplissant les conditions requises, sans frais pour vous.',
-    top3Title: 'Friteuse à changer ? Les plus choisies en promo aujourd’hui', top3Sub: 'Si la réparation coûte plus de la moitié du prix, mieux vaut un modèle neuf.', top3Cta: 'Voir les offres', brandChip: (b) => `Friteuses ${b}`, close: 'Fermer' },
+    top3Title: 'Friteuse à changer ? Les plus choisies en promo aujourd’hui', top3Sub: 'Si la réparation coûte plus de la moitié du prix, mieux vaut un modèle neuf.', top3Cta: 'Voir les offres', brandChip: (b) => `Friteuses ${b}`, close: 'Fermer', pause: 'Mettre la rotation en pause', play: 'Reprendre la rotation' },
 };
 
 export const asLang = (lang: string): Lang => (['it', 'en', 'es', 'fr'].includes(lang) ? lang : 'it') as Lang;
@@ -173,3 +178,22 @@ export const TOOL_PRODUCT: Record<ToolContext, ProductId | 'top3' | null> = {
 };
 
 export const TOP3: ProductId[] = ['airfryer-single', 'airfryer-dual', 'airfryer-xxl'];
+
+
+// --- Rotazione dei banner ---------------------------------------------------
+// Il primo banner è sempre quello scelto dalla logica qui sopra; dopo di lui
+// girano questi, dal più al meno utile per chi sta leggendo quella pagina.
+export const ROTATION: Record<ProductId | 'top3', ProductId[]> = {
+  thermometer: ['liners', 'oilspray', 'rack'],
+  oilspray: ['liners', 'rack', 'airfryer'],
+  liners: ['oilspray', 'rack', 'airfryer'],
+  molds: ['liners', 'rack', 'airfryer'],
+  skewers: ['liners', 'oilspray', 'rack'],
+  rack: ['liners', 'oilspray', 'airfryer'],
+  smartplug: ['airfryer', 'liners', 'oilspray'],
+  airfryer: ['airfryer-dual', 'oilspray', 'liners'],
+  'airfryer-single': ['airfryer-dual', 'airfryer-xxl', 'liners'],
+  'airfryer-dual': ['airfryer-xxl', 'airfryer-single', 'liners'],
+  'airfryer-xxl': ['airfryer-dual', 'airfryer-single', 'liners'],
+  top3: ['airfryer-dual', 'airfryer-xxl', 'airfryer-single'],
+};

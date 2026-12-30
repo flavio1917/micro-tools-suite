@@ -3,7 +3,7 @@
 // Prodotti, negozi e ID per lingua: src/lib/affiliate.ts.
 import fs from 'node:fs';
 import path from 'node:path';
-import { AFFILIATE_UI, PRODUCTS, TOP3, asLang, productLink, type ProductId } from '../../lib/affiliate';
+import { AFFILIATE_UI, PRODUCTS, ROTATION, TOP3, asLang, productLink, type ProductId } from '../../lib/affiliate';
 
 export interface Props {
   lang: string;
@@ -40,7 +40,21 @@ const main = isTop3 ? item('airfryer', brand) : item(product as ProductId);
 const top = isTop3 ? TOP3.map((id) => item(id)) : [];
 const brandHref = brand ? productLink(lang, 'airfryer', brand) : null;
 const rel = 'sponsored nofollow noopener';
+
+// Banner a rotazione: il primo è quello della pagina, gli altri li legge lo script
+// in fondo. Sono dati e non link nell'HTML: niente immagini scaricate prima del
+// tempo e niente link Amazon ripetuti in ogni pagina.
+const slides = [main, ...ROTATION[product].map((id) => ({ ...item(id), name: PRODUCTS[id].fullName?.[lang] ?? PRODUCTS[id].text[lang].name }))]
+  .map((p, i) => ({
+    name: p.name, benefit: p.benefit, href: p.href, image: p.image, emoji: p.emoji,
+    // "Per questa ricetta" vale solo per il prodotto scelto in base alla ricetta.
+    badge: i === 0 && forRecipe ? `${p.emoji} ${ui.forRecipe}` : ui.recommended,
+    kicker: i === 0 && forRecipe ? ui.stickyRecipe : ui.recommended,
+  }));
+const slidesJson = JSON.stringify(slides).replace(/</g, '\\u003c');
 ---
+
+<script is:inline type="application/json" data-aff-slides set:html={slidesJson} />
 
 {inline && (
 <aside class="aff-box hide-on-print my-10" data-aff-inline aria-label={ui.ad}>
@@ -74,17 +88,23 @@ const rel = 'sponsored nofollow noopener';
       <p class="aff-disc">{ui.disclosure}</p>
     </div>
   ) : (
-    <div class="grid grid-cols-1 sm:grid-cols-[150px_1fr] gap-4 sm:gap-5 rounded-3xl border-2 border-orange-200 dark:border-orange-900/70 bg-white dark:bg-slate-900 p-4 md:p-5 shadow-[0_6px_20px_rgba(234,88,12,0.08)]">
-      <a href={main.href} target="_blank" rel={rel} class="aff-img h-40 sm:h-[150px]" tabindex="-1" aria-hidden="true">
-        {main.image ? <img src={main.image} alt="" loading="lazy" width="320" height="320" /> : <span class="text-6xl">{main.emoji}</span>}
-      </a>
+    <div data-aff-rotate class="aff-card grid grid-cols-1 sm:grid-cols-[150px_1fr] gap-4 sm:gap-5 rounded-3xl border-2 border-orange-200 dark:border-orange-900/70 bg-white dark:bg-slate-900 p-4 md:p-5 shadow-[0_6px_20px_rgba(234,88,12,0.08)]">
+      <div class="relative self-start">
+        <a href={main.href} target="_blank" rel={rel} class="aff-img h-40 sm:h-[150px]" tabindex="-1" aria-hidden="true">
+          <span class="aff-swap aff-pic" data-aff-pic>{main.image ? <img src={main.image} alt="" loading="lazy" width="320" height="320" /> : <span class="text-6xl">{main.emoji}</span>}</span>
+        </a>
+        <span class="aff-dots" data-aff-dots aria-hidden="true" hidden>{slides.map((_, i) => <i class={i === 0 ? 'on' : ''}></i>)}</span>
+        <button type="button" class="aff-pause" data-aff-pause data-pause={ui.pause} data-play={ui.play} aria-label={ui.pause} hidden><span aria-hidden="true"></span></button>
+      </div>
       <div>
         <div class="flex items-center justify-between gap-2">
-          <span class="aff-badge aff-badge-orange">{forRecipe ? `${main.emoji} ${ui.forRecipe}` : ui.recommended}</span>
+          <span class="aff-badge aff-badge-orange" data-aff-badge>{forRecipe ? `${main.emoji} ${ui.forRecipe}` : ui.recommended}</span>
           <span class="aff-ad">{ui.ad}</span>
         </div>
-        <p class="font-extrabold text-lg text-slate-900 dark:text-white mt-2 mb-1" style="font-family:'Montserrat',system-ui,sans-serif;">{main.name}</p>
-        <p class="text-sm text-slate-600 dark:text-slate-300 mb-3"><span class="text-green-600 font-black">✓</span> {main.benefit}</p>
+        <div class="aff-swap mb-3" data-aff-text>
+          <p class="font-extrabold text-lg text-slate-900 dark:text-white mt-2 mb-1" style="font-family:'Montserrat',system-ui,sans-serif;" data-aff-name>{main.name}</p>
+          <p class="text-sm text-slate-600 dark:text-slate-300"><span class="text-green-600 font-black mr-1">✓</span><span data-aff-benefit>{main.benefit}</span></p>
+        </div>
         <a href={main.href} target="_blank" rel={rel} class="aff-btn w-full sm:w-auto">{ui.cta} <small>{main.href.split('/')[2].replace('www.', '')}</small></a>
         <p class="aff-disc">{ui.disclosure}</p>
       </div>
@@ -97,13 +117,13 @@ const rel = 'sponsored nofollow noopener';
   <div class="aff-sticky hide-on-print" data-aff-sticky role="complementary" aria-label={ui.ad}>
     <span class="aff-sticky-ad">{ui.ad}</span>
     <a href={main.href} target="_blank" rel={rel} class="aff-sticky-link">
-      <span class="aff-sticky-thumb">
+      <span class="aff-sticky-thumb"><span class="aff-swap aff-pic" data-aff-pic>
         {main.image ? <img src={main.image} alt="" loading="lazy" width="96" height="96" /> : <span aria-hidden="true" class="text-2xl">{main.emoji}</span>}
-      </span>
-      <span class="min-w-0 flex-1">
-        <span class="aff-sticky-kicker"><span class="aff-dot"></span>{forRecipe ? ui.stickyRecipe : ui.recommended}</span>
-        <span class="aff-sticky-name">{main.name}</span>
-        <span class="aff-sticky-benefit">{main.benefit}</span>
+      </span></span>
+      <span class="aff-swap min-w-0 flex-1" data-aff-text>
+        <span class="aff-sticky-kicker"><span class="aff-dot"></span><span data-aff-kicker>{forRecipe ? ui.stickyRecipe : ui.recommended}</span></span>
+        <span class="aff-sticky-name" data-aff-name>{main.name}</span>
+        <span class="aff-sticky-benefit" data-aff-benefit>{main.benefit}</span>
       </span>
       <span class="aff-btn aff-btn-sm shrink-0"><span class="aff-cta-long hidden sm:inline">{ui.cta}</span><span class="aff-cta-short sm:hidden">{ui.ctaShort}</span></span>
     </a>
@@ -170,11 +190,150 @@ const rel = 'sponsored nofollow noopener';
   .aff-rail .aff-cta-long { display: none !important; }
   .aff-rail .aff-cta-short { display: inline !important; }
   .aff-rail .aff-sticky-ad { left: 12px; }
-  @media (prefers-reduced-motion: reduce) { .aff-sticky { transition: none; } }
+  /* Rotazione: il contenuto esce e rientra, poi un bagliore e un riflesso sul pulsante, una volta per cambio. */
+  .aff-pic { display: grid; place-items: center; width: 100%; height: 100%; }
+  .aff-swap { transition: opacity .22s ease, transform .22s ease; }
+  .aff-out .aff-swap { opacity: 0; transform: translateX(-14px); }
+  .aff-in .aff-swap { animation: aff-in .45s cubic-bezier(.2,.8,.2,1); }
+  .aff-card.aff-in { animation: aff-glow-card 1.4s ease-out; }
+  .aff-sticky.aff-in { animation: aff-glow-bar 1.4s ease-out; }
+  .aff-card .aff-btn, .aff-sticky .aff-btn { position: relative; overflow: hidden; }
+  .aff-in .aff-btn::after { content: ''; position: absolute; inset: 0; background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,.6) 50%, transparent 65%); transform: translateX(-100%); animation: aff-shine .9s .35s ease-in-out; pointer-events: none; }
+  @keyframes aff-in { from { opacity: 0; transform: translateX(18px); } to { opacity: 1; transform: none; } }
+  @keyframes aff-shine { to { transform: translateX(100%); } }
+  @keyframes aff-glow-card { 30% { border-color: #f97316; box-shadow: 0 0 0 5px rgba(249,115,22,.22), 0 10px 28px rgba(234,88,12,.25); } }
+  @keyframes aff-glow-bar { 30% { border-color: #f97316; box-shadow: 0 0 0 4px rgba(249,115,22,.25), 0 14px 34px rgba(234,88,12,.32); } }
+  .aff-dots { position: absolute; left: 0; right: 0; bottom: 7px; display: flex; justify-content: center; gap: 5px; pointer-events: none; }
+  .aff-dots i { width: 6px; height: 6px; border-radius: 999px; background: #cbd5e1; transition: width .25s, background .25s; }
+  .aff-dots i.on { width: 16px; background: #ea580c; }
+  .aff-pause { position: absolute; top: 6px; right: 6px; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; background: rgba(241,245,249,.92); border: 1px solid #e2e8f0; cursor: pointer; }
+  .aff-pause span { width: 8px; height: 10px; border: solid #475569; border-width: 0 3px; }
+  .aff-pause[data-paused] span { width: 0; height: 0; border-color: transparent transparent transparent #475569; border-width: 6px 0 6px 9px; margin-left: 2px; }
+  .aff-dots[hidden], .aff-pause[hidden] { display: none; }
+  @media (prefers-reduced-motion: reduce) { .aff-sticky, .aff-swap { transition: none; } .aff-in, .aff-in .aff-swap, .aff-in .aff-btn::after { animation: none !important; } }
   @media print { .aff-sticky, .aff-box { display: none !important; } }
 </style>
 
 <script is:inline>
+  // Banner a rotazione (riquadro nella pagina e barra adesiva, ognuno per conto suo).
+  // Il primo è sempre quello scelto per la pagina; dopo 8 secondi in cui il banner è
+  // stato davvero visibile passa al successivo. Si ferma con il mouse sopra, con il
+  // focus da tastiera, con il pulsante di pausa e quando la scheda è nascosta.
+  // Con "riduci animazioni" attivo resta fisso sul primo.
+  document.addEventListener('astro:page-load', () => {
+    const EVERY = 8000, STEP = 250;
+    const data = document.querySelector('script[data-aff-slides]');
+    if (!data || data.dataset.bound === 'true') return;
+    data.dataset.bound = 'true';
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let slides = [];
+    try { slides = JSON.parse(data.textContent); } catch (e) { return; }
+    if (slides.length < 2) return;
+    const ac = new AbortController();
+    const on = (el, type, fn) => el.addEventListener(type, fn, { signal: ac.signal, passive: true });
+    let cardVisible = false;
+
+    function rotator(root, isVisible) {
+      const q = (name) => root.querySelector(`[data-aff-${name}]`);
+      const text = q('text'), pic = q('pic'), pause = q('pause'), dots = q('dots');
+      let index = 0, elapsed = 0, hover = false, paused = false, busy = false;
+
+      function setText(s) {
+        q('name').textContent = s.name;
+        q('benefit').textContent = s.benefit;
+        if (q('kicker')) q('kicker').textContent = s.kicker;
+        if (q('badge')) q('badge').textContent = s.badge;
+      }
+      // Spazio riservato al testo più lungo: il pulsante e la pagina sotto non si spostano mai.
+      function reserve() {
+        const areas = [text, q('badge') && q('badge').parentElement].filter(Boolean);
+        areas.forEach((el) => { el.style.minHeight = ''; });
+        const max = areas.map(() => 0);
+        for (const s of slides) {
+          setText(s);
+          areas.forEach((el, n) => { max[n] = Math.max(max[n], el.getBoundingClientRect().height); });
+        }
+        setText(slides[index]);
+        areas.forEach((el, n) => { el.style.minHeight = `${Math.ceil(max[n])}px`; });
+      }
+      function show(i, img) {
+        const s = slides[i];
+        index = i;
+        setText(s);
+        root.querySelectorAll('a').forEach((a) => { a.href = s.href; });
+        if (img) pic.replaceChildren(img);
+        else { const e = document.createElement('span'); e.className = root.matches('.aff-card') ? 'text-6xl' : 'text-2xl'; e.textContent = s.emoji; pic.replaceChildren(e); }
+        if (dots) [...dots.children].forEach((d, n) => d.classList.toggle('on', n === i));
+      }
+      async function next() {
+        busy = true;
+        const i = (index + 1) % slides.length;
+        let img = null;
+        if (slides[i].image) {
+          img = new Image(320, 320);
+          img.alt = '';
+          img.src = slides[i].image;
+          try { await img.decode(); } catch (e) { img = null; }
+        }
+        // Nel frattempo il lettore può essere passato sul banner: non cambiarglielo sotto le dita.
+        if (!canRun()) { busy = false; return; }
+        root.classList.remove('aff-in');
+        root.classList.add('aff-out');
+        setTimeout(() => {
+          if (!hover) show(i, img);
+          root.classList.remove('aff-out');
+          if (index === i) root.classList.add('aff-in');
+          elapsed = 0;
+          busy = false;
+        }, 230);
+      }
+      const focused = () => { const a = document.activeElement; return !!a && a !== pause && root.contains(a) && a.matches(':focus-visible'); };
+      const canRun = () => !ac.signal.aborted && !paused && !hover && !document.hidden && !focused() && isVisible();
+
+      on(root, 'pointerenter', (e) => { if (e.pointerType === 'mouse') hover = true; });
+      on(root, 'pointerleave', () => { hover = false; });
+      on(root, 'pointerdown', (e) => { elapsed = 0; if (e.pointerType !== 'mouse') hover = true; });
+      on(window, 'pointerup', (e) => { if (e.pointerType !== 'mouse') hover = false; });
+      on(window, 'pointercancel', (e) => { if (e.pointerType !== 'mouse') hover = false; });
+      if (pause) {
+        pause.hidden = false;
+        dots.hidden = false;
+        on(pause, 'click', () => {
+          paused = !paused;
+          elapsed = 0;
+          pause.toggleAttribute('data-paused', paused);
+          pause.setAttribute('aria-label', paused ? pause.dataset.play : pause.dataset.pause);
+        });
+      }
+      reserve();
+      let resizeTimer = 0;
+      // Dopo il calcolo della scheda laterale (200 ms, script qui sotto).
+      on(window, 'resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(reserve, 300); });
+      const timer = setInterval(() => {
+        if (busy || !canRun()) return;
+        elapsed += STEP;
+        if (elapsed >= EVERY) next();
+      }, STEP);
+      ac.signal.addEventListener('abort', () => clearInterval(timer));
+    }
+
+    // Un attimo dopo, così la barra ha già deciso se stare in basso o di lato.
+    requestAnimationFrame(() => {
+      if (ac.signal.aborted) return;
+      const card = document.querySelector('[data-aff-rotate]');
+      if (card) {
+        const io = new IntersectionObserver(([e]) => { cardVisible = e.isIntersecting; }, { threshold: 0.5 });
+        io.observe(card);
+        ac.signal.addEventListener('abort', () => io.disconnect());
+        rotator(card, () => cardVisible);
+      }
+      // La barra aspetta quando il riquadro è sullo schermo: si muove un banner alla volta.
+      const bar = document.querySelector('[data-aff-sticky]');
+      if (bar) rotator(bar, () => bar.isConnected && bar.classList.contains('aff-show') && !cardVisible);
+    });
+    document.addEventListener('astro:before-swap', () => ac.abort(), { once: true });
+  });
+
   // Barra adesiva: compare dopo una schermata di scorrimento, sparisce quando il
   // riquadro Amazon della pagina o il footer sono visibili; chiusa con la X
   // non torna per 7 giorni. Stesso testo su tutte le pagine: Astro lo esegue
