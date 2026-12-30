@@ -189,13 +189,17 @@ const pillInactive = 'bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate
           if (btnAll) btnAll.click();
         });
 
-        // Pagina arrivata tutta: riapplica la scelta già fatta anche alle ultime card, e legge il
-        // testo che il browser può aver rimesso nel campo dopo un ricaricamento.
+        // Riapplica la scelta già fatta alle card arrivate dopo, e legge il testo che il browser
+        // può aver rimesso nel campo dopo un ricaricamento.
         const sync = () => {
           currentSearch = searchInput ? searchInput.value : "";
           if (currentSearch || currentFilter !== 'all') updateDisplay();
         };
-        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', sync, { once: true });
+        if (document.readyState === 'loading') {
+          const observer = new MutationObserver(sync);
+          observer.observe(container, { childList: true, subtree: true });
+          document.addEventListener('DOMContentLoaded', () => { observer.disconnect(); sync(); }, { once: true });
+        }
         if (document.readyState !== 'complete') window.addEventListener('load', sync, { once: true });
         sync();
       }
