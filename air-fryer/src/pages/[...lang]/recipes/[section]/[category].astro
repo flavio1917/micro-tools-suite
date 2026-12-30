@@ -1,0 +1,162 @@
+---
+// Pagine categoria e raccolta: /recipes/categoria/<slug> e versioni EN, ES, FR.
+// Una pagina esiste solo nelle lingue con almeno MIN_RECIPES ricette indicizzabili.
+import MainLayout from '../../../../layouts/MainLayout.astro';
+import Breadcrumb from '../../../../components/Breadcrumb.astro';
+import RecipeCard from '../../../../components/recipes/RecipeCard.astro';
+import { homeUrl, SITE_URL } from '../../../../lib/site-urls';
+import { shortRecipeName } from '../../../../lib/recipe-seo';
+import { hubTool, type HubToolId } from '../../../../i18n/hub';
+import { useTranslations } from '../../../../i18n/ui';
+import { REHEAT_FOODS, REHEAT_FOOD_META, reheatFoodPath, type ReheatFoodId } from '../../../../i18n/pages/tools/reheat-foods';
+import { GROUP_EMOJI, GROUP_IDS, GROUP_TEXT, INDEX_TEXT, LANGS, type GroupId, type Lang } from '../../../../i18n/recipe-categories';
+import {
+  CATEGORY_SEGMENT, groupAlternates, groupExists, groupLinks, groupPath, groupRecipes, groupStats, recipePath, recipesIndexPath,
+} from '../../../../lib/recipe-categories';
+
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) =>
+    GROUP_IDS.filter((id) => groupExists(lang, id)).map((id) => ({
+      params: { lang: lang === 'it' ? undefined : lang, section: CATEGORY_SEGMENT[lang], category: GROUP_TEXT[lang][id].slug },
+      props: { lang, id },
+    }))
+  );
+}
+
+const { lang, id } = Astro.props as { lang: Lang; id: GroupId };
+const t = INDEX_TEXT[lang];
+const group = GROUP_TEXT[lang][id];
+const recipes = groupRecipes(lang, id);
+const stats = groupStats(recipes);
+const path = groupPath(lang, id);
+const degrees = lang === 'en' ? '°F' : '°C';
+const title = `${group.title} | Crispissimo`;
+const description = group.description.replace('{n}', String(stats.count));
+
+// Guide collegate: riscaldare gli avanzi dello stesso cibo e lo strumento più pertinente.
+type Guide = `reheat:${ReheatFoodId}` | HubToolId | 'convertitore';
+const GUIDES: Record<GroupId, Guide[]> = {
+  carne: ['reheat:carne', 'convertitore'],
+  pollo: ['reheat:pollo', 'convertitore'],
+  pesce: ['reheat:pesce', 'surgelati'],
+  patate: ['reheat:patatine', 'surgelati'],
+  verdure: ['materiali', 'calorie'],
+  'pane-pizza': ['reheat:pizza', 'reheat:pane'],
+  'uova-formaggi': ['reheat:torta', 'materiali'],
+  'antipasti-snack': ['reheat:snack', 'surgelati'],
+  dolci: ['reheat:colazione', 'materiali'],
+  veloci: ['surgelati', 'convertitore'],
+  leggere: ['calorie', 'convertitore'],
+};
+const guides = GUIDES[id].map((g) => {
+  if (g === 'convertitore') return { emoji: '🔁', href: useTranslations(lang).route.converter, title: t.converter };
+  if (g.startsWith('reheat:')) {
+    const food = g.slice(7) as ReheatFoodId;
+    return { emoji: REHEAT_FOOD_META[food].emoji, href: reheatFoodPath(lang, food), title: REHEAT_FOODS[lang][food].h1 };
+  }
+  const tool = hubTool(lang, g as HubToolId);
+  return { emoji: tool.emoji, href: tool.href, title: tool.title };
+});
+
+const numbers = [
+  { label: t.statCount, value: String(stats.count) },
+  { label: t.statTemp, value: stats.tempMin === stats.tempMax ? `${stats.tempMin} ${degrees}` : `${stats.tempMin}–${stats.tempMax} ${degrees}` },
+  ...(stats.time !== null ? [{ label: t.statTime, value: `${stats.time} min` }] : []),
+  ...(stats.kcal !== null ? [{ label: t.statKcal, value: `${stats.kcal} kcal` }] : []),
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": group.h1,
+  "description": description,
+  "url": SITE_URL + path,
+  "inLanguage": lang,
+  "isPartOf": { "@id": homeUrl(lang) },
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": recipes.length,
+    "itemListElement": recipes.map((r, i) => ({ "@type": "ListItem", "position": i + 1, "url": SITE_URL + recipePath(lang, r) })),
+  },
+};
+---
+
+<MainLayout title={title} description={description} lang={lang} alternateUrls={groupAlternates(id)}>
+  <div class="max-w-7xl mx-auto py-2 md:py-6">
+    <Breadcrumb
+      class="mb-5"
+      items={[
+        { name: t.home, href: homeUrl(lang).replace(SITE_URL, '') },
+        { name: t.crumb, href: recipesIndexPath(lang) },
+        { name: group.name, href: path },
+      ]}
+    />
+
+    <h1 class="tool-title text-3xl md:text-5xl mb-4">{group.h1}</h1>
+
+    <div class="grid lg:grid-cols-[1.6fr_1fr] gap-8 mb-10 items-start">
+      <div class="space-y-3">
+        {group.intro.map((p) => <p class="tool-text text-base md:text-lg">{p}</p>)}
+      </div>
+
+      <section aria-labelledby="numeri" class="rounded-2xl border border-orange-200 dark:border-slate-700 bg-white dark:bg-slate-800/60 p-5 md:p-6 shadow-sm">
+        <h2 id="numeri" class="font-bold text-lg text-slate-900 dark:text-white mb-3">{t.numbersTitle}</h2>
+        <dl class="divide-y divide-slate-100 dark:divide-slate-700/60 text-sm">
+          {numbers.map((n) => (
+            <div class="flex items-baseline justify-between gap-4 py-2">
+              <dt class="text-slate-600 dark:text-slate-400">{n.label}</dt>
+              <dd class="font-bold text-slate-900 dark:text-white whitespace-nowrap">{n.value}</dd>
+            </div>
+          ))}
+        </dl>
+        {stats.fastest.length === 3 && (
+          <div class="mt-4">
+            <p class="text-sm font-bold text-slate-900 dark:text-white">{t.fastest} <span class="font-normal text-slate-600 dark:text-slate-400">({t.fastestNote})</span></p>
+            <ol class="mt-1 text-sm">
+              {stats.fastest.map(({ recipe, total }) => (
+                <li class="flex items-baseline justify-between gap-4 py-1">
+                  <a href={recipePath(lang, recipe)} class="text-orange-700 dark:text-orange-400 font-semibold hover:underline underline-offset-2">{shortRecipeName(recipe.title)}</a>
+                  <span class="text-slate-600 dark:text-slate-400 whitespace-nowrap">{total} min</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+        )}
+      </section>
+    </div>
+
+    <section aria-labelledby="ricette" class="mb-14">
+      <h2 id="ricette" class="tool-subtitle mb-5">{t.listTitle} <span class="font-normal text-slate-500 dark:text-slate-400">({stats.count})</span></h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        {recipes.map((recipe, i) => (
+          <RecipeCard
+            recipe={recipe}
+            lang={lang}
+            showKcal
+            imgAttrs={{ width: 640, height: 384, decoding: 'async', loading: i < 6 ? 'eager' : 'lazy' }}
+          />
+        ))}
+      </div>
+    </section>
+
+    <section aria-labelledby="altre" class="mb-10">
+      <h2 id="altre" class="tool-subtitle mb-4">{t.otherTitle}</h2>
+      <ul class="flex flex-wrap gap-2.5">
+        <li><a href={recipesIndexPath(lang)} class="inline-flex items-center gap-2 rounded-full border border-orange-300 dark:border-orange-500/50 bg-white dark:bg-slate-800/60 px-4 py-2 text-sm font-bold text-orange-700 dark:text-orange-300 hover:border-orange-500 transition-colors">{t.allRecipes}</a></li>
+        {groupLinks(lang).filter((g) => g.id !== id).map((g) => (
+          <li><a href={g.href} class="inline-flex items-center gap-2 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/60 px-4 py-2 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:border-orange-400 hover:text-orange-600 dark:hover:text-orange-400 transition-colors"><span aria-hidden="true">{GROUP_EMOJI[g.id]}</span>{g.text.name}</a></li>
+        ))}
+      </ul>
+    </section>
+
+    <section aria-labelledby="guide">
+      <h2 id="guide" class="tool-subtitle mb-4">{t.guidesTitle}</h2>
+      <ul class="grid sm:grid-cols-2 gap-3">
+        {guides.map((g) => (
+          <li><a href={g.href} class="flex items-center gap-3 h-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/60 p-4 font-bold text-slate-800 dark:text-white hover:border-orange-400 transition-colors"><span class="text-2xl" aria-hidden="true">{g.emoji}</span>{g.title}</a></li>
+        ))}
+      </ul>
+    </section>
+  </div>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+</MainLayout>

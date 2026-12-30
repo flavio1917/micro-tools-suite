@@ -1,0 +1,233 @@
+---
+// Pagina dedicata "riscaldare <cibo> in friggitrice ad aria" (una per gruppo di
+// alimenti, 4 lingue). Dati in src/i18n/pages/tools/reheat-foods*.ts.
+import AmazonAffiliate from '../ads/AmazonAffiliate.astro';
+import RelatedTools from '../RelatedTools.astro';
+import Disclaimer from '../Disclaimer.astro';
+import MainLayout from '../../layouts/MainLayout.astro';
+import RecipeCard from '../recipes/RecipeCard.astro';
+import recipesIt from '../../data/recipes-it.json';
+import recipesEn from '../../data/recipes-en.json';
+import recipesEs from '../../data/recipes-es.json';
+import recipesFr from '../../data/recipes-fr.json';
+import { SITE_URL, homeUrl, toolsHubUrl } from '../../lib/site-urls';
+import {
+  REHEAT_FOODS, REHEAT_FOOD_IDS, REHEAT_FOOD_META, REHEAT_UI,
+  reheatFoodPath, reheatFoodUrl, reheatHubPath, reheatGuideForRecipe, REHEAT_UPDATED,
+  type ReheatFoodId, type ReheatLang,
+} from '../../i18n/pages/tools/reheat-foods';
+
+export interface Props {
+  lang: string;
+  foodId: ReheatFoodId;
+}
+
+const { lang: rawLang, foodId } = Astro.props;
+const lang = (['it', 'en', 'es', 'fr'].includes(rawLang) ? rawLang : 'it') as ReheatLang;
+const f = REHEAT_FOODS[lang][foodId];
+const meta = REHEAT_FOOD_META[foodId];
+const ui = REHEAT_UI[lang];
+
+const alternateUrls = {
+  it: reheatFoodUrl('it', foodId),
+  en: reheatFoodUrl('en', foodId),
+  es: reheatFoodUrl('es', foodId),
+  fr: reheatFoodUrl('fr', foodId),
+  'x-default': reheatFoodUrl('it', foodId),
+};
+
+const hubHref = reheatHubPath(lang);
+const toolsHref = toolsHubUrl(lang).replace(SITE_URL, '');
+const others = REHEAT_FOOD_IDS.filter((id) => id !== foodId);
+
+// Ricette dello stesso tipo (collegamento inverso ricetta <-> guida), escluse quelle noindex.
+const datasets: Record<ReheatLang, any[]> = { it: recipesIt, en: recipesEn, es: recipesEs, fr: recipesFr };
+const itBySlug = new Map((recipesIt as any[]).map((r) => [r.slug, r]));
+const recipes = datasets[lang]
+  .filter((r: any) => !r.noindex)
+  .filter((r: any) => reheatGuideForRecipe(itBySlug.get(r.image || r.slug)) === foodId)
+  .slice(0, 4);
+
+const updatedLabel = new Intl.DateTimeFormat(lang === 'en' ? 'en-US' : lang, { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(REHEAT_UPDATED));
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: homeUrl(lang) },
+    { '@type': 'ListItem', position: 2, name: ui.tools, item: `https://www.crispissimo.com${toolsHref}` },
+    { '@type': 'ListItem', position: 3, name: ui.hubCrumb, item: `https://www.crispissimo.com${hubHref}` },
+    { '@type': 'ListItem', position: 4, name: f.short, item: alternateUrls[lang] },
+  ],
+};
+
+const pageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: f.h1,
+  description: f.description,
+  url: alternateUrls[lang],
+  inLanguage: lang,
+  dateModified: REHEAT_UPDATED,
+  isPartOf: { '@type': 'WebSite', name: 'Crispissimo', url: 'https://www.crispissimo.com/' },
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: f.faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.q,
+    acceptedAnswer: { '@type': 'Answer', text: faq.a },
+  })),
+};
+---
+
+<MainLayout alternateUrls={alternateUrls} title={f.title} lang={lang} description={f.description}>
+  <section class="max-w-4xl mx-auto py-8 md:py-14 px-4">
+
+    <nav aria-label="Breadcrumb" class="mb-8 flex justify-start w-full overflow-x-auto pb-2">
+      <ol class="flex items-center space-x-2 text-xs md:text-sm text-slate-500 dark:text-slate-400 whitespace-nowrap">
+        <li><a href={lang === 'it' ? '/' : `/${lang}/`} class="hover:text-orange-600 dark:hover:text-orange-400 transition-colors">Home</a></li>
+        <li><span class="mx-1.5 md:mx-2 text-slate-300 dark:text-slate-600">/</span></li>
+        <li><a href={toolsHref} class="hover:text-orange-600 dark:hover:text-orange-400 transition-colors">{ui.tools}</a></li>
+        <li><span class="mx-1.5 md:mx-2 text-slate-300 dark:text-slate-600">/</span></li>
+        <li><a href={hubHref} class="hover:text-orange-600 dark:hover:text-orange-400 transition-colors">{ui.hubCrumb}</a></li>
+        <li><span class="mx-1.5 md:mx-2 text-slate-300 dark:text-slate-600">/</span></li>
+        <li aria-current="page" class="text-slate-800 dark:text-slate-200 font-medium truncate">{f.short}</li>
+      </ol>
+    </nav>
+
+    <header class="text-center mb-8">
+      <p class="text-5xl mb-3" aria-hidden="true">{meta.emoji}</p>
+      <h1 class="tool-title text-3xl md:text-5xl mb-4 text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-amber-600 dark:from-orange-400 dark:to-amber-400 pb-1">{f.h1}</h1>
+    </header>
+
+    <div class="tool-card !p-6 md:!p-8 mb-10 border-orange-200 dark:border-orange-500/30">
+      <p class="tool-label text-center !mb-4">{ui.quick}</p>
+      <div class="grid grid-cols-2 gap-3 md:gap-4 max-w-md mx-auto mb-5">
+        <div class="tool-card-inner !px-2 sm:!px-4 !py-3 text-center min-w-0">
+          <span class="tool-label !mb-1 !text-[10px]">{ui.tempLabel}</span>
+          <span class={`${f.temp.length > 9 ? "text-base sm:text-xl md:text-2xl" : f.temp.length > 6 ? "text-lg md:text-2xl" : "text-2xl md:text-3xl"} font-mono font-bold text-orange-600 dark:text-orange-400 whitespace-nowrap`}>{f.temp}</span>
+        </div>
+        <div class="tool-card-inner !px-2 sm:!px-4 !py-3 text-center min-w-0">
+          <span class="tool-label !mb-1 !text-[10px]">{ui.timeLabel}</span>
+          <span class="text-2xl md:text-3xl font-mono font-bold text-blue-600 dark:text-blue-400 whitespace-nowrap">{f.time}</span>
+        </div>
+      </div>
+      <p class="tool-text text-base md:text-lg text-center font-medium text-slate-700 dark:text-slate-200">{f.answer}</p>
+    </div>
+
+    <p class="tool-text text-base md:text-lg mb-10 leading-relaxed">{f.intro}</p>
+
+    <section class="mb-12">
+      <h2 class="tool-subtitle !text-2xl mb-4">{ui.variantsTitle}</h2>
+      <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-700">
+        <table class="w-full text-sm md:text-base">
+          <thead class="bg-slate-50 dark:bg-slate-800/70 text-left">
+            <tr>
+              <th class="p-3 font-bold text-slate-700 dark:text-slate-200">{ui.colFood}</th>
+              <th class="p-3 font-bold text-slate-700 dark:text-slate-200 whitespace-nowrap">{ui.colTemp}</th>
+              <th class="p-3 font-bold text-slate-700 dark:text-slate-200 whitespace-nowrap">{ui.colTime}</th>
+              <th class="p-3 font-bold text-slate-700 dark:text-slate-200 hidden sm:table-cell">{ui.colNote}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {f.variants.map((v) => (
+              <tr class="border-t border-slate-200 dark:border-slate-700 align-top">
+                <td class="p-3 text-slate-800 dark:text-slate-100 font-medium">
+                  {v.name}
+                  <span class="block sm:hidden text-xs font-normal text-slate-500 dark:text-slate-400 mt-1">{v.note}</span>
+                </td>
+                <td class="p-3 font-mono font-bold text-orange-600 dark:text-orange-400 whitespace-nowrap">{v.temp}</td>
+                <td class="p-3 font-mono font-bold text-blue-600 dark:text-blue-400 whitespace-nowrap">{v.time}</td>
+                <td class="p-3 text-slate-600 dark:text-slate-300 hidden sm:table-cell">{v.note}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="text-xs text-slate-500 dark:text-slate-400 mt-2">{ui.updated} {ui.updatedOn} {updatedLabel}.</p>
+    </section>
+
+    <section class="mb-12">
+      <h2 class="tool-subtitle !text-2xl mb-4">{ui.stepsTitle}</h2>
+      <ol class="space-y-3">
+        {f.steps.map((step, i) => (
+          <li class="flex gap-3 items-start">
+            <span class="shrink-0 w-8 h-8 rounded-full bg-orange-100 dark:bg-orange-500/20 text-orange-700 dark:text-orange-300 font-bold grid place-items-center">{i + 1}</span>
+            <span class="tool-text text-base leading-relaxed pt-1">{step}</span>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="mb-12 tool-card-inner bg-red-50 dark:bg-red-500/10 border-red-200 dark:border-red-500/30">
+      <h2 class="tool-subtitle !text-xl mb-3 !text-red-700 dark:!text-red-300">{ui.mistakesTitle}</h2>
+      <ul class="space-y-2">
+        {f.mistakes.map((m) => (
+          <li class="flex gap-2 items-start tool-text text-base"><span class="text-red-500 font-bold" aria-hidden="true">✕</span><span>{m}</span></li>
+        ))}
+      </ul>
+    </section>
+
+    <article class="tool-card mb-10">
+      <h2 class="tool-subtitle !text-xl mb-3">{f.whyTitle}</h2>
+      <p class="tool-text text-base leading-relaxed">{f.why}</p>
+    </article>
+
+    {f.safety && (
+      <aside class="tool-card-inner bg-amber-50 dark:bg-amber-500/10 border-amber-200 dark:border-amber-500/30 mb-10">
+        <p class="tool-text text-sm leading-relaxed text-amber-900 dark:text-amber-100"><strong>⚠️ {ui.safetyTitle}:</strong> {f.safety}</p>
+      </aside>
+    )}
+
+    <AmazonAffiliate lang={lang} product={meta.product} />
+
+    <section class="mb-12">
+      <h2 class="tool-subtitle !text-2xl mb-4">{ui.faqTitle}</h2>
+      <div class="space-y-4">
+        {f.faqs.map((faq) => (
+          <details class="group tool-faq-item [&_summary::-webkit-details-marker]:hidden bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 rounded-xl p-4 sm:p-5 shadow-sm">
+            <summary class="flex justify-between items-center gap-3 font-bold cursor-pointer list-none text-slate-800 dark:text-slate-100 hover:text-orange-600 dark:hover:text-orange-400 transition-colors">
+              {faq.q}
+              <span class="transition group-open:rotate-180 shrink-0">
+                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+              </span>
+            </summary>
+            <p class="tool-text mt-4 text-base border-t border-slate-200 dark:border-slate-800 pt-4">{faq.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    {recipes.length > 0 && (
+      <section class="mb-12">
+        <h2 class="tool-subtitle !text-2xl mb-4">{ui.recipesTitle}</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          {recipes.map((r: any) => <RecipeCard recipe={r} lang={lang} />)}
+        </div>
+      </section>
+    )}
+
+    <section class="mb-12">
+      <h2 class="tool-subtitle !text-2xl mb-4">{ui.othersTitle}</h2>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+        {others.map((id) => (
+          <a href={reheatFoodPath(lang, id)} class="flex items-center gap-2 p-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/60 hover:border-orange-400 dark:hover:border-orange-500/60 transition-colors text-sm font-bold text-slate-800 dark:text-slate-100">
+            <span class="text-xl" aria-hidden="true">{REHEAT_FOOD_META[id].emoji}</span>
+            <span>{REHEAT_FOODS[lang][id].short}</span>
+          </a>
+        ))}
+      </div>
+      <a href={hubHref} class="inline-flex items-center gap-2 mt-5 font-bold text-orange-600 dark:text-orange-400 hover:underline">📋 {ui.backToHub} →</a>
+    </section>
+
+    <RelatedTools lang={lang} current="riscaldare" />
+    <Disclaimer type="generale" lang={lang} />
+  </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(pageSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+</MainLayout>

@@ -1,1 +1,147 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --animate-fade-in: fade-in 0.3s ease-out forwards;
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+@layer base {
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  img { filter: sepia(15%) saturate(110%) contrast(105%) brightness(102%); transition: filter 0.3s ease; }
+  .no-filter, img[src*="flagcdn.com"] { filter: none !important; }
+}
+
+@layer utilities {
+  .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  .hide-scrollbar::-webkit-scrollbar { display: none; }
+  
+  .reading-transition { transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out, border-color 0.4s ease-in-out; }
+
+  .reading-mode { background-color: #ffffff !important; color: #0f172a !important; border-color: #e2e8f0 !important; }
+  
+  .reading-mode [class*="bg-slate-800"], 
+  .reading-mode [class*="bg-slate-900"] {
+    background-color: #ffffff !important; 
+    border-color: #e2e8f0 !important; 
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05) !important;
+  }
+
+  .reading-mode h3, .reading-mode h4, .reading-mode .text-white { color: #000000 !important; text-shadow: none !important; }
+  .reading-mode .text-slate-300 { color: #1e293b !important; font-weight: 500 !important; }
+  .reading-mode .text-slate-400 { color: #475569 !important; font-weight: 700 !important; }
+  .reading-mode .text-slate-500 { color: #64748b !important; }
+  .reading-mode .text-blue-400 { color: #2563eb !important; }
+  .reading-mode .text-orange-400 { color: #ea580c !important; }
+  .reading-mode .text-green-400 { color: #16a34a !important; }
+  .reading-mode .text-purple-400 { color: #7e22ce !important; }
+  .reading-mode .before\:bg-slate-700::before { background-color: #cbd5e1 !important; }
+}
+
+@media print {
+  @page { margin: 1.5cm; }
+  body { background-color: white !important; color: black !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  
+  .hide-on-print, header, footer, .amazon-product, .eco-widget-container, #rating-widget, .hero-bg-print-hide, button:not(.keep-print) { display: none !important; }
+  
+  * { box-shadow: none !important; }
+
+  [class*="bg-slate-800"], 
+  [class*="bg-slate-900"] {
+    background-color: transparent !important;
+    border: none !important;
+  }
+
+  .print-clean-bg { background-color: transparent !important; border: none !important; padding: 0 !important; margin-bottom: 1rem !important; }
+
+  h1, h2, h3, h4 { color: black !important; page-break-after: avoid; break-after: avoid; margin-bottom: 0.5rem !important; }
+  p, li, span { color: #111 !important; }
+
+  /* IL CUORE DINAMICO: Evita che una sezione venga tagliata a metà. 
+     Se non entra, il browser la sposta interamente alla pagina dopo. */
+  .print-section { 
+    page-break-inside: avoid !important; 
+    break-inside: avoid !important; 
+  }
+
+  .step-list::before { display: none !important; content: none !important; }
+  
+  /* Anche i singoli step non si devono spezzare a metà */
+  .step-container { margin-bottom: 1.5rem !important; page-break-inside: avoid; break-inside: avoid; display: flex !important; align-items: flex-start !important; }
+  
+  .step-number {
+    background-color: #2563eb !important; 
+    color: white !important; 
+    border-radius: 50% !important;
+    width: 2rem !important;
+    height: 2rem !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-weight: bold !important;
+    flex-shrink: 0 !important;
+    border: none !important;
+  }
+  
+
+  img { max-width: 100% !important; display: none !important; }
+
+  /* Schede ricetta: titolo, introduzione, valori nutrizionali e consiglio dello chef
+     usano in stampa lo stesso markup dello schermo (prima c'era una seconda copia
+     nascosta, solo per la stampa). Della testata si nascondono foto, barra in alto e voto. */
+  .recipe-hero { height: auto !important; min-height: 0 !important; overflow: visible !important; background: none !important; margin-bottom: 1rem !important; }
+  .recipe-hero-text { display: block !important; height: auto !important; margin: 0 !important; padding: 0 !important; }
+  .recipe-hero h1 { font-size: 1.875rem !important; line-height: 2.25rem !important; font-weight: 900 !important; margin: 0 0 0.75rem !important; padding: 0 !important; filter: none !important; }
+  .recipe-hero-desc { font-size: 0.875rem !important; line-height: 1.25rem !important; font-weight: 400 !important; max-width: 48rem !important; margin: 0 auto !important; padding: 0 !important; border: 0 !important; filter: none !important; }
+  .nutri-print-head { align-items: flex-end !important; border-bottom: 1px solid #d1d5db !important; padding-bottom: 0.5rem !important; }
+  .nutri-print-head h2 { font-size: 1.25rem !important; line-height: 1.75rem !important; text-transform: uppercase; margin-bottom: 0 !important; }
+  .nutri-print-head span { font-size: 10px !important; font-weight: 400 !important; letter-spacing: normal !important; }
+  .nutri-print-row { display: flex !important; justify-content: space-around !important; align-items: center !important; gap: 0 !important; padding: 0.5rem 0 !important; background: #f9fafb !important; border: 1px solid #e5e7eb !important; border-radius: 0.25rem !important; }
+  .nutri-print-cell { background: none !important; border: 0 !important; border-radius: 0 !important; padding: 0 !important; }
+  .tip-print-box { padding: 1rem !important; background: #f9fafb !important; border: 1px solid #d1d5db !important; border-radius: 0.5rem !important; }
+  .tip-print-title { font-size: 1.125rem !important; line-height: 1.75rem !important; text-transform: uppercase; margin-bottom: 0.5rem !important; }
+  .tip-print-text { font-size: 0.875rem !important; line-height: 1.25rem !important; }
+}
+@layer components {
+  /* --- CONTENITORI --- */
+  .tool-card {
+    @apply bg-white dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 rounded-3xl p-6 shadow-xl transition-colors;
+  }
+  .tool-card-inner {
+    @apply bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-700/50 rounded-2xl p-5 shadow-inner transition-colors;
+  }
+  .tool-card-alert {
+    @apply bg-red-50 dark:bg-red-950/40 border-l-4 border-red-500 rounded-r-xl p-6 shadow-sm transition-colors;
+  }
+
+  /* --- TESTI E TITOLI --- */
+  .tool-title {
+    @apply text-slate-900 dark:text-white font-black tracking-tight transition-colors;
+  }
+  .tool-subtitle {
+    @apply text-slate-800 dark:text-slate-100 font-bold text-xl md:text-2xl transition-colors;
+  }
+  .tool-text {
+    @apply text-slate-600 dark:text-slate-300 leading-relaxed transition-colors;
+  }
+  .tool-label {
+    @apply block text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-2 transition-colors;
+  }
+
+  /* --- INPUT E FORM --- */
+  .tool-input {
+    @apply w-full bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-slate-900 dark:text-white rounded-xl px-4 py-3.5 focus:ring-2 focus:outline-none transition-all shadow-sm dark:shadow-inner font-medium text-base md:text-lg;
+  }
+  
+  /* --- FAQ (Dettagli) --- */
+  .tool-faq-item {
+    @apply  bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 cursor-pointer shadow-sm hover:shadow-md transition-shadow;
+  }
+}

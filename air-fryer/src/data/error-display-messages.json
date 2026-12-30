@@ -1,0 +1,498 @@
+[
+  {
+    "display": "OPEN",
+    "group": "basket",
+    "model_id": "cecotec-109328",
+    "meaning": {
+      "it": "Hai tolto un cestello durante la cottura, che si interrompe: reinseriscilo per continuare.",
+      "en": "A basket was taken out during cooking, which stops: put it back to continue.",
+      "es": "Has sacado una cesta durante la cocción, que se detiene: vuelve a colocarla para continuar.",
+      "fr": "Un panier a été retiré pendant la cuisson, qui s’arrête : remettez-le pour continuer."
+    },
+    "source": {
+      "manual_url": "https://www.mediaexpert.pl/products/files/87/8754647/instrukcja-obslugi-CECOTEC-Cecofry-DuoLevel-10000.pdf",
+      "manual_page": 21,
+      "quote": "if you remove one of the baskets, the panel of both the upper and lower baskets will show “OPEN”"
+    }
+  },
+  {
+    "display": "OPEN",
+    "group": "basket",
+    "model_id": "cecotec-03491",
+    "meaning": {
+      "it": "Hai tolto un cestello durante la cottura, che si interrompe: reinseriscilo per continuare.",
+      "en": "A basket was taken out during cooking, which stops: put it back to continue.",
+      "es": "Has sacado una cesta durante la cocción, que se detiene: vuelve a colocarla para continuar.",
+      "fr": "Un panier a été retiré pendant la cuisson, qui s’arrête : remettez-le pour continuer."
+    },
+    "source": {
+      "manual_url": "https://cecotec.ua/upload/medialibrary/d35/y0mjge6zasg281sgbnelgrbhpgp60t3c.pdf",
+      "manual_page": 44,
+      "quote": "if you remove the basket drawer, “OPEN” will appear on the display and cooking will stop"
+    }
+  },
+  {
+    "display": "Pot",
+    "group": "basket",
+    "model_id": "tower-t17177",
+    "meaning": {
+      "it": "Hai tolto un cestello durante la cottura: la friggitrice è in pausa e riparte quando lo reinserisci.",
+      "en": "A basket was taken out during cooking: the air fryer is paused and resumes when you put it back.",
+      "es": "Has sacado una cesta durante la cocción: la freidora está en pausa y sigue cuando la vuelves a colocar.",
+      "fr": "Un panier a été retiré pendant la cuisson : la friteuse est en pause et reprend quand vous le remettez."
+    },
+    "source": {
+      "manual_url": "https://xcdn.next.co.uk/pdfs/homeinstructions/Y29194.pdf",
+      "manual_page": 11,
+      "quote": "‘Pot’ to indicate the cooking process has been paused"
+    }
+  },
+  {
+    "display": "---",
+    "group": "basket",
+    "model_id": "typhur-dome-2",
+    "meaning": {
+      "it": "Il cestello non è inserito a fondo e la cottura non parte: spingilo finché è ben agganciato.",
+      "en": "The basket is not fully inserted and cooking will not start: push it in until it is secure.",
+      "es": "La cesta no está bien introducida y la cocción no empieza: empújala hasta que quede bien encajada.",
+      "fr": "Le panier n’est pas bien inséré et la cuisson ne démarre pas : poussez-le jusqu’à ce qu’il soit bien en place."
+    },
+    "source": {
+      "manual_url": "https://images.thdstatic.com/catalog/pdfImages/33/3348b75890a941aa85c2ae3d80a18632.pdf",
+      "manual_page": 7,
+      "quote": "If this happens, the temperature and time display will show \"---\" and \"--\", respectively"
+    }
+  },
+  {
+    "display": "Add Food",
+    "group": "status",
+    "model_id": "cosori-caf-r901-aus-9-0-quart-dual-basket-air-fryer",
+    "meaning": {
+      "it": "Il preriscaldamento è finito: togli il cestello, metti il cibo e reinseriscilo per far partire la cottura.",
+      "en": "Preheating is finished: take out the basket, add the food and put it back to start cooking.",
+      "es": "El precalentamiento ha terminado: saca la cesta, añade la comida y vuelve a colocarla para empezar la cocción.",
+      "fr": "Le préchauffage est terminé : sortez le panier, ajoutez les aliments et remettez-le pour lancer la cuisson."
+    },
+    "source": {
+      "manual_url": "https://cosori.com/cdn/shop/files/CPDV_2308_CAF-R901-AUS_M1_print_en_V7.pdf",
+      "manual_page": 13,
+      "quote": "the air fryer will beep 3 times and show “Add Food” when preheating is finished"
+    }
+  },
+  {
+    "display": "Add Food",
+    "group": "status",
+    "model_id": "cecotec-109328",
+    "meaning": {
+      "it": "Il preriscaldamento è finito: togli il cestello, metti il cibo e reinseriscilo per far partire la cottura.",
+      "en": "Preheating is finished: take out the basket, add the food and put it back to start cooking.",
+      "es": "El precalentamiento ha terminado: saca la cesta, añade la comida y vuelve a colocarla para empezar la cocción.",
+      "fr": "Le préchauffage est terminé : sortez le panier, ajoutez les aliments et remettez-le pour lancer la cuisson."
+    },
+    "source": {
+      "manual_url": "https://www.mediaexpert.pl/products/files/87/8754647/instrukcja-obslugi-CECOTEC-Cecofry-DuoLevel-10000.pdf",
+      "manual_page": 20,
+      "quote": "then display the message “Add Food” on the screen"
+    }
+  },
+  {
+    "display": "Add Food",
+    "group": "status",
+    "model_id": "cecotec-03300",
+    "meaning": {
+      "it": "Il preriscaldamento è finito: togli il cestello, metti il cibo e reinseriscilo per far partire la cottura.",
+      "en": "Preheating is finished: take out the basket, add the food and put it back to start cooking.",
+      "es": "El precalentamiento ha terminado: saca la cesta, añade la comida y vuelve a colocarla para empezar la cocción.",
+      "fr": "Le préchauffage est terminé : sortez le panier, ajoutez les aliments et remettez-le pour lancer la cuisson."
+    },
+    "source": {
+      "manual_url": "https://www.mediaexpert.pl/products/files/67/6712838/instrukcja-obslugi-CECOTEC-CECOTEC-CECOFRY-RAIN.pdf",
+      "manual_page": 49,
+      "quote": "the display will show “Add Food”"
+    }
+  },
+  {
+    "display": "Add Food",
+    "group": "status",
+    "model_id": "gourmia-gaf818",
+    "meaning": {
+      "it": "Il preriscaldamento è finito: togli il cestello, metti il cibo e reinseriscilo per far partire la cottura.",
+      "en": "Preheating is finished: take out the basket, add the food and put it back to start cooking.",
+      "es": "El precalentamiento ha terminado: saca la cesta, añade la comida y vuelve a colocarla para empezar la cocción.",
+      "fr": "Le préchauffage est terminé : sortez le panier, ajoutez les aliments et remettez-le pour lancer la cuisson."
+    },
+    "source": {
+      "manual_url": "https://costco.co.uk/mediapermalink/8686_UserManual",
+      "manual_page": 12,
+      "quote": "air fryer will beep and display will show Add Food"
+    }
+  },
+  {
+    "display": "Add Food",
+    "group": "status",
+    "model_id": "instant-afb6002bk",
+    "meaning": {
+      "it": "Il preriscaldamento è finito: togli il cestello, metti il cibo e reinseriscilo per far partire la cottura.",
+      "en": "Preheating is finished: take out the basket, add the food and put it back to start cooking.",
+      "es": "El precalentamiento ha terminado: saca la cesta, añade la comida y vuelve a colocarla para empezar la cocción.",
+      "fr": "Le préchauffage est terminé : sortez le panier, ajoutez les aliments et remettez-le pour lancer la cuisson."
+    },
+    "source": {
+      "manual_url": "https://www.qvc.com/footers/cd/pdf/K88804_Manual.pdf",
+      "manual_page": 14,
+      "quote": "When the cooker passes the preheating phase, the display shows Add Food"
+    }
+  },
+  {
+    "display": "READY",
+    "group": "status",
+    "model_id": "cosori-cp158-af-rxb",
+    "meaning": {
+      "it": "Il preriscaldamento è finito: aggiungi il cibo nei cestelli e scegli il programma.",
+      "en": "Preheating is finished: add the food to the baskets and choose a program.",
+      "es": "El precalentamiento ha terminado: añade la comida a las cestas y elige el programa.",
+      "fr": "Le préchauffage est terminé : ajoutez les aliments dans les paniers et choisissez le programme."
+    },
+    "source": {
+      "manual_url": "https://m.media-amazon.com/images/I/A1wQJJsnXDL.pdf",
+      "manual_page": 14,
+      "quote": "When your air fryer displays “READY”, add food to the baskets"
+    }
+  },
+  {
+    "display": "Turn Food",
+    "group": "status",
+    "model_id": "gourmia-gaf818",
+    "meaning": {
+      "it": "Promemoria a metà cottura: gira o scuoti il cibo, poi reinserisci il cestello.",
+      "en": "Reminder partway through cooking: turn or shake the food, then put the basket back.",
+      "es": "Aviso a mitad de la cocción: da la vuelta o agita la comida y vuelve a colocar la cesta.",
+      "fr": "Rappel en cours de cuisson : retournez ou secouez les aliments, puis remettez le panier."
+    },
+    "source": {
+      "manual_url": "https://costco.co.uk/mediapermalink/8686_UserManual",
+      "manual_page": 13,
+      "quote": "fryer will beep and display will show Turn Food"
+    }
+  },
+  {
+    "display": "Turn Food",
+    "group": "status",
+    "model_id": "instant-afb6002bk",
+    "meaning": {
+      "it": "Promemoria a metà cottura: gira o scuoti il cibo, poi reinserisci il cestello.",
+      "en": "Reminder partway through cooking: turn or shake the food, then put the basket back.",
+      "es": "Aviso a mitad de la cocción: da la vuelta o agita la comida y vuelve a colocar la cesta.",
+      "fr": "Rappel en cours de cuisson : retournez ou secouez les aliments, puis remettez le panier."
+    },
+    "source": {
+      "manual_url": "https://www.qvc.com/footers/cd/pdf/K88804_Manual.pdf",
+      "manual_page": 14,
+      "quote": "Part way through the cooking cycle the display shows Turn Food"
+    }
+  },
+  {
+    "display": "Hold",
+    "group": "status",
+    "model_id": "cosori-caf-r901-aus-9-0-quart-dual-basket-air-fryer",
+    "meaning": {
+      "it": "La zona con il tempo più breve è in attesa: parte da sola quando alle due zone resta lo stesso tempo.",
+      "en": "The zone with the shorter time is waiting: it starts by itself so that both zones finish together.",
+      "es": "La zona con menos tiempo está en espera: arranca sola para que las dos terminen a la vez.",
+      "fr": "La zone au temps le plus court est en attente : elle démarre toute seule pour que les deux zones finissent ensemble."
+    },
+    "source": {
+      "manual_url": "https://cosori.com/cdn/shop/files/CPDV_2308_CAF-R901-AUS_M1_print_en_V7.pdf",
+      "manual_page": 15,
+      "quote": "time will show “Hold”"
+    }
+  },
+  {
+    "display": "Hold",
+    "group": "status",
+    "model_id": "cosori-caf-tf901-kus",
+    "meaning": {
+      "it": "La zona con il tempo più breve è in attesa: parte da sola quando alle due zone resta lo stesso tempo.",
+      "en": "The zone with the shorter time is waiting: it starts by itself so that both zones finish together.",
+      "es": "La zona con menos tiempo está en espera: arranca sola para que las dos terminen a la vez.",
+      "fr": "La zone au temps le plus court est en attente : elle démarre toute seule pour que les deux zones finissent ensemble."
+    },
+    "source": {
+      "manual_url": "https://cosori.com/cdn/shop/files/6100000107_Air_Fryer_Manual_US_A1-260528.pdf",
+      "manual_page": 15,
+      "quote": "The other zone will display “Hold”"
+    }
+  },
+  {
+    "display": "Hold",
+    "group": "status",
+    "model_id": "cosori-caf-dc121-aeur",
+    "meaning": {
+      "it": "La zona con il tempo più breve è in attesa: parte da sola quando alle due zone resta lo stesso tempo.",
+      "en": "The zone with the shorter time is waiting: it starts by itself so that both zones finish together.",
+      "es": "La zona con menos tiempo está en espera: arranca sola para que las dos terminen a la vez.",
+      "fr": "La zone au temps le plus court est en attente : elle démarre toute seule pour que les deux zones finissent ensemble."
+    },
+    "source": {
+      "manual_url": "https://www.electrodepot.fr/media/wysiwyg/page/international/notice/pdf/N10020341.pdf",
+      "manual_page": 10,
+      "quote": "The display for the basket with the shorter cooking time will show “Hold”"
+    }
+  },
+  {
+    "display": "Hold",
+    "group": "status",
+    "model_id": "cosori-caf-dc112-aes",
+    "meaning": {
+      "it": "La zona con il tempo più breve è in attesa: parte da sola quando alle due zone resta lo stesso tempo.",
+      "en": "The zone with the shorter time is waiting: it starts by itself so that both zones finish together.",
+      "es": "La zona con menos tiempo está en espera: arranca sola para que las dos terminen a la vez.",
+      "fr": "La zone au temps le plus court est en attente : elle démarre toute seule pour que les deux zones finissent ensemble."
+    },
+    "source": {
+      "manual_url": "https://m.media-amazon.com/images/I/91UHi6e5-jL.pdf",
+      "manual_page": 9,
+      "quote": "for the basket with the shorter cooking time will show “Hold”"
+    }
+  },
+  {
+    "display": "Hold",
+    "group": "status",
+    "model_id": "cecotec-109328",
+    "meaning": {
+      "it": "La zona con il tempo più breve è in attesa: parte da sola quando alle due zone resta lo stesso tempo.",
+      "en": "The zone with the shorter time is waiting: it starts by itself so that both zones finish together.",
+      "es": "La zona con menos tiempo está en espera: arranca sola para que las dos terminen a la vez.",
+      "fr": "La zone au temps le plus court est en attente : elle démarre toute seule pour que les deux zones finissent ensemble."
+    },
+    "source": {
+      "manual_url": "https://www.mediaexpert.pl/products/files/87/8754647/instrukcja-obslugi-CECOTEC-Cecofry-DuoLevel-10000.pdf",
+      "manual_page": 22,
+      "quote": "The other zone will show the message “HOLD” on the display"
+    }
+  },
+  {
+    "display": "Hold",
+    "group": "status",
+    "model_id": "cecotec-03491",
+    "meaning": {
+      "it": "La zona con il tempo più breve è in attesa: parte da sola quando alle due zone resta lo stesso tempo.",
+      "en": "The zone with the shorter time is waiting: it starts by itself so that both zones finish together.",
+      "es": "La zona con menos tiempo está en espera: arranca sola para que las dos terminen a la vez.",
+      "fr": "La zone au temps le plus court est en attente : elle démarre toute seule pour que les deux zones finissent ensemble."
+    },
+    "source": {
+      "manual_url": "https://cecotec.ua/upload/medialibrary/d35/y0mjge6zasg281sgbnelgrbhpgp60t3c.pdf",
+      "manual_page": 45,
+      "quote": "“HOLD” will appear on the display of the other side"
+    }
+  },
+  {
+    "display": "Hold",
+    "group": "status",
+    "model_id": "ninja-af400eu",
+    "meaning": {
+      "it": "La zona con il tempo più breve è in attesa: parte da sola quando alle due zone resta lo stesso tempo.",
+      "en": "The zone with the shorter time is waiting: it starts by itself so that both zones finish together.",
+      "es": "La zona con menos tiempo está en espera: arranca sola para que las dos terminen a la vez.",
+      "fr": "La zone au temps le plus court est en attente : elle démarre toute seule pour que les deux zones finissent ensemble."
+    },
+    "source": {
+      "manual_url": "https://m.media-amazon.com/images/I/C1BBoz4-0jL.pdf",
+      "manual_page": 7,
+      "quote": "The other zone will display Hold"
+    }
+  },
+  {
+    "display": "Hold",
+    "group": "status",
+    "model_id": "ninja-af500eu",
+    "meaning": {
+      "it": "La zona con il tempo più breve è in attesa: parte da sola quando alle due zone resta lo stesso tempo.",
+      "en": "The zone with the shorter time is waiting: it starts by itself so that both zones finish together.",
+      "es": "La zona con menos tiempo está en espera: arranca sola para que las dos terminen a la vez.",
+      "fr": "La zone au temps le plus court est en attente : elle démarre toute seule pour que les deux zones finissent ensemble."
+    },
+    "source": {
+      "manual_url": "https://www.hwl.dk/document/8be1d89b-3311-4ed7-aa58-d67f03179a40/maf500_man-eng.pdf/download",
+      "manual_page": 11,
+      "quote": "The other Zone will display Hold"
+    }
+  },
+  {
+    "display": "Hold",
+    "group": "status",
+    "model_id": "tower-t17177",
+    "meaning": {
+      "it": "La zona con il tempo più breve è in attesa: parte da sola quando alle due zone resta lo stesso tempo.",
+      "en": "The zone with the shorter time is waiting: it starts by itself so that both zones finish together.",
+      "es": "La zona con menos tiempo está en espera: arranca sola para que las dos terminen a la vez.",
+      "fr": "La zone au temps le plus court est en attente : elle démarre toute seule pour que les deux zones finissent ensemble."
+    },
+    "source": {
+      "manual_url": "https://xcdn.next.co.uk/pdfs/homeinstructions/Y29194.pdf",
+      "manual_page": 14,
+      "quote": "the other will remain in standby mode with the corresponding display showing ‘Hold’"
+    }
+  },
+  {
+    "display": "End",
+    "group": "status",
+    "model_id": "cosori-caf-r901-aus-9-0-quart-dual-basket-air-fryer",
+    "meaning": {
+      "it": "La cottura è terminata.",
+      "en": "Cooking is finished.",
+      "es": "La cocción ha terminado.",
+      "fr": "La cuisson est terminée."
+    },
+    "source": {
+      "manual_url": "https://cosori.com/cdn/shop/files/CPDV_2308_CAF-R901-AUS_M1_print_en_V7.pdf",
+      "manual_page": 13,
+      "quote": "The display will show “End”"
+    }
+  },
+  {
+    "display": "End",
+    "group": "status",
+    "model_id": "cosori-caf-tf901-kus",
+    "meaning": {
+      "it": "La cottura è terminata.",
+      "en": "Cooking is finished.",
+      "es": "La cocción ha terminado.",
+      "fr": "La cuisson est terminée."
+    },
+    "source": {
+      "manual_url": "https://cosori.com/cdn/shop/files/6100000107_Air_Fryer_Manual_US_A1-260528.pdf",
+      "manual_page": 15,
+      "quote": "The display will show “End”"
+    }
+  },
+  {
+    "display": "End",
+    "group": "status",
+    "model_id": "cosori-caf-dc121-aeur",
+    "meaning": {
+      "it": "La cottura è terminata.",
+      "en": "Cooking is finished.",
+      "es": "La cocción ha terminado.",
+      "fr": "La cuisson est terminée."
+    },
+    "source": {
+      "manual_url": "https://www.electrodepot.fr/media/wysiwyg/page/international/notice/pdf/N10020341.pdf",
+      "manual_page": 8,
+      "quote": "The display will show “End”"
+    }
+  },
+  {
+    "display": "End",
+    "group": "status",
+    "model_id": "cosori-caf-dc112-aes",
+    "meaning": {
+      "it": "La cottura è terminata.",
+      "en": "Cooking is finished.",
+      "es": "La cocción ha terminado.",
+      "fr": "La cuisson est terminée."
+    },
+    "source": {
+      "manual_url": "https://m.media-amazon.com/images/I/91UHi6e5-jL.pdf",
+      "manual_page": 8,
+      "quote": "The display will show “End”"
+    }
+  },
+  {
+    "display": "End",
+    "group": "status",
+    "model_id": "cecotec-03300",
+    "meaning": {
+      "it": "La cottura è terminata.",
+      "en": "Cooking is finished.",
+      "es": "La cocción ha terminado.",
+      "fr": "La cuisson est terminée."
+    },
+    "source": {
+      "manual_url": "https://www.mediaexpert.pl/products/files/67/6712838/instrukcja-obslugi-CECOTEC-CECOTEC-CECOFRY-RAIN.pdf",
+      "manual_page": 49,
+      "quote": "When cooking is complete, the display will show “End”"
+    }
+  },
+  {
+    "display": "End",
+    "group": "status",
+    "model_id": "ninja-fn101",
+    "meaning": {
+      "it": "La cottura è terminata.",
+      "en": "Cooking is finished.",
+      "es": "La cocción ha terminado.",
+      "fr": "La cuisson est terminée."
+    },
+    "source": {
+      "manual_url": "https://www.electrodepot.be/media/wysiwyg/page/international/notice/pdf/N10016836.pdf",
+      "manual_page": 33,
+      "quote": "the PowerPod will beep and “END” will appear on the display"
+    }
+  },
+  {
+    "display": "End",
+    "group": "status",
+    "model_id": "instant-afb6002bk",
+    "meaning": {
+      "it": "La cottura è terminata.",
+      "en": "Cooking is finished.",
+      "es": "La cocción ha terminado.",
+      "fr": "La cuisson est terminée."
+    },
+    "source": {
+      "manual_url": "https://www.qvc.com/footers/cd/pdf/K88804_Manual.pdf",
+      "manual_page": 14,
+      "quote": "the appliance beeps, and the display shows End"
+    }
+  },
+  {
+    "display": "OFF",
+    "group": "status",
+    "model_id": "cecotec-109328",
+    "meaning": {
+      "it": "La cottura è terminata e l’apparecchio va in standby.",
+      "en": "Cooking is finished and the appliance goes to standby.",
+      "es": "La cocción ha terminado y el aparato pasa a reposo.",
+      "fr": "La cuisson est terminée et l’appareil passe en veille."
+    },
+    "source": {
+      "manual_url": "https://www.mediaexpert.pl/products/files/87/8754647/instrukcja-obslugi-CECOTEC-Cecofry-DuoLevel-10000.pdf",
+      "manual_page": 21,
+      "quote": "“OFF” will appear on the display"
+    }
+  },
+  {
+    "display": "OFF",
+    "group": "status",
+    "model_id": "cecotec-03491",
+    "meaning": {
+      "it": "La cottura è terminata e l’apparecchio va in standby.",
+      "en": "Cooking is finished and the appliance goes to standby.",
+      "es": "La cocción ha terminado y el aparato pasa a reposo.",
+      "fr": "La cuisson est terminée et l’appareil passe en veille."
+    },
+    "source": {
+      "manual_url": "https://cecotec.ua/upload/medialibrary/d35/y0mjge6zasg281sgbnelgrbhpgp60t3c.pdf",
+      "manual_page": 43,
+      "quote": "When the cooking time is over, the word “OFF” will be shown"
+    }
+  },
+  {
+    "display": "COOL",
+    "group": "status",
+    "model_id": "ninja-sl400eu",
+    "meaning": {
+      "it": "La cottura è terminata: la scritta resta per 60 secondi.",
+      "en": "Cooking is finished: the message stays on for 60 seconds.",
+      "es": "La cocción ha terminado: el mensaje permanece 60 segundos.",
+      "fr": "La cuisson est terminée : le message reste affiché 60 secondes."
+    },
+    "source": {
+      "manual_url": "https://www.costco.co.uk/mediapermalink/555544_Manual",
+      "manual_page": 7,
+      "quote": "“COOL” will appear on the display for 60 seconds"
+    }
+  }
+]

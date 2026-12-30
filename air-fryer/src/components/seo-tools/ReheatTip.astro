@@ -1,0 +1,26 @@
+---
+// Riquadro nelle ricette: come riscaldare gli avanzi, con link alla guida dedicata.
+import {
+  REHEAT_FOODS, REHEAT_FOOD_META, REHEAT_TIP_UI, reheatFoodPath,
+  type ReheatFoodId, type ReheatLang,
+} from '../../i18n/pages/tools/reheat-foods';
+
+export interface Props { lang: string; foodId: ReheatFoodId | null }
+const { lang: rawLang, foodId } = Astro.props;
+const lang = (['it', 'en', 'es', 'fr'].includes(rawLang) ? rawLang : 'it') as ReheatLang;
+const f = foodId ? REHEAT_FOODS[lang][foodId] : null;
+const ui = REHEAT_TIP_UI[lang];
+---
+{f && foodId && (
+  <a href={reheatFoodPath(lang, foodId)} class="hide-on-print group flex items-center gap-4 rounded-2xl border border-orange-200 dark:border-slate-700 bg-orange-50/70 dark:bg-slate-800/60 p-5 md:p-6 hover:border-orange-400 dark:hover:border-orange-500/60 transition-colors">
+    <span class="text-4xl shrink-0" aria-hidden="true">{REHEAT_FOOD_META[foodId].emoji}</span>
+    <span class="min-w-0 flex-1">
+      <span class="block text-[11px] font-extrabold uppercase tracking-wider text-orange-700 dark:text-orange-300">🔁 {ui.kicker}</span>
+      <span class="block font-bold text-slate-900 dark:text-white text-base md:text-lg leading-snug mt-0.5">{ui.title}</span>
+      <span class="block text-sm text-slate-600 dark:text-slate-300 mt-1">
+        <span class="font-mono font-bold text-orange-600 dark:text-orange-400 whitespace-nowrap">{f.temp}</span> · <span class="font-mono font-bold text-blue-600 dark:text-blue-400 whitespace-nowrap">{f.time}</span>
+      </span>
+      <span class="block text-sm text-orange-600 dark:text-orange-400 font-bold group-hover:underline mt-1">{ui.cta}: {f.short} →</span>
+    </span>
+  </a>
+)}

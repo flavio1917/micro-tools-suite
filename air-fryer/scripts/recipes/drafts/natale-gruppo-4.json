@@ -1,0 +1,875 @@
+[
+  {
+    "image": "cotechino-in-crosta",
+    "italian": true,
+    "it": {
+      "slug": "cotechino-in-crosta",
+      "title": "Cotechino in Crosta di Sfoglia con Spinaci (Secondo di Capodanno)",
+      "emoji": "🥐",
+      "temp": 180,
+      "time": "20",
+      "prep_time": "20",
+      "portions": "6",
+      "nutrition": {
+        "kcal": 430,
+        "proteins_g": 19,
+        "carbs_g": 15,
+        "sugars_g": 0.8,
+        "fats_g": 33,
+        "saturated_fats_g": 13.5,
+        "salt_g": 2.3
+      },
+      "ingredients": [
+        "1 cotechino precotto da 500 g",
+        "1 rotolo di pasta sfoglia rettangolare (230 g)",
+        "150 g di spinaci surgelati, scongelati e ben strizzati",
+        "20 g di Parmigiano Reggiano grattugiato",
+        "1 cucchiaio di senape delicata (facoltativo)",
+        "1 tuorlo d'uovo e 1 cucchiaio di latte",
+        "1 cucchiaino di semi di sesamo o di papavero (facoltativo)"
+      ],
+      "description": "Il cotechino in crosta è il modo più elegante di servire il cotechino a Capodanno: avvolto nella sfoglia con uno strato di spinaci e parmigiano, si affetta come un piccolo arrosto. Il cotechino è già cotto: in friggitrice ad aria serve solo a dorare la sfoglia, in 20 minuti.",
+      "instructions": [
+        "Cuocere il cotechino nella sua busta in acqua bollente per il tempo indicato sulla confezione (di solito 20 minuti). Lasciarlo intiepidire 10 minuti, aprire la busta, scolare il grasso ed eliminare la pelle.",
+        "Mescolare gli spinaci strizzati con il parmigiano. Srotolare la sfoglia, spalmare la senape al centro e distribuire sopra gli spinaci, lasciando liberi 3 cm sui bordi.",
+        "Adagiare il cotechino ben asciugato sul lato lungo e arrotolarlo nella sfoglia. Sigillare bene la chiusura e le estremità premendo con le dita ed eliminare la pasta in eccesso. Con i ritagli formare qualche stellina e appoggiarla sopra.",
+        "Sbattere il tuorlo con il latte, spennellare tutta la superficie, cospargere con i semi e fare 3-4 forellini con uno stecchino per far uscire il vapore.",
+        "Ritagliare la carta forno della misura del cestello, adagiarvi il cotechino con la chiusura verso il basso e cuocere a 180°C per 18-20 minuti, finché la sfoglia è gonfia e ben dorata.",
+        "Lasciar riposare 5 minuti, poi tagliare a fette di 1,5 cm con un coltello seghettato. Servire con lenticchie o purè."
+      ],
+      "tip": "Il cotechino deve essere tiepido e asciutto quando lo avvolgi: se è bollente scioglie il burro della sfoglia e la crosta non si sfoglia. Un cotechino da 500 g è lungo circa 20 cm: controlla che entri in diagonale nel cestello, oppure taglialo a metà e fai due rotoli.",
+      "keywords": [
+        "Carne",
+        "Secondo",
+        "Natale",
+        "Capodanno",
+        "cotechino",
+        "cotechino in crosta",
+        "ricette di Capodanno"
+      ],
+      "seoTitle": "Cotechino in Crosta in Friggitrice ad Aria: 20 Minuti",
+      "seoDescription": "Cotechino in crosta di sfoglia con spinaci in friggitrice ad aria: dorato e fragrante in 20 minuti a 180°C. Il secondo di Capodanno elegante e facile."
+    },
+    "en": {
+      "slug": "cotechino-in-puff-pastry",
+      "title": "Cotechino in Puff Pastry (Italian New Year's Sausage Wellington)",
+      "emoji": "🥐",
+      "temp": 350,
+      "time": "20",
+      "prep_time": "20",
+      "portions": "6",
+      "ingredients": [
+        "1 precooked cotechino sausage, about 1 lb (500 g)",
+        "1 sheet puff pastry (about 8 oz / 230 g)",
+        "5 oz (150 g) frozen spinach, thawed and squeezed dry",
+        "3 tbsp (20 g) grated Parmesan",
+        "1 tbsp mild mustard (optional)",
+        "1 egg yolk and 1 tbsp milk",
+        "1 tsp sesame or poppy seeds (optional)"
+      ],
+      "description": "Cotechino in crosta is the most elegant way to serve Italy's lucky New Year's sausage: wrapped in puff pastry with a layer of spinach and Parmesan, it slices like a small roast. The cotechino is already cooked, so the air fryer only needs 20 minutes to puff and brown the pastry.",
+      "instructions": [
+        "Simmer the cotechino in its pouch in boiling water for the time on the package (usually 20 minutes). Let it cool for 10 minutes, open the pouch, drain the fat and peel off the casing.",
+        "Mix the spinach with the Parmesan. Unroll the puff pastry, spread the mustard down the center and top with the spinach, leaving a 1-inch border.",
+        "Place the well-dried cotechino along the long side and roll it up in the pastry. Seal the seam and the ends firmly with your fingers and trim off the excess. Cut a few stars from the scraps and press them on top.",
+        "Beat the egg yolk with the milk, brush it all over, sprinkle with the seeds and poke 3-4 small holes with a toothpick to let steam escape.",
+        "Cut parchment paper to fit the basket, set the cotechino on it seam side down and air fry at 350°F (180°C) for 18-20 minutes, until the pastry is puffed and deep golden.",
+        "Rest for 5 minutes, then cut into 1/2-inch slices with a serrated knife. Serve with lentils or mashed potatoes."
+      ],
+      "tip": "The cotechino should be warm, not hot, and dry when you wrap it: if it's too hot it melts the butter in the pastry and the crust won't flake. A 1 lb cotechino is about 8 inches long: check that it fits diagonally in your basket, or cut it in half and make two rolls.",
+      "keywords": [
+        "Meat",
+        "Main Course",
+        "Christmas",
+        "New Year",
+        "cotechino",
+        "italian new year",
+        "christmas recipes"
+      ],
+      "seoTitle": "Air Fryer Cotechino in Puff Pastry: Ready in 20 Minutes",
+      "seoDescription": "Air fryer cotechino in puff pastry with spinach and Parmesan: golden and flaky in 20 minutes at 350°F. The Italian New Year's Eve classic made easy."
+    },
+    "es": {
+      "slug": "cotechino-en-hojaldre",
+      "title": "Cotechino en Hojaldre con Espinacas (Plato Italiano de Nochevieja)",
+      "emoji": "🥐",
+      "temp": 180,
+      "time": "20",
+      "prep_time": "20",
+      "portions": "6",
+      "ingredients": [
+        "1 cotechino precocinado de 500 g",
+        "1 lámina de hojaldre rectangular (230 g)",
+        "150 g de espinacas congeladas, descongeladas y bien escurridas",
+        "20 g de queso parmesano rallado",
+        "1 cucharada de mostaza suave (opcional)",
+        "1 yema de huevo y 1 cucharada de leche",
+        "1 cucharadita de semillas de sésamo o amapola (opcional)"
+      ],
+      "description": "El cotechino en hojaldre es la forma más elegante de servir el embutido de la suerte que los italianos comen en Nochevieja: envuelto en hojaldre con espinacas y parmesano, se corta como un pequeño asado. El cotechino ya viene cocido: la freidora de aire solo dora el hojaldre, en 20 minutos.",
+      "instructions": [
+        "Cocer el cotechino en su bolsa en agua hirviendo el tiempo indicado en el envase (normalmente 20 minutos). Dejar templar 10 minutos, abrir la bolsa, escurrir la grasa y quitar la piel.",
+        "Mezclar las espinacas escurridas con el parmesano. Extender el hojaldre, untar la mostaza en el centro y repartir encima las espinacas, dejando 3 cm libres en los bordes.",
+        "Colocar el cotechino bien seco en el lado largo y enrollarlo en el hojaldre. Sellar bien el cierre y los extremos presionando con los dedos y recortar la masa sobrante. Con los recortes, formar unas estrellitas y pegarlas encima.",
+        "Batir la yema con la leche, pintar toda la superficie, espolvorear con las semillas y hacer 3-4 agujeritos con un palillo para que salga el vapor.",
+        "Recortar papel de horno del tamaño de la cesta, colocar el cotechino con el cierre hacia abajo y cocinar a 180 °C durante 18-20 minutos, hasta que el hojaldre esté inflado y bien dorado.",
+        "Dejar reposar 5 minutos y cortar en rodajas de 1,5 cm con un cuchillo de sierra. Servir con lentejas o puré."
+      ],
+      "tip": "El cotechino debe estar tibio y seco al envolverlo: si está muy caliente derrite la mantequilla del hojaldre y no sube. Un cotechino de 500 g mide unos 20 cm: comprueba que quepa en diagonal en la cesta o córtalo por la mitad y haz dos rollos.",
+      "keywords": [
+        "Carne",
+        "Plato principal",
+        "Navidad",
+        "Nochevieja",
+        "cotechino",
+        "cocina italiana",
+        "recetas navideñas"
+      ],
+      "seoTitle": "Cotechino en Hojaldre en Freidora de Aire: 20 Minutos",
+      "seoDescription": "Cotechino en hojaldre con espinacas y parmesano en freidora de aire: dorado y crujiente en 20 minutos a 180 °C. El clásico italiano de Nochevieja."
+    },
+    "fr": {
+      "slug": "cotechino-en-croute",
+      "title": "Cotechino en Croûte Feuilletée aux Épinards (Plat Italien du Nouvel An)",
+      "emoji": "🥐",
+      "temp": 180,
+      "time": "20",
+      "prep_time": "20",
+      "portions": "6",
+      "ingredients": [
+        "1 cotechino précuit de 500 g",
+        "1 pâte feuilletée rectangulaire (230 g)",
+        "150 g d'épinards surgelés, décongelés et bien essorés",
+        "20 g de parmesan râpé",
+        "1 cuillère à soupe de moutarde douce (facultatif)",
+        "1 jaune d'œuf et 1 cuillère à soupe de lait",
+        "1 cuillère à café de graines de sésame ou de pavot (facultatif)"
+      ],
+      "description": "Le cotechino en croûte est la façon la plus élégante de servir la saucisse porte-bonheur que les Italiens mangent au Nouvel An : enrobé de pâte feuilletée avec des épinards et du parmesan, il se tranche comme un petit rôti. Le cotechino est déjà cuit : l'airfryer dore simplement la pâte, en 20 minutes.",
+      "instructions": [
+        "Cuire le cotechino dans son sachet dans l'eau bouillante le temps indiqué sur l'emballage (en général 20 minutes). Le laisser tiédir 10 minutes, ouvrir le sachet, égoutter la graisse et retirer la peau.",
+        "Mélanger les épinards essorés avec le parmesan. Dérouler la pâte, étaler la moutarde au centre et répartir les épinards dessus, en laissant 3 cm libres sur les bords.",
+        "Poser le cotechino bien sec sur le grand côté et l'enrouler dans la pâte. Bien souder la jointure et les extrémités en pressant avec les doigts et retirer l'excédent de pâte. Avec les chutes, découper quelques étoiles et les poser dessus.",
+        "Battre le jaune d'œuf avec le lait, dorer toute la surface, parsemer de graines et piquer 3-4 petits trous avec un cure-dent pour laisser s'échapper la vapeur.",
+        "Découper du papier cuisson à la taille du panier, y poser le cotechino jointure dessous et cuire à 180 °C pendant 18 à 20 minutes, jusqu'à ce que la pâte soit gonflée et bien dorée.",
+        "Laisser reposer 5 minutes, puis couper en tranches de 1,5 cm avec un couteau-scie. Servir avec des lentilles ou une purée."
+      ],
+      "tip": "Le cotechino doit être tiède et sec au moment de l'enrouler : trop chaud, il fait fondre le beurre de la pâte, qui ne feuillette plus. Un cotechino de 500 g mesure environ 20 cm : vérifiez qu'il tient en diagonale dans le panier, ou coupez-le en deux pour faire deux rouleaux.",
+      "keywords": [
+        "Viande",
+        "Plat principal",
+        "Noël",
+        "Nouvel An",
+        "cotechino",
+        "cuisine italienne",
+        "recettes de Noël"
+      ],
+      "seoTitle": "Cotechino en Croûte à l'Airfryer : Prêt en 20 Minutes",
+      "seoDescription": "Cotechino en croûte feuilletée aux épinards et au parmesan à l'airfryer : doré et croustillant en 20 minutes à 180 °C. Le plat italien du Nouvel An."
+    }
+  },
+  {
+    "image": "tortellini-croccanti",
+    "italian": true,
+    "it": {
+      "slug": "tortellini-croccanti",
+      "title": "Tortellini Croccanti al Parmigiano (Riciclo delle Feste)",
+      "emoji": "🥟",
+      "temp": 190,
+      "time": "10",
+      "prep_time": "10",
+      "portions": "4",
+      "nutrition": {
+        "kcal": 260,
+        "proteins_g": 10.7,
+        "carbs_g": 30,
+        "sugars_g": 2.5,
+        "fats_g": 10.5,
+        "saturated_fats_g": 4,
+        "salt_g": 1.3
+      },
+      "ingredients": [
+        "250 g di tortellini freschi (oppure avanzi di tortellini già lessati)",
+        "1 cucchiaio di olio extravergine d'oliva",
+        "30 g di Parmigiano Reggiano grattugiato",
+        "1 cucchiaino di rosmarino tritato finemente",
+        "Pepe nero macinato q.b.",
+        "150 ml di sugo di pomodoro caldo, per intingere"
+      ],
+      "description": "I tortellini croccanti sono il riciclo più goloso di Santo Stefano: fuori dorati come una chips, dentro morbidi e saporiti. In friggitrice ad aria bastano 10 minuti e un cucchiaio d'olio, da servire come aperitivo con il sugo per intingerli.",
+      "instructions": [
+        "Se i tortellini sono freschi, lessarli in acqua bollente salata per 1 minuto e scolarli. Se sono avanzi già lessati (anche in brodo), sgocciolarli bene e passare al punto successivo.",
+        "Stenderli su un canovaccio pulito e asciugarli bene, lasciandoli intiepidire 5 minuti: più sono asciutti, più diventano croccanti.",
+        "In una ciotola condirli con l'olio, il rosmarino e il pepe, mescolando delicatamente, poi aggiungere metà del parmigiano.",
+        "Disporli nel cestello in un solo strato, senza sovrapporli; se il cestello è piccolo, cuocerli in due volte.",
+        "Cuocere a 190°C per 8-10 minuti, scuotendo il cestello a metà cottura, finché sono dorati e croccanti.",
+        "Cospargere subito con il parmigiano rimasto e servire caldi, con il sugo di pomodoro caldo per intingerli."
+      ],
+      "tip": "Gli avanzi di tortellini in brodo vanno benissimo: sgocciolali, asciugali molto bene e aggiungi 1-2 minuti di cottura. Mangiali subito, perché raffreddandosi perdono croccantezza. Sono ottimi anche con maionese al limone o salsa rosa.",
+      "keywords": [
+        "Carne",
+        "Antipasto",
+        "Snack",
+        "Natale",
+        "tortellini",
+        "avanzi di Natale",
+        "riciclo",
+        "ricette di Natale"
+      ],
+      "seoTitle": "Tortellini Croccanti in Friggitrice ad Aria: 10 Minuti",
+      "seoDescription": "Tortellini croccanti in friggitrice ad aria con parmigiano e rosmarino: dorati in 10 minuti a 190°C. Il riciclo degli avanzi delle feste per l'aperitivo."
+    },
+    "en": {
+      "slug": "crispy-tortellini",
+      "title": "Crispy Parmesan Tortellini (Holiday Leftovers Appetizer)",
+      "emoji": "🥟",
+      "temp": 375,
+      "time": "10",
+      "prep_time": "10",
+      "portions": "4",
+      "ingredients": [
+        "9 oz (250 g) fresh tortellini (or leftover cooked tortellini)",
+        "1 tbsp olive oil",
+        "1/3 cup (30 g) grated Parmesan",
+        "1 tsp finely chopped fresh rosemary",
+        "Freshly ground black pepper",
+        "2/3 cup (150 ml) warm marinara sauce, for dipping"
+      ],
+      "description": "Crispy tortellini are the tastiest way to use holiday leftovers: golden and crunchy like chips outside, soft and savory inside. The air fryer needs just 10 minutes and a spoonful of oil, and they make a great party appetizer with marinara for dipping.",
+      "instructions": [
+        "If the tortellini are fresh, boil them in salted water for 1 minute and drain. If they're leftovers that are already cooked (even in broth), drain them well and move on to the next step.",
+        "Spread them on a clean kitchen towel and dry them well, letting them cool for 5 minutes: the drier they are, the crispier they get.",
+        "In a bowl, toss them gently with the olive oil, rosemary and pepper, then add half the Parmesan.",
+        "Arrange them in the basket in a single layer, without overlapping; with a small basket, cook them in two batches.",
+        "Air fry at 375°F (190°C) for 8-10 minutes, shaking the basket halfway, until golden and crunchy.",
+        "Sprinkle right away with the remaining Parmesan and serve hot with the warm marinara for dipping."
+      ],
+      "tip": "Leftover tortellini from soup work great: drain, dry them very well and add 1-2 minutes of cooking time. Eat them right away, as they lose their crunch as they cool. They're also delicious with lemon mayo or pesto mayo.",
+      "keywords": [
+        "Meat",
+        "Appetizer",
+        "Snack",
+        "Christmas",
+        "tortellini",
+        "holiday leftovers",
+        "christmas appetizers",
+        "christmas recipes"
+      ],
+      "seoTitle": "Air Fryer Crispy Tortellini: Ready in 10 Minutes",
+      "seoDescription": "Air fryer crispy tortellini with Parmesan and rosemary: golden and crunchy in 10 minutes at 375°F. A quick appetizer and a smart way to use leftovers."
+    },
+    "es": {
+      "slug": "tortellini-crujientes",
+      "title": "Tortellini Crujientes con Parmesano (Aprovechamiento de las Fiestas)",
+      "emoji": "🥟",
+      "temp": 190,
+      "time": "10",
+      "prep_time": "10",
+      "portions": "4",
+      "ingredients": [
+        "250 g de tortellini frescos (o tortellini cocidos que hayan sobrado)",
+        "1 cucharada de aceite de oliva virgen extra",
+        "30 g de queso parmesano rallado",
+        "1 cucharadita de romero picado fino",
+        "Pimienta negra molida al gusto",
+        "150 ml de salsa de tomate caliente, para mojar"
+      ],
+      "description": "Los tortellini crujientes son el aprovechamiento más rico de las fiestas: dorados como patatas fritas por fuera y tiernos por dentro. En la freidora de aire bastan 10 minutos y una cucharada de aceite, para servir como aperitivo con salsa de tomate para mojar.",
+      "instructions": [
+        "Si los tortellini son frescos, cocerlos 1 minuto en agua hirviendo con sal y escurrirlos. Si son sobras ya cocidas (incluso en caldo), escurrirlos bien y pasar al paso siguiente.",
+        "Extenderlos sobre un paño limpio y secarlos bien, dejándolos templar 5 minutos: cuanto más secos, más crujientes quedan.",
+        "En un bol, mezclarlos con cuidado con el aceite, el romero y la pimienta, y añadir la mitad del parmesano.",
+        "Colocarlos en la cesta en una sola capa, sin amontonarlos; si la cesta es pequeña, hacerlos en dos tandas.",
+        "Cocinar a 190 °C durante 8-10 minutos, agitando la cesta a mitad, hasta que estén dorados y crujientes.",
+        "Espolvorear enseguida con el resto del parmesano y servir calientes con la salsa de tomate caliente para mojar."
+      ],
+      "tip": "Las sobras de tortellini en caldo funcionan genial: escúrrelas, sécalas muy bien y añade 1-2 minutos de cocción. Cómelos enseguida, porque al enfriarse pierden el crujiente. También están buenísimos con alioli o mayonesa de limón.",
+      "keywords": [
+        "Carne",
+        "Entrante",
+        "Aperitivo",
+        "Navidad",
+        "tortellini",
+        "sobras de Navidad",
+        "recetas navideñas"
+      ],
+      "seoTitle": "Tortellini Crujientes en Freidora de Aire: 10 Minutos",
+      "seoDescription": "Tortellini crujientes en freidora de aire con parmesano y romero: dorados en 10 minutos a 190 °C. Un aperitivo rápido para aprovechar las sobras."
+    },
+    "fr": {
+      "slug": "tortellini-croustillants",
+      "title": "Tortellini Croustillants au Parmesan (Recette Anti-Gaspi des Fêtes)",
+      "emoji": "🥟",
+      "temp": 190,
+      "time": "10",
+      "prep_time": "10",
+      "portions": "4",
+      "ingredients": [
+        "250 g de tortellini frais (ou des restes de tortellini cuits)",
+        "1 cuillère à soupe d'huile d'olive",
+        "30 g de parmesan râpé",
+        "1 cuillère à café de romarin finement haché",
+        "Poivre noir du moulin",
+        "150 ml de sauce tomate chaude, pour tremper"
+      ],
+      "description": "Les tortellini croustillants sont la recette anti-gaspi la plus gourmande des fêtes : dorés comme des chips à l'extérieur, moelleux à l'intérieur. À l'airfryer, il suffit de 10 minutes et d'une cuillère d'huile, à servir à l'apéritif avec une sauce tomate pour les tremper.",
+      "instructions": [
+        "Si les tortellini sont frais, les cuire 1 minute dans l'eau bouillante salée et les égoutter. S'il s'agit de restes déjà cuits (même en bouillon), bien les égoutter et passer à l'étape suivante.",
+        "Les étaler sur un torchon propre et bien les sécher en les laissant tiédir 5 minutes : plus ils sont secs, plus ils deviennent croustillants.",
+        "Dans un saladier, les mélanger délicatement avec l'huile, le romarin et le poivre, puis ajouter la moitié du parmesan.",
+        "Les disposer dans le panier en une seule couche, sans les superposer ; avec un petit panier, les cuire en deux fois.",
+        "Cuire à 190 °C pendant 8 à 10 minutes en secouant le panier à mi-cuisson, jusqu'à ce qu'ils soient dorés et croustillants.",
+        "Parsemer aussitôt du reste de parmesan et servir chaud, avec la sauce tomate chaude pour les tremper."
+      ],
+      "tip": "Les restes de tortellini en bouillon conviennent très bien : égouttez-les, séchez-les soigneusement et ajoutez 1 à 2 minutes de cuisson. Dégustez-les tout de suite, car ils perdent leur croustillant en refroidissant. Ils sont aussi délicieux avec une mayonnaise au citron.",
+      "keywords": [
+        "Viande",
+        "Apéritif",
+        "Snack",
+        "Noël",
+        "tortellini",
+        "anti-gaspi",
+        "apéritif de Noël",
+        "recettes de Noël"
+      ],
+      "seoTitle": "Tortellini Croustillants à l'Airfryer : Prêts en 10 Min",
+      "seoDescription": "Tortellini croustillants à l'airfryer au parmesan et au romarin : dorés en 10 minutes à 190 °C. Un apéritif express et une recette anti-gaspi des fêtes."
+    }
+  },
+  {
+    "image": "galette-des-rois",
+    "it": {
+      "slug": "galette-des-rois",
+      "title": "Galette des Rois (Torta Francese dell'Epifania con Crema di Mandorle)",
+      "emoji": "👑",
+      "temp": 160,
+      "time": "25",
+      "prep_time": "25",
+      "portions": "6",
+      "nutrition": {
+        "kcal": 310,
+        "proteins_g": 5.3,
+        "carbs_g": 23.7,
+        "sugars_g": 11,
+        "fats_g": 21.2,
+        "saturated_fats_g": 9.4,
+        "salt_g": 0.4
+      },
+      "ingredients": [
+        "2 rotoli di pasta sfoglia rotonda (230 g l'uno)",
+        "50 g di burro morbido",
+        "50 g di zucchero",
+        "50 g di farina di mandorle",
+        "1 uovo",
+        "1/2 cucchiaino di estratto di mandorla (o di vaniglia)",
+        "1 tuorlo e 1 cucchiaio di latte (per spennellare)",
+        "1 cucchiaio di zucchero e 1 cucchiaio d'acqua (per lo sciroppo)",
+        "1 fava secca o una statuina di ceramica (la fève)"
+      ],
+      "description": "La galette des rois è la torta francese dell'Epifania: due dischi di sfoglia con un cuore di crema di mandorle e una fava nascosta. Chi la trova diventa re per un giorno. In friggitrice ad aria si fa in formato da 20 cm, dorata e sfogliata in 25 minuti.",
+      "instructions": [
+        "Lavorare il burro morbido con lo zucchero fino a ottenere una crema. Aggiungere l'uovo, la farina di mandorle e l'estratto, mescolare bene e mettere in frigo per 15 minuti.",
+        "Ritagliare dalla sfoglia due dischi di 20 cm di diametro (o 2 cm in meno del fondo del cestello), aiutandosi con un piatto.",
+        "Mettere un disco sulla carta forno ritagliata della misura del cestello. Spalmare la crema di mandorle lasciando 2 cm liberi sul bordo, nascondere la fava vicino al bordo e inumidire il bordo con un dito bagnato.",
+        "Coprire con il secondo disco e premere bene i bordi per sigillarli. Spennellare con il tuorlo sbattuto con il latte, mettere in frigo 15 minuti, spennellare di nuovo e disegnare dei motivi con la punta di un coltello, senza bucare la pasta. Fare 3-4 forellini al centro.",
+        "Cuocere a 160°C per 22-25 minuti, finché è gonfia e ben dorata anche sotto; se la superficie scurisce troppo, coprirla con la stagnola dopo 15 minuti.",
+        "Scaldare lo zucchero con l'acqua per 1 minuto e spennellare la galette appena uscita, per renderla lucida. Lasciarla intiepidire 15 minuti prima di servirla."
+      ],
+      "tip": "Nascondi la fava vicino al bordo e non al centro, così il coltello non la incontra al primo taglio. Usa solo una fava secca o una statuina di ceramica adatta alla cottura, e avvisa i bambini prima di mangiarla. Il disegno in superficie va fatto dopo il frigo, quando la pasta è fredda e non si strappa.",
+      "keywords": [
+        "Dolce",
+        "Natale",
+        "Epifania",
+        "Cucina francese",
+        "galette des rois",
+        "frangipane",
+        "dolci di Natale"
+      ],
+      "seoTitle": "Galette des Rois in Friggitrice ad Aria: Pronta in 25 Min",
+      "seoDescription": "Galette des rois in friggitrice ad aria: sfoglia dorata e cuore di crema di mandorle in 25 minuti a 160°C. La torta francese dell'Epifania con la fava."
+    },
+    "en": {
+      "slug": "galette-des-rois",
+      "title": "Galette des Rois (French King Cake with Almond Cream)",
+      "emoji": "👑",
+      "temp": 320,
+      "time": "25",
+      "prep_time": "25",
+      "portions": "6",
+      "ingredients": [
+        "2 round sheets puff pastry (about 8 oz / 230 g each)",
+        "3 1/2 tbsp (50 g) butter, softened",
+        "1/4 cup (50 g) sugar",
+        "1/2 cup (50 g) almond flour",
+        "1 large egg",
+        "1/2 tsp almond extract (or vanilla)",
+        "1 egg yolk and 1 tbsp milk (for the egg wash)",
+        "1 tbsp sugar and 1 tbsp water (for the glaze)",
+        "1 dried bean or ceramic charm (the fève)"
+      ],
+      "description": "Galette des rois is the French Epiphany cake: two layers of puff pastry, a creamy almond filling and a hidden charm. Whoever finds it is king for the day. In the air fryer it's baked as an 8-inch galette, golden and flaky in 25 minutes.",
+      "instructions": [
+        "Beat the softened butter and sugar until creamy. Add the egg, almond flour and extract, mix well and chill for 15 minutes.",
+        "Cut two 8-inch circles from the puff pastry (or 1 inch smaller than your basket), using a plate as a guide.",
+        "Place one circle on parchment paper cut to fit the basket. Spread the almond cream over it, leaving a 3/4-inch border, hide the charm near the edge and moisten the border with a wet finger.",
+        "Cover with the second circle and press the edges firmly to seal. Brush with the egg yolk beaten with the milk, chill for 15 minutes, brush again and score a pattern on top with the tip of a knife, without cutting through. Poke 3-4 small holes in the center.",
+        "Air fry at 320°F (160°C) for 22-25 minutes, until puffed and golden underneath too; if the top browns too quickly, cover it with foil after 15 minutes.",
+        "Heat the sugar and water for 1 minute and brush it over the hot galette for a glossy finish. Let it cool for 15 minutes before serving."
+      ],
+      "tip": "Hide the charm near the edge rather than in the center so the knife doesn't hit it on the first cut. Use only a dried bean or an oven-safe ceramic charm, and warn kids before they dig in. Score the top after chilling, when the pastry is cold and won't tear.",
+      "keywords": [
+        "Dessert",
+        "Christmas",
+        "Epiphany",
+        "French",
+        "king cake",
+        "galette des rois",
+        "christmas baking"
+      ],
+      "seoTitle": "Air Fryer Galette des Rois: French King Cake in 25 Min",
+      "seoDescription": "Air fryer galette des rois: flaky puff pastry with a creamy almond filling, baked in 25 minutes at 320°F. The French Epiphany king cake with a hidden charm."
+    },
+    "es": {
+      "slug": "galette-des-rois-roscon-frances",
+      "title": "Galette des Rois (Pastel Francés de Reyes con Crema de Almendras)",
+      "emoji": "👑",
+      "temp": 160,
+      "time": "25",
+      "prep_time": "25",
+      "portions": "6",
+      "ingredients": [
+        "2 láminas de hojaldre redondas (230 g cada una)",
+        "50 g de mantequilla blanda",
+        "50 g de azúcar",
+        "50 g de almendra molida",
+        "1 huevo",
+        "1/2 cucharadita de extracto de almendra (o de vainilla)",
+        "1 yema y 1 cucharada de leche (para pintar)",
+        "1 cucharada de azúcar y 1 cucharada de agua (para el almíbar)",
+        "1 haba seca o una figurita de cerámica"
+      ],
+      "description": "La galette des rois es el pastel francés del Día de Reyes: dos discos de hojaldre con un corazón de crema de almendras y una figurita escondida. Quien la encuentra es rey por un día. En la freidora de aire se hace en tamaño de 20 cm, dorada y hojaldrada en 25 minutos.",
+      "instructions": [
+        "Batir la mantequilla blanda con el azúcar hasta obtener una crema. Añadir el huevo, la almendra molida y el extracto, mezclar bien y refrigerar 15 minutos.",
+        "Recortar dos discos de hojaldre de 20 cm de diámetro (o 2 cm menos que el fondo de la cesta), ayudándose con un plato.",
+        "Colocar un disco sobre papel de horno recortado del tamaño de la cesta. Extender la crema de almendras dejando 2 cm libres en el borde, esconder el haba cerca del borde y humedecer el borde con un dedo mojado.",
+        "Cubrir con el segundo disco y presionar bien los bordes para sellarlos. Pintar con la yema batida con la leche, refrigerar 15 minutos, pintar de nuevo y dibujar unos motivos con la punta de un cuchillo, sin atravesar la masa. Hacer 3-4 agujeritos en el centro.",
+        "Cocinar a 160 °C durante 22-25 minutos, hasta que esté inflada y dorada también por debajo; si la superficie se oscurece demasiado, cubrirla con papel de aluminio a los 15 minutos.",
+        "Calentar el azúcar con el agua 1 minuto y pintar la galette recién hecha para que brille. Dejar templar 15 minutos antes de servir."
+      ],
+      "tip": "Esconde el haba cerca del borde y no en el centro, así el cuchillo no la encuentra en el primer corte. Usa solo un haba seca o una figurita de cerámica apta para horno y avisa a los niños antes de comer. El dibujo se hace después de refrigerar, cuando la masa está fría y no se rompe.",
+      "keywords": [
+        "Dulce",
+        "Navidad",
+        "Reyes",
+        "Cocina francesa",
+        "galette des rois",
+        "postres navideños",
+        "recetas navideñas"
+      ],
+      "seoTitle": "Galette des Rois en Freidora de Aire: Lista en 25 Min",
+      "seoDescription": "Galette des rois en freidora de aire: hojaldre dorado con crema de almendras en 25 minutos a 160 °C. El pastel francés de Reyes con sorpresa escondida."
+    },
+    "fr": {
+      "slug": "galette-des-rois",
+      "title": "Galette des Rois à la Crème d'Amandes (Format Airfryer 20 cm)",
+      "emoji": "👑",
+      "temp": 160,
+      "time": "25",
+      "prep_time": "25",
+      "portions": "6",
+      "ingredients": [
+        "2 pâtes feuilletées rondes (230 g chacune)",
+        "50 g de beurre mou",
+        "50 g de sucre",
+        "50 g de poudre d'amandes",
+        "1 œuf",
+        "1/2 cuillère à café d'extrait d'amande amère (ou de vanille)",
+        "1 jaune d'œuf et 1 cuillère à soupe de lait (pour la dorure)",
+        "1 cuillère à soupe de sucre et 1 cuillère à soupe d'eau (pour le sirop)",
+        "1 fève"
+      ],
+      "description": "La galette des rois, c'est deux disques de pâte feuilletée, un cœur de crème d'amandes et une fève cachée : celui qui la trouve est roi pour la journée. À l'airfryer, on la prépare au format 20 cm, dorée et bien feuilletée en 25 minutes.",
+      "instructions": [
+        "Travailler le beurre mou avec le sucre jusqu'à obtenir une crème. Ajouter l'œuf, la poudre d'amandes et l'extrait, bien mélanger et réserver 15 minutes au réfrigérateur.",
+        "Découper dans la pâte deux disques de 20 cm de diamètre (ou 2 cm de moins que le fond du panier) en s'aidant d'une assiette.",
+        "Poser un disque sur du papier cuisson découpé à la taille du panier. Étaler la crème d'amandes en laissant 2 cm libres sur le bord, cacher la fève près du bord et humidifier le bord avec un doigt mouillé.",
+        "Recouvrir du second disque et bien presser les bords pour les souder. Dorer avec le jaune battu avec le lait, réserver 15 minutes au frais, dorer à nouveau et dessiner des motifs avec la pointe d'un couteau sans percer la pâte. Faire 3-4 petits trous au centre.",
+        "Cuire à 160 °C pendant 22 à 25 minutes, jusqu'à ce qu'elle soit gonflée et dorée aussi en dessous ; si le dessus colore trop, le couvrir d'aluminium après 15 minutes.",
+        "Chauffer le sucre avec l'eau 1 minute et badigeonner la galette à la sortie de l'airfryer pour la faire briller. La laisser tiédir 15 minutes avant de servir."
+      ],
+      "tip": "Placez la fève près du bord plutôt qu'au centre, pour que le couteau ne tombe pas dessus à la première coupe. Utilisez uniquement une fève en céramique résistante à la chaleur ou un haricot sec, et prévenez les enfants. Dessinez les motifs après le passage au frais, quand la pâte est froide et ne se déchire pas.",
+      "keywords": [
+        "Dessert",
+        "Noël",
+        "Épiphanie",
+        "galette des rois",
+        "frangipane",
+        "recettes de Noël"
+      ],
+      "seoTitle": "Galette des Rois à l'Airfryer : Prête en 25 Minutes",
+      "seoDescription": "Galette des rois à l'airfryer : pâte feuilletée dorée et cœur de crème d'amandes en 25 minutes à 160 °C. Temps de cuisson et astuces pour la réussir."
+    }
+  },
+  {
+    "image": "roscon-de-reyes",
+    "it": {
+      "slug": "roscon-de-reyes",
+      "title": "Roscón de Reyes (Ciambella Spagnola dell'Epifania)",
+      "emoji": "🍩",
+      "temp": 160,
+      "time": "20",
+      "prep_time": "30",
+      "portions": "8",
+      "nutrition": {
+        "kcal": 240,
+        "proteins_g": 5.6,
+        "carbs_g": 38,
+        "sugars_g": 15.8,
+        "fats_g": 6.8,
+        "saturated_fats_g": 3.1,
+        "salt_g": 0.3
+      },
+      "ingredients": [
+        "250 g di farina Manitoba",
+        "50 g di zucchero",
+        "5 g di lievito di birra secco (oppure 15 g fresco)",
+        "1 uovo, più 1 uovo sbattuto per spennellare",
+        "60 ml di latte tiepido",
+        "40 g di burro morbido",
+        "1 cucchiaio di acqua di fiori d'arancio",
+        "La scorza grattugiata di 1 arancia e di 1 limone non trattati",
+        "2 g di sale (un pizzico abbondante)",
+        "60 g di frutta candita a fette, 20 g di mandorle a lamelle e 2 cucchiai di zucchero inumidito con qualche goccia d'acqua"
+      ],
+      "description": "Il roscón de Reyes è il dolce spagnolo dell'Epifania: una ciambella di pan brioche profumata ai fiori d'arancio, decorata con frutta candita e mandorle, con una sorpresa nascosta. In friggitrice ad aria se ne cuoce uno da 20 cm in 20 minuti.",
+      "instructions": [
+        "In una ciotola mescolare farina, zucchero, lievito e scorze. Aggiungere l'uovo, il latte e l'acqua di fiori d'arancio e impastare per 8 minuti.",
+        "Aggiungere il sale e poi il burro morbido poco alla volta, impastando finché l'impasto è liscio ed elastico (circa 10 minuti). Coprire e lasciar lievitare finché raddoppia, 2-3 ore.",
+        "Sgonfiare l'impasto, formare una palla, fare un buco al centro con le dita e allargarlo fino a ottenere una ciambella di 20 cm di diametro esterno: il buco deve essere largo, perché lievitando si restringe. Adagiarla sulla carta forno ritagliata della misura del cestello.",
+        "Lasciar lievitare ancora circa 1 ora, finché è quasi raddoppiata. Spennellare con l'uovo sbattuto e decorare con la frutta candita, le mandorle e lo zucchero inumidito.",
+        "Mettere la ciambella nel cestello con la sua carta e cuocere a 160°C per 18-20 minuti; se si colora troppo in fretta, coprirla con la stagnola dopo 10 minuti. È cotta quando, battendo sotto, suona vuota.",
+        "Lasciarla raffreddare su una gratella. Infilare la sorpresa dal fondo con un piccolo taglio, poi servirla così o tagliata a metà orizzontalmente e farcita con panna montata."
+      ],
+      "tip": "La sorpresa (statuina o fava) va inserita dopo la cottura, da sotto: così non rischi di rovinarla e sai esattamente dove si trova. Per la versione messicana (rosca de Reyes), decora con strisce di cotognata e zucchero. Si conserva morbida 2 giorni in un sacchetto.",
+      "keywords": [
+        "Lievitati",
+        "Dolce",
+        "Colazione",
+        "Natale",
+        "Epifania",
+        "roscón de Reyes",
+        "dolci di Natale"
+      ],
+      "seoTitle": "Roscón de Reyes in Friggitrice ad Aria: Pronto in 20 Min",
+      "seoDescription": "Roscón de Reyes in friggitrice ad aria: la ciambella spagnola dell'Epifania ai fiori d'arancio con canditi e mandorle, cotta in 20 minuti a 160°C."
+    },
+    "en": {
+      "slug": "rosca-de-reyes",
+      "title": "Rosca de Reyes (Three Kings Bread, Air Fryer Size)",
+      "emoji": "🍩",
+      "temp": 320,
+      "time": "20",
+      "prep_time": "30",
+      "portions": "8",
+      "ingredients": [
+        "2 cups (250 g) bread flour",
+        "1/4 cup (50 g) sugar",
+        "1 1/2 tsp (5 g) instant yeast",
+        "1 large egg, plus 1 beaten egg for brushing",
+        "1/4 cup (60 ml) lukewarm milk",
+        "3 tbsp (40 g) butter, softened",
+        "1 tbsp orange blossom water",
+        "Grated zest of 1 orange and 1 lemon",
+        "1/3 tsp salt",
+        "2 oz (60 g) sliced candied fruit, 3 tbsp (20 g) sliced almonds and 2 tbsp sugar moistened with a few drops of water"
+      ],
+      "description": "Rosca de Reyes is the sweet bread of Three Kings Day (January 6) in Spain and Latin America: a soft brioche ring scented with orange blossom, topped with candied fruit and almonds, with a little surprise hidden inside. The air fryer bakes an 8-inch rosca in 20 minutes.",
+      "instructions": [
+        "In a bowl, mix the flour, sugar, yeast and zest. Add the egg, milk and orange blossom water and knead for 8 minutes.",
+        "Add the salt, then the softened butter a little at a time, kneading until the dough is smooth and elastic (about 10 minutes). Cover and let rise until doubled, 2-3 hours.",
+        "Punch down the dough, shape it into a ball, poke a hole in the center and stretch it into a ring 8 inches across: keep the hole wide, as it shrinks as the dough rises. Place it on parchment paper cut to fit the basket.",
+        "Let it rise again for about 1 hour, until almost doubled. Brush with the beaten egg and decorate with the candied fruit, almonds and moistened sugar.",
+        "Place the ring in the basket on its parchment and air fry at 320°F (160°C) for 18-20 minutes; if it browns too fast, cover it with foil after 10 minutes. It's done when it sounds hollow when tapped underneath.",
+        "Let it cool on a rack. Push the figurine in from the bottom through a small slit, then serve as is or split horizontally and filled with whipped cream."
+      ],
+      "tip": "Insert the figurine after baking, from underneath: it won't get damaged and you'll know exactly where it is. For the Mexican style, decorate with strips of quince paste (ate) and sugar paste. It stays soft for 2 days in a bag.",
+      "keywords": [
+        "Leavened Goods",
+        "Dessert",
+        "Breakfast",
+        "Christmas",
+        "Three Kings Day",
+        "rosca de reyes",
+        "christmas baking"
+      ],
+      "seoTitle": "Air Fryer Rosca de Reyes: Three Kings Bread in 20 Min",
+      "seoDescription": "Air fryer rosca de reyes: a soft orange blossom brioche ring with candied fruit and almonds, baked in 20 minutes at 320°F. A Three Kings Day tradition."
+    },
+    "es": {
+      "slug": "roscon-de-reyes",
+      "title": "Roscón de Reyes Casero (Rosca de Reyes Fácil, Tamaño Freidora)",
+      "emoji": "🍩",
+      "temp": 160,
+      "time": "20",
+      "prep_time": "30",
+      "portions": "8",
+      "ingredients": [
+        "250 g de harina de fuerza",
+        "50 g de azúcar",
+        "5 g de levadura seca de panadería (o 15 g de levadura fresca)",
+        "1 huevo, y 1 huevo batido más para pintar",
+        "60 ml de leche tibia",
+        "40 g de mantequilla blanda",
+        "1 cucharada de agua de azahar",
+        "La ralladura de 1 naranja y de 1 limón",
+        "2 g de sal (una pizca generosa)",
+        "60 g de fruta confitada en tiras, 20 g de almendra laminada y 2 cucharadas de azúcar humedecido con unas gotas de agua"
+      ],
+      "description": "El roscón de Reyes casero, con su aroma a azahar, su fruta confitada y su sorpresa escondida, también se puede hacer en la freidora de aire: un roscón de 20 cm, tierno y dorado, listo en 20 minutos. Sirve igual para la rosca de Reyes mexicana.",
+      "instructions": [
+        "En un bol, mezclar la harina, el azúcar, la levadura y las ralladuras. Añadir el huevo, la leche y el agua de azahar y amasar 8 minutos.",
+        "Añadir la sal y después la mantequilla blanda poco a poco, amasando hasta que la masa esté lisa y elástica (unos 10 minutos). Tapar y dejar levar hasta que doble su volumen, 2-3 horas.",
+        "Desgasificar la masa, formar una bola, hacer un agujero en el centro con los dedos y estirarla hasta formar un anillo de 20 cm de diámetro exterior: el agujero debe ser grande, porque al levar se cierra. Colocarlo sobre papel de horno recortado del tamaño de la cesta.",
+        "Dejar levar de nuevo alrededor de 1 hora, hasta que casi doble. Pintar con el huevo batido y decorar con la fruta confitada, la almendra y el azúcar humedecido.",
+        "Meter el roscón en la cesta con su papel y cocinar a 160 °C durante 18-20 minutos; si se dora demasiado rápido, cubrirlo con papel de aluminio a los 10 minutos. Está listo cuando suena hueco al golpear la base.",
+        "Dejar enfriar sobre una rejilla. Introducir la sorpresa por debajo con un pequeño corte y servir tal cual o abierto por la mitad y relleno de nata montada."
+      ],
+      "tip": "Mete la sorpresa (figurita o haba) después de hornear, por debajo: así no se estropea y sabes exactamente dónde está. Para la rosca de Reyes mexicana, decora con tiras de ate y pasta de azúcar. Se mantiene tierno 2 días en una bolsa.",
+      "keywords": [
+        "Masas",
+        "Dulce",
+        "Desayuno",
+        "Navidad",
+        "Reyes",
+        "roscón de Reyes",
+        "rosca de Reyes",
+        "recetas navideñas"
+      ],
+      "seoTitle": "Roscón de Reyes en Freidora de Aire: Casero en 20 Min",
+      "seoDescription": "Roscón de Reyes casero en freidora de aire: masa tierna con azahar, fruta confitada y almendras, hecho en 20 minutos a 160 °C. Sirve también para la rosca."
+    },
+    "fr": {
+      "slug": "brioche-des-rois-roscon",
+      "title": "Roscón de Reyes (Brioche des Rois Espagnole à la Fleur d'Oranger)",
+      "emoji": "🍩",
+      "temp": 160,
+      "time": "20",
+      "prep_time": "30",
+      "portions": "8",
+      "ingredients": [
+        "250 g de farine de force (type T45 gruau)",
+        "50 g de sucre",
+        "5 g de levure de boulanger sèche (ou 15 g de levure fraîche)",
+        "1 œuf, plus 1 œuf battu pour dorer",
+        "60 ml de lait tiède",
+        "40 g de beurre mou",
+        "1 cuillère à soupe d'eau de fleur d'oranger",
+        "Le zeste râpé d'1 orange et d'1 citron non traités",
+        "2 g de sel (une bonne pincée)",
+        "60 g de fruits confits en lamelles, 20 g d'amandes effilées et 2 cuillères à soupe de sucre humidifié de quelques gouttes d'eau"
+      ],
+      "description": "Le roscón de Reyes est la brioche des rois espagnole : une couronne moelleuse à la fleur d'oranger, décorée de fruits confits et d'amandes, avec une surprise cachée. Cousine de la couronne provençale, elle cuit à l'airfryer en 20 minutes, au format 20 cm.",
+      "instructions": [
+        "Dans un saladier, mélanger la farine, le sucre, la levure et les zestes. Ajouter l'œuf, le lait et l'eau de fleur d'oranger et pétrir 8 minutes.",
+        "Ajouter le sel, puis le beurre mou petit à petit, en pétrissant jusqu'à ce que la pâte soit lisse et élastique (environ 10 minutes). Couvrir et laisser lever jusqu'à ce qu'elle double de volume, 2 à 3 heures.",
+        "Dégazer la pâte, former une boule, percer un trou au centre avec les doigts et l'étirer en couronne de 20 cm de diamètre extérieur : le trou doit être large, car il se referme en levant. La poser sur du papier cuisson découpé à la taille du panier.",
+        "Laisser lever encore environ 1 heure, jusqu'à ce qu'elle ait presque doublé. Dorer à l'œuf battu et décorer de fruits confits, d'amandes et de sucre humidifié.",
+        "Placer la couronne dans le panier avec son papier et cuire à 160 °C pendant 18 à 20 minutes ; si elle colore trop vite, la couvrir d'aluminium après 10 minutes. Elle est cuite quand elle sonne creux en tapotant dessous.",
+        "Laisser refroidir sur une grille. Glisser la fève par-dessous par une petite incision, puis servir telle quelle ou coupée en deux et garnie de crème fouettée."
+      ],
+      "tip": "Glissez la fève après la cuisson, par-dessous : elle ne risque rien et vous savez exactement où elle est. Pour la version mexicaine (rosca de Reyes), décorez de bandes de pâte de coing et de sucre. Elle reste moelleuse 2 jours dans un sachet.",
+      "keywords": [
+        "Pâtes levées",
+        "Dessert",
+        "Petit-déjeuner",
+        "Noël",
+        "Épiphanie",
+        "brioche des rois",
+        "recettes de Noël"
+      ],
+      "seoTitle": "Brioche des Rois à l'Airfryer : Roscón de Reyes en 20 Min",
+      "seoDescription": "Roscón de Reyes, la brioche des rois espagnole, à l'airfryer : couronne moelleuse à la fleur d'oranger avec fruits confits, cuite en 20 minutes à 160 °C."
+    }
+  },
+  {
+    "image": "pollo-ripieno-natale",
+    "it": {
+      "slug": "pollo-ripieno-natale",
+      "title": "Pollo Ripieno di Natale con Carne, Mela, Uvetta e Noci",
+      "emoji": "🐔",
+      "temp": 180,
+      "time": "65",
+      "prep_time": "25",
+      "portions": "5",
+      "nutrition": {
+        "kcal": 630,
+        "proteins_g": 45,
+        "carbs_g": 12.5,
+        "sugars_g": 8.4,
+        "fats_g": 44,
+        "saturated_fats_g": 13.6,
+        "salt_g": 1.7
+      },
+      "ingredients": [
+        "1 pollo intero da 1,5 kg",
+        "200 g di carne macinata di maiale",
+        "1/2 cipolla tritata",
+        "1 mela verde a cubetti",
+        "40 g di uvetta e 30 g di gherigli di noce tritati",
+        "1 pizzico di cannella",
+        "30 g di burro morbido",
+        "2 spicchi d'aglio tritati",
+        "1 cucchiaino di paprika dolce e 1 di origano",
+        "Sale, pepe e 1 cucchiaio di olio extravergine d'oliva"
+      ],
+      "description": "Il pollo ripieno è il secondo di Natale di molte famiglie latinoamericane: un ripieno di carne, mela, uvetta e noci che profuma di feste. In friggitrice ad aria un pollo da 1,5 kg diventa dorato e succoso in circa un'ora, senza accendere il forno.",
+      "instructions": [
+        "Scaldare l'olio in padella e far appassire la cipolla per 4 minuti. Aggiungere la carne e cuocerla 6-8 minuti, finché non è più rosa. Unire mela, uvetta, noci, cannella, sale e pepe, cuocere 2 minuti e lasciar intiepidire.",
+        "Asciugare bene il pollo dentro e fuori. Mescolare il burro con aglio, paprika, origano, sale e pepe e spalmarlo sul pollo, anche sotto la pelle del petto.",
+        "Riempire la cavità con il ripieno tiepido senza pressarlo (quello che avanza si scalda a parte). Chiudere l'apertura con stecchini o spago e legare le cosce.",
+        "Mettere il pollo nel cestello con il petto verso il basso e cuocere a 180°C per 35 minuti.",
+        "Girarlo con il petto verso l'alto e cuocere altri 25-35 minuti, finché il termometro segna 74°C sia nella parte più spessa della coscia sia al centro del ripieno.",
+        "Lasciarlo riposare 10 minuti, togliere lo spago, estrarre il ripieno con un cucchiaio e trinciare il pollo."
+      ],
+      "tip": "Riempi il pollo solo all'ultimo momento, mai la sera prima, e controlla sempre con il termometro che anche il ripieno arrivi a 74°C. Un pollo ripieno da 1,5 kg richiede un cestello da almeno 5,5 litri, con 2 cm di spazio dalla resistenza: se non entra, usa un pollo da 1,2-1,3 kg.",
+      "keywords": [
+        "Carne",
+        "Secondo",
+        "Proteico",
+        "Natale",
+        "pollo ripieno",
+        "pollo intero",
+        "ricette di Natale"
+      ],
+      "seoTitle": "Pollo Ripieno in Friggitrice ad Aria: il Secondo di Natale",
+      "seoDescription": "Pollo ripieno di Natale in friggitrice ad aria con carne, mela, uvetta e noci: dorato e succoso in circa un'ora a 180°C. Tempi e temperature al cuore."
+    },
+    "en": {
+      "slug": "stuffed-whole-chicken",
+      "title": "Christmas Stuffed Whole Chicken (Pork, Apple, Raisin and Walnut Stuffing)",
+      "emoji": "🐔",
+      "temp": 350,
+      "time": "65",
+      "prep_time": "25",
+      "portions": "5",
+      "ingredients": [
+        "1 whole chicken, about 3.3 lb (1.5 kg)",
+        "7 oz (200 g) ground pork",
+        "1/2 onion, chopped",
+        "1 green apple, diced",
+        "1/4 cup (40 g) raisins and 1/4 cup (30 g) chopped walnuts",
+        "1 pinch ground cinnamon",
+        "2 tbsp (30 g) butter, softened",
+        "2 garlic cloves, minced",
+        "1 tsp sweet paprika and 1 tsp dried oregano",
+        "Salt, pepper and 1 tbsp olive oil"
+      ],
+      "description": "Stuffed chicken is the Christmas main in many Latin American homes: a stuffing of pork, apple, raisins and walnuts that smells like the holidays. In the air fryer a 3.3 lb chicken turns golden and juicy in about an hour, without turning on the oven.",
+      "instructions": [
+        "Heat the oil in a skillet and cook the onion for 4 minutes. Add the pork and cook for 6-8 minutes until no longer pink. Stir in the apple, raisins, walnuts, cinnamon, salt and pepper, cook for 2 minutes and let cool slightly.",
+        "Pat the chicken very dry inside and out. Mix the butter with the garlic, paprika, oregano, salt and pepper and rub it all over the chicken, including under the breast skin.",
+        "Spoon the warm stuffing into the cavity without packing it (heat any extra separately). Close the opening with toothpicks or twine and tie the legs.",
+        "Place the chicken breast side down in the basket and air fry at 350°F (180°C) for 35 minutes.",
+        "Flip it breast side up and cook for another 25-35 minutes, until a thermometer reads 165°F (74°C) both in the thickest part of the thigh and in the center of the stuffing.",
+        "Rest for 10 minutes, remove the twine, spoon out the stuffing and carve the chicken."
+      ],
+      "tip": "Stuff the chicken right before cooking, never the night before, and always check with a thermometer that the stuffing also reaches 165°F. A stuffed 3.3 lb chicken needs a basket of at least 5.5 quarts with 1 inch of clearance from the heating element: if it doesn't fit, use a 2.75 lb chicken.",
+      "keywords": [
+        "Meat",
+        "Main Course",
+        "High-Protein",
+        "Christmas",
+        "chicken",
+        "stuffed chicken",
+        "christmas recipes"
+      ],
+      "seoTitle": "Air Fryer Stuffed Whole Chicken: Christmas Dinner in 1 Hour",
+      "seoDescription": "Air fryer stuffed whole chicken with pork, apple, raisins and walnuts: golden and juicy in about an hour at 350°F. Cooking times and safe temperatures."
+    },
+    "es": {
+      "slug": "pollo-relleno-navideno",
+      "title": "Pollo Relleno Navideño con Carne, Manzana, Pasas y Nueces",
+      "emoji": "🐔",
+      "temp": 180,
+      "time": "65",
+      "prep_time": "25",
+      "portions": "5",
+      "ingredients": [
+        "1 pollo entero de 1,5 kg",
+        "200 g de carne molida de cerdo",
+        "1/2 cebolla picada",
+        "1 manzana verde en cubitos",
+        "40 g de pasas y 30 g de nueces picadas",
+        "1 pizca de canela",
+        "30 g de mantequilla blanda",
+        "2 dientes de ajo picados",
+        "1 cucharadita de pimentón dulce y 1 de orégano",
+        "Sal, pimienta y 1 cucharada de aceite"
+      ],
+      "description": "El pollo relleno navideño es el plato fuerte de la Nochebuena en muchas casas: un relleno de carne, manzana, pasas y nueces con todo el sabor de las fiestas. En la freidora de aire, un pollo de 1,5 kg queda dorado y jugoso en una hora, sin encender el horno.",
+      "instructions": [
+        "Calentar el aceite en una sartén y sofreír la cebolla 4 minutos. Añadir la carne y cocinarla 6-8 minutos, hasta que no quede rosada. Agregar la manzana, las pasas, las nueces, la canela, sal y pimienta, cocinar 2 minutos y dejar templar.",
+        "Secar muy bien el pollo por dentro y por fuera. Mezclar la mantequilla con el ajo, el pimentón, el orégano, sal y pimienta, y untar el pollo por fuera y bajo la piel de la pechuga.",
+        "Rellenar la cavidad con el relleno tibio sin apretarlo (lo que sobre se calienta aparte). Cerrar la abertura con palillos o hilo y atar los muslos.",
+        "Colocar el pollo en la cesta con la pechuga hacia abajo y cocinar a 180 °C durante 35 minutos.",
+        "Darle la vuelta con la pechuga hacia arriba y cocinar 25-35 minutos más, hasta que el termómetro marque 74 °C tanto en la parte más gruesa del muslo como en el centro del relleno.",
+        "Dejar reposar 10 minutos, quitar el hilo, sacar el relleno con una cuchara y trinchar el pollo."
+      ],
+      "tip": "Rellena el pollo justo antes de cocinarlo, nunca la noche anterior, y comprueba siempre con el termómetro que el relleno también llegue a 74 °C. Un pollo relleno de 1,5 kg necesita una cesta de al menos 5,5 litros, con 2 cm de espacio hasta la resistencia: si no cabe, usa un pollo de 1,2-1,3 kg.",
+      "keywords": [
+        "Carne",
+        "Plato principal",
+        "Proteico",
+        "Navidad",
+        "pollo relleno",
+        "Nochebuena",
+        "recetas navideñas"
+      ],
+      "seoTitle": "Pollo Relleno Navideño en Freidora de Aire: en 1 Hora",
+      "seoDescription": "Pollo relleno navideño en freidora de aire con carne, manzana, pasas y nueces: dorado y jugoso en una hora a 180 °C. Tiempos y temperatura interna."
+    },
+    "fr": {
+      "slug": "poulet-farci-de-noel",
+      "title": "Poulet Farci de Noël (Farce au Porc, Pomme, Raisins Secs et Noix)",
+      "emoji": "🐔",
+      "temp": 180,
+      "time": "65",
+      "prep_time": "25",
+      "portions": "5",
+      "ingredients": [
+        "1 poulet entier de 1,5 kg",
+        "200 g de chair à saucisse ou de porc haché",
+        "1/2 oignon haché",
+        "1 pomme verte en dés",
+        "40 g de raisins secs et 30 g de cerneaux de noix hachés",
+        "1 pincée de cannelle",
+        "30 g de beurre mou",
+        "2 gousses d'ail hachées",
+        "1 cuillère à café de paprika doux et 1 d'origan",
+        "Sel, poivre et 1 cuillère à soupe d'huile d'olive"
+      ],
+      "description": "Le poulet farci est le plat de fête de nombreuses familles, de l'Amérique latine à la France : une farce au porc, à la pomme, aux raisins secs et aux noix qui sent bon Noël. À l'airfryer, un poulet de 1,5 kg devient doré et juteux en une heure environ, sans allumer le four.",
+      "instructions": [
+        "Chauffer l'huile dans une poêle et faire revenir l'oignon 4 minutes. Ajouter la viande et la cuire 6 à 8 minutes, jusqu'à ce qu'elle ne soit plus rosée. Ajouter la pomme, les raisins, les noix, la cannelle, le sel et le poivre, cuire 2 minutes et laisser tiédir.",
+        "Bien éponger le poulet à l'intérieur et à l'extérieur. Mélanger le beurre avec l'ail, le paprika, l'origan, le sel et le poivre et en enduire le poulet, y compris sous la peau des blancs.",
+        "Remplir la cavité avec la farce tiède sans la tasser (le surplus se réchauffe à part). Fermer l'ouverture avec des cure-dents ou de la ficelle et ficeler les cuisses.",
+        "Placer le poulet dans le panier côté blancs vers le bas et cuire à 180 °C pendant 35 minutes.",
+        "Le retourner côté blancs vers le haut et cuire encore 25 à 35 minutes, jusqu'à ce que le thermomètre indique 74 °C à la fois dans la partie la plus épaisse de la cuisse et au centre de la farce.",
+        "Laisser reposer 10 minutes, retirer la ficelle, sortir la farce à la cuillère et découper le poulet."
+      ],
+      "tip": "Farcissez le poulet juste avant la cuisson, jamais la veille, et vérifiez toujours au thermomètre que la farce atteint elle aussi 74 °C. Un poulet farci de 1,5 kg demande un panier d'au moins 5,5 litres, avec 2 cm d'espace sous la résistance : s'il ne rentre pas, prenez un poulet de 1,2 à 1,3 kg.",
+      "keywords": [
+        "Viande",
+        "Plat principal",
+        "Protéiné",
+        "Noël",
+        "poulet farci",
+        "volaille",
+        "recettes de Noël"
+      ],
+      "seoTitle": "Poulet Farci à l'Airfryer : le Plat de Noël en 1 Heure",
+      "seoDescription": "Poulet farci de Noël à l'airfryer, farce au porc, pomme, raisins secs et noix : doré et juteux en une heure environ à 180 °C. Temps et températures à cœur."
+    }
+  }
+]
