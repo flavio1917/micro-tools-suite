@@ -35,6 +35,14 @@ const filters = [
     page: `${ui.openPage}: ${g.text.name} (${g.count})`,
   })),
 ];
+// Le prime 8 immagini si caricano subito, le altre solo quando la card si avvicina allo
+// schermo: con 219 card la pagina scaricava quasi 30 MB prima di finire il caricamento.
+const cardImgAttrs = (i: number) => ({
+  width: 640,
+  height: 384,
+  ...(i >= 8 ? { loading: 'lazy' } : {}),
+  ...(i === 0 ? { fetchpriority: 'high' } : {}),
+});
 const pillActive = 'active bg-orange-600 text-white border-orange-500 shadow-[0_0_15px_rgba(234,88,12,0.4)]';
 const pillInactive = 'bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-700';
 ---
@@ -74,8 +82,129 @@ const pillInactive = 'bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate
       </div>
     </div>
 
+    <script is:inline>
+      // Sta prima della griglia e parte subito: "astro:page-load" al primo accesso arriva solo
+      // dopo il caricamento di tutta la pagina, e fino ad allora ricerca e filtri non rispondevano.
+      function initRecipeSearch() {
+        const container = document.getElementById('ricettario-container');
+        if (!container || container.dataset.initialized === 'true') return;
+        container.dataset.initialized = 'true';
+
+        const searchInput = container.querySelector('#recipe-search-input');
+        const filterBtns = container.querySelectorAll('.filter-btn');
+        const pageLine = container.querySelector('#filter-page');
+        
+        let currentSearch = "";
+        let currentFilter = "all";
+
+        const normalizeText = (str) => str ? str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase() : "";
+
+        function updateDisplay() {
+          const rawQuery = normalizeText(currentSearch).trim();
+          const searchTerms = rawQuery.split(/\s+/).filter(t => t.length >= 2);
+          let visibleCount = 0;
+          // Cercati a ogni uso: alla prima ricerca la pagina può non essere ancora tutta arrivata.
+          const grid = container.querySelector('#recipes-grid');
+          const noResults = container.querySelector('#no-results');
+          const wrappers = container.querySelectorAll('.recipe-wrapper');
+
+          wrappers.forEach(wrapper => {
+            const title = normalizeText(wrapper.getAttribute('data-title'));
+            const keywords = normalizeText(wrapper.getAttribute('data-keywords'));
+            const category = wrapper.getAttribute('data-category');
+            const collections = (wrapper.getAttribute('data-collections') || '').split(' ');
+
+            let isTextMatch = searchTerms.length === 0 || searchTerms.every(term => title.includes(term) || keywords.includes(term));
+
+            const isFilterMatch = currentFilter === 'all' || category === currentFilter || collections.includes(currentFilter);
+
+            if (isTextMatch && isFilterMatch) {
+              wrapper.style.display = '';
+              visibleCount++;
+            } else {
+              wrapper.style.display = 'none';
+            }
+          });
+
+          const empty = visibleCount === 0 && document.readyState !== 'loading';
+          if (grid) grid.style.display = empty ? 'none' : 'grid';
+          if (noResults) noResults.style.display = empty ? 'block' : 'none';
+        }
+
+        const inactiveClasses = ['bg-slate-100', 'text-slate-700', 'border-slate-200', 'dark:bg-slate-800', 'dark:text-slate-300', 'dark:border-slate-700'];
+        const activeClasses = ['bg-orange-600', 'text-white', 'border-orange-500', 'shadow-[0_0_15px_rgba(234,88,12,0.4)]', 'active'];
+        const activeLightClasses = ['bg-emerald-500', 'text-white', 'border-emerald-400', 'shadow-[0_0_15px_rgba(16,185,129,0.4)]', 'active'];
+
+        filterBtns.forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            // Ctrl/Cmd/Maiusc + clic: il link si apre normalmente in un'altra scheda.
+            if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+            e.preventDefault();
+            const filter = btn.getAttribute('data-filter');
+            
+            // --- LOGICA TOGGLE ---
+            if (btn.classList.contains('active') && filter !== 'all') {
+              const btnAll = container.querySelector('[data-filter="all"]');
+              if (btnAll) btnAll.click();
+              return;
+            }
+
+            // Reset classi
+            filterBtns.forEach(b => {
+              b.classList.remove(...activeClasses, ...activeLightClasses);
+              b.classList.add(...inactiveClasses);
+              b.removeAttribute('aria-current');
+            });
+            btn.setAttribute('aria-current', 'true');
+            if (pageLine) {
+              const pageLink = pageLine.querySelector('a');
+              pageLink.href = btn.getAttribute('href');
+              pageLink.textContent = `${btn.dataset.page} →`;
+              pageLine.classList.toggle('hidden', filter === 'all');
+            }
+            
+            // Attiva con colore corretto
+            btn.classList.remove(...inactiveClasses);
+            if (filter === 'leggere') {
+              btn.classList.add(...activeLightClasses);
+            } else {
+              btn.classList.add(...activeClasses);
+            }
+
+            currentFilter = filter;
+            updateDisplay();
+          });
+        });
+
+        searchInput?.addEventListener('input', (e) => {
+          currentSearch = e.target.value;
+          updateDisplay();
+        });
+
+        container.addEventListener('click', (e) => {
+          if (!e.target.closest('#reset-search')) return;
+          if (searchInput) searchInput.value = '';
+          currentSearch = "";
+          const btnAll = container.querySelector('[data-filter="all"]');
+          if (btnAll) btnAll.click();
+        });
+
+        // Pagina arrivata tutta: riapplica la scelta già fatta anche alle ultime card, e legge il
+        // testo che il browser può aver rimesso nel campo dopo un ricaricamento.
+        const sync = () => {
+          currentSearch = searchInput ? searchInput.value : "";
+          if (currentSearch || currentFilter !== 'all') updateDisplay();
+        };
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', sync, { once: true });
+        if (document.readyState !== 'complete') window.addEventListener('load', sync, { once: true });
+        sync();
+      }
+      initRecipeSearch();
+      document.addEventListener('astro:page-load', initRecipeSearch);
+    </script>
+
     <div id="recipes-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 relative z-20">
-      {recipes.map((recipe) => {
+      {recipes.map((recipe, i) => {
         return (
           <div class="recipe-wrapper" 
                data-title={recipe.title} 
@@ -83,7 +212,7 @@ const pillInactive = 'bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate
                data-keywords={Array.isArray(recipe.keywords) ? recipe.keywords.join(' ') : (recipe.keywords || '')}
                data-category={recipeCategory(recipe)}
                data-collections={recipeCollections(recipe).join(' ')}>
-            <RecipeCard recipe={recipe} lang={lang} />
+            <RecipeCard recipe={recipe} lang={lang} imgAttrs={cardImgAttrs(i)} />
           </div>
         );
       })}
@@ -100,108 +229,3 @@ const pillInactive = 'bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate
 
   </div>
 </section>
-
-<script is:inline>
-  document.addEventListener('astro:page-load', () => {
-    const container = document.getElementById('ricettario-container');
-    if (!container || container.dataset.initialized === 'true') return;
-    container.dataset.initialized = 'true';
-
-    const searchInput = container.querySelector('#recipe-search-input');
-    const filterBtns = container.querySelectorAll('.filter-btn');
-    const grid = container.querySelector('#recipes-grid');
-    const noResults = container.querySelector('#no-results');
-    const resetBtn = container.querySelector('#reset-search');
-    const pageLine = container.querySelector('#filter-page');
-    const wrappers = Array.from(container.querySelectorAll('.recipe-wrapper'));
-    
-    let currentSearch = "";
-    let currentFilter = "all";
-
-    const normalizeText = (str) => str ? str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase() : "";
-
-    function updateDisplay() {
-      const rawQuery = normalizeText(currentSearch).trim();
-      const searchTerms = rawQuery.split(/\s+/).filter(t => t.length >= 2);
-      let visibleCount = 0;
-
-      wrappers.forEach(wrapper => {
-        const title = normalizeText(wrapper.getAttribute('data-title'));
-        const keywords = normalizeText(wrapper.getAttribute('data-keywords'));
-        const category = wrapper.getAttribute('data-category');
-        const collections = (wrapper.getAttribute('data-collections') || '').split(' ');
-
-        let isTextMatch = searchTerms.length === 0 || searchTerms.every(term => title.includes(term) || keywords.includes(term));
-
-        const isFilterMatch = currentFilter === 'all' || category === currentFilter || collections.includes(currentFilter);
-
-        if (isTextMatch && isFilterMatch) {
-          wrapper.style.display = '';
-          visibleCount++;
-        } else {
-          wrapper.style.display = 'none';
-        }
-      });
-
-      if (grid) grid.style.display = visibleCount === 0 ? 'none' : 'grid'; 
-      if (noResults) noResults.style.display = visibleCount === 0 ? 'block' : 'none';
-    }
-
-    const inactiveClasses = ['bg-slate-100', 'text-slate-700', 'border-slate-200', 'dark:bg-slate-800', 'dark:text-slate-300', 'dark:border-slate-700'];
-    const activeClasses = ['bg-orange-600', 'text-white', 'border-orange-500', 'shadow-[0_0_15px_rgba(234,88,12,0.4)]', 'active'];
-    const activeLightClasses = ['bg-emerald-500', 'text-white', 'border-emerald-400', 'shadow-[0_0_15px_rgba(16,185,129,0.4)]', 'active'];
-
-    filterBtns.forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        // Ctrl/Cmd/Maiusc + clic: il link si apre normalmente in un'altra scheda.
-        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
-        e.preventDefault();
-        const filter = btn.getAttribute('data-filter');
-        
-        // --- LOGICA TOGGLE ---
-        if (btn.classList.contains('active') && filter !== 'all') {
-          const btnAll = container.querySelector('[data-filter="all"]');
-          if (btnAll) btnAll.click();
-          return;
-        }
-
-        // Reset classi
-        filterBtns.forEach(b => {
-          b.classList.remove(...activeClasses, ...activeLightClasses);
-          b.classList.add(...inactiveClasses);
-          b.removeAttribute('aria-current');
-        });
-        btn.setAttribute('aria-current', 'true');
-        if (pageLine) {
-          const pageLink = pageLine.querySelector('a');
-          pageLink.href = btn.getAttribute('href');
-          pageLink.textContent = `${btn.dataset.page} →`;
-          pageLine.classList.toggle('hidden', filter === 'all');
-        }
-        
-        // Attiva con colore corretto
-        btn.classList.remove(...inactiveClasses);
-        if (filter === 'leggere') {
-          btn.classList.add(...activeLightClasses);
-        } else {
-          btn.classList.add(...activeClasses);
-        }
-
-        currentFilter = filter;
-        updateDisplay();
-      });
-    });
-
-    searchInput?.addEventListener('input', (e) => {
-      currentSearch = e.target.value;
-      updateDisplay();
-    });
-
-    resetBtn?.addEventListener('click', () => {
-      if (searchInput) searchInput.value = '';
-      currentSearch = "";
-      const btnAll = container.querySelector('[data-filter="all"]');
-      if (btnAll) btnAll.click();
-    });
-  });
-</script>
