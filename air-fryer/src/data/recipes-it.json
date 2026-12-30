@@ -1425,7 +1425,7 @@
   {
     "slug": "verdure-ripiene-riso-carne",
     "category": "verdure",
-    "title": "Verdure Ripiene Gratinate (Riso e Carne in 20 Minuti)",
+    "title": "Verdure Ripiene di Riso Gratinate (Cotte in 20 Minuti)",
     "emoji": "🍅",
     "temp": 180,
     "time": "20",
@@ -1459,14 +1459,13 @@
       "Cuocere a 180°C per 20-25 minuti, fino a doratura della superficie e cottura completa del ripieno."
     ],
     "source": "Tradizione Italiana",
-    "tip": "Per la versione con riso, assicurarsi che il ripieno sia sufficientemente umido, utilizzando tutta la polpa di pomodoro, per garantire la corretta cottura del chicco.",
+    "tip": "Assicurarsi che il ripieno sia sufficientemente umido, utilizzando tutta la polpa di pomodoro, per garantire la corretta cottura del chicco.",
     "big_image_prompt": "Italian stuffed vegetables, red tomatoes and bell peppers filled with savory rice and herbs, roasted to perfection. Served in a rustic baking dish, garnished with fresh basil leaves.",
     "keywords": [
-      "Carne",
+      "Riso",
       "Verdure",
       "Secondo",
       "Primo",
-      "Proteico",
       "Pomodoro",
       "Peperone",
       "verdure farcite",

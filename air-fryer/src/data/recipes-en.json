@@ -1225,7 +1225,7 @@
   {
     "slug": "stuffed-tomatoes-and-bell-peppers",
     "category": "verdure",
-    "title": "Gratinated Stuffed Vegetables (Rice & Meat in 20 Mins)",
+    "title": "Rice-Stuffed Tomatoes and Peppers (Cooked in 20 Mins)",
     "emoji": "🍅",
     "temp": 355,
     "time": "20",
@@ -1234,7 +1234,7 @@
     "ingredients": [
       "2 large cluster tomatoes",
       "2 medium bell peppers",
-      "150g Arborio rice or ground meat",
+      "150g uncooked Arborio rice",
       "Breadcrumbs, to taste",
       "Grated Parmesan cheese, to taste",
       "Extra virgin olive oil",
@@ -1244,7 +1244,7 @@
     "description": "Gratinated stuffed vegetables in just 20 minutes! Tomatoes and peppers with a fragrant filling and a golden crust. The super easy one-pan meal that elegantly empties the fridge.",
     "instructions": [
       "Cut the tops off the tomatoes and bell peppers. Remove the seeds. Blend the pulp from the tomatoes.",
-      "Combine the uncooked rice or ground meat with the blended tomato pulp, olive oil, salt, grated Parmesan cheese, and chopped basil.",
+      "Combine the uncooked rice with the blended tomato pulp, olive oil, salt, grated Parmesan cheese, and chopped basil.",
       "Fill the vegetables three-quarters full to allow for rice expansion. Replace the vegetable tops or sprinkle with breadcrumbs.",
       "Arrange the stuffed vegetables in the cooking basket.",
       "Cook at 355°F (180°C) for 20-25 minutes, until the vegetables are tender and the filling is cooked through."
@@ -1254,10 +1254,9 @@
     "big_image_prompt": "Italian stuffed vegetables, red tomatoes and bell peppers filled with savory rice and herbs, roasted to perfection. Served in a rustic baking dish, garnished with fresh basil leaves.",
     "keywords": [
       "Vegetables",
-      "Meat",
+      "Rice",
       "Main Course",
-      "Side Dish",
-      "High-Protein"
+      "Side Dish"
     ],
     "isItalian": true,
     "image": "verdure-ripiene-riso-carne",

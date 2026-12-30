@@ -1233,7 +1233,7 @@
   {
     "slug": "legumes-farcis-riz-viande",
     "category": "verdure",
-    "title": "Légumes Farcis Gratinés (Riz et Viande en 20 Min)",
+    "title": "Légumes Farcis au Riz Gratinés (Cuits en 20 Min)",
     "emoji": "🍅",
     "temp": 180,
     "time": "20",
@@ -1243,7 +1243,7 @@
     "ingredients": [
       "Tomates en grappe (2, grosses)",
       "Poivrons (2, moyens)",
-      "Riz Arborio cru ou viande hachée (150 g)",
+      "Riz Arborio cru (150 g)",
       "Chapelure",
       "Parmesan râpé",
       "Huile d'olive extra vierge",
@@ -1253,7 +1253,7 @@
     "description": "Légumes farcis gratinés en seulement 20 minutes ! Tomates et poivrons avec une farce parfumée. Le plat unique super facile qui vide le frigo avec élégance.",
     "instructions": [
       "Découper le chapeau des légumes et les évider. Pour les tomates, mixer la pulpe extraite.",
-      "Mélanger le riz cru ou la viande hachée avec la pulpe de tomate, l'huile d'olive, le sel, le parmesan et le basilic.",
+      "Mélanger le riz cru avec la pulpe de tomate, l'huile d'olive, le sel, le parmesan et le basilic.",
       "Farcir les légumes aux trois quarts. Couvrir avec leurs chapeaux ou saupoudrer de chapelure.",
       "Disposer les légumes dans le panier de cuisson.",
       "Cuire à 180°C pendant 20 à 25 minutes. Vérifier la tendreté des légumes et la cuisson de la farce."
@@ -1263,9 +1263,8 @@
     "big_image_prompt": "Italian stuffed vegetables, red tomatoes and bell peppers filled with savory rice and herbs, roasted to perfection. Served in a rustic baking dish, garnished with fresh basil leaves.",
     "keywords": [
       "Légumes",
-      "Viande",
+      "Riz",
       "Plat principal",
-      "Protéiné",
       "Végétarien",
       "légumes farcis",
       "cuisine méditerranéenne",

@@ -1235,7 +1235,7 @@
   {
     "slug": "verduras-rellenas-arroz-carne",
     "category": "verdure",
-    "title": "Verduras Rellenas Gratinadas (Arroz y Carne en 20 Min)",
+    "title": "Verduras Rellenas de Arroz Gratinadas (Cocidas en 20 Min)",
     "emoji": "🍅",
     "temp": 180,
     "time": "20",
@@ -1244,7 +1244,7 @@
     "ingredients": [
       "2 tomates de rama grandes",
       "2 pimientos medianos",
-      "150 g de arroz arborio crudo o carne picada",
+      "150 g de arroz arborio crudo",
       "Pan rallado",
       "Queso parmesano rallado",
       "Aceite de oliva virgen extra",
@@ -1254,7 +1254,7 @@
     "description": "¡Verduras rellenas gratinadas en solo 20 minutos! Tomates y pimientos con un relleno fragante y una costra de autor. El plato único súper fácil que vacía la nevera con elegancia.",
     "instructions": [
       "Cortar las tapas de las verduras, vaciar las semillas y la pulpa. Triturar la pulpa extraída de los tomates.",
-      "Mezclar el arroz crudo o la carne picada con la pulpa de tomate triturada, aceite, sal, queso parmesano y albahaca.",
+      "Mezclar el arroz crudo con la pulpa de tomate triturada, aceite, sal, queso parmesano y albahaca.",
       "Rellenar las verduras hasta 3/4 de su capacidad. Cubrir con las tapas correspondientes o con pan rallado.",
       "Colocar las verduras en la cesta.",
       "Cocinar a 180°C durante 20-25 minutos, hasta que las verduras estén tiernas y el relleno cocido."
@@ -1264,10 +1264,9 @@
     "tip": "Al utilizar arroz crudo, asegurar que el relleno esté suficientemente húmedo, añadiendo la pulpa de tomate, para garantizar la correcta cocción del grano.",
     "big_image_prompt": "Italian stuffed vegetables, red tomatoes and bell peppers filled with savory rice and herbs, roasted to perfection. Served in a rustic baking dish, garnished with fresh basil leaves.",
     "keywords": [
-      "Carne",
+      "Arroz",
       "Verduras",
       "Plat principal",
-      "Proteico",
       "Vegetariano",
       "rellenos"
     ],
